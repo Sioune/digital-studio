@@ -1,0 +1,106 @@
+'use strict';
+const {test,before,after}=require('node:test');
+const assert=require('node:assert/strict');
+const {chromium}=require('playwright');
+const {createStudioServer}=require('../studio-server.cjs');
+
+let browser;
+before(async()=>{
+ browser=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--disable-gpu-sandbox']});
+});
+after(async()=>{await browser?.close();});
+
+const NOW=()=>new Date().toISOString();
+function liveSnapshot(){
+ const at=NOW();
+ return {version:1,status:'ok',observed_at:at,works:[],topics_status:'ok',topics_observed_at:at,topics:[],production_status:'ok',production_observed_at:at,production:[]};
+}
+function dispatchSnapshot(){
+ return {
+  version:1,status:'ok',source:'project-ledger',observed_at:'2026-11-17T03:59:30.000Z',revision:128,
+  counts:{projects:1,tasks:1,open:1,blocked:0,waiting:0,confirm:0},
+  totals:{projects:1,tasks:1,open:1},
+  projects:[{id:'prj_1',title:'选题网站 V3',status:'in_progress',task_total:1,task_open:1}],
+  tasks:[{id:'tsk_1',project_id:'prj_1',title:'补齐发布回执读回',status:'in_progress',updated_at:'2026-11-17T03:50:00.000Z'}],
+  fetched_at:'2026-11-17T04:00:00.000Z',
+ };
+}
+
+test('the daza-g preview walks inside one workspace and opens the real studio Q&A',{timeout:120000},async t=>{
+ const server=createStudioServer({
+  getSnapshot:()=>liveSnapshot(),
+  getDispatch:Object.assign(async()=>dispatchSnapshot(),{status:async()=>({status:'ready',observed_at:'2026-11-17T03:59:30.000Z'})}),
+ });
+ await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+ t.after(async()=>{await new Promise(resolve=>server.close(resolve));});
+ const port=server.address().port;
+ const page=await browser.newPage({viewport:{width:1440,height:900}});
+ t.after(()=>page.close());
+ const errors=[],models=[];
+ page.on('pageerror',error=>errors.push(error.message));
+ page.on('console',message=>{if(message.type()==='error')errors.push(message.text());});
+ page.on('request',request=>{const path=new URL(request.url()).pathname;if(path.endsWith('.glb')||path.endsWith('/fann-3d.js')||path.endsWith('/daza-3d.js'))models.push(path);});
+ await page.goto('http://127.0.0.1:'+port+'/preview/daza-g');
+ await page.waitForFunction(()=>document.querySelector('.fann-room')?.dataset.renderer==='3d',null,{timeout:45000});
+ assert.match(await page.locator('.daza-preview-badge').innerText(),/独立候选预览（未替换正式 Fann）/);
+ assert.equal(await page.locator('.daza-preview-badge a').getAttribute('href'),'/');
+ assert.deepEqual(models.filter(path=>path.endsWith('.glb')),['/candidates/daza-g/daza-g.glb']);
+ assert.equal(models.includes('/fann-3d.js'),false);
+ assert.equal(await page.locator('.fann-room').getAttribute('data-daza-model'),'daza-g');
+ assert.match(await page.locator('.fann-room').getAttribute('data-daza-bones')||'',/Head\/spine_02/);
+ const opaque=await page.evaluate(()=>{
+  const canvas=document.querySelector('.fann-room .fann-3d-canvas');
+  const gl=canvas.getContext('webgl2')||canvas.getContext('webgl');
+  const size=16,pixels=new Uint8Array(size*size*4);
+  gl.readPixels(Math.floor(canvas.width/2-size/2),Math.floor(canvas.height/2-size/2),size,size,gl.RGBA,gl.UNSIGNED_BYTE,pixels);
+  let count=0;for(let i=3;i<pixels.length;i+=4)if(pixels[i]>16)count++;
+  return {count,width:canvas.width,height:canvas.height};
+ });
+ assert.ok(opaque.width>32&&opaque.height>32,'WebGL canvas should have a real size');
+ assert.ok(opaque.count>8,'character canvas should not be blank');
+ await page.locator('[data-daza-action="walk"]').click();
+ await page.waitForFunction(()=>document.querySelector('.fann-room')?.dataset.motion==='walk'||document.querySelector('.fann-room')?.dataset.motion==='turn',null,{timeout:8000});
+ const samples=await page.evaluate(async()=>{
+  const room=document.querySelector('.fann-room');
+  const parent=room.parentElement;
+  const points=[];
+  const started=performance.now();
+  while(performance.now()-started<2200){
+   const box=room.getBoundingClientRect();
+   const floor=StudioDazaWorkspace.roomFloorRect(parent.getBoundingClientRect());
+   points.push({inside:StudioDazaWorkspace.containsRect(floor,box,1.5),left:box.left,right:box.right,top:box.top,bottom:box.bottom,floor});
+   await new Promise(resolve=>setTimeout(resolve,180));
+  }
+  return points;
+ });
+ assert.ok(samples.length>=4);
+ assert.equal(samples.every(sample=>sample.inside),true,'every sampled pose stays inside the assigned workspace');
+ const before=await page.locator('.fann-room').evaluate(node=>node.style.left);
+ await page.locator('.fann-room').click({position:{x:40,y:36}});
+ await page.waitForFunction(()=>document.querySelector('.fann-room')?.dataset.conversation==='open'&&document.querySelector('.fann-chat')?.hidden===false);
+ await page.waitForFunction(()=>{
+  const yaw=Number(document.querySelector('.fann-room')?.dataset.dazaYaw);
+  return Number.isFinite(yaw)&&Math.abs(yaw)<0.5;
+ },null,{timeout:6000});
+ assert.notEqual(await page.locator('.fann-room').getAttribute('data-fann3d-state'),'walk');
+ await page.locator('.fann-chat-close').click();
+ await page.waitForFunction(()=>document.querySelector('.fann-room')?.dataset.conversation!=='open'&&document.querySelector('.fann-chat')?.hidden===true);
+ await page.waitForFunction(()=>{
+  const room=document.querySelector('.fann-room');
+  return room?.dataset.motion==='walk'||room?.dataset.motion==='turn'||room?.style.left!==before;
+ },null,{timeout:8000});
+ const live=await page.evaluate(async()=>{const response=await fetch('/api/studio/live');return {status:response.status,body:await response.json()};});
+ assert.equal(live.status,200);
+ assert.equal(live.body.status,'ok');
+ assert.ok(Array.isArray(live.body.works));
+ const dispatch=await page.evaluate(async()=>{const response=await fetch('/api/studio/dispatch');return {status:response.status,body:await response.json()}});
+ assert.equal(dispatch.status,200);
+ assert.equal(dispatch.body.tasks.length,1);
+ const assistant=await page.evaluate(async()=>{
+  const response=await fetch('/api/studio/assistant',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:'现在有多少个在制作？'})});
+  return {status:response.status,body:await response.json()};
+ });
+ assert.equal(assistant.status,200);
+ assert.match(assistant.body.text,/当前制作/);
+ assert.deepEqual(errors,[]);
+});

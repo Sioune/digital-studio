@@ -52,6 +52,13 @@ const ASSETS = new Map([
   ['/vendor/GLTFLoader.js', ['vendor/GLTFLoader.js', 'text/javascript; charset=utf-8']],
   ['/vendor/BufferGeometryUtils.js', ['vendor/BufferGeometryUtils.js', 'text/javascript; charset=utf-8']],
   ['/vendor/SkeletonUtils.js', ['vendor/SkeletonUtils.js', 'text/javascript; charset=utf-8']],
+  ['/candidates/daza-g/daza-g.glb', ['candidates/daza-g/daza-g.glb', 'model/gltf-binary']],
+  ['/candidates/daza-g/daza-3d.js', ['candidates/daza-g/daza-3d.js', 'text/javascript; charset=utf-8']],
+  ['/candidates/daza-g/daza-motion-controller.js', ['candidates/daza-g/daza-motion-controller.js', 'text/javascript; charset=utf-8']],
+  ['/candidates/daza-g/daza-travel-timing.js', ['candidates/daza-g/daza-travel-timing.js', 'text/javascript; charset=utf-8']],
+  ['/candidates/daza-g/daza-workspace.js', ['candidates/daza-g/daza-workspace.js', 'text/javascript; charset=utf-8']],
+  ['/candidates/daza-g/daza-preview-boot.js', ['candidates/daza-g/daza-preview-boot.js', 'text/javascript; charset=utf-8']],
+  ['/candidates/daza-g/daza-preview.js', ['candidates/daza-g/daza-preview.js', 'text/javascript; charset=utf-8']],
 ]);
 const DIST = path.join(__dirname, 'dist');
 // The local snapshot combines many bounded upstream pages and independent
@@ -182,6 +189,18 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
         if(!controller.signal.aborted)controller.abort(Object.assign(new Error('read_finished'),{code:'read_finished'}));
         try{onDispatchTrace?.({request_id:requestId,outcome,elapsed_ms:Date.now()-started})}catch{}
       }
+    }
+    // Independent daza-g candidate. The official document at / is not rewritten.
+    if(raw==='/preview/daza-g'||raw==='/preview/daza-g/'){
+      try{
+        const html=await fs.readFile(path.join(DIST,'index.html'),'utf8');
+        if(!html.includes('<html lang="zh-CN">')||!html.includes('<script src="./live-mode.js"></script>'))return send(500,'{"status":"preview_template_mismatch"}');
+        const body=html
+          .replace('<html lang="zh-CN">','<html lang="zh-CN" data-candidate="daza-g">')
+          .replace('<head>','<head><base href="/">')
+          .replace('<script src="./live-mode.js"></script>','<script src="/candidates/daza-g/daza-travel-timing.js"></script><script src="/candidates/daza-g/daza-workspace.js"></script><script src="/candidates/daza-g/daza-preview-boot.js"></script><script src="./live-mode.js"></script><script src="/candidates/daza-g/daza-preview.js"></script>');
+        return send(200,body,'text/html; charset=utf-8');
+      }catch{return send(404,'{"status":"not_found"}')}
     }
     const asset = ASSETS.get(raw);
     if (!asset) return send(404, '{"status":"not_found"}');

@@ -1,0 +1,202 @@
+(function(){
+ 'use strict';
+ if(document.documentElement.dataset.candidate!=='daza-g')return;
+ const workspace=globalThis.StudioDazaWorkspace;
+ const stages=['topics','production','archive','publish','analysis'];
+ let patrol=true,index=2,timer=0,greetCount=0;
+
+ const style=document.createElement('style');
+ style.textContent=`
+.daza-preview-badge{position:fixed;z-index:40;top:12px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:10px;max-width:calc(100vw - 28px);padding:6px 8px 6px 12px;border:1px solid #8fd8c866;border-radius:999px;background:#062027e6;color:#e7fff8;font:12px/1.3 "Microsoft YaHei",system-ui,sans-serif;box-shadow:0 8px 24px #0018}
+.daza-preview-badge a{color:#d8fff4;text-decoration:none;border:1px solid #7ec9bc88;border-radius:999px;padding:4px 8px;white-space:nowrap}
+.daza-preview-badge a:focus-visible,.daza-preview-bar button:focus-visible{outline:2px solid #e7fff6;outline-offset:2px}
+.daza-preview-bar{position:fixed;z-index:40;left:14px;bottom:14px;display:flex;flex-wrap:wrap;gap:6px;width:min(460px,calc(100vw - 28px));padding:8px;border:1px solid #6eaea455;border-radius:12px;background:#071c22e0;box-shadow:0 10px 28px #0016;color:#d7f3ec;font:12px/1.2 "Microsoft YaHei",system-ui,sans-serif}
+.daza-preview-bar button{border:1px solid #6eaaa055;border-radius:999px;background:#12343b;color:#e7fff8;padding:5px 9px;cursor:pointer}
+.daza-preview-bar button[aria-pressed="true"]{background:#1c6d66;border-color:#b6fff0}
+.daza-preview-note{flex:1 0 100%;color:#9ec4bb;font-size:11px}
+.daza-bounds-overlay{display:none;position:absolute;z-index:2;pointer-events:none;border:3px dashed #e7fff8;background:rgba(80,255,220,.14);box-shadow:inset 0 0 0 1px #04221faa,0 0 0 1px #04221f88;color:#f4fffc;font:600 13px/1 "Microsoft YaHei",system-ui,sans-serif;padding:8px 10px;text-shadow:0 1px 2px #021016}
+body[data-daza-bounds="on"] .daza-bounds-overlay{display:block}
+.daza-panorama-bounds{display:none;fill:#39d8c214;stroke:#8dffe4;stroke-width:3;stroke-dasharray:8 6;pointer-events:none}
+body[data-daza-bounds="on"] .daza-panorama-bounds{display:inline}
+html[data-candidate="daza-g"] .studio-board .fann-room{height:36%;bottom:2%}
+html[data-candidate="daza-g"] .studio-board .fann-room[data-daza-camera="closeup"]{height:72%;bottom:6%;z-index:6}
+`;
+ document.head.append(style);
+
+ const badge=document.createElement('div');
+ badge.className='daza-preview-badge';
+ badge.innerHTML='<strong>独立候选预览（未替换正式 Fann）</strong><a href="/">返回正式工作室</a>';
+ document.body.append(badge);
+
+ const bar=document.createElement('div');
+ bar.className='daza-preview-bar';
+ bar.setAttribute('role','toolbar');
+ bar.setAttribute('aria-label','打杂G 候选预览');
+ const actions=[
+  ['idle','待机','站在工作区内'],
+  ['walk','工作区行走','只在怎么用好 AI 工作区里走'],
+  ['talk','转身对话','停下，转向使用者，打开工作室问答'],
+  ['greet','问候','挥手后回到待机'],
+  ['mouth','张嘴预览','jawOpen 近似张合，不是音素口型'],
+  ['closeup','近景','查看面部、头发和领口'],
+  ['full','全身','查看全身和脚底'],
+  ['bounds','工作区边界','显示允许活动的范围'],
+ ];
+ for(const [id,label,title] of actions){
+  const button=document.createElement('button');
+  button.type='button';button.dataset.dazaAction=id;button.textContent=label;button.title=title;
+  bar.append(button);
+ }
+ const note=document.createElement('div');
+ note.className='daza-preview-note';
+ note.textContent='打杂G · 嘴部只有 jawOpen 近似张合，没有音素对口型。转身使用程序朝向，不叠加骨骼 Turn。';
+ bar.append(note);
+ document.body.append(bar);
+
+ function host(){return globalThis.StudioDazaPreviewHost}
+ function room(){return host()?.room}
+ function stopPatrolTimer(){clearTimeout(timer);timer=0}
+ function setPressed(id,on){const button=bar.querySelector('[data-daza-action="'+id+'"]');if(button)button.setAttribute('aria-pressed',String(on));}
+
+ function ensureOverlays(){
+  const floor=workspace?.ROOM_FLOOR,panorama=workspace?.PANORAMA;
+  const viewport=document.querySelector('.studio-board .zone-viewport');
+  if(viewport&&floor&&!viewport.querySelector('.daza-bounds-overlay')){
+   const overlay=document.createElement('div');
+   overlay.className='daza-bounds-overlay';
+   overlay.dataset.workspace='ai-workspace';
+   overlay.style.left=(floor.minX*100)+'%';
+   overlay.style.width=((floor.maxX-floor.minX)*100)+'%';
+   overlay.style.top=(floor.minY*100)+'%';
+   overlay.style.height=((floor.maxY-floor.minY)*100)+'%';
+   overlay.textContent='工作区边界';
+   viewport.append(overlay);
+  }
+  const svg=document.querySelector('.scene-overlay');
+  if(svg&&panorama&&!svg.querySelector('.daza-panorama-bounds')){
+   const rect=document.createElementNS('http://www.w3.org/2000/svg','rect');
+   rect.setAttribute('class','daza-panorama-bounds');
+   rect.setAttribute('x',String(panorama.minX));
+   rect.setAttribute('y',String(panorama.minY));
+   rect.setAttribute('width',String(panorama.maxX-panorama.minX));
+   rect.setAttribute('height',String(panorama.maxY-panorama.minY));
+   svg.append(rect);
+  }
+ }
+
+ function clearCamera(){
+  const actor=room();if(!actor)return;
+  delete actor.dataset.dazaCamera;
+  delete actor.dataset.dazaFacing;
+  setPressed('closeup',false);setPressed('full',false);
+ }
+ function freeze(){
+  const actor=room();if(!actor)return;
+  const parent=actor.parentElement,actorRect=actor.getBoundingClientRect(),parentRect=parent?.getBoundingClientRect();
+  if(parentRect?.width){
+   const percent=(actorRect.left+actorRect.width/2-parentRect.left)/parentRect.width*100;
+   const clamped=workspace?.clampRoomPercent?workspace.clampRoomPercent(percent,{width:parentRect.width,height:parentRect.height}):percent;
+   actor.style.transition='none';actor.style.left=clamped+'%';actor.getBoundingClientRect();actor.style.removeProperty('transition');
+  }
+  host().suspendAuto=true;host().stop?.();
+ }
+ function idle(){
+  patrol=false;stopPatrolTimer();clearCamera();
+  const actor=room();if(!actor)return;
+  delete actor.dataset.dazaMouth;setPressed('mouth',false);
+  freeze();
+  setPressed('walk',false);setPressed('idle',true);
+ }
+ function arm(delay){
+  stopPatrolTimer();
+  timer=setTimeout(()=>{
+   timer=0;
+   const actor=room();
+   if(!patrol||!actor||actor.dataset.conversation==='open')return;
+   if(actor.dataset.motion==='walk'||actor.dataset.motion==='turn'){arm(320);return}
+   stepPatrol();
+  },delay);
+ }
+ function stepPatrol(){
+  const actor=room();if(!patrol||!actor||actor.dataset.conversation==='open')return;
+  index=(index+1)%stages.length;
+  host().suspendAuto=true;
+  host().applyStage(stages[index]);
+  const duration=parseFloat(getComputedStyle(actor).getPropertyValue('--fann-room-duration'))||1800;
+  arm(Math.max(900,duration+240));
+ }
+ function walk(){
+  const actor=room();if(!actor)return;
+  clearCamera();delete actor.dataset.dazaMouth;setPressed('mouth',false);
+  patrol=true;setPressed('idle',false);setPressed('walk',true);
+  if(!document.querySelector('.studio-board')?.classList.contains('open'))host().openWorkspace();
+  ensureOverlays();
+  stepPatrol();
+ }
+ function talk(){
+  const actor=room();if(!actor)return;
+  clearCamera();
+  host().openChat?.({preventDefault(){},stopPropagation(){},currentTarget:actor});
+ }
+ function greet(){
+  const actor=room();if(!actor)return;
+  greetCount+=1;actor.dataset.dazaGreet=String(greetCount);
+ }
+ function mouth(){
+  const actor=room();if(!actor)return;
+  const on=actor.dataset.dazaMouth!=='preview';
+  if(on)actor.dataset.dazaMouth='preview';else delete actor.dataset.dazaMouth;
+  setPressed('mouth',on);
+  note.textContent=on?'jawOpen 近似张合预览。这不是音素口型。':'打杂G · 嘴部只有 jawOpen 近似张合，没有音素对口型。转身使用程序朝向，不叠加骨骼 Turn。';
+ }
+ function closeup(){
+  const actor=room();if(!actor)return;
+  patrol=false;stopPatrolTimer();freeze();
+  actor.dataset.dazaCamera='closeup';actor.dataset.dazaFacing='user';
+  setPressed('closeup',true);setPressed('full',false);setPressed('walk',false);setPressed('idle',false);
+ }
+ function fullBody(){
+  const actor=room();if(!actor)return;
+  patrol=false;stopPatrolTimer();freeze();
+  delete actor.dataset.dazaCamera;actor.dataset.dazaFacing='user';
+  setPressed('closeup',false);setPressed('full',true);setPressed('walk',false);setPressed('idle',false);
+ }
+ function bounds(){
+  const on=document.body.dataset.dazaBounds!=='on';
+  if(on)document.body.dataset.dazaBounds='on';else delete document.body.dataset.dazaBounds;
+  ensureOverlays();setPressed('bounds',on);
+ }
+ const handlers={idle,walk,talk,greet,mouth,closeup,full:fullBody,bounds};
+ bar.addEventListener('click',event=>{
+  const button=event.target.closest('button[data-daza-action]');
+  if(!button)return;
+  event.preventDefault();event.stopPropagation();
+  handlers[button.dataset.dazaAction]?.();
+ });
+
+ function watchConversation(){
+  const actor=room();if(!actor)return;
+  new MutationObserver(()=>{
+   if(actor.dataset.conversation==='open'){stopPatrolTimer();return}
+   if(patrol)arm(420);
+  }).observe(actor,{attributes:true,attributeFilter:['data-conversation']});
+  actor.addEventListener('transitionend',event=>{
+   if(event.propertyName==='left'&&patrol&&actor.dataset.conversation!=='open')arm(180);
+  });
+ }
+
+ function boot(){
+  const api=host();
+  if(!api?.openWorkspace||!api.room){setTimeout(boot,40);return}
+  api.suspendAuto=true;
+  ensureOverlays();
+  watchConversation();
+  api.openWorkspace();
+  const wait=()=>{
+   if(api.room.dataset.renderer==='3d'){ensureOverlays();setPressed('walk',true);walk();}
+   else setTimeout(wait,80);
+  };
+  wait();
+ }
+ boot();
+})();

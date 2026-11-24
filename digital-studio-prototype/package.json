@@ -7,8 +7,8 @@
   "scripts": {
     "start": "node studio-server.cjs",
     "start:windows": "node open-studio.cjs",
-    "test:core": "node --test tests/studio-server.test.cjs tests/studio-current-reader.test.cjs tests/assistant-topic-pages.test.cjs tests/assistant-source-statistics.test.cjs tests/dispatch-read.test.cjs tests/studio-regions.test.cjs",
-    "test:ui": "node --test tests/model-settings-flow-ui.test.cjs tests/studio-regions-ui.test.cjs tests/studio-dispatch-ui.test.cjs"
+    "test:core": "node --test tests/studio-server.test.cjs tests/studio-current-reader.test.cjs tests/assistant-topic-pages.test.cjs tests/assistant-source-statistics.test.cjs tests/dispatch-read.test.cjs tests/studio-regions.test.cjs tests/daza-g-adapter.test.cjs",
+    "test:ui": "node --test tests/model-settings-flow-ui.test.cjs tests/studio-regions-ui.test.cjs tests/studio-dispatch-ui.test.cjs tests/daza-g-preview-ui.test.cjs"
   },
   "devDependencies": { "playwright": "1.59.0" }
 }

@@ -357,9 +357,13 @@ function fannFrame(view){
  if(fannDeparturePending&&!fannPaused()&&(view.departureReady||window.matchMedia('(prefers-reduced-motion: reduce)').matches))fannStartWalk();
 }
 function fannRendererUnavailable(){fannRendererSeen=false;if(fannDeparturePending&&!fannPaused())fannStartWalk()}
+function dazaWorkspace(){try{return document.documentElement.dataset.candidate==='daza-g'?globalThis.StudioDazaWorkspace||null:null}catch{return null}}
 function fannApply(next,force=false){
  if(!force&&fannPaused())return;
- const previous=fannStage;fannStage=next;const index=ids.indexOf(next),x=index<0?50:fannPositions[index],mini=index<0?1357:fannMiniPositions[index];
+ const previous=fannStage;fannStage=next;const index=ids.indexOf(next);
+ let x=index<0?50:fannPositions[index],mini=index<0?1357:fannMiniPositions[index];
+ const workspace=dazaWorkspace();
+ if(workspace){const rect=fannRoom.parentElement?.getBoundingClientRect?.();x=workspace.clampRoomPercent(x,rect&&rect.width?{width:rect.width,height:rect.height}:null);mini=workspace.clampMiniCenterX(mini)}
  const newRoute=previous!==next&&!force;
  fannRoom.dataset.stage=next||'neutral';fannMini.dataset.stage=next||'neutral';
  if(previous!==next&&!force&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){const previousIndex=ids.indexOf(previous),previousX=previousIndex<0?50:fannPositions[previousIndex],current=fannRoomPosition()??previousX,timing=StudioFannTravelTiming.measure({room:fannRoom,mini:fannMini,board,targetPercent:x,targetMiniX:mini}),duration=StudioFannTravelTiming.applyTiming({room:fannRoom,mini:fannMini},timing);if(duration===0){fannRebuildFrom=null;fannStop()}else{fannRebuildFrom=current;const direction=timing.direction||(x<current?'left':'right');fannRoom.dataset.direction=direction;fannMini.dataset.direction=direction;fannWalkRemaining=duration;fannPrepareDeparture()}}else if(previous!==next&&force){fannRebuildFrom=null;fannStop()}
@@ -406,6 +410,7 @@ function fannCandidate(){
  return candidates.find(x=>x.id===fannAuto&&x.rank===candidates[0].rank)||candidates[0];
 }
 function fannUpdate(){
+ if(globalThis.StudioDazaPreviewHost?.suspendAuto)return;
  // A retained snapshot is only visual context while a newer read is pending.
  // Keep the existing pose/target; explicit user screen selection still works.
  if(refreshing){fannPending=null;fannPendingSince=0;return}
@@ -660,7 +665,9 @@ document.addEventListener('visibilitychange',fannMotionChange);
 setInterval(fannUpdate,1000);
 // The textured, skinned 3D preview is optional. If WebGL, the model or its
 // required walk/idle clips are unavailable, the existing 2D rendering remains.
-import('/fann-3d.js').then(mod=>mod.mountFann3D({room:fannRoom,mini:fannMini,board,isPaused:fannPaused,isAmbientPaused:fannAmbientPaused,onFrame:fannFrame,onUnavailable:fannRendererUnavailable})).catch(fannRendererUnavailable);
+try{if(document.documentElement.dataset.candidate==='daza-g'){const host=globalThis.StudioDazaPreviewHost||{};host.room=fannRoom;host.mini=fannMini;host.board=board;host.applyStage=fannApply;host.stop=fannStop;host.openChat=openFannChat;host.closeChat=closeFannChat;host.openWorkspace=()=>{if(!board.classList.contains('open'))open('archive')};if(host.suspendAuto!==true)host.suspendAuto=false;globalThis.StudioDazaPreviewHost=host}}catch{}
+const characterUrl=(()=>{try{return document.documentElement.dataset.candidate==='daza-g'?'/candidates/daza-g/daza-3d.js':'/fann-3d.js'}catch{return '/fann-3d.js'}})();
+import(characterUrl).then(mod=>(mod.mountDaza3D||mod.mountFann3D)({room:fannRoom,mini:fannMini,board,isPaused:fannPaused,isAmbientPaused:fannAmbientPaused,onFrame:fannFrame,onUnavailable:fannRendererUnavailable})).catch(fannRendererUnavailable);
 const stateLabels={not_started:'未开始',waiting:'等待中',in_progress:'进行中',awaiting_owner:'待本人',rework:'返工中',blocked:'已阻塞',paused:'已暂停',partial:'部分完成',done:'已完成',failed:'失败',cancelled:'已取消',not_applicable:'不适用',unknown:'未知'};
 const reasonText={all_platform_tasks_published:'已有平台发布回执，公开状态以各平台证据为准',collection_scheduled:'采集任务已安排',current_package_pending_review_historical_version_archived:'新包装待本人终审，已有旧版本入仓',owner_review_pending:'等待本人审核',package_review_approved:'包装审核已通过',platform_tasks_active:'平台发布任务进行中',production_job_created_for_topic:'选题已创建制作任务',ready_for_publication:'已有可供发布的入仓记录',script_approved_waiting_for_executor_claim:'稿件已通过，等待执行器领取'};
 function reason(v){if(typeof v!=='string'||!v.trim())return '';if(Object.hasOwn(reasonText,v))return reasonText[v];return /[\u3400-\u9fff]/.test(v)&&!/[a-z0-9]+(?:_[a-z0-9]+)+/i.test(v)?v:'详情请查看来源记录';}
