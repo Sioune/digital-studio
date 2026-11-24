@@ -61,12 +61,32 @@ const ASSETS = new Map([
   ['/candidates/daza-g/daza-preview-boot.js', ['candidates/daza-g/daza-preview-boot.js', 'text/javascript; charset=utf-8']],
   ['/candidates/daza-g/daza-preview.js', ['candidates/daza-g/daza-preview.js', 'text/javascript; charset=utf-8']],
 ]);
-const DIST = path.join(__dirname, 'dist');
+const DEFAULT_DIST = path.join(__dirname, 'dist');
 // The local snapshot combines many bounded upstream pages and independent
 // topic/production feeds. Its budget must exceed a single upstream page.
 const MAX_RESPONSE = 16 * 1024 * 1024;
 
-function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, getDispatch, answerQuestion,onAssistantTrace,onSnapshotTrace,onDispatchTrace,liveTimeoutMs=35000,dispatchTimeoutMs=20000,assistantSettings=require('./assistant-byok-config.cjs').store } = {}) {
+function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, getDispatch, answerQuestion,onAssistantTrace,onSnapshotTrace,onDispatchTrace,liveTimeoutMs=35000,dispatchTimeoutMs=20000,assistantSettings=require('./assistant-byok-config.cjs').store, distRoot, candidateOverlay, codeRoot, omitHistoricalSnapshot=false } = {}) {
+  const staticRoot = path.resolve(distRoot || DEFAULT_DIST);
+  const overlayRoot = candidateOverlay ? path.resolve(candidateOverlay) : '';
+  const codeRootPath = codeRoot ? path.resolve(codeRoot) : '';
+  async function readStatic(relative) {
+    if (omitHistoricalSnapshot && relative === 'data.json') throw Object.assign(new Error('not_found'), {code:'ENOENT'});
+    const files = [];
+    if (overlayRoot && relative.startsWith('candidates/daza-g/')) {
+      const name = path.basename(relative);
+      if (name !== relative.slice('candidates/daza-g/'.length)) throw Object.assign(new Error('not_found'), {code:'ENOENT'});
+      files.push(path.join(overlayRoot, name));
+    }
+    if (codeRootPath) files.push(path.join(codeRootPath, relative));
+    files.push(path.join(staticRoot, relative));
+    let missing;
+    for (const file of files) {
+      try { return await fs.readFile(file); }
+      catch (error) { if (error.code !== 'ENOENT') throw error; missing = error; }
+    }
+    throw missing;
+  }
   const ask=answerQuestion||createAssistantService({getSnapshot,complete:getSnapshot?.askAssistant});
   const server = http.createServer(async (req, res) => {
     const headers = {'Cache-Control':'private, no-store', 'X-Content-Type-Options':'nosniff', 'Referrer-Policy':'no-referrer'};
@@ -194,7 +214,7 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
     // Independent daza-g candidate. The official document at / is not rewritten.
     if(raw==='/preview/daza-g'||raw==='/preview/daza-g/'){
       try{
-        const html=await fs.readFile(path.join(DIST,'index.html'),'utf8');
+        const html=(await readStatic('index.html')).toString('utf8');
         if(!html.includes('<html lang="zh-CN">')||!html.includes('<script src="./live-mode.js"></script>'))return send(500,'{"status":"preview_template_mismatch"}');
         const body=html
           .replace('<html lang="zh-CN">','<html lang="zh-CN" data-candidate="daza-g">')
@@ -206,7 +226,7 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
     const asset = ASSETS.get(raw);
     if (!asset) return send(404, '{"status":"not_found"}');
     try {
-      const body = await fs.readFile(path.join(DIST, asset[0]));
+      const body = await readStatic(asset[0]);
       // Large, static art and model assets may be retained by the browser, but
       // must be revalidated on every use. Hash the actual bytes so an edit or
       // replacement is picked up even if size and file timestamp are reused.
@@ -236,4 +256,4 @@ if (require.main === module) {
   delete process.env.STUDIO_READ_TOKEN;
   createStudioServer({getSnapshot:reader}).listen(port, '127.0.0.1', () => console.log(`Studio listening on http://127.0.0.1:${port}`));
 }
-module.exports = { createStudioServer };
+module.exports = { createStudioServer, staticAssets: ASSETS, DEFAULT_DIST };

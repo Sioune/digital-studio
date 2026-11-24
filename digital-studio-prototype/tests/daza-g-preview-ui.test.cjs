@@ -85,10 +85,10 @@ test('the daza-g preview walks inside one workspace and opens the real studio Q&
  assert.notEqual(await page.locator('.fann-room').getAttribute('data-fann3d-state'),'walk');
  await page.locator('.fann-chat-close').click();
  await page.waitForFunction(()=>document.querySelector('.fann-room')?.dataset.conversation!=='open'&&document.querySelector('.fann-chat')?.hidden===true);
- await page.waitForFunction(()=>{
+ await page.waitForFunction(expected=>{
   const room=document.querySelector('.fann-room');
-  return room?.dataset.motion==='walk'||room?.dataset.motion==='turn'||room?.style.left!==before;
- },null,{timeout:8000});
+  return room?.dataset.motion==='walk'||room?.dataset.motion==='turn'||room?.style.left!==expected;
+ },before,{timeout:8000});
  const live=await page.evaluate(async()=>{const response=await fetch('/api/studio/live');return {status:response.status,body:await response.json()};});
  assert.equal(live.status,200);
  assert.equal(live.body.status,'ok');
