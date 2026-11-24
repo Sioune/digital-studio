@@ -11,6 +11,8 @@ const motion=require('../dist/candidates/daza-g/daza-motion-controller.js');
 const fannTiming=require('../dist/fann-travel-timing.js');
 
 const SHA='9f1f1bf0d6349a2078e8d609f451d77bd5fa460feca32d78e5839e563afe8939';
+const OUTFIT_SHA='5c7dafc993414785ffdfbc75fdce95812966718214e786213741ee3104049a86';
+const SKIN_SHA='d366843ee7d9e9f37ec87a0e1c98c7f2e45573c08eeb80a51a6d9344e68cf288';
 const root=path.join(__dirname,'..');
 
 async function runServer(fn){
@@ -154,18 +156,35 @@ test('the preview route is independent and the official Fann entry is unchanged'
   assert.match(page,/src="\/candidates\/daza-g\/daza-travel-timing\.js"/);
   const previewScript=await request('/candidates/daza-g/daza-preview.js');
   assert.equal(previewScript.status,200);
-  assert.match(previewScript.bytes.toString('utf8'),/独立候选预览（未替换正式 Fann）/);
+  const previewSource=previewScript.bytes.toString('utf8');
+  assert.match(previewSource,/独立候选预览（未替换正式 Fann）/);
+  assert.match(previewSource,/\/candidates\/daza-g\/daza-avatar\.png/);
+  const avatar=await request('/candidates/daza-g/daza-avatar.png');
+  assert.equal(avatar.status,200);
+  assert.equal(avatar.headers['content-type'],'image/png');
+  assert.equal(avatar.bytes.subarray(0,8).toString('hex'),'89504e470d0a1a0a');
   assert.equal((await request('/preview/daza-g',{headers:{origin:'https://attacker.example'}})).status,403);
   const model=await request('/candidates/daza-g/daza-g.glb');
   assert.equal(model.status,200);
   assert.equal(model.headers['content-type'],'model/gltf-binary');
-  assert.equal(model.headers.etag,'"'+SHA+'"');
-  assert.equal(model.bytes.length,16551608);
+  assert.equal(model.headers.etag,'"'+OUTFIT_SHA+'"');
+  assert.equal(model.bytes.length,16582116);
   assert.equal(model.bytes.toString('ascii',0,4),'glTF');
   const jsonLength=model.bytes.readUInt32LE(12);
   const metadata=JSON.parse(model.bytes.subarray(20,20+jsonLength).toString('utf8').trim());
   assert.deepEqual(metadata.animations.map(item=>item.name).sort(),['Greet','Idle','Turn','Walk']);
   assert.equal(metadata.images.every(image=>!image.uri&&image.bufferView!=null),true);
+  const body=metadata.meshes.find(item=>item.name==='Superhero_Female');
+  assert.deepEqual(body.primitives.map(item=>metadata.accessors[item.attributes.POSITION].count),[5886,1971,27,590]);
+  const skinImage=metadata.images.find(image=>image.name==='T_Superhero_Female_Dark_BaseColor');
+  const binStart=20+jsonLength+8;
+  const skinView=metadata.bufferViews[skinImage.bufferView];
+  const skin=model.bytes.subarray(binStart+(skinView.byteOffset||0), binStart+(skinView.byteOffset||0)+skinView.byteLength);
+  assert.equal(require('node:crypto').createHash('sha256').update(skin).digest('hex'), SKIN_SHA);
+  const cloth=metadata.materials.find(item=>item.name==='StudioCloth').pbrMetallicRoughness;
+  assert.deepEqual(cloth.baseColorFactor,[1,1,1,1]);
+  assert.equal(metadata.images[metadata.textures[cloth.baseColorTexture.index].source].name,'T_Daza_StudioCloth_FannPalette');
+  assert.deepEqual(metadata.materials.find(item=>item.name==='SuitTrim').pbrMetallicRoughness.baseColorFactor,[0.552011,0.304987,0.116971,1]);
   const fannModel=await request('/fann-3d.glb');
   const fannMeta=JSON.parse(fannModel.bytes.subarray(20,20+fannModel.bytes.readUInt32LE(12)).toString('utf8').trim());
   assert.deepEqual(fannMeta.animations.map(item=>item.name).sort(),['Fann_Talk','Fann_Tech_Idle','Fann_Tech_Walk_InPlace']);

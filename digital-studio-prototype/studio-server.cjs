@@ -53,6 +53,7 @@ const ASSETS = new Map([
   ['/vendor/BufferGeometryUtils.js', ['vendor/BufferGeometryUtils.js', 'text/javascript; charset=utf-8']],
   ['/vendor/SkeletonUtils.js', ['vendor/SkeletonUtils.js', 'text/javascript; charset=utf-8']],
   ['/candidates/daza-g/daza-g.glb', ['candidates/daza-g/daza-g.glb', 'model/gltf-binary']],
+  ['/candidates/daza-g/daza-avatar.png', ['candidates/daza-g/daza-avatar.png', 'image/png']],
   ['/candidates/daza-g/daza-3d.js', ['candidates/daza-g/daza-3d.js', 'text/javascript; charset=utf-8']],
   ['/candidates/daza-g/daza-motion-controller.js', ['candidates/daza-g/daza-motion-controller.js', 'text/javascript; charset=utf-8']],
   ['/candidates/daza-g/daza-travel-timing.js', ['candidates/daza-g/daza-travel-timing.js', 'text/javascript; charset=utf-8']],

@@ -20,6 +20,10 @@ body[data-daza-bounds="on"] .daza-bounds-overlay{display:block}
 body[data-daza-bounds="on"] .daza-panorama-bounds{display:inline}
 html[data-candidate="daza-g"] .studio-board .fann-room{height:36%;bottom:2%}
 html[data-candidate="daza-g"] .studio-board .fann-room[data-daza-camera="closeup"]{height:72%;bottom:6%;z-index:6}
+html[data-candidate="daza-g"] .fann-avatar-photo,
+html[data-candidate="daza-g"] .fann-avatar-large .fann-avatar-photo{background-image:url('/candidates/daza-g/daza-avatar.png');background-size:cover;background-position:center 14%;filter:none;animation:none}
+html[data-candidate="daza-g"] .fann-avatar:before{background:none}
+html[data-candidate="daza-g"] .fann-avatar:after{display:none}
 `;
  document.head.append(style);
 
@@ -185,11 +189,38 @@ html[data-candidate="daza-g"] .studio-board .fann-room[data-daza-camera="closeup
   });
  }
 
+ const AVATAR="url('/candidates/daza-g/daza-avatar.png')";
+ function useDazaPortrait(node){
+  if(!(node instanceof Element)||!node.closest('.fann-chat'))return;
+  const photos=node.matches('.fann-avatar-photo')?[node]:[...node.querySelectorAll('.fann-avatar-photo')];
+  for(const photo of photos){
+   const image=photo.style.backgroundImage||'';
+   if(/fann-walk|fann-steps/.test(image))photo.style.backgroundImage=AVATAR;
+  }
+  const images=node.matches('img')?[node]:[...node.querySelectorAll('img')];
+  for(const image of images){
+   const src=image.getAttribute('src')||'';
+   if(/fann-walk|fann-steps/.test(src))image.src='/candidates/daza-g/daza-avatar.png';
+  }
+ }
+ function watchPortraits(){
+  const chat=document.querySelector('.fann-chat');
+  if(!chat)return;
+  useDazaPortrait(chat);
+  new MutationObserver(records=>{
+   for(const record of records){
+    if(record.target instanceof Element)useDazaPortrait(record.target);
+    for(const node of record.addedNodes)useDazaPortrait(node);
+   }
+  }).observe(chat,{subtree:true,childList:true,attributes:true,attributeFilter:['src','style']});
+ }
+
  function boot(){
   const api=host();
   if(!api?.openWorkspace||!api.room){setTimeout(boot,40);return}
   api.suspendAuto=true;
   ensureOverlays();
+  watchPortraits();
   watchConversation();
   api.openWorkspace();
   const wait=()=>{

@@ -1,0 +1,84 @@
+{
+  "changed": "candidate daza-g.glb only",
+  "method": "color blocks on the existing StudioCloth UV, plus the existing SuitTrim material color. No new clothing mesh, no cloth simulation, no edits to face, hair, eyes, mouth, skin texture, body shape, skeleton, or animation clips.",
+  "color_reference": {
+    "primary_file": "digital-studio-prototype/design/Fann-三维建模参考-A姿-v1.png",
+    "also_checked": [
+      "digital-studio-prototype/design/Fann-人物设计概念-v1.png",
+      "digital-studio-prototype/dist/fann-walk.png",
+      "digital-studio-prototype/dist/fann-3d.glb (base color image futuristic_female_3d_model_basecolor)"
+    ],
+    "sampled_srgb": {
+      "midnight_navy_on_apose": [
+        40,
+        40,
+        55
+      ],
+      "navy_swatch_center": [
+        8,
+        18,
+        36
+      ],
+      "official_fann_glb_navy_mode": [
+        32,
+        32,
+        48
+      ],
+      "ivory_chest_on_apose": [
+        208,
+        192,
+        176
+      ],
+      "gold_trim_on_apose": [
+        191,
+        150,
+        96
+      ],
+      "cyan_on_apose": [
+        50,
+        215,
+        228
+      ]
+    },
+    "painted_srgb": {
+      "navy": [
+        34,
+        44,
+        72
+      ],
+      "ivory": [
+        214,
+        198,
+        178
+      ],
+      "gold": [
+        196,
+        150,
+        96
+      ],
+      "cyan": [
+        46,
+        214,
+        226
+      ]
+    }
+  },
+  "materials": {
+    "StudioCloth": "new embedded sRGB PNG T_Daza_StudioCloth_FannPalette, baseColorFactor [1,1,1,1], roughness 0.62. Navy body, ivory chest panel, gold panel edge, two cyan chest marks, ivory sleeve cuffs.",
+    "SuitTrim": "baseColorFactor linear [0.552011, 0.304987, 0.116971, 1] (sRGB gold 196,150,96). This existing thin mesh is the collar and the shorts hem, so the edge follows the mesh instead of a jagged texture cut.",
+    "unchanged": [
+      "MI_Superhero_Female skin texture",
+      "hair",
+      "eyes",
+      "StudioMouth",
+      "Slipper",
+      "Sole"
+    ]
+  },
+  "original_model_sha256": "9f1f1bf0d6349a2078e8d609f451d77bd5fa460feca32d78e5839e563afe8939",
+  "original_bytes": 16551608,
+  "recolored_model_sha256": "5c7dafc993414785ffdfbc75fdce95812966718214e786213741ee3104049a86",
+  "recolored_bytes": 16582116,
+  "skin_texture_sha256": "d366843ee7d9e9f37ec87a0e1c98c7f2e45573c08eeb80a51a6d9344e68cf288",
+  "avatar": "daza-avatar.png is a shoulders-up render of this same recolored model, three-quarter view, transparent background. It is not a separately generated face."
+}

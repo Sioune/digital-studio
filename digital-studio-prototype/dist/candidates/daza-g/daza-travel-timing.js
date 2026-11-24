@@ -3,7 +3,8 @@
  else root.StudioDazaTravelTiming=factory();
 })(typeof globalThis!=='undefined'?globalThis:this,function(){
  'use strict';
- // Measured from daza-g.glb Walk (SHA-256 9f1f1bf0…), not from Fann.
+ // Measured from the original daza-g.glb Walk (SHA-256 9f1f1bf0…), not from Fann.
+ // A later color-only cloth texture changed the file hash. The clips did not.
  // Root translation is identically 0. The armature faces +Z after the root
  // quaternion. Over one 1.333s cycle the stance toe (ball_l / ball_r) travels
  // backward along Z while the pelvis stays planted:
