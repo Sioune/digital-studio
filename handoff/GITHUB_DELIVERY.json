@@ -3,8 +3,13 @@
   "repository": "https://github.com/Sioune/digital-studio",
   "visibility": "private",
   "branch": "codex/grok-handoff-20261124",
-  "intent": "Grok bot development handoff; new 3D supplied separately by user",
-  "source_commit": null,
+  "source_commit": "d1472b5f75fa4d89ad4b21c6d3d42370590ad6a4",
+  "source_push_verified": true,
+  "remote_file_count": 2360,
+  "remote_tree_truncated": false,
+  "release_tag": "grok-handoff-20261124",
+  "release_lookup": "https://github.com/Sioune/digital-studio/releases/tag/grok-handoff-20261124",
+  "release_receipt_source": "GitHub release metadata after publication; not inferred from this file",
   "tests": {
     "core": {
       "pass": 57,
@@ -13,7 +18,8 @@
     "ui": {
       "pass": 19,
       "fail": 0
-    }
+    },
+    "clean_export_npm_ci": "passed"
   },
   "production_3d_replaced": false,
   "credentials_published": false,

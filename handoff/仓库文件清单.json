@@ -9424,11 +9424,15 @@
     },
     {
       "path": "handoff/发布与验证.md",
-      "bytes": 1816
+      "bytes": 2016
     },
     {
       "path": "handoff/发给Grok-bot.md",
       "bytes": 1248
+    },
+    {
+      "path": "handoff/GITHUB_DELIVERY.json",
+      "bytes": 823
     },
     {
       "path": "README.md",
