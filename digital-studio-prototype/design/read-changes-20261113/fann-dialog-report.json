@@ -1,0 +1,75 @@
+{
+  "base": "http://127.0.0.1:18810/",
+  "answers": [
+    {
+      "question": "现在有多少在制作？请区分当前制作和已经完成的记录。",
+      "status": 200,
+      "ms": 5301,
+      "request_id": "38b6e726-10b8-45aa-8359-def9bc4f4681",
+      "text": "当前正在制作：0 条。\n\n已经完成的制作记录：27 条。这些是历史完成记录，不计入当前制作；制作屏之所以仍可能展示它们，是因为当前制作任务为 0 时会轮播完成记录供回看。",
+      "refs": [],
+      "counts": null,
+      "view": "工作室全景",
+      "feed_times": {
+        "pipeline": "2026-11-13T00:09:50.535Z",
+        "topics": "2026-11-13T00:09:50.350Z",
+        "production": "2026-11-13T00:09:50.545Z"
+      }
+    },
+    {
+      "question": "给我最近的两个选题，并提供可以打开的任务入口。",
+      "status": 200,
+      "ms": 5399,
+      "request_id": "fde3834c-584b-4d03-a592-91bc6814e77c",
+      "text": "最近采集的两个选题（均为“待处理 · 未关联制作”）：\n1. 超 740 亿美元砸向 AI：马斯克的 SpaceX 不光造火箭，还要建超级算力帝国\n2. Microsoft Research Focus – Edition #98\n\n可点击下方任务卡片进入各自的选题原页。",
+      "refs": [
+        {
+          "key": "topic:t_07169d6df82c0a87c9be3951",
+          "id": "t_07169d6df82c0a87c9be3951",
+          "title": "超 740 亿美元砸向 AI：马斯克的 SpaceX 不光造火箭，还要建超级算力帝国",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_3ed8f8cd29d8bc1742be7d95",
+          "id": "t_3ed8f8cd29d8bc1742be7d95",
+          "title": "Microsoft Research Focus – Edition #98",
+          "stage": "topics"
+        }
+      ],
+      "counts": null,
+      "view": "工作室全景",
+      "feed_times": {
+        "pipeline": "2026-11-13T00:09:56.256Z",
+        "topics": "2026-11-13T00:09:56.266Z",
+        "production": "2026-11-13T00:09:56.367Z"
+      }
+    },
+    {
+      "question": "第一条已经开始制作了吗？",
+      "status": 200,
+      "ms": 5465,
+      "request_id": "fc8f5595-f04c-453c-8b81-0a6eeef8b784",
+      "text": "没有。第一条“超 740 亿美元砸向 AI：马斯克的 SpaceX 不光造火箭，还要建超级算力帝国”目前是“待处理 · 未关联制作”，已知关联制作数为 0，因此尚未开始制作。",
+      "refs": [
+        {
+          "key": "topic:t_07169d6df82c0a87c9be3951",
+          "id": "t_07169d6df82c0a87c9be3951",
+          "title": "超 740 亿美元砸向 AI：马斯克的 SpaceX 不光造火箭，还要建超级算力帝国",
+          "stage": "topics"
+        }
+      ],
+      "counts": null,
+      "view": "工作室全景",
+      "feed_times": {
+        "pipeline": "2026-11-13T00:10:02.222Z",
+        "topics": "2026-11-13T00:10:01.871Z",
+        "production": "2026-11-13T00:10:01.977Z"
+      }
+    }
+  ],
+  "errors": [],
+  "room_click_opened": true,
+  "cancellation_passed": true,
+  "passed": true,
+  "completed_at": "2026-11-13T00:10:09.870Z"
+}

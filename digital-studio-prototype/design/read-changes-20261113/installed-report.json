@@ -1,0 +1,99 @@
+{
+  "errors": [],
+  "actual_source_checks": [
+    {
+      "stage": "topics",
+      "detected_records": 0
+    },
+    {
+      "stage": "production",
+      "detected_records": 0
+    },
+    {
+      "stage": "archive",
+      "detected_records": 0
+    },
+    {
+      "stage": "publish",
+      "detected_records": 0
+    },
+    {
+      "stage": "analysis",
+      "detected_records": 0
+    }
+  ],
+  "source_times": {
+    "initial": "2026-11-13T00:11:18.358Z",
+    "latest": "2026-11-13T00:11:24.939Z"
+  },
+  "selection_test": {
+    "controlled_selection": true,
+    "actual_change_claimed": false,
+    "status": 200,
+    "elapsed_ms": 6520,
+    "keys": [
+      "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+      "work:job_e0556fb0-deda-4a06-b31b-a29d4945fc1e"
+    ],
+    "text": "这两条均为已完成制作的历史记录，不属于当前制作任务：\n1.《OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告》：制作状态为“交付完成，待发布”；来源核验、口播稿已批准，且有成片记录、本人已通过包装。封面、视频、宣发和交付节点均显示“未记录”，这表示节点里程碑未补齐，不否定已交付完成的记录。\n2.《实测 MiniMax H3 Image：GPT 的效果加上 MJ 的审美，居然被它开源了》：制作状态同为“交付完成，待发布”；来源核验、口播稿已批准，且有成片记录、本人已通过包装。封面、视频、宣发和交付节点同样显示“未记录”，仅表示节点里程碑未补齐。",
+    "view_context": {
+      "surface": "focus",
+      "stage": "production",
+      "scope": "all",
+      "query": "",
+      "status_filter": "all",
+      "observed_at": null,
+      "displayed_keys": [
+        "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+        "work:job_e0556fb0-deda-4a06-b31b-a29d4945fc1e"
+      ],
+      "selected_key": null,
+      "selected_keys": [
+        "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+        "work:job_e0556fb0-deda-4a06-b31b-a29d4945fc1e"
+      ],
+      "selection_truncated": false,
+      "label": "制作工作屏 · 全部记录 · 读取变化中的作品",
+      "available": true,
+      "source_observed_at": "2026-11-13T00:11:29.573Z",
+      "matched_count": 2,
+      "status_counts": {
+        "all": 2,
+        "owner": 0,
+        "rework": 0,
+        "blocked": 0,
+        "running": 0,
+        "waiting": 0,
+        "done": 2,
+        "unknown": 0
+      },
+      "matched_record_keys": [
+        "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+        "work:job_e0556fb0-deda-4a06-b31b-a29d4945fc1e"
+      ],
+      "displayed_records": [
+        {
+          "position": 1,
+          "key": "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        },
+        {
+          "position": 2,
+          "key": "work:job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        }
+      ],
+      "guide": "这是用户提问时所看的范围，统计已用本次最新来源重新计算。status_filter是当前状态标记，matched_count为筛选后完整结果数，status_counts覆盖同一完整匹配集，不能用有限候选明细替代它；各标记可能重叠，数量不能相加。这里/这些作品默认指本范围；明确问全工作室或其它环节时服从问题。单条搜索结果可对应这条；多条且指代不明时先澄清。屏上第几条按displayed_records的身份顺序查询最新事实，移出范围要说明变化；普通连续追问第一条优先沿用上轮回答顺序。浏览器记录不代替来源事实；available=false或未提供明细时不得推断完成、正常或零任务。",
+      "matched_records_provided": 2,
+      "selection_keys_count": 2,
+      "selection_keys_truncated": false
+    },
+    "request_id": "fcb621c1-8459-4569-942f-d37722de1f71"
+  },
+  "passed": true,
+  "completed_at": "2026-11-13T00:11:34.534Z"
+}

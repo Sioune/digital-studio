@@ -1,0 +1,70 @@
+{
+  "captured_at": "2026-11-16T17:13:32.031Z",
+  "timezone": "Asia/Shanghai",
+  "base_url": "http://127.0.0.1:18810",
+  "node_version": "v24.14.0",
+  "inspection": "GET only; no model request, no settings save, no restart",
+  "results": [
+    {
+      "route": "/",
+      "status": 200,
+      "bytes": 47085,
+      "elapsed_ms": 75,
+      "sha256": "6570ba18fac9f6cee70e48c2fdd8a2ab0d9bfb36b69fe353740501a31c2ec1fc",
+      "matches_disk": true
+    },
+    {
+      "route": "/live-mode.js",
+      "status": 200,
+      "bytes": 276378,
+      "elapsed_ms": 46,
+      "sha256": "dbc5fd75f90d9d66d73871c9df18da865c5d7df839132003ceb8b249af8ad4ed",
+      "matches_disk": true
+    },
+    {
+      "route": "/studio-model-settings.js",
+      "status": 200,
+      "bytes": 14198,
+      "elapsed_ms": 36,
+      "sha256": "0876921e9e38054d93c0a02fc358e0f18667094dd481030178ad65a59f3bdc4e",
+      "matches_disk": true
+    },
+    {
+      "route": "/api/studio/assistant/provider",
+      "status": 200,
+      "bytes": 198,
+      "elapsed_ms": 48,
+      "public_config": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "enabled": true,
+        "configured": true,
+        "key_saved": true,
+        "transport": "byok",
+        "replit_ai_enabled": false
+      }
+    },
+    {
+      "route": "/api/studio/live",
+      "status": 200,
+      "bytes": 1255087,
+      "elapsed_ms": 5106,
+      "snapshot": {
+        "version": 1,
+        "status": "ok",
+        "observed_at": "2026-11-16T17:13:32.158Z",
+        "topics_status": "ok",
+        "topics_observed_at": "2026-11-16T17:13:33.948Z",
+        "topics_total": 453,
+        "production_status": "ok",
+        "production_observed_at": "2026-11-16T17:13:32.158Z",
+        "production_total": 28,
+        "pipeline_status": "ok",
+        "pipeline_observed_at": "2026-11-16T17:13:32.890Z",
+        "topics_loaded_count": 453,
+        "production_loaded_count": 28,
+        "works_loaded_count": 31
+      }
+    }
+  ]
+}

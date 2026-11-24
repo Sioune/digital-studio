@@ -1,0 +1,59 @@
+{
+  "geometry_source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\forehead-patch-v2\\surface.npz",
+  "geometry_sha256": "653ecc7444e8dac2cfef3a6d1edfae27bed451a315343de4c55e0d6a6c3a68d8",
+  "decoded_texture_source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-cpu\\output\\texture\\decoded-texture.npz",
+  "decoded_texture_sha256": "ff73190e878b8f988e884eb3013172f7ba82eece6507e7c70e4cf264133caf89",
+  "local_controls_retained": 1412,
+  "sampling": "nearest real decoded PBR voxel at retained source-skin controls, then 8-neighbor inverse-square interpolation in XY",
+  "attribute_layout": "RGB, metallic, roughness, alpha",
+  "source_attribute_minima": [
+    0.45009586215019226,
+    0.32406359910964966,
+    0.24264952540397644,
+    -0.006228089332580566,
+    0.0874190628528595,
+    0.8202229142189026
+  ],
+  "source_attribute_maxima": [
+    0.7812011241912842,
+    0.6468421220779419,
+    0.5545671582221985,
+    0.18345147371292114,
+    0.7993906736373901,
+    1.0719176530838013
+  ],
+  "source_attribute_means": [
+    0.6292451024055481,
+    0.4919351041316986,
+    0.41118577122688293,
+    0.008107625879347324,
+    0.7119849324226379,
+    0.9990236759185791
+  ],
+  "maximum_control_to_voxel_distance": 0.0005492337445232049,
+  "texture_size": 256,
+  "uv_padding_pixels": 8,
+  "padding": "inverse-distance interpolation extends into the entire padded image domain",
+  "gaussian_sigma_pixels": 1.25,
+  "alpha_mode": "OPAQUE matching the base export convention",
+  "base_mesh_modified": false,
+  "coincident_vertices_welded": false,
+  "patch_positions_faces_and_analytic_normals_preserved": true,
+  "decoder_to_glb_rotation": [
+    -1,
+    1,
+    -1
+  ],
+  "review_yaw_baked_into_asset": false,
+  "glb_counts": {
+    "POSITION": 352,
+    "TEXCOORD_0": 352,
+    "NORMAL": 352,
+    "triangles": 645,
+    "materials": 1,
+    "images": 2
+  },
+  "glb": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\forehead-patch-v2\\Fann-forehead-patch-PBR.glb",
+  "glb_sha256": "241c70e9137a792cc002c70325e4d810fc1c88c53b5e7b846116d91cba3e3cc6",
+  "glb_bytes": 61880
+}

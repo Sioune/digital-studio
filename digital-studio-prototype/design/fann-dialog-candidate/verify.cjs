@@ -1,0 +1,26 @@
+const { chromium } = require('playwright');
+const { createStudioServer } = require('../../studio-server.cjs');
+const fs = require('node:fs');
+const assert = require('node:assert/strict');
+(async()=>{
+ const now=new Date().toISOString(); let available=true;
+ const ids=['topics','production','archive','publish','analysis'];
+ const work=(id,title,changes)=>({id,title,updated_at:now,stages:Object.fromEntries(ids.map(k=>[k,changes[k]||{state:'unknown',active:null,updated_at:now}])),publish:{target_platforms:[],platforms:[]},analysis:{records:[]}});
+ const data={version:1,status:'ok',observed_at:now,works:[work('a','Kokoro TTS 教程',{production:{state:'awaiting_owner',active:true,updated_at:now}}),work('b','历史异常',{publish:{state:'blocked',active:false,updated_at:now}}),work('c','当前异常',{publish:{state:'blocked',active:true,updated_at:now}})]};
+ const server=createStudioServer({getSnapshot:()=>{if(!available)throw Error('offline');return data}});await new Promise(r=>server.listen(0,'127.0.0.1',r));
+ const browser=await chromium.launch({headless:true,args:['--enable-webgl','--use-gl=angle','--use-angle=swiftshader']});
+ const page=await browser.newPage({viewport:{width:1500,height:1000}});
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ for(const file of ['fann-3d.js','live-mode.js'])await page.route('**/'+file,r=>r.fulfill({contentType:'text/javascript',body:fs.readFileSync(__dirname+'/'+file,'utf8')}));
+ await page.goto('http://127.0.0.1:'+server.address().port);await page.waitForFunction(()=>document.querySelector('.fann-mini')?.dataset.renderer==='3d');await page.waitForFunction(()=>document.querySelector('#demo-summary').textContent.includes('本次读取'));
+ const mini=page.locator('.fann-mini'), dialog=page.getByRole('dialog',{name:'Fann'});await mini.click();await dialog.waitFor();assert.equal(await mini.getAttribute('data-conversation'),'open');
+ await dialog.getByRole('button',{name:'有哪些异常？'}).click();let reply=await dialog.locator('.fann-bubble').last().innerText();assert.match(reply,/当前异常/);assert.doesNotMatch(reply,/历史异常/);assert.match(reply,/异常记录 1 条/);
+ const input=dialog.getByRole('textbox',{name:'输入工作或进度问题'});await input.fill('Kokoro TTS 进度');await dialog.getByRole('button',{name:'发送'}).click();reply=await dialog.locator('.fann-bubble').last().innerText();assert.match(reply,/Kokoro TTS 教程/);assert.match(reply,/待本人/);
+ await input.fill('火星为什么是红色');await dialog.getByRole('button',{name:'发送'}).click();reply=await dialog.locator('.fann-bubble').last().innerText();assert.match(reply,/没有找到/);
+ await page.keyboard.press('Escape');assert.equal(await dialog.isVisible(),false);assert.equal(await mini.getAttribute('data-conversation'),null);
+ await page.getByRole('button',{name:'进入怎么用好 AI 工作区'}).first().click();let actor=page.locator('.fann-room');await actor.focus();await page.keyboard.press('Enter');await dialog.waitFor();assert.equal(await actor.getAttribute('data-conversation'),'open');await dialog.getByRole('button',{name:'关闭 Fann 对话'}).click();assert.equal(await dialog.isVisible(),false);
+ available=false;await page.getByRole('button',{name:'返回工作室 ×'}).click();await page.getByRole('button',{name:'刷新数据'}).click();await page.waitForFunction(()=>document.querySelector('#demo-summary').textContent.includes('连接不可用'));
+ await mini.click();await dialog.getByRole('button',{name:'工作进度总览'}).click();reply=await dialog.locator('.fann-bubble').last().innerText();assert.match(reply,/未连接或已过期/);assert.deepEqual(errors,[]);
+ console.log('Fann dialogue: panorama click, keyboard, query, history exclusion, unavailable state and escape passed; WebGL 3D loaded.');
+ await browser.close();await new Promise(r=>server.close(r));
+})().catch(e=>{console.error(e);process.exit(1)});

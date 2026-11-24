@@ -1,0 +1,16 @@
+{
+  "scope": "joint centers only; not mesh collision, sleeve deformation or scene ground",
+  "wrist_outward_delta": {
+    "left_out": {
+      "min": 0.020637885259930044,
+      "max": 0.0207705739303492,
+      "mean": 0.020726892071158964
+    },
+    "right_out": {
+      "min": 0.020750961848534644,
+      "max": 0.020974728075088933,
+      "mean": 0.020854414669372545
+    }
+  },
+  "foot_joint_max_delta": 0.0
+}

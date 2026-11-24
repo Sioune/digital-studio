@@ -1,0 +1,474 @@
+{
+  "scene_brief": "Fann source review of cached head, eyes, hands, and hair in neutral studio close-ups",
+  "source_license": "CC0 1.0 Universal",
+  "source_url": "https://quaternius.com/packs/universalbasecharacters.html",
+  "source_assets": [
+    {
+      "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Base Characters\\Godot - UE\\Superhero_Female_FullBody.gltf",
+      "files": [
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Base Characters\\Godot - UE\\Superhero_Female_FullBody.gltf",
+          "bytes": 31656,
+          "sha256": "adedf28000a0716f689b009a70314506fc62f827498f77ba852acb5610f3f3f4"
+        },
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Base Characters\\Godot - UE\\Superhero_Female_FullBody.bin",
+          "bytes": 990808,
+          "sha256": "3a8220a485b33d05d879115a50697728b45a151781106033afb8b8c243fca208"
+        }
+      ],
+      "meshes": [
+        {
+          "name": "Eyebrows",
+          "vertices": 912,
+          "triangles": 1480,
+          "morph_targets": 0,
+          "attributes": [
+            [
+              "POSITION",
+              "NORMAL",
+              "TEXCOORD_0",
+              "TEXCOORD_1",
+              "TEXCOORD_2",
+              "TEXCOORD_3",
+              "COLOR_0",
+              "COLOR_1",
+              "JOINTS_0",
+              "WEIGHTS_0"
+            ]
+          ]
+        },
+        {
+          "name": "Eyes",
+          "vertices": 556,
+          "triangles": 768,
+          "morph_targets": 0,
+          "attributes": [
+            [
+              "POSITION",
+              "NORMAL",
+              "TEXCOORD_0",
+              "TEXCOORD_1",
+              "TEXCOORD_2",
+              "TEXCOORD_3",
+              "COLOR_0",
+              "COLOR_1",
+              "JOINTS_0",
+              "WEIGHTS_0"
+            ]
+          ]
+        },
+        {
+          "name": "Superhero_Female",
+          "vertices": 7376,
+          "triangles": 12812,
+          "morph_targets": 0,
+          "attributes": [
+            [
+              "POSITION",
+              "NORMAL",
+              "TEXCOORD_0",
+              "TEXCOORD_1",
+              "TEXCOORD_2",
+              "TEXCOORD_3",
+              "TEXCOORD_4",
+              "COLOR_0",
+              "COLOR_1",
+              "COLOR_2",
+              "JOINTS_0",
+              "WEIGHTS_0"
+            ]
+          ]
+        }
+      ],
+      "bones": [
+        65
+      ],
+      "animations": [],
+      "image_files": [
+        "T_Hair_2_Normal.png",
+        "T_Hair_2_BaseColor.png",
+        "T_Eye_Normal_png.png",
+        "T_Eye_Brown.png",
+        "T_Superhero_Female_Normal.png",
+        "T_Superhero_Female_Dark_BaseColor.png",
+        "T_Superhero_Female_Roughness.png"
+      ]
+    },
+    {
+      "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Hairstyles\\Origin at 0\\glTF (Godot)\\Hair_Long.gltf",
+      "files": [
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Hairstyles\\Origin at 0\\glTF (Godot)\\Hair_Long.gltf",
+          "bytes": 2056,
+          "sha256": "94500e2e37e09efc8b8b920b8c6437ef1c76ca35863992b82d0d5de6e77122e9"
+        },
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Hairstyles\\Origin at 0\\glTF (Godot)\\Hair_Long.bin",
+          "bytes": 115996,
+          "sha256": "13996da35c7afbf8cb5097da37207ee5b7c2e2904d4ab9e2ace9843030fff8d5"
+        }
+      ],
+      "meshes": [
+        {
+          "name": "NurbsCurve.065",
+          "vertices": 3080,
+          "triangles": 2906,
+          "morph_targets": 0,
+          "attributes": [
+            [
+              "POSITION",
+              "NORMAL",
+              "TEXCOORD_0"
+            ]
+          ]
+        }
+      ],
+      "bones": [],
+      "animations": [],
+      "image_files": [
+        "T_Hair_2_Normal.png",
+        "T_Hair_2_BaseColor.png"
+      ]
+    },
+    {
+      "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Hairstyles\\Origin at 0\\glTF (Godot)\\Hair_Buns.gltf",
+      "files": [
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Hairstyles\\Origin at 0\\glTF (Godot)\\Hair_Buns.gltf",
+          "bytes": 2243,
+          "sha256": "2bb3593575e21c9af39a53e48c42c1314b0a894e9577f3f14abffcb145cd56c5"
+        },
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Hairstyles\\Origin at 0\\glTF (Godot)\\Hair_Buns.bin",
+          "bytes": 131768,
+          "sha256": "4f6d4c010201278483da8d6d46ec40e3beb8d9e679ec2139bed216c561bccd38"
+        }
+      ],
+      "meshes": [
+        {
+          "name": "NurbsCurve.056_Retopology.001",
+          "vertices": 3502,
+          "triangles": 3284,
+          "morph_targets": 0,
+          "attributes": [
+            [
+              "POSITION",
+              "NORMAL",
+              "TEXCOORD_0"
+            ]
+          ]
+        }
+      ],
+      "bones": [],
+      "animations": [],
+      "image_files": [
+        "T_Hair_2_Normal.png",
+        "T_Hair_2_BaseColor.png"
+      ]
+    },
+    {
+      "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Hairstyles\\Origin at 0\\glTF (Godot)\\Eyebrows_Female.gltf",
+      "files": [
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Hairstyles\\Origin at 0\\glTF (Godot)\\Eyebrows_Female.gltf",
+          "bytes": 2855,
+          "sha256": "9d24b43ac63197c3c242349d54d599d7d8dd5bdee6e7ce37847224f3ff1fb14d"
+        },
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Hairstyles\\Origin at 0\\glTF (Godot)\\Eyebrows_Female.bin",
+          "bytes": 67248,
+          "sha256": "f2efdf2b9d44137630ff4df01cfd9068fe3c3f8c2896c009860404ea17989dbf"
+        }
+      ],
+      "meshes": [
+        {
+          "name": "Eyes.011",
+          "vertices": 912,
+          "triangles": 1480,
+          "morph_targets": 0,
+          "attributes": [
+            [
+              "COLOR_0",
+              "POSITION",
+              "NORMAL",
+              "TEXCOORD_0",
+              "TEXCOORD_1",
+              "TEXCOORD_2",
+              "TEXCOORD_3"
+            ]
+          ]
+        }
+      ],
+      "bones": [],
+      "animations": [],
+      "image_files": [
+        "T_Hair_2_Normal.png",
+        "T_Hair_2_BaseColor.png"
+      ]
+    }
+  ],
+  "source_body_bounds": [
+    [
+      -0.8344330787658691,
+      -0.14022760093212128,
+      -0.008407306857407093
+    ],
+    [
+      0.8344329595565796,
+      0.16246943175792694,
+      1.7666435241699219
+    ]
+  ],
+  "normalization_scale": 0.5633641485191946,
+  "hand_regions": [
+    {
+      "side": "l",
+      "selected_vertices": 963,
+      "weighted_hand_bounds": [
+        [
+          0.3500637710094452,
+          -0.01943938061594963,
+          0.7659777402877808
+        ],
+        [
+          0.4700896441936493,
+          0.04942449927330017,
+          0.8156372308731079
+        ]
+      ]
+    },
+    {
+      "side": "r",
+      "selected_vertices": 963,
+      "weighted_hand_bounds": [
+        [
+          -0.4700896441936493,
+          -0.01943931356072426,
+          0.7659778594970703
+        ],
+        [
+          -0.3500637412071228,
+          0.049424558877944946,
+          0.8156373500823975
+        ]
+      ]
+    }
+  ],
+  "imported_meshes": [
+    {
+      "name": "Eyebrows",
+      "vertices": 912,
+      "polygons": 1480,
+      "uv_layers": 4,
+      "shape_keys": [],
+      "materials": [
+        "MI_Hair_2"
+      ]
+    },
+    {
+      "name": "Eyes",
+      "vertices": 556,
+      "polygons": 768,
+      "uv_layers": 4,
+      "shape_keys": [],
+      "materials": [
+        "MI_Eyes"
+      ]
+    },
+    {
+      "name": "Superhero_Female",
+      "vertices": 7376,
+      "polygons": 12812,
+      "uv_layers": 5,
+      "shape_keys": [],
+      "materials": [
+        "MI_Superhero_Female"
+      ]
+    },
+    {
+      "name": "Hair_Long",
+      "vertices": 3080,
+      "polygons": 2906,
+      "uv_layers": 1,
+      "shape_keys": [],
+      "materials": [
+        "MI_Hair_2.001"
+      ]
+    },
+    {
+      "name": "Hair_Buns",
+      "vertices": 3502,
+      "polygons": 3284,
+      "uv_layers": 1,
+      "shape_keys": [],
+      "materials": [
+        "MI_Hair_2.002"
+      ]
+    },
+    {
+      "name": "Eyebrows_Female",
+      "vertices": 912,
+      "polygons": 1480,
+      "uv_layers": 4,
+      "shape_keys": [],
+      "materials": [
+        "MI_Hair_2.003"
+      ]
+    }
+  ],
+  "rendered_views": [
+    {
+      "file": "head-original-front.png",
+      "target": [
+        2.8810699603809553e-08,
+        -0.04184025153517723,
+        0.9416267275810242
+      ],
+      "direction": [
+        0,
+        -3,
+        0
+      ],
+      "scale": 0.245
+    },
+    {
+      "file": "head-original-threequarter.png",
+      "target": [
+        2.8810699603809553e-08,
+        -0.04184025153517723,
+        0.9416267275810242
+      ],
+      "direction": [
+        1.3,
+        -3,
+        0
+      ],
+      "scale": 0.245
+    },
+    {
+      "file": "Hair_Long-front.png",
+      "target": [
+        2.8810699603809553e-08,
+        -0.04184025153517723,
+        0.9416267275810242
+      ],
+      "direction": [
+        0,
+        -3,
+        0
+      ],
+      "scale": 0.245
+    },
+    {
+      "file": "Hair_Long-threequarter.png",
+      "target": [
+        2.8810699603809553e-08,
+        -0.04184025153517723,
+        0.9416267275810242
+      ],
+      "direction": [
+        1.3,
+        -3,
+        0
+      ],
+      "scale": 0.245
+    },
+    {
+      "file": "Hair_Buns-front.png",
+      "target": [
+        2.8810699603809553e-08,
+        -0.04184025153517723,
+        0.9416267275810242
+      ],
+      "direction": [
+        0,
+        -3,
+        0
+      ],
+      "scale": 0.245
+    },
+    {
+      "file": "Hair_Buns-threequarter.png",
+      "target": [
+        2.8810699603809553e-08,
+        -0.04184025153517723,
+        0.9416267275810242
+      ],
+      "direction": [
+        1.3,
+        -3,
+        0
+      ],
+      "scale": 0.245
+    },
+    {
+      "file": "hand-l-front.png",
+      "target": [
+        0.41007670760154724,
+        0.01499255932867527,
+        0.7908074855804443
+      ],
+      "direction": [
+        0,
+        -3,
+        1
+      ],
+      "scale": 0.18003880977630615
+    },
+    {
+      "file": "hand-l-back.png",
+      "target": [
+        0.41007670760154724,
+        0.01499255932867527,
+        0.7908074855804443
+      ],
+      "direction": [
+        0,
+        3,
+        1
+      ],
+      "scale": 0.18003880977630615
+    },
+    {
+      "file": "hand-r-front.png",
+      "target": [
+        -0.41007667779922485,
+        0.014992622658610344,
+        0.7908076047897339
+      ],
+      "direction": [
+        0,
+        -3,
+        1
+      ],
+      "scale": 0.18003885447978973
+    },
+    {
+      "file": "hand-r-back.png",
+      "target": [
+        -0.41007667779922485,
+        0.014992622658610344,
+        0.7908076047897339
+      ],
+      "direction": [
+        0,
+        3,
+        1
+      ],
+      "scale": 0.18003885447978973
+    }
+  ],
+  "source_files_modified": false,
+  "fann_deployed": false,
+  "render_engine": "Cycles CPU, 12 samples, established Fann review lights",
+  "head_region": {
+    "selection": "source body vertices with Head bone weight > .5",
+    "vertices": 1479,
+    "triangles_all_three_vertices_selected": 2700,
+    "eye_mesh_vertices": 556,
+    "eye_mesh_triangles": 768,
+    "brow_mesh_vertices": 912,
+    "brow_mesh_triangles": 1480
+  }
+}

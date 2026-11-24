@@ -1,0 +1,67 @@
+{
+  "checked_at": "2026-11-14T09:55:29.614Z",
+  "network_methods": [
+    "GET"
+  ],
+  "model_calls": 0,
+  "sources": {
+    "topics": {
+      "status": "ok",
+      "observed_at": "2026-11-14T09:55:22.622Z",
+      "records": 421,
+      "source_total": 421
+    },
+    "production": {
+      "status": "ok",
+      "observed_at": "2026-11-14T09:55:22.515Z",
+      "records": 27,
+      "source_total": 27
+    },
+    "pipeline": {
+      "status": "ok",
+      "observed_at": "2026-11-14T09:55:22.505Z",
+      "records": 30
+    }
+  },
+  "production_current": 0,
+  "read_verified": true,
+  "replit_runtime": {
+    "schema": "topic-video-ai-runtime-status-v1",
+    "environment": "published",
+    "version_id": "sha256:3676fab2240782bf57bdb4018e1b92e686120f1bab468282bf8e4a4ead5accc8",
+    "flags": {
+      "enabled": false,
+      "studio_ask_forwarding_enabled": false,
+      "manual_advice_enabled": false,
+      "automatic_advice_enabled": false,
+      "default_adapter_network_enabled": false,
+      "fallback_enabled": false
+    }
+  },
+  "replit_disabled_verified": true,
+  "local_config": {
+    "configured": false,
+    "key_saved": false,
+    "provider": "deepseek",
+    "model": "deepseek-chat",
+    "transport": "byok"
+  },
+  "local_routes": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/live-mode.js",
+      "status": 200
+    },
+    {
+      "path": "/studio-model-settings.js",
+      "status": 404
+    },
+    {
+      "path": "/api/studio/assistant/provider",
+      "status": 404
+    }
+  ]
+}

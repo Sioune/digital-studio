@@ -1,0 +1,12 @@
+{
+  "source_action": "SOURCE_Walk_Formal_Loop",
+  "target_action": "Fann_CC0_FormalWalk_Research",
+  "frames": [
+    0,
+    32
+  ],
+  "bones": 52,
+  "upper_body": "source motion around mean applied to original Fann idle orientation",
+  "root_translation": "not adapted",
+  "status": "experimental; visual and contact checks required"
+}

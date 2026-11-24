@@ -1,0 +1,51 @@
+{
+  "checked_at": "2026-11-13T10:17:12.448Z",
+  "verification_scope": "in_process_core_with_real_read_only_source_not_running_local_ui",
+  "read_calls": 3,
+  "model_calls": 0,
+  "replit_ai_called": false,
+  "results": [
+    {
+      "question": "选题有多少条？",
+      "source": "topics",
+      "count": 393,
+      "expected_from_full_source": 393,
+      "source_observed_at": "2026-11-13T10:16:55.678Z",
+      "elapsed_ms": 10734,
+      "independent_source_status": {
+        "topics": "ok",
+        "production": "ok",
+        "pipeline": "ok"
+      },
+      "text": "怎么用好 AI · 选题：\n当前范围共：393 条。\n统计仅覆盖已接入的“怎么用好AI”工作区；其它全景工位数量未知。"
+    },
+    {
+      "question": "现在有多少个在制作？",
+      "source": "production",
+      "count": 0,
+      "expected_from_full_source": 0,
+      "source_observed_at": "2026-11-13T10:17:05.057Z",
+      "elapsed_ms": 3732,
+      "independent_source_status": {
+        "topics": "ok",
+        "production": "ok",
+        "pipeline": "ok"
+      },
+      "text": "怎么用好 AI · 制作 · 当前制作：\n当前制作：0 部。\n统计仅覆盖已接入的“怎么用好AI”工作区；其它全景工位数量未知。\n当前制作包含等待审核或接续的任务，不表示执行器都在运行。"
+    },
+    {
+      "question": "入仓作品有多少部？",
+      "source": "pipeline",
+      "count": 30,
+      "expected_from_full_source": 30,
+      "source_observed_at": "2026-11-13T10:17:07.349Z",
+      "elapsed_ms": 5341,
+      "independent_source_status": {
+        "topics": "ok",
+        "production": "ok",
+        "pipeline": "ok"
+      },
+      "text": "怎么用好 AI · 入仓：\n当前范围共：30 部。\n统计仅覆盖已接入的“怎么用好AI”工作区；其它全景工位数量未知。"
+    }
+  ]
+}

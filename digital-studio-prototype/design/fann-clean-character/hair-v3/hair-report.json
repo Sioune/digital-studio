@@ -1,0 +1,85 @@
+{
+  "source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\clean-pbr-v2\\Fann-clean-pbr-v2.blend",
+  "source_sha256": "98b1889f5c0401e6a19aa6de38f3893bcc766e02491996d9ac48e732612c308f",
+  "source_hair_obj": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\hair\\ponytail01\\ponytail01.obj",
+  "source_hair_sha256": "d9f5fe96fbedbc8006220d87aad0e4a33d15286eb6b21f5929661cdc490ebf5a",
+  "source_texture": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\hair\\ponytail01\\ponytail01_diffuse.png",
+  "source_hair_license": "CC0-1.0",
+  "reference": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\Fann-\u4e09\u7ef4\u5efa\u6a21\u53c2\u8003-A\u59ff-v1.png",
+  "tail_vertices": 2663,
+  "scalp_vertices": 1055,
+  "scalp_maximum_coordinate_change": 0.0,
+  "source_component_selection": "tail-only connected components with source MakeHuman Y minimum <5.8",
+  "tail_root_vertical_lift": 0.035,
+  "shape_choice": "research v3: side-swept, broadened and lengthened sourced ponytail; small forehead fringe",
+  "body_and_shape_keys_unchanged": true,
+  "body_and_shape_keys_sha256": "d845441bad2396fde4081b6e68e62e8c420b3d762edb722b975875337e3c08e3",
+  "rig_rest_unchanged": true,
+  "body_materials_modifiers_unchanged": true,
+  "hair_bind_group": "mixamorig:Head",
+  "all_hair_weights": 1,
+  "eye_visibility": [
+    {
+      "eye_side": -1,
+      "center": [
+        -0.027973497333705313,
+        -0.11826840073878604,
+        1.4137771288703258
+      ],
+      "front_hair_hits_of_nine": 0
+    },
+    {
+      "eye_side": 1,
+      "center": [
+        0.02797313227101152,
+        -0.11826864232246141,
+        1.4137772373238902
+      ],
+      "front_hair_hits_of_nine": 0
+    }
+  ],
+  "rendered": [
+    "hair-front.png",
+    "hair-threequarter.png",
+    "hair-back.png"
+  ],
+  "review_only_body_subdivision": 1,
+  "geometry": [
+    {
+      "name": "Fann_Clean_Hair",
+      "vertices": 3718,
+      "triangles": 5352
+    },
+    {
+      "name": "Fann_Hair_Side_Part_Fringe",
+      "vertices": 768,
+      "triangles": 1532
+    },
+    {
+      "name": "Fann_Hair_Fringe_Fine",
+      "vertices": 768,
+      "triangles": 1532
+    },
+    {
+      "name": "Fann_Hair_Cyan_Clip",
+      "vertices": 192,
+      "triangles": 380
+    }
+  ],
+  "merge_interface": {
+    "hair_library": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-character\\hair-v3\\hair-only.blend",
+    "append_objects": [
+      "Fann_Clean_Hair",
+      "Fann_Hair_Side_Part_Fringe",
+      "Fann_Hair_Fringe_Fine",
+      "Fann_Hair_Cyan_Clip"
+    ],
+    "replace_objects": [
+      "Fann_Clean_Hair"
+    ],
+    "target_rig": "Fann_Clean_Mixamo_Rig",
+    "binding": "append hair-only objects, preserve world coordinates, add Armature modifier targeting target rig; stored vertex group mixamorig:Head has weight 1",
+    "body_and_rig_in_hair_only_library": false
+  },
+  "full_scene": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-character\\hair-v3\\Fann-clean-hair-v3.blend"
+}

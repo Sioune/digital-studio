@@ -1,0 +1,154 @@
+{
+  "passed": true,
+  "generated_at": "2026-11-12T18:27:14.271Z",
+  "base": "http://127.0.0.1:18810/",
+  "target": {
+    "id": "job_9cad6012-1d55-422d-8d16-f0749017d1a6",
+    "title": "刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5",
+    "url": "https://topicv.replit.app/production?job=job_9cad6012-1d55-422d-8d16-f0749017d1a6"
+  },
+  "current": 10,
+  "results": [
+    {
+      "question": "这里这条现在做到哪一步了？接下来需要我做什么？",
+      "ms": 9220,
+      "text": "你看的这条《刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5》在制作环节已交付完成，且已入仓；它之所以出现在屏幕上，是因为当前制作工作屏切到了“完成记录”的搜索结果，并非当前制作任务。当前进展是发布进行中；分析侧处于等待采样，6 次采样中已收集 3 次、待采集 3 次。事实中未标明需要你本人审核、处理或其他下一步，因此暂无法确认你需要执行的动作。\n刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5\n打开制作任务 ↗\n打开对应入仓记录 ↗\n打开作品发布任务 ↗\n打开抖音数据页 ↗\n打开快手数据页 ↗\n打开视频号数据页 ↗\n制作：交付完成，待发布\n提问范围：制作工作屏 · 完成记录 · 搜索「刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5」\n本次查询：2026-11-13 02:26 北京时间",
+      "refs": [
+        {
+          "key": "work:job_9cad6012-1d55-422d-8d16-f0749017d1a6",
+          "id": "job_9cad6012-1d55-422d-8d16-f0749017d1a6",
+          "title": "刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5",
+          "stage": "production"
+        }
+      ],
+      "scope": {
+        "surface": "focus",
+        "stage": "production",
+        "scope": "completed",
+        "query": "刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5",
+        "observed_at": "2026-11-12T18:26:49.032Z",
+        "displayed_keys": [
+          "work:job_9cad6012-1d55-422d-8d16-f0749017d1a6"
+        ],
+        "selected_key": null,
+        "label": "制作工作屏 · 完成记录 · 搜索「刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5」",
+        "available": true,
+        "source_observed_at": "2026-11-12T18:26:52.876Z",
+        "matched_count": 1,
+        "matched_record_keys": [
+          "work:job_9cad6012-1d55-422d-8d16-f0749017d1a6"
+        ],
+        "displayed_records": [
+          {
+            "position": 1,
+            "key": "work:job_9cad6012-1d55-422d-8d16-f0749017d1a6",
+            "available": true,
+            "still_in_results": true,
+            "detail_included": true
+          }
+        ],
+        "guide": "这是用户提问时所看的范围，统计已用本次最新来源重新计算。这里/这些作品默认指本范围；明确问全工作室或其它环节时服从问题。单条搜索结果可对应这条；多条且指代不明时先澄清。屏上第几条按displayed_records的身份顺序查询最新事实，移出范围要说明变化；普通连续追问第一条优先沿用上轮回答顺序。浏览器记录不代替来源事实；available=false或未提供明细时不得推断完成、正常或零任务。",
+        "matched_records_provided": 1
+      },
+      "source_observed_at": "2026-11-12T18:26:52.693Z"
+    },
+    {
+      "question": "整个“怎么用好 AI”工作区现在有多少条当前制作？哪些需要我审核？",
+      "ms": 9679,
+      "text": "“怎么用好AI”工作区当前有 10 条制作任务，且这 10 条均为“成片包装待本人审核”（预览已通过、待本人终审）：\n1. 《10 月最值得关注的 17 个产品｜明日产品 WATCHLIST》\n2. 《为什么「陪伴」，注定是 Personal AI 的核心》\n3. 《苹果罕见公布人形机器人进展，宇树 G1 背着一台跑千问的 Mac mini》\n4. 《Meta 旗下 AI 助手 Muse 登陆苹果 Apple Watch》\n5. 《物理智能开源平台 Hitch Open 在进博会发布，142 拍刷新 AI 机器人乒乓对打世界纪录》\n6. 《腾讯姚顺雨谈“AI 模型公司护城河”：更多存在于产品层，而不是模型层》\n7. 《上海交大构建 AI 原生科学实验室 AutoDNA 装置：实现自主分子生物学实验操作，成果登《自然》》\n8. 《AI 编程进入“通话时代”：Cursor 智能体可实时语音协作》\n9. 《实测 MiniMax H3 Image：GPT 的效果加上 MJ 的审美，居然被它开源了》\n10. 《OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告》\n\n完成记录、入仓记录及发布/采样记录未计入这 10 条当前制作。\n10 月最值得关注的 17 个产品｜明日产品 WATCHLIST ↗\n制作：成片包装待本人审核\n为什么「陪伴」，注定是 Personal AI 的核心 ↗\n制作：成片包装待本人审核\n苹果罕见公布人形机器人进展，宇树 G1 背着一台跑千问的 Mac mini ↗\n制作：成片包装待本人审核\nMeta 旗下 AI 助手 Muse 登陆苹果 Apple Watch ↗\n制作：成片包装待本人审核\n物理智能开源平台 Hitch Open 在进博会发布，142 拍刷新 AI 机器人乒乓对打世界纪录 ↗\n制作：成片包装待本人审核\n腾讯姚顺雨谈“AI 模型公司护城河”：更多存在于产品层，而不是模型层 ↗\n制作：成片包装待本人审核\n上海交大构建 AI 原生科学实验室 AutoDNA 装置：实现自主分子生物学实验操作，成果登《自然》 ↗\n制作：成片包装待本人审核\nAI 编程进入“通话时代”：Cursor 智能体可实时语音协作 ↗\n制作：成片包装待本人审核\n实测 MiniMax H3 Image：GPT 的效果加上 MJ 的审美，居然被它开源了 ↗\n制作：成片包装待本人审核\nOpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告 ↗\n制作：成片包装待本人审核\n提问范围：制作工作屏 · 完成记录 · 搜索「刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5」\n本次查询：2026-11-13 02:27 北京时间",
+      "refs": [
+        {
+          "key": "work:job_1399ccc1-0ce5-4639-825b-05ce3359a97b",
+          "id": "job_1399ccc1-0ce5-4639-825b-05ce3359a97b",
+          "title": "10 月最值得关注的 17 个产品｜明日产品 WATCHLIST",
+          "stage": "production"
+        },
+        {
+          "key": "work:job_8ea9fa71-99b5-4a36-ae1a-7268f5d39b6d",
+          "id": "job_8ea9fa71-99b5-4a36-ae1a-7268f5d39b6d",
+          "title": "为什么「陪伴」，注定是 Personal AI 的核心",
+          "stage": "production"
+        },
+        {
+          "key": "work:job_0329f3a1-ba5f-4e61-b7f5-2b1e0ee6cdb3",
+          "id": "job_0329f3a1-ba5f-4e61-b7f5-2b1e0ee6cdb3",
+          "title": "苹果罕见公布人形机器人进展，宇树 G1 背着一台跑千问的 Mac mini",
+          "stage": "production"
+        },
+        {
+          "key": "work:job_89f3884d-da83-4358-ae8a-df70a089412d",
+          "id": "job_89f3884d-da83-4358-ae8a-df70a089412d",
+          "title": "Meta 旗下 AI 助手 Muse 登陆苹果 Apple Watch",
+          "stage": "production"
+        },
+        {
+          "key": "work:job_713ec3c3-1120-4c52-99aa-adeb1ba0605e",
+          "id": "job_713ec3c3-1120-4c52-99aa-adeb1ba0605e",
+          "title": "物理智能开源平台 Hitch Open 在进博会发布，142 拍刷新 AI 机器人乒乓对打世界纪录",
+          "stage": "production"
+        },
+        {
+          "key": "work:job_b9f127da-c16d-405f-a1ae-8998443fc8bb",
+          "id": "job_b9f127da-c16d-405f-a1ae-8998443fc8bb",
+          "title": "腾讯姚顺雨谈“AI 模型公司护城河”：更多存在于产品层，而不是模型层",
+          "stage": "production"
+        },
+        {
+          "key": "work:job_8fa595b7-4fb5-4b43-8df9-aa8003325175",
+          "id": "job_8fa595b7-4fb5-4b43-8df9-aa8003325175",
+          "title": "上海交大构建 AI 原生科学实验室 AutoDNA 装置：实现自主分子生物学实验操作，成果登《自然》",
+          "stage": "production"
+        },
+        {
+          "key": "work:job_1f7b43dc-ac21-47cc-9dc0-fa2a9332c64d",
+          "id": "job_1f7b43dc-ac21-47cc-9dc0-fa2a9332c64d",
+          "title": "AI 编程进入“通话时代”：Cursor 智能体可实时语音协作",
+          "stage": "production"
+        },
+        {
+          "key": "work:job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+          "id": "job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+          "title": "实测 MiniMax H3 Image：GPT 的效果加上 MJ 的审美，居然被它开源了",
+          "stage": "production"
+        },
+        {
+          "key": "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+          "id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+          "title": "OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告",
+          "stage": "production"
+        }
+      ],
+      "scope": {
+        "surface": "focus",
+        "stage": "production",
+        "scope": "completed",
+        "query": "刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5",
+        "observed_at": "2026-11-12T18:26:52.876Z",
+        "displayed_keys": [
+          "work:job_9cad6012-1d55-422d-8d16-f0749017d1a6"
+        ],
+        "selected_key": null,
+        "label": "制作工作屏 · 完成记录 · 搜索「刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5」",
+        "available": true,
+        "source_observed_at": "2026-11-12T18:27:03.918Z",
+        "matched_count": 1,
+        "matched_record_keys": [
+          "work:job_9cad6012-1d55-422d-8d16-f0749017d1a6"
+        ],
+        "displayed_records": [
+          {
+            "position": 1,
+            "key": "work:job_9cad6012-1d55-422d-8d16-f0749017d1a6",
+            "available": true,
+            "still_in_results": true,
+            "detail_included": true
+          }
+        ],
+        "guide": "这是用户提问时所看的范围，统计已用本次最新来源重新计算。这里/这些作品默认指本范围；明确问全工作室或其它环节时服从问题。单条搜索结果可对应这条；多条且指代不明时先澄清。屏上第几条按displayed_records的身份顺序查询最新事实，移出范围要说明变化；普通连续追问第一条优先沿用上轮回答顺序。浏览器记录不代替来源事实；available=false或未提供明细时不得推断完成、正常或零任务。",
+        "matched_records_provided": 1
+      },
+      "source_observed_at": "2026-11-12T18:27:03.645Z"
+    }
+  ],
+  "errors": []
+}

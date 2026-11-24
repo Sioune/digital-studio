@@ -1,0 +1,26 @@
+[
+  {
+    "frame": 1,
+    "lowest_vertex_above_reference_ground": 0.0
+  },
+  {
+    "frame": 32,
+    "lowest_vertex_above_reference_ground": 0.06147423293441534
+  },
+  {
+    "frame": 64,
+    "lowest_vertex_above_reference_ground": 0.12974620144814253
+  },
+  {
+    "frame": 96,
+    "lowest_vertex_above_reference_ground": 0.1756211845204234
+  },
+  {
+    "frame": 128,
+    "lowest_vertex_above_reference_ground": 0.18873326759785414
+  },
+  {
+    "frame": 159,
+    "lowest_vertex_above_reference_ground": 0.19722704868763685
+  }
+]

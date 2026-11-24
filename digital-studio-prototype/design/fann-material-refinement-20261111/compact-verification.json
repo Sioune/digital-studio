@@ -1,0 +1,80 @@
+{
+  "file": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-material-refinement-20261111\\Fann-face-material-compact.glb",
+  "sha256": "7a90a9b26d72ddb6772b9f140bb954e4172a3332b0d6da826b2e0a66179f327e",
+  "bytes": 15395056,
+  "blender_version": "5.1.2",
+  "vertices": 24332,
+  "polygons": 19104,
+  "bones": 53,
+  "uv_layers": 1,
+  "actions": {
+    "Fann_Talk": {
+      "frame_range": [
+        0.0,
+        120.0
+      ],
+      "seconds": 5.0
+    },
+    "Fann_Tech_Idle": {
+      "frame_range": [
+        0.0,
+        120.0
+      ],
+      "seconds": 5.0
+    },
+    "Fann_Tech_Walk_InPlace": {
+      "frame_range": [
+        0.0,
+        32.0
+      ],
+      "seconds": 1.3333333333333333
+    }
+  },
+  "images": [
+    {
+      "name": "futuristic_female_3d_model_basecolor",
+      "size": [
+        4096,
+        4096
+      ],
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "futuristic_female_3d_model_normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "futuristic_female_3d_model_rm",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    }
+  ],
+  "render": "Cycles CPU 16 samples, Standard / Medium High Contrast; same cameras, world and area lights as original comparisons",
+  "image_mime_types": {
+    "0": "image/png",
+    "1": "image/jpeg",
+    "2": "image/png"
+  },
+  "rendered_files": [
+    "compact-front-face.png"
+  ],
+  "png_comparison_face_crop": {
+    "bounds": [
+      270,
+      280,
+      650,
+      650
+    ],
+    "mean_absolute_difference": 0.2891251742839813,
+    "psnr_db": 52.88866194638913,
+    "maximum_absolute_difference": 6.0,
+    "note": "Rendered face crop compared at the same camera and lighting; geometry and expression identity are separate from this pixel comparison."
+  }
+}

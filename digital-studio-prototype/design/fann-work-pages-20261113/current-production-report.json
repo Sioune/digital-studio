@@ -1,0 +1,14 @@
+{
+  "question": {
+    "request_id": "6e4ba106-cad1-4c96-b160-794f3463aaa5",
+    "current": 0,
+    "source_observed_at": "2026-11-13T04:04:59.058Z",
+    "text": "制作 · 当前制作 · 全部状态：本次没有匹配记录。"
+  },
+  "graph": {
+    "scope": "current",
+    "current": 0,
+    "completed_records": 27
+  },
+  "passed": true
+}

@@ -1,0 +1,808 @@
+{
+  "sources": {
+    "wearable": {
+      "file": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-character\\uniform-v2-final\\wearable-combined.blend",
+      "sha256": "37b6f78678b2710189ba9174cfe27b11a4724b18fd25704df52ad00af271502e"
+    },
+    "hair": {
+      "file": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-character\\hair-v2\\hair-only.blend",
+      "sha256": "214aa78a2d8e053a3541818f6d821b58e37b7f7abc8d4bfd23b3483a189f5e88"
+    },
+    "animations": {
+      "file": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-character\\animation-v1\\Fann-native-actions-rig-only.blend",
+      "sha256": "3a34e202e69e267e01d86c8a2d08716bb914b8fba943b917a90afaceaf2cfc3f"
+    }
+  },
+  "bones": 52,
+  "hair_objects": [
+    "Fann_Hair_Side_Part_Fringe",
+    "Fann_Hair_Fringe_Fine",
+    "Fann_Hair_Cyan_Clip",
+    "Fann_Clean_Hair"
+  ],
+  "surfaces": [
+    {
+      "name": "Fann_Clean_Body",
+      "vertices": 11134,
+      "polygons": 11114,
+      "unbound_vertices": 0,
+      "maximum_influences_before": 5,
+      "maximum_influences_after": 4,
+      "changed_vertices": 11134,
+      "weight_sum_min": 0.9999999552965164,
+      "weight_sum_max": 1.0000000447034836,
+      "removed_weight_mass_max": 0.04224349154314862,
+      "removed_weight_mass_mean": 8.488468754725934e-06
+    },
+    {
+      "name": "Fann_Clean_Eyes",
+      "vertices": 1064,
+      "polygons": 1020,
+      "unbound_vertices": 0,
+      "maximum_influences_before": 1,
+      "maximum_influences_after": 1,
+      "changed_vertices": 1064,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "removed_weight_mass_max": 0.0,
+      "removed_weight_mass_mean": 0.0
+    },
+    {
+      "name": "Fann_Clean_Eyebrows",
+      "vertices": 124,
+      "polygons": 96,
+      "unbound_vertices": 0,
+      "maximum_influences_before": 1,
+      "maximum_influences_after": 1,
+      "changed_vertices": 0,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "removed_weight_mass_max": 0.0,
+      "removed_weight_mass_mean": 0.0
+    },
+    {
+      "name": "Fann_Clean_Eyelashes",
+      "vertices": 250,
+      "polygons": 184,
+      "unbound_vertices": 0,
+      "maximum_influences_before": 1,
+      "maximum_influences_after": 1,
+      "changed_vertices": 250,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "removed_weight_mass_max": 0.0,
+      "removed_weight_mass_mean": 0.0
+    },
+    {
+      "name": "Fann_Uniform_Trousers",
+      "vertices": 8846,
+      "polygons": 8848,
+      "unbound_vertices": 0,
+      "maximum_influences_before": 5,
+      "maximum_influences_after": 4,
+      "changed_vertices": 294,
+      "weight_sum_min": 0.9999999105930328,
+      "weight_sum_max": 1.0000000894069672,
+      "removed_weight_mass_max": 0.0010948109023276268,
+      "removed_weight_mass_mean": 3.9895911907851053e-07
+    },
+    {
+      "name": "Fann_Uniform_Stand_Collar",
+      "vertices": 100,
+      "polygons": 98,
+      "unbound_vertices": 0,
+      "maximum_influences_before": 4,
+      "maximum_influences_after": 4,
+      "changed_vertices": 0,
+      "weight_sum_min": 0.9999999701976776,
+      "weight_sum_max": 1.0000000298023224,
+      "removed_weight_mass_max": 0.0,
+      "removed_weight_mass_mean": 0.0
+    },
+    {
+      "name": "Fann_Uniform_Right_Rolled_Cuff",
+      "vertices": 48,
+      "polygons": 48,
+      "unbound_vertices": 0,
+      "maximum_influences_before": 1,
+      "maximum_influences_after": 1,
+      "changed_vertices": 0,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "removed_weight_mass_max": 0.0,
+      "removed_weight_mass_mean": 0.0
+    },
+    {
+      "name": "Fann_Uniform_Right_Hem",
+      "vertices": 80,
+      "polygons": 80,
+      "unbound_vertices": 0,
+      "maximum_influences_before": 2,
+      "maximum_influences_after": 2,
+      "changed_vertices": 0,
+      "weight_sum_min": 0.9999999701976776,
+      "weight_sum_max": 1.0000000298023224,
+      "removed_weight_mass_max": 0.0,
+      "removed_weight_mass_mean": 0.0
+    },
+    {
+      "name": "Fann_Uniform_Right_Cuff_Trim",
+      "vertices": 288,
+      "polygons": 144,
+      "unbound_vertices": 0,
+      "maximum_influences_before": 1,
+      "maximum_influences_after": 1,
+      "changed_vertices": 0,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "removed_weight_mass_max": 0.0,
+      "removed_weight_mass_mean": 0.0
+    },
+    {
+      "name": "Fann_Uniform_Left_Rolled_Cuff",
+      "vertices": 48,
+      "polygons": 48,
+      "unbound_vertices": 0,
+      "maximum_influences_before": 1,
+      "maximum_influences_after": 1,
+      "changed_vertices": 0,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "removed_weight_mass_max": 0.0,
+      "removed_weight_mass_mean": 0.0
+    },
+    {
+      "name": "Fann_Uniform_Left_Hem",
+      "vertices": 80,
+      "polygons": 80,
+      "unbound_vertices": 0,
+      "maximum_influences_before": 2,
+      "maximum_influences_after": 2,
+      "changed_vertices": 0,
+      "weight_sum_min": 0.9999999701976776,
+      "weight_sum_max": 1.0000000298023224,
+      "removed_weight_mass_max": 0.0,
+      "removed_weight_mass_mean": 0.0
+    },
+    {
+      "name": "Fann_Uniform_Left_Cuff_Trim",
+      "vertices": 288,
+      "polygons": 144,
+      "unbound_vertices": 0,
+      "maximum_influences_before": 1,
+      "maximum_influences_after": 1,
+      "changed_vertices": 0,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "removed_weight_mass_max": 0.0,
+      "removed_weight_mass_mean": 0.0
+    },
+    {
+      "name": "Fann_Uniform_Jacket",
+      "vertices": 9796,
+      "polygons": 9800,
+      "unbound_vertices": 0,
+      "maximum_influences_before": 5,
+      "maximum_influences_after": 4,
+      "changed_vertices": 800,
+      "weight_sum_min": 0.9999999126885086,
+      "weight_sum_max": 1.0000000915824785,
+      "removed_weight_mass_max": 0.0014381768505160638,
+      "removed_weight_mass_mean": 9.551307119198243e-07
+    },
+    {
+      "name": "Fann_Uniform_Collar_Trim",
+      "vertices": 600,
+      "polygons": 300,
+      "unbound_vertices": 0,
+      "maximum_influences_before": 4,
+      "maximum_influences_after": 4,
+      "changed_vertices": 0,
+      "weight_sum_min": 0.9999999701976776,
+      "weight_sum_max": 1.0000000298023224,
+      "removed_weight_mass_max": 0.0,
+      "removed_weight_mass_mean": 0.0
+    },
+    {
+      "name": "Fann_Uniform_Buckle_Cyan",
+      "vertices": 4,
+      "polygons": 1,
+      "unbound_vertices": 0,
+      "maximum_influences_before": 2,
+      "maximum_influences_after": 2,
+      "changed_vertices": 0,
+      "weight_sum_min": 1.0000000149011612,
+      "weight_sum_max": 1.0000000149011612,
+      "removed_weight_mass_max": 0.0,
+      "removed_weight_mass_mean": 0.0
+    },
+    {
+      "name": "Fann_Uniform_Buckle",
+      "vertices": 96,
+      "polygons": 98,
+      "unbound_vertices": 0,
+      "maximum_influences_before": 2,
+      "maximum_influences_after": 2,
+      "changed_vertices": 0,
+      "weight_sum_min": 0.9999999403953552,
+      "weight_sum_max": 1.0000001639127731,
+      "removed_weight_mass_max": 0.0,
+      "removed_weight_mass_mean": 0.0
+    },
+    {
+      "name": "Fann_Uniform_Belt_Trim",
+      "vertices": 1008,
+      "polygons": 504,
+      "unbound_vertices": 0,
+      "maximum_influences_before": 4,
+      "maximum_influences_after": 4,
+      "changed_vertices": 0,
+      "weight_sum_min": 0.999999962747097,
+      "weight_sum_max": 1.000000037252903,
+      "removed_weight_mass_max": 0.0,
+      "removed_weight_mass_mean": 0.0
+    },
+    {
+      "name": "Fann_Uniform_Belt",
+      "vertices": 168,
+      "polygons": 168,
+      "unbound_vertices": 0,
+      "maximum_influences_before": 4,
+      "maximum_influences_after": 4,
+      "changed_vertices": 0,
+      "weight_sum_min": 0.999999962747097,
+      "weight_sum_max": 1.000000037252903,
+      "removed_weight_mass_max": 0.0,
+      "removed_weight_mass_mean": 0.0
+    },
+    {
+      "name": "Fann_Uniform_Official_Sneakers",
+      "vertices": 1594,
+      "polygons": 1532,
+      "unbound_vertices": 0,
+      "maximum_influences_before": 3,
+      "maximum_influences_after": 3,
+      "changed_vertices": 1591,
+      "weight_sum_min": 0.9999999552965164,
+      "weight_sum_max": 1.0000000447034836,
+      "removed_weight_mass_max": 0.0,
+      "removed_weight_mass_mean": 0.0
+    },
+    {
+      "name": "Fann_Hair_Side_Part_Fringe",
+      "vertices": 768,
+      "polygons": 758,
+      "unbound_vertices": 0,
+      "maximum_influences_before": 1,
+      "maximum_influences_after": 1,
+      "changed_vertices": 768,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "removed_weight_mass_max": 0.0,
+      "removed_weight_mass_mean": 0.0
+    },
+    {
+      "name": "Fann_Hair_Fringe_Fine",
+      "vertices": 768,
+      "polygons": 758,
+      "unbound_vertices": 0,
+      "maximum_influences_before": 1,
+      "maximum_influences_after": 1,
+      "changed_vertices": 768,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "removed_weight_mass_max": 0.0,
+      "removed_weight_mass_mean": 0.0
+    },
+    {
+      "name": "Fann_Hair_Cyan_Clip",
+      "vertices": 192,
+      "polygons": 186,
+      "unbound_vertices": 0,
+      "maximum_influences_before": 1,
+      "maximum_influences_after": 1,
+      "changed_vertices": 192,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "removed_weight_mass_max": 0.0,
+      "removed_weight_mass_mean": 0.0
+    },
+    {
+      "name": "Fann_Clean_Hair",
+      "vertices": 3718,
+      "polygons": 2676,
+      "unbound_vertices": 0,
+      "maximum_influences_before": 1,
+      "maximum_influences_after": 1,
+      "changed_vertices": 3718,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "removed_weight_mass_max": 0.0,
+      "removed_weight_mass_mean": 0.0
+    }
+  ],
+  "poses": {
+    "Fann_Tech_Walk_InPlace": {
+      "duration": 1.3333333333333333,
+      "samples": [
+        {
+          "frame": 0,
+          "bounds": [
+            [
+              -0.22214201092720032,
+              -0.4860941469669342,
+              0.002955833449959755
+            ],
+            [
+              0.2834738492965698,
+              0.30918267369270325,
+              1.4964163303375244
+            ]
+          ]
+        },
+        {
+          "frame": 4,
+          "bounds": [
+            [
+              -0.23682357370853424,
+              -0.4668337404727936,
+              0.003085225820541382
+            ],
+            [
+              0.2787542939186096,
+              0.315912663936615,
+              1.4815337657928467
+            ]
+          ]
+        },
+        {
+          "frame": 8,
+          "bounds": [
+            [
+              -0.2929336428642273,
+              -0.3530949354171753,
+              0.0021109916269779205
+            ],
+            [
+              0.23849743604660034,
+              0.12577387690544128,
+              1.516330599784851
+            ]
+          ]
+        },
+        {
+          "frame": 12,
+          "bounds": [
+            [
+              -0.3055039048194885,
+              -0.43956246972084045,
+              0.0021255621686577797
+            ],
+            [
+              0.2194199562072754,
+              0.16630008816719055,
+              1.5163729190826416
+            ]
+          ]
+        },
+        {
+          "frame": 16,
+          "bounds": [
+            [
+              -0.27890634536743164,
+              -0.5127779245376587,
+              0.003023045137524605
+            ],
+            [
+              0.2252834439277649,
+              0.2904806435108185,
+              1.4928992986679077
+            ]
+          ]
+        },
+        {
+          "frame": 20,
+          "bounds": [
+            [
+              -0.28384000062942505,
+              -0.49290943145751953,
+              0.0029282609466463327
+            ],
+            [
+              0.22414767742156982,
+              0.32485780119895935,
+              1.4813311100006104
+            ]
+          ]
+        },
+        {
+          "frame": 24,
+          "bounds": [
+            [
+              -0.3096860647201538,
+              -0.38351696729660034,
+              0.0021106908097863197
+            ],
+            [
+              0.21787041425704956,
+              0.12475349009037018,
+              1.5105692148208618
+            ]
+          ]
+        },
+        {
+          "frame": 28,
+          "bounds": [
+            [
+              -0.280579149723053,
+              -0.39544743299484253,
+              0.0021181683987379074
+            ],
+            [
+              0.24313867092132568,
+              0.16898822784423828,
+              1.5167168378829956
+            ]
+          ]
+        },
+        {
+          "frame": 32,
+          "bounds": [
+            [
+              -0.22214201092720032,
+              -0.4860941469669342,
+              0.002955833449959755
+            ],
+            [
+              0.2834738492965698,
+              0.30918267369270325,
+              1.4964163303375244
+            ]
+          ]
+        }
+      ]
+    },
+    "Fann_Tech_Idle": {
+      "duration": 5.0,
+      "samples": [
+        {
+          "frame": 0,
+          "bounds": [
+            [
+              -0.26680296659469604,
+              -0.30686771869659424,
+              8.828938007354736e-06
+            ],
+            [
+              0.2680886387825012,
+              0.1151987761259079,
+              1.5251405239105225
+            ]
+          ]
+        },
+        {
+          "frame": 15,
+          "bounds": [
+            [
+              -0.26466894149780273,
+              -0.30867138504981995,
+              8.27014446258545e-06
+            ],
+            [
+              0.2697802186012268,
+              0.11234267055988312,
+              1.525628685951233
+            ]
+          ]
+        },
+        {
+          "frame": 30,
+          "bounds": [
+            [
+              -0.26378482580184937,
+              -0.30941787362098694,
+              8.471310138702393e-06
+            ],
+            [
+              0.27048081159591675,
+              0.11114417016506195,
+              1.5255407094955444
+            ]
+          ]
+        },
+        {
+          "frame": 45,
+          "bounds": [
+            [
+              -0.26466894149780273,
+              -0.30867138504981995,
+              8.665025234222412e-06
+            ],
+            [
+              0.2697802186012268,
+              0.11234267055988312,
+              1.5256304740905762
+            ]
+          ]
+        },
+        {
+          "frame": 60,
+          "bounds": [
+            [
+              -0.26680296659469604,
+              -0.30686771869659424,
+              8.769333362579346e-06
+            ],
+            [
+              0.2680886387825012,
+              0.1151987761259079,
+              1.5258289575576782
+            ]
+          ]
+        },
+        {
+          "frame": 75,
+          "bounds": [
+            [
+              -0.2689363956451416,
+              -0.30506202578544617,
+              8.627772331237793e-06
+            ],
+            [
+              0.26639652252197266,
+              0.11800199747085571,
+              1.526004433631897
+            ]
+          ]
+        },
+        {
+          "frame": 90,
+          "bounds": [
+            [
+              -0.26982009410858154,
+              -0.30431368947029114,
+              8.463859558105469e-06
+            ],
+            [
+              0.2656955122947693,
+              0.11914770305156708,
+              1.526070237159729
+            ]
+          ]
+        },
+        {
+          "frame": 105,
+          "bounds": [
+            [
+              -0.2689363956451416,
+              -0.30506202578544617,
+              0.0
+            ],
+            [
+              0.26639652252197266,
+              0.11800199747085571,
+              1.5259953737258911
+            ]
+          ]
+        },
+        {
+          "frame": 120,
+          "bounds": [
+            [
+              -0.26680296659469604,
+              -0.30686771869659424,
+              8.828938007354736e-06
+            ],
+            [
+              0.2680886387825012,
+              0.1151987761259079,
+              1.5251405239105225
+            ]
+          ]
+        }
+      ]
+    },
+    "Fann_Talk": {
+      "duration": 5.0,
+      "samples": [
+        {
+          "frame": 0,
+          "bounds": [
+            [
+              -0.26680296659469604,
+              -0.30686771869659424,
+              8.828938007354736e-06
+            ],
+            [
+              0.2680886387825012,
+              0.1151987761259079,
+              1.5251405239105225
+            ]
+          ]
+        },
+        {
+          "frame": 15,
+          "bounds": [
+            [
+              -0.2646688222885132,
+              -0.3287937641143799,
+              8.27014446258545e-06
+            ],
+            [
+              0.2697802186012268,
+              0.113343745470047,
+              1.5252699851989746
+            ]
+          ]
+        },
+        {
+          "frame": 30,
+          "bounds": [
+            [
+              -0.2637849450111389,
+              -0.37287449836730957,
+              8.471310138702393e-06
+            ],
+            [
+              0.27048081159591675,
+              0.1125364601612091,
+              1.5250029563903809
+            ]
+          ]
+        },
+        {
+          "frame": 45,
+          "bounds": [
+            [
+              -0.26466888189315796,
+              -0.4044036567211151,
+              8.665025234222412e-06
+            ],
+            [
+              0.2697802186012268,
+              0.113343745470047,
+              1.5252717733383179
+            ]
+          ]
+        },
+        {
+          "frame": 60,
+          "bounds": [
+            [
+              -0.26680290699005127,
+              -0.41528019309043884,
+              8.769333362579346e-06
+            ],
+            [
+              0.2680886387825012,
+              0.1151987761259079,
+              1.5258289575576782
+            ]
+          ]
+        },
+        {
+          "frame": 75,
+          "bounds": [
+            [
+              -0.26893651485443115,
+              -0.4007599651813507,
+              8.627772331237793e-06
+            ],
+            [
+              0.26639652252197266,
+              0.11692105233669281,
+              1.5262577533721924
+            ]
+          ]
+        },
+        {
+          "frame": 90,
+          "bounds": [
+            [
+              -0.26982003450393677,
+              -0.3677774667739868,
+              8.463859558105469e-06
+            ],
+            [
+              0.2656955122947693,
+              0.1175956204533577,
+              1.526415228843689
+            ]
+          ]
+        },
+        {
+          "frame": 105,
+          "bounds": [
+            [
+              -0.2689364552497864,
+              -0.3252052366733551,
+              0.0
+            ],
+            [
+              0.26639652252197266,
+              0.11692105233669281,
+              1.5262486934661865
+            ]
+          ]
+        },
+        {
+          "frame": 120,
+          "bounds": [
+            [
+              -0.26680296659469604,
+              -0.30686771869659424,
+              8.828938007354736e-06
+            ],
+            [
+              0.2680886387825012,
+              0.1151987761259079,
+              1.5251405239105225
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "glb": {
+    "file": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-character\\candidate-v1\\Fann-clean-character.glb",
+    "bytes": 13247032,
+    "sha256": "5c3466180730cf16ce65160582f9b86088cdb687480c9ba468bbf7f6f3a9649c",
+    "triangles": 77402,
+    "loops": 232206,
+    "vertices": 51239,
+    "primitive_vertices": 51239,
+    "mesh_count": 23,
+    "mesh_names": [
+      "Fann_Clean_Body_Mesh.001",
+      "eyebrow004.001",
+      "eyelashes02.001",
+      "high-poly.001",
+      "ponytail01.001",
+      "Fann_Hair_Cyan_Clip mesh.001",
+      "Fann_Hair_Fringe_Fine mesh.001",
+      "Fann_Hair_Side_Part_Fringe mesh.001",
+      "Fann_Uniform_Belt_Mesh.001",
+      "Fann_Uniform_Belt_Trim_Mesh.001",
+      "Cube.001",
+      "Fann_Uniform_Buckle_Cyan_Mesh.001",
+      "Fann_Uniform_Collar_Trim_Mesh.001",
+      "Fann_Uniform_Jacket_Mesh.001",
+      "Fann_Uniform_Left_Cuff_Trim_Mesh.001",
+      "Fann_Uniform_Left_Hem_Mesh.001",
+      "Fann_Uniform_Left_Rolled_Cuff_Mesh.001",
+      "shoes05.001",
+      "Fann_Uniform_Right_Cuff_Trim_Mesh.001",
+      "Fann_Uniform_Right_Hem_Mesh.001",
+      "Fann_Uniform_Right_Rolled_Cuff_Mesh.001",
+      "Fann_Uniform_Stand_Collar_Mesh.001",
+      "Fann_Uniform_Trousers_Mesh.001"
+    ],
+    "primitive_count": 23,
+    "bones": [
+      52
+    ],
+    "animations": {
+      "Fann_Tech_Idle": 5,
+      "Fann_Tech_Walk_InPlace": 1.3333333333333333,
+      "Fann_Talk": 5
+    },
+    "materials": 14,
+    "material_names": [
+      "Fann_Skin_PBR_CC0",
+      "Fann_Clean_Body.eyebrow004",
+      "Fann_Clean_Body.eyelashes02",
+      "Fann_Clean_Body.high-poly",
+      "Fann_Clean_Body.ponytail01.001",
+      "Fann cyan hair clip",
+      "Fann sculpted locks from official CC0 hair image",
+      "Fann uniform navy",
+      "Fann uniform champagne trim",
+      "Fann uniform cyan",
+      "Fann uniform shirt continuous design",
+      "Fann uniform ivory",
+      "Fann_Clean_Body.shoes05",
+      "Fann uniform pants continuous design"
+    ],
+    "images": 12
+  }
+}

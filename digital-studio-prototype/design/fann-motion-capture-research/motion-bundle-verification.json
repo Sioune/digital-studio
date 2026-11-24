@@ -1,0 +1,154 @@
+{
+  "sourceBones": 53,
+  "candidateBones": 53,
+  "matchedBones": 53,
+  "animations": [
+    {
+      "name": "Fann_Tech_Idle",
+      "duration": 4.966671466827393,
+      "tracks": 159
+    },
+    {
+      "name": "Fann_Tech_Walk_InPlace",
+      "duration": 1.3000012636184692,
+      "tracks": 159
+    },
+    {
+      "name": "Fann_Talk",
+      "duration": 4.966671466827393,
+      "tracks": 159
+    },
+    {
+      "name": "Fann_Mocap_Turn_Left_Trial",
+      "duration": 2.133335590362549,
+      "tracks": 159
+    },
+    {
+      "name": "Fann_Mocap_Turn_Right_Trial",
+      "duration": 2.6666693687438965,
+      "tracks": 159
+    }
+  ],
+  "comparisons": [
+    {
+      "name": "Fann_Tech_Idle",
+      "fraction": 0,
+      "originalDuration": 5,
+      "candidateDuration": 4.966671466827393,
+      "maxBoneWorldPositionDelta": 3.011046061236981e-7,
+      "maxBoneWorldAngleDelta": 0.0006795824724199165
+    },
+    {
+      "name": "Fann_Tech_Idle",
+      "fraction": 0.25,
+      "originalDuration": 5,
+      "candidateDuration": 4.966671466827393,
+      "maxBoneWorldPositionDelta": 0.00008930695595337625,
+      "maxBoneWorldAngleDelta": 0.000678756995916491
+    },
+    {
+      "name": "Fann_Tech_Idle",
+      "fraction": 0.5,
+      "originalDuration": 5,
+      "candidateDuration": 4.966671466827393,
+      "maxBoneWorldPositionDelta": 0.00006686742558668781,
+      "maxBoneWorldAngleDelta": 0.0006833786637728687
+    },
+    {
+      "name": "Fann_Tech_Idle",
+      "fraction": 0.75,
+      "originalDuration": 5,
+      "candidateDuration": 4.966671466827393,
+      "maxBoneWorldPositionDelta": 0.0003432307744314074,
+      "maxBoneWorldAngleDelta": 0.0013813313383223115
+    },
+    {
+      "name": "Fann_Tech_Idle",
+      "fraction": 0.99,
+      "originalDuration": 5,
+      "candidateDuration": 4.966671466827393,
+      "maxBoneWorldPositionDelta": 0.00013193271310961568,
+      "maxBoneWorldAngleDelta": 0.0011873921901105794
+    },
+    {
+      "name": "Fann_Tech_Walk_InPlace",
+      "fraction": 0,
+      "originalDuration": 1.3333333730697632,
+      "candidateDuration": 1.3000012636184692,
+      "maxBoneWorldPositionDelta": 9.50165269490188e-7,
+      "maxBoneWorldAngleDelta": 0.0009069050365165367
+    },
+    {
+      "name": "Fann_Tech_Walk_InPlace",
+      "fraction": 0.25,
+      "originalDuration": 1.3333333730697632,
+      "candidateDuration": 1.3000012636184692,
+      "maxBoneWorldPositionDelta": 0.010076202643546453,
+      "maxBoneWorldAngleDelta": 0.03525790727997873
+    },
+    {
+      "name": "Fann_Tech_Walk_InPlace",
+      "fraction": 0.5,
+      "originalDuration": 1.3333333730697632,
+      "candidateDuration": 1.3000012636184692,
+      "maxBoneWorldPositionDelta": 0.011293719521342617,
+      "maxBoneWorldAngleDelta": 0.03298655591825854
+    },
+    {
+      "name": "Fann_Tech_Walk_InPlace",
+      "fraction": 0.75,
+      "originalDuration": 1.3333333730697632,
+      "candidateDuration": 1.3000012636184692,
+      "maxBoneWorldPositionDelta": 0.03020696976688431,
+      "maxBoneWorldAngleDelta": 0.10658885167656638
+    },
+    {
+      "name": "Fann_Tech_Walk_InPlace",
+      "fraction": 0.99,
+      "originalDuration": 1.3333333730697632,
+      "candidateDuration": 1.3000012636184692,
+      "maxBoneWorldPositionDelta": 0.02623707278014011,
+      "maxBoneWorldAngleDelta": 0.09820664421031099
+    },
+    {
+      "name": "Fann_Talk",
+      "fraction": 0,
+      "originalDuration": 5,
+      "candidateDuration": 4.966671466827393,
+      "maxBoneWorldPositionDelta": 3.011046061236981e-7,
+      "maxBoneWorldAngleDelta": 0.0006795824724199165
+    },
+    {
+      "name": "Fann_Talk",
+      "fraction": 0.25,
+      "originalDuration": 5,
+      "candidateDuration": 4.966671466827393,
+      "maxBoneWorldPositionDelta": 0.000760510726768085,
+      "maxBoneWorldAngleDelta": 0.0029518510049250284
+    },
+    {
+      "name": "Fann_Talk",
+      "fraction": 0.5,
+      "originalDuration": 5,
+      "candidateDuration": 4.966671466827393,
+      "maxBoneWorldPositionDelta": 0.00006686742558668781,
+      "maxBoneWorldAngleDelta": 0.0010531708327234464
+    },
+    {
+      "name": "Fann_Talk",
+      "fraction": 0.75,
+      "originalDuration": 5,
+      "candidateDuration": 4.966671466827393,
+      "maxBoneWorldPositionDelta": 0.002279577160704355,
+      "maxBoneWorldAngleDelta": 0.008532905692894211
+    },
+    {
+      "name": "Fann_Talk",
+      "fraction": 0.99,
+      "originalDuration": 5,
+      "candidateDuration": 4.966671466827393,
+      "maxBoneWorldPositionDelta": 0.0002133564007684084,
+      "maxBoneWorldAngleDelta": 0.00183131584078723
+    }
+  ]
+}

@@ -1,0 +1,2890 @@
+[
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\combined.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\combined.txt",
+    "creation": "2026-11-11T09:33:16.3168912+08:00",
+    "modified": "2026-11-11T09:33:25.3336207+08:00",
+    "size": 1879,
+    "sha256": "1384E43E599E3D173F47B822869D93B084A228ABE31AF9E61C52514A1C24CBEF"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.abstractrighelper.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.abstractrighelper.txt",
+    "creation": "2026-11-11T09:33:23.0163797+08:00",
+    "modified": "2026-11-11T09:33:23.0163797+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ai.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ai.init.txt",
+    "creation": "2026-11-11T09:33:24.9500608+08:00",
+    "modified": "2026-11-11T09:33:24.9500608+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ai.operators.boundingbox.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ai.operators.boundingbox.txt",
+    "creation": "2026-11-11T09:33:25.0190694+08:00",
+    "modified": "2026-11-11T09:33:25.0190694+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ai.operators.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ai.operators.init.txt",
+    "creation": "2026-11-11T09:33:24.9907181+08:00",
+    "modified": "2026-11-11T09:33:24.9907181+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ai.operators.openposevisible.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ai.operators.openposevisible.txt",
+    "creation": "2026-11-11T09:33:25.0415152+08:00",
+    "modified": "2026-11-11T09:33:25.0415152+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ai.operators.saveopenpose.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ai.operators.saveopenpose.txt",
+    "creation": "2026-11-11T09:33:25.0160385+08:00",
+    "modified": "2026-11-11T09:33:25.0160385+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ai.operators.scenesettings.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ai.operators.scenesettings.txt",
+    "creation": "2026-11-11T09:33:25.0465342+08:00",
+    "modified": "2026-11-11T09:33:25.0465342+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.animops.animopspanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.animops.animopspanel.txt",
+    "creation": "2026-11-11T09:33:24.0996521+08:00",
+    "modified": "2026-11-11T09:33:24.0996521+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.animops.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.animops.init.txt",
+    "creation": "2026-11-11T09:33:24.081191+08:00",
+    "modified": "2026-11-11T09:33:24.081191+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.animops.mapmixamo.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.animops.mapmixamo.txt",
+    "creation": "2026-11-11T09:33:24.1424582+08:00",
+    "modified": "2026-11-11T09:33:24.1424582+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.animops.reduceddoll.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.animops.reduceddoll.txt",
+    "creation": "2026-11-11T09:33:24.1676356+08:00",
+    "modified": "2026-11-11T09:33:24.1676356+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.animops.repeatanim.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.animops.repeatanim.txt",
+    "creation": "2026-11-11T09:33:24.1696323+08:00",
+    "modified": "2026-11-11T09:33:24.1696323+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.applypose.applyposepanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.applypose.applyposepanel.txt",
+    "creation": "2026-11-11T09:33:23.3246752+08:00",
+    "modified": "2026-11-11T09:33:23.3246752+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.applypose.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.applypose.init.txt",
+    "creation": "2026-11-11T09:33:23.3185532+08:00",
+    "modified": "2026-11-11T09:33:23.3185532+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.applypose.loadmhbvh.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.applypose.loadmhbvh.txt",
+    "creation": "2026-11-11T09:33:23.3793045+08:00",
+    "modified": "2026-11-11T09:33:23.3793045+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.applyposeoperators.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.applyposeoperators.init.txt",
+    "creation": "2026-11-11T09:33:23.3302087+08:00",
+    "modified": "2026-11-11T09:33:23.3302087+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.armhelpers.armhelpers.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.armhelpers.armhelpers.txt",
+    "creation": "2026-11-11T09:33:23.0121838+08:00",
+    "modified": "2026-11-11T09:33:23.0121838+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.armhelpers.defaultarmhelpers.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.armhelpers.defaultarmhelpers.txt",
+    "creation": "2026-11-11T09:33:23.0380168+08:00",
+    "modified": "2026-11-11T09:33:23.0380168+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.armhelpers.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.armhelpers.init.txt",
+    "creation": "2026-11-11T09:33:22.9967585+08:00",
+    "modified": "2026-11-11T09:33:22.9967585+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.assetlibrary.alternativematerials.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.assetlibrary.alternativematerials.txt",
+    "creation": "2026-11-11T09:33:23.9689022+08:00",
+    "modified": "2026-11-11T09:33:23.9689022+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.assetlibrary.assetlibrarypanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.assetlibrary.assetlibrarypanel.txt",
+    "creation": "2026-11-11T09:33:23.9889704+08:00",
+    "modified": "2026-11-11T09:33:23.9889704+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.assetlibrary.assetsettingspanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.assetlibrary.assetsettingspanel.txt",
+    "creation": "2026-11-11T09:33:23.9596291+08:00",
+    "modified": "2026-11-11T09:33:23.9596291+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.assetlibrary.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.assetlibrary.init.txt",
+    "creation": "2026-11-11T09:33:23.8078265+08:00",
+    "modified": "2026-11-11T09:33:23.8078265+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.assetlibrary.installtarget.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.assetlibrary.installtarget.txt",
+    "creation": "2026-11-11T09:33:23.9566104+08:00",
+    "modified": "2026-11-11T09:33:23.9566104+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.assetlibrary.loadlibraryclothes.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.assetlibrary.loadlibraryclothes.txt",
+    "creation": "2026-11-11T09:33:23.8582479+08:00",
+    "modified": "2026-11-11T09:33:23.8582479+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.assetlibrary.loadlibraryink.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.assetlibrary.loadlibraryink.txt",
+    "creation": "2026-11-11T09:33:23.890166+08:00",
+    "modified": "2026-11-11T09:33:23.890166+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.assetlibrary.loadlibrarymaterial.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.assetlibrary.loadlibrarymaterial.txt",
+    "creation": "2026-11-11T09:33:23.8796357+08:00",
+    "modified": "2026-11-11T09:33:23.8796357+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.assetlibrary.loadlibrarypose.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.assetlibrary.loadlibrarypose.txt",
+    "creation": "2026-11-11T09:33:23.8851569+08:00",
+    "modified": "2026-11-11T09:33:23.8851569+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.assetlibrary.loadlibraryproxy.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.assetlibrary.loadlibraryproxy.txt",
+    "creation": "2026-11-11T09:33:23.864389+08:00",
+    "modified": "2026-11-11T09:33:23.864389+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.assetlibrary.loadlibraryskin.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.assetlibrary.loadlibraryskin.txt",
+    "creation": "2026-11-11T09:33:23.8730924+08:00",
+    "modified": "2026-11-11T09:33:23.8730924+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.assetlibrary.loadpack.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.assetlibrary.loadpack.txt",
+    "creation": "2026-11-11T09:33:23.9323674+08:00",
+    "modified": "2026-11-11T09:33:23.9323674+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.assetlibrary.operators.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.assetlibrary.operators.init.txt",
+    "creation": "2026-11-11T09:33:23.8129572+08:00",
+    "modified": "2026-11-11T09:33:23.8129572+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.assetlibrary.unloadlibraryclothes.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.assetlibrary.unloadlibraryclothes.txt",
+    "creation": "2026-11-11T09:33:23.8186025+08:00",
+    "modified": "2026-11-11T09:33:23.8186025+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.assetlibrary.unloadlibraryproxy.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.assetlibrary.unloadlibraryproxy.txt",
+    "creation": "2026-11-11T09:33:23.8534526+08:00",
+    "modified": "2026-11-11T09:33:23.8534526+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.basemeshops.basemeshopspanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.basemeshops.basemeshopspanel.txt",
+    "creation": "2026-11-11T09:33:24.2270823+08:00",
+    "modified": "2026-11-11T09:33:24.2270823+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.basemeshops.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.basemeshops.init.txt",
+    "creation": "2026-11-11T09:33:24.2049344+08:00",
+    "modified": "2026-11-11T09:33:24.2049344+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.basemeshops.operators.addcorrectivesmooth.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.basemeshops.operators.addcorrectivesmooth.txt",
+    "creation": "2026-11-11T09:33:24.2370029+08:00",
+    "modified": "2026-11-11T09:33:24.2370029+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.basemeshops.operators.bakeshapekeys.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.basemeshops.operators.bakeshapekeys.txt",
+    "creation": "2026-11-11T09:33:24.2715262+08:00",
+    "modified": "2026-11-11T09:33:24.2715262+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.basemeshops.operators.deletehelpers.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.basemeshops.operators.deletehelpers.txt",
+    "creation": "2026-11-11T09:33:24.2755743+08:00",
+    "modified": "2026-11-11T09:33:24.2755743+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.boneoperators.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.boneoperators.init.txt",
+    "creation": "2026-11-11T09:33:24.52881+08:00",
+    "modified": "2026-11-11T09:33:24.52881+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.boneops.abstract.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.boneops.abstract.txt",
+    "creation": "2026-11-11T09:33:24.6372246+08:00",
+    "modified": "2026-11-11T09:33:24.6372246+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.boneops.copy_connected_strategy.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.boneops.copy_connected_strategy.txt",
+    "creation": "2026-11-11T09:33:24.6382299+08:00",
+    "modified": "2026-11-11T09:33:24.6382299+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.boneops.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.boneops.init.txt",
+    "creation": "2026-11-11T09:33:24.5067424+08:00",
+    "modified": "2026-11-11T09:33:24.5067424+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.boneops.reapply_strategy.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.boneops.reapply_strategy.txt",
+    "creation": "2026-11-11T09:33:24.6427487+08:00",
+    "modified": "2026-11-11T09:33:24.6427487+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.boneops.save_strategy_vertices.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.boneops.save_strategy_vertices.txt",
+    "creation": "2026-11-11T09:33:24.6463538+08:00",
+    "modified": "2026-11-11T09:33:24.6463538+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.boneops.set_bone_end_offset.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.boneops.set_bone_end_offset.txt",
+    "creation": "2026-11-11T09:33:24.6498815+08:00",
+    "modified": "2026-11-11T09:33:24.6498815+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.boneops.set_bone_end_strategy.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.boneops.set_bone_end_strategy.txt",
+    "creation": "2026-11-11T09:33:24.687501+08:00",
+    "modified": "2026-11-11T09:33:24.687501+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.boneops.set_roll_strategy.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.boneops.set_roll_strategy.txt",
+    "creation": "2026-11-11T09:33:24.6932844+08:00",
+    "modified": "2026-11-11T09:33:24.6932844+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.boneops.show_strategy_vertices.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.boneops.show_strategy_vertices.txt",
+    "creation": "2026-11-11T09:33:24.698797+08:00",
+    "modified": "2026-11-11T09:33:24.698797+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.configuration.blenderconfigset.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.configuration.blenderconfigset.txt",
+    "creation": "2026-11-11T09:33:16.4010307+08:00",
+    "modified": "2026-11-11T09:33:16.4010307+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.configuration.configurationset.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.configuration.configurationset.txt",
+    "creation": "2026-11-11T09:33:16.3939044+08:00",
+    "modified": "2026-11-11T09:33:16.3939044+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.configuration.dynamicconfigset.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.configuration.dynamicconfigset.txt",
+    "creation": "2026-11-11T09:33:16.415531+08:00",
+    "modified": "2026-11-11T09:33:16.415531+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.configuration.sceneconfigset.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.configuration.sceneconfigset.txt",
+    "creation": "2026-11-11T09:33:16.4077498+08:00",
+    "modified": "2026-11-11T09:33:16.4077498+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.customrig.add_custom_rig.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.customrig.add_custom_rig.txt",
+    "creation": "2026-11-11T09:33:23.2631706+08:00",
+    "modified": "2026-11-11T09:33:23.2631706+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.customrig.customrigpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.customrig.customrigpanel.txt",
+    "creation": "2026-11-11T09:33:23.2487501+08:00",
+    "modified": "2026-11-11T09:33:23.2487501+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.customrig.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.customrig.init.txt",
+    "creation": "2026-11-11T09:33:23.2447861+08:00",
+    "modified": "2026-11-11T09:33:23.2447861+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.customrig.operators.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.customrig.operators.txt",
+    "creation": "2026-11-11T09:33:23.2589204+08:00",
+    "modified": "2026-11-11T09:33:23.2589204+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.developer.exportlog.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.developer.exportlog.txt",
+    "creation": "2026-11-11T09:33:20.5308912+08:00",
+    "modified": "2026-11-11T09:33:20.5308912+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.developer.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.developer.init.txt",
+    "creation": "2026-11-11T09:33:20.4148734+08:00",
+    "modified": "2026-11-11T09:33:20.4148734+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.developer.listloglevels.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.developer.listloglevels.txt",
+    "creation": "2026-11-11T09:33:20.4982429+08:00",
+    "modified": "2026-11-11T09:33:20.4982429+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.developer.operators.creategroups.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.developer.operators.creategroups.txt",
+    "creation": "2026-11-11T09:33:20.6479103+08:00",
+    "modified": "2026-11-11T09:33:20.6479103+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.developer.operators.destroygroups.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.developer.operators.destroygroups.txt",
+    "creation": "2026-11-11T09:33:20.6539111+08:00",
+    "modified": "2026-11-11T09:33:20.6539111+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.developer.operators.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.developer.operators.init.txt",
+    "creation": "2026-11-11T09:33:20.4934433+08:00",
+    "modified": "2026-11-11T09:33:20.4934433+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.developer.operators.loadpartial.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.developer.operators.loadpartial.txt",
+    "creation": "2026-11-11T09:33:23.3717908+08:00",
+    "modified": "2026-11-11T09:33:23.3717908+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.developer.operators.loadpose.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.developer.operators.loadpose.txt",
+    "creation": "2026-11-11T09:33:23.3470658+08:00",
+    "modified": "2026-11-11T09:33:23.3470658+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.developer.operators.loadtarget.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.developer.operators.loadtarget.txt",
+    "creation": "2026-11-11T09:33:20.6441291+08:00",
+    "modified": "2026-11-11T09:33:20.6441291+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.developer.operators.replacewithskin.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.developer.operators.replacewithskin.txt",
+    "creation": "2026-11-11T09:33:20.7717016+08:00",
+    "modified": "2026-11-11T09:33:20.7717016+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.developer.operators.rewritenodetypes.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.developer.operators.rewritenodetypes.txt",
+    "creation": "2026-11-11T09:33:20.6695764+08:00",
+    "modified": "2026-11-11T09:33:20.6695764+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.developer.operators.savetarget.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.developer.operators.savetarget.txt",
+    "creation": "2026-11-11T09:33:20.6119616+08:00",
+    "modified": "2026-11-11T09:33:20.6119616+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.developer.operators.writecomposite.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.developer.operators.writecomposite.txt",
+    "creation": "2026-11-11T09:33:20.670577+08:00",
+    "modified": "2026-11-11T09:33:20.670577+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.developer.operators.writematerial.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.developer.operators.writematerial.txt",
+    "creation": "2026-11-11T09:33:20.69141+08:00",
+    "modified": "2026-11-11T09:33:20.69141+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.developer.unittests.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.developer.unittests.txt",
+    "creation": "2026-11-11T09:33:20.6574156+08:00",
+    "modified": "2026-11-11T09:33:20.6574156+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.dirresources.dirresource.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.dirresources.dirresource.txt",
+    "creation": "2026-11-11T09:33:25.3234239+08:00",
+    "modified": "2026-11-11T09:33:25.3234239+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.dirresources.dirresourcespanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.dirresources.dirresourcespanel.txt",
+    "creation": "2026-11-11T09:33:25.2858879+08:00",
+    "modified": "2026-11-11T09:33:25.2858879+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.dirresources.operators.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.dirresources.operators.init.txt",
+    "creation": "2026-11-11T09:33:25.319991+08:00",
+    "modified": "2026-11-11T09:33:25.319991+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.enhancedsettings._save_material.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.enhancedsettings._save_material.txt",
+    "creation": "2026-11-11T09:33:23.590312+08:00",
+    "modified": "2026-11-11T09:33:23.590312+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.enhancedsettings.applysettings.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.enhancedsettings.applysettings.txt",
+    "creation": "2026-11-11T09:33:23.5222255+08:00",
+    "modified": "2026-11-11T09:33:23.5222255+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.enhancedsettings.overwritesettings.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.enhancedsettings.overwritesettings.txt",
+    "creation": "2026-11-11T09:33:23.5966782+08:00",
+    "modified": "2026-11-11T09:33:23.5966782+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.enhancedsettings.savenewsettings.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.enhancedsettings.savenewsettings.txt",
+    "creation": "2026-11-11T09:33:23.5913091+08:00",
+    "modified": "2026-11-11T09:33:23.5913091+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.entities.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.entities.init.txt",
+    "creation": "2026-11-11T09:33:16.5473567+08:00",
+    "modified": "2026-11-11T09:33:16.5473567+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.entities.jsoncall.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.entities.jsoncall.txt",
+    "creation": "2026-11-11T09:33:16.3878879+08:00",
+    "modified": "2026-11-11T09:33:16.3878879+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.entities.meshcrossref.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.entities.meshcrossref.txt",
+    "creation": "2026-11-11T09:33:20.0010317+08:00",
+    "modified": "2026-11-11T09:33:20.0010317+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.entities.mhclo.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.entities.mhclo.txt",
+    "creation": "2026-11-11T09:33:19.9944851+08:00",
+    "modified": "2026-11-11T09:33:19.9944851+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.entities.rig.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.entities.rig.txt",
+    "creation": "2026-11-11T09:33:19.9777054+08:00",
+    "modified": "2026-11-11T09:33:19.9777054+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.entities.vertexmatch.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.entities.vertexmatch.txt",
+    "creation": "2026-11-11T09:33:19.9874523+08:00",
+    "modified": "2026-11-11T09:33:19.9874523+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.exportops.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.exportops.init.txt",
+    "creation": "2026-11-11T09:33:24.7269245+08:00",
+    "modified": "2026-11-11T09:33:24.7269245+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.eyehelpers.defaulteyehelpers.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.eyehelpers.defaulteyehelpers.txt",
+    "creation": "2026-11-11T09:33:23.1145293+08:00",
+    "modified": "2026-11-11T09:33:23.1145293+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.eyehelpers.eyehelpers.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.eyehelpers.eyehelpers.txt",
+    "creation": "2026-11-11T09:33:23.1014146+08:00",
+    "modified": "2026-11-11T09:33:23.1014146+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.eyehelpers.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.eyehelpers.init.txt",
+    "creation": "2026-11-11T09:33:23.0979952+08:00",
+    "modified": "2026-11-11T09:33:23.0979952+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.eyesettings._save_material.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.eyesettings._save_material.txt",
+    "creation": "2026-11-11T09:33:23.6801655+08:00",
+    "modified": "2026-11-11T09:33:23.6801655+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.eyesettings.applysettings.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.eyesettings.applysettings.txt",
+    "creation": "2026-11-11T09:33:23.6499389+08:00",
+    "modified": "2026-11-11T09:33:23.6499389+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.eyesettings.overwritesettings.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.eyesettings.overwritesettings.txt",
+    "creation": "2026-11-11T09:33:23.6841208+08:00",
+    "modified": "2026-11-11T09:33:23.6841208+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.eyesettings.savenewsettings.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.eyesettings.savenewsettings.txt",
+    "creation": "2026-11-11T09:33:23.6811019+08:00",
+    "modified": "2026-11-11T09:33:23.6811019+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.faceops.configurelipsync.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.faceops.configurelipsync.txt",
+    "creation": "2026-11-11T09:33:24.9208394+08:00",
+    "modified": "2026-11-11T09:33:24.9208394+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.faceops.faceopspanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.faceops.faceopspanel.txt",
+    "creation": "2026-11-11T09:33:24.7853178+08:00",
+    "modified": "2026-11-11T09:33:24.7853178+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.faceops.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.faceops.init.txt",
+    "creation": "2026-11-11T09:33:24.7812893+08:00",
+    "modified": "2026-11-11T09:33:24.7812893+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.faceops.loadfaceshapekeys.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.faceops.loadfaceshapekeys.txt",
+    "creation": "2026-11-11T09:33:24.8837299+08:00",
+    "modified": "2026-11-11T09:33:24.8837299+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.faceops.operators.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.faceops.operators.init.txt",
+    "creation": "2026-11-11T09:33:24.8792124+08:00",
+    "modified": "2026-11-11T09:33:24.8792124+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.fingerhelpers.defaultfingerhelpers.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.fingerhelpers.defaultfingerhelpers.txt",
+    "creation": "2026-11-11T09:33:23.1567236+08:00",
+    "modified": "2026-11-11T09:33:23.1567236+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.fingerhelpers.fingerhelpers.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.fingerhelpers.fingerhelpers.txt",
+    "creation": "2026-11-11T09:33:23.132431+08:00",
+    "modified": "2026-11-11T09:33:23.132431+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.fingerhelpers.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.fingerhelpers.init.txt",
+    "creation": "2026-11-11T09:33:23.123789+08:00",
+    "modified": "2026-11-11T09:33:23.123789+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.haireditorpanel.apply_fur_operator.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.haireditorpanel.apply_fur_operator.txt",
+    "creation": "2026-11-11T09:33:20.9596579+08:00",
+    "modified": "2026-11-11T09:33:20.9596579+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.haireditorpanel.apply_hair_operator.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.haireditorpanel.apply_hair_operator.txt",
+    "creation": "2026-11-11T09:33:20.9075849+08:00",
+    "modified": "2026-11-11T09:33:20.9075849+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.haireditorpanel.apply_material_operator.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.haireditorpanel.apply_material_operator.txt",
+    "creation": "2026-11-11T09:33:20.9663039+08:00",
+    "modified": "2026-11-11T09:33:20.9663039+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.haireditorpanel.bake_hair_operator.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.haireditorpanel.bake_hair_operator.txt",
+    "creation": "2026-11-11T09:33:20.9121033+08:00",
+    "modified": "2026-11-11T09:33:20.9121033+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.haireditorpanel.delete_hair_operator.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.haireditorpanel.delete_hair_operator.txt",
+    "creation": "2026-11-11T09:33:20.9533924+08:00",
+    "modified": "2026-11-11T09:33:20.9533924+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.haireditorpanel.generate_hair_cards_operator.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.haireditorpanel.generate_hair_cards_operator.txt",
+    "creation": "2026-11-11T09:33:20.917927+08:00",
+    "modified": "2026-11-11T09:33:20.917927+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.haireditorpanel.operators.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.haireditorpanel.operators.txt",
+    "creation": "2026-11-11T09:33:20.8512064+08:00",
+    "modified": "2026-11-11T09:33:20.8512064+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.haireditorpanel.setup_hair_operator.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.haireditorpanel.setup_hair_operator.txt",
+    "creation": "2026-11-11T09:33:20.8719331+08:00",
+    "modified": "2026-11-11T09:33:20.8719331+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.heireditorpanel.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.heireditorpanel.init.txt",
+    "creation": "2026-11-11T09:33:20.7767118+08:00",
+    "modified": "2026-11-11T09:33:20.7767118+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.humanpresets.operators.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.humanpresets.operators.init.txt",
+    "creation": "2026-11-11T09:33:23.4571216+08:00",
+    "modified": "2026-11-11T09:33:23.4571216+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.humanpresets.overwritepresets.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.humanpresets.overwritepresets.txt",
+    "creation": "2026-11-11T09:33:23.4690099+08:00",
+    "modified": "2026-11-11T09:33:23.4690099+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.humanpresets.savenewpresets.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.humanpresets.savenewpresets.txt",
+    "creation": "2026-11-11T09:33:23.4620972+08:00",
+    "modified": "2026-11-11T09:33:23.4620972+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.importer.importerpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.importer.importerpanel.txt",
+    "creation": "2026-11-11T09:33:21.6581231+08:00",
+    "modified": "2026-11-11T09:33:21.6581231+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.importer.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.importer.init.txt",
+    "creation": "2026-11-11T09:33:21.6534874+08:00",
+    "modified": "2026-11-11T09:33:21.6534874+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.importeroperators.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.importeroperators.init.txt",
+    "creation": "2026-11-11T09:33:21.6646486+08:00",
+    "modified": "2026-11-11T09:33:21.6646486+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.importeroperators.loadpresets.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.importeroperators.loadpresets.txt",
+    "creation": "2026-11-11T09:33:21.8078962+08:00",
+    "modified": "2026-11-11T09:33:21.8078962+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.importeroperators.overwritepresets.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.importeroperators.overwritepresets.txt",
+    "creation": "2026-11-11T09:33:21.8402878+08:00",
+    "modified": "2026-11-11T09:33:21.8402878+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.importeroperators.savenewpresets.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.importeroperators.savenewpresets.txt",
+    "creation": "2026-11-11T09:33:21.8452895+08:00",
+    "modified": "2026-11-11T09:33:21.8452895+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.importerpresets.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.importerpresets.init.txt",
+    "creation": "2026-11-11T09:33:21.7131936+08:00",
+    "modified": "2026-11-11T09:33:21.7131936+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.leghelpers.defaultleghelpers.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.leghelpers.defaultleghelpers.txt",
+    "creation": "2026-11-11T09:33:23.0741586+08:00",
+    "modified": "2026-11-11T09:33:23.0741586+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.leghelpers.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.leghelpers.init.txt",
+    "creation": "2026-11-11T09:33:23.056942+08:00",
+    "modified": "2026-11-11T09:33:23.056942+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.leghelpers.leghelpers.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.leghelpers.leghelpers.txt",
+    "creation": "2026-11-11T09:33:23.0634913+08:00",
+    "modified": "2026-11-11T09:33:23.0634913+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.loadclothes.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.loadclothes.init.txt",
+    "creation": "2026-11-11T09:33:24.034632+08:00",
+    "modified": "2026-11-11T09:33:24.034632+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.loadclothes.loadclothes.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.loadclothes.loadclothes.txt",
+    "creation": "2026-11-11T09:33:24.0644672+08:00",
+    "modified": "2026-11-11T09:33:24.0644672+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.loadclothes.operators.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.loadclothes.operators.init.txt",
+    "creation": "2026-11-11T09:33:24.0431531+08:00",
+    "modified": "2026-11-11T09:33:24.0431531+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.loadnodes.operators.loadnodes.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.loadnodes.operators.loadnodes.txt",
+    "creation": "2026-11-11T09:33:20.6079592+08:00",
+    "modified": "2026-11-11T09:33:20.6079592+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.loglevels.operators.resetloglevels.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.loglevels.operators.resetloglevels.txt",
+    "creation": "2026-11-11T09:33:20.5555027+08:00",
+    "modified": "2026-11-11T09:33:20.5555027+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.loglevels.operators.setloglevel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.loglevels.operators.setloglevel.txt",
+    "creation": "2026-11-11T09:33:20.5575055+08:00",
+    "modified": "2026-11-11T09:33:20.5575055+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.macrotargets.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.macrotargets.txt",
+    "creation": "2026-11-11T09:33:19.8734873+08:00",
+    "modified": "2026-11-11T09:33:19.8734873+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeclothes.basemesh_xref.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeclothes.basemesh_xref.txt",
+    "creation": "2026-11-11T09:33:22.3398624+08:00",
+    "modified": "2026-11-11T09:33:22.3398624+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeclothes.checkclothes.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeclothes.checkclothes.txt",
+    "creation": "2026-11-11T09:33:22.3807597+08:00",
+    "modified": "2026-11-11T09:33:22.3807597+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeclothes.clothescommon.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeclothes.clothescommon.txt",
+    "creation": "2026-11-11T09:33:22.3064126+08:00",
+    "modified": "2026-11-11T09:33:22.3064126+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeclothes.extractclothes.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeclothes.extractclothes.txt",
+    "creation": "2026-11-11T09:33:22.2750429+08:00",
+    "modified": "2026-11-11T09:33:22.2750429+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeclothes.gendelete.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeclothes.gendelete.txt",
+    "creation": "2026-11-11T09:33:22.3747521+08:00",
+    "modified": "2026-11-11T09:33:22.3747521+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeclothes.genuuid.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeclothes.genuuid.txt",
+    "creation": "2026-11-11T09:33:22.370231+08:00",
+    "modified": "2026-11-11T09:33:22.370231+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeclothes.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeclothes.init.txt",
+    "creation": "2026-11-11T09:33:22.241526+08:00",
+    "modified": "2026-11-11T09:33:22.241526+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeclothes.legacyimport.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeclothes.legacyimport.txt",
+    "creation": "2026-11-11T09:33:22.3837617+08:00",
+    "modified": "2026-11-11T09:33:22.3837617+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeclothes.makeclothespanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeclothes.makeclothespanel.txt",
+    "creation": "2026-11-11T09:33:22.2527805+08:00",
+    "modified": "2026-11-11T09:33:22.2527805+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeclothes.markclothes.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeclothes.markclothes.txt",
+    "creation": "2026-11-11T09:33:22.2961793+08:00",
+    "modified": "2026-11-11T09:33:22.2961793+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeclothes.operators.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeclothes.operators.txt",
+    "creation": "2026-11-11T09:33:22.2567808+08:00",
+    "modified": "2026-11-11T09:33:22.2567808+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeclothes.writeclothes.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeclothes.writeclothes.txt",
+    "creation": "2026-11-11T09:33:22.3064126+08:00",
+    "modified": "2026-11-11T09:33:22.3064126+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeclothes.writeclotheslibrary.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeclothes.writeclotheslibrary.txt",
+    "creation": "2026-11-11T09:33:22.3349916+08:00",
+    "modified": "2026-11-11T09:33:22.3349916+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeexpression.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeexpression.init.txt",
+    "creation": "2026-11-11T09:33:22.5717235+08:00",
+    "modified": "2026-11-11T09:33:22.5717235+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeexpression.makeexpressionpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeexpression.makeexpressionpanel.txt",
+    "creation": "2026-11-11T09:33:22.6220413+08:00",
+    "modified": "2026-11-11T09:33:22.6220413+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeexpression.operators.load.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeexpression.operators.load.txt",
+    "creation": "2026-11-11T09:33:22.6701442+08:00",
+    "modified": "2026-11-11T09:33:22.6701442+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeexpression.operators.reset.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeexpression.operators.reset.txt",
+    "creation": "2026-11-11T09:33:22.6494102+08:00",
+    "modified": "2026-11-11T09:33:22.6494102+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeexpression.operators.save.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeexpression.operators.save.txt",
+    "creation": "2026-11-11T09:33:22.6661413+08:00",
+    "modified": "2026-11-11T09:33:22.6661413+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeexpression.operators.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeexpression.operators.txt",
+    "creation": "2026-11-11T09:33:22.625049+08:00",
+    "modified": "2026-11-11T09:33:22.625049+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makepose.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makepose.init.txt",
+    "creation": "2026-11-11T09:33:22.4895854+08:00",
+    "modified": "2026-11-11T09:33:22.4895854+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makepose.makeposepanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makepose.makeposepanel.txt",
+    "creation": "2026-11-11T09:33:22.4957409+08:00",
+    "modified": "2026-11-11T09:33:22.4957409+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makepose.operators.loadanimation.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makepose.operators.loadanimation.txt",
+    "creation": "2026-11-11T09:33:22.5422851+08:00",
+    "modified": "2026-11-11T09:33:22.5422851+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makepose.operators.saveanimation.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makepose.operators.saveanimation.txt",
+    "creation": "2026-11-11T09:33:22.5371774+08:00",
+    "modified": "2026-11-11T09:33:22.5371774+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makepose.operators.savepose.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makepose.operators.savepose.txt",
+    "creation": "2026-11-11T09:33:22.5297884+08:00",
+    "modified": "2026-11-11T09:33:22.5297884+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makepose.operators.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makepose.operators.txt",
+    "creation": "2026-11-11T09:33:22.5022409+08:00",
+    "modified": "2026-11-11T09:33:22.5022409+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makerig.autotransferweights.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makerig.autotransferweights.txt",
+    "creation": "2026-11-11T09:33:22.7822897+08:00",
+    "modified": "2026-11-11T09:33:22.7822897+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makerig.bonespanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makerig.bonespanel.txt",
+    "creation": "2026-11-11T09:33:22.7081669+08:00",
+    "modified": "2026-11-11T09:33:22.7081669+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makerig.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makerig.init.txt",
+    "creation": "2026-11-11T09:33:22.6756611+08:00",
+    "modified": "2026-11-11T09:33:22.6756611+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makerig.movetocube.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makerig.movetocube.txt",
+    "creation": "2026-11-11T09:33:22.7544079+08:00",
+    "modified": "2026-11-11T09:33:22.7544079+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makerig.operators.loadrig.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makerig.operators.loadrig.txt",
+    "creation": "2026-11-11T09:33:22.78603+08:00",
+    "modified": "2026-11-11T09:33:22.78603+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makerig.operators.loadweights.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makerig.operators.loadweights.txt",
+    "creation": "2026-11-11T09:33:22.8014534+08:00",
+    "modified": "2026-11-11T09:33:22.8014534+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makerig.operators.saverig.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makerig.operators.saverig.txt",
+    "creation": "2026-11-11T09:33:22.7939559+08:00",
+    "modified": "2026-11-11T09:33:22.7939559+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makerig.operators.savetolibrary.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makerig.operators.savetolibrary.txt",
+    "creation": "2026-11-11T09:33:22.811471+08:00",
+    "modified": "2026-11-11T09:33:22.811471+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makerig.operators.saveweights.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makerig.operators.saveweights.txt",
+    "creation": "2026-11-11T09:33:22.8055357+08:00",
+    "modified": "2026-11-11T09:33:22.8055357+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makerig.operators.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makerig.operators.txt",
+    "creation": "2026-11-11T09:33:22.750804+08:00",
+    "modified": "2026-11-11T09:33:22.750804+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makerig.rigiopanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makerig.rigiopanel.txt",
+    "creation": "2026-11-11T09:33:22.7468043+08:00",
+    "modified": "2026-11-11T09:33:22.7468043+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makerig.weightspanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makerig.weightspanel.txt",
+    "creation": "2026-11-11T09:33:22.7418035+08:00",
+    "modified": "2026-11-11T09:33:22.7418035+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeskin.creatematerial.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeskin.creatematerial.txt",
+    "creation": "2026-11-11T09:33:21.9871999+08:00",
+    "modified": "2026-11-11T09:33:21.9871999+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeskin.importmaterial.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeskin.importmaterial.txt",
+    "creation": "2026-11-11T09:33:22.023468+08:00",
+    "modified": "2026-11-11T09:33:22.023468+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeskin.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeskin.init.txt",
+    "creation": "2026-11-11T09:33:21.9262839+08:00",
+    "modified": "2026-11-11T09:33:21.9262839+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeskin.makeskinpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeskin.makeskinpanel.txt",
+    "creation": "2026-11-11T09:33:21.9752001+08:00",
+    "modified": "2026-11-11T09:33:21.9752001+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeskin.operators.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeskin.operators.txt",
+    "creation": "2026-11-11T09:33:21.9801968+08:00",
+    "modified": "2026-11-11T09:33:21.9801968+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeskin.writealternate.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeskin.writealternate.txt",
+    "creation": "2026-11-11T09:33:22.0334805+08:00",
+    "modified": "2026-11-11T09:33:22.0334805+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeskin.writelibrary.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeskin.writelibrary.txt",
+    "creation": "2026-11-11T09:33:22.0374919+08:00",
+    "modified": "2026-11-11T09:33:22.0374919+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeskin.writematerial.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeskin.writematerial.txt",
+    "creation": "2026-11-11T09:33:22.028988+08:00",
+    "modified": "2026-11-11T09:33:22.028988+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.maketarget.createtarget.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.maketarget.createtarget.txt",
+    "creation": "2026-11-11T09:33:22.0895713+08:00",
+    "modified": "2026-11-11T09:33:22.0895713+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.maketarget.importptarget.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.maketarget.importptarget.txt",
+    "creation": "2026-11-11T09:33:22.1347051+08:00",
+    "modified": "2026-11-11T09:33:22.1347051+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.maketarget.importtarget.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.maketarget.importtarget.txt",
+    "creation": "2026-11-11T09:33:22.1311958+08:00",
+    "modified": "2026-11-11T09:33:22.1311958+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.maketarget.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.maketarget.init.txt",
+    "creation": "2026-11-11T09:33:22.0785709+08:00",
+    "modified": "2026-11-11T09:33:22.0785709+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.maketarget.maketargetpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.maketarget.maketargetpanel.txt",
+    "creation": "2026-11-11T09:33:22.0815708+08:00",
+    "modified": "2026-11-11T09:33:22.0815708+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.maketarget.operators.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.maketarget.operators.txt",
+    "creation": "2026-11-11T09:33:22.0845703+08:00",
+    "modified": "2026-11-11T09:33:22.0845703+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.maketarget.printtarget.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.maketarget.printtarget.txt",
+    "creation": "2026-11-11T09:33:22.1682313+08:00",
+    "modified": "2026-11-11T09:33:22.1682313+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.maketarget.symmetrizeleft.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.maketarget.symmetrizeleft.txt",
+    "creation": "2026-11-11T09:33:22.1722315+08:00",
+    "modified": "2026-11-11T09:33:22.1722315+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.maketarget.symmetrizeright.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.maketarget.symmetrizeright.txt",
+    "creation": "2026-11-11T09:33:22.1760956+08:00",
+    "modified": "2026-11-11T09:33:22.1760956+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.maketarget.writelibtarget.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.maketarget.writelibtarget.txt",
+    "creation": "2026-11-11T09:33:22.145256+08:00",
+    "modified": "2026-11-11T09:33:22.145256+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.maketarget.writetarget.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.maketarget.writetarget.txt",
+    "creation": "2026-11-11T09:33:22.1387054+08:00",
+    "modified": "2026-11-11T09:33:22.1387054+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeup.createink.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeup.createink.txt",
+    "creation": "2026-11-11T09:33:22.8549363+08:00",
+    "modified": "2026-11-11T09:33:22.8549363+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeup.createuvmap.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeup.createuvmap.txt",
+    "creation": "2026-11-11T09:33:22.8647579+08:00",
+    "modified": "2026-11-11T09:33:22.8647579+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeup.importuvmap.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeup.importuvmap.txt",
+    "creation": "2026-11-11T09:33:22.8761866+08:00",
+    "modified": "2026-11-11T09:33:22.8761866+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeup.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeup.init.txt",
+    "creation": "2026-11-11T09:33:22.8193258+08:00",
+    "modified": "2026-11-11T09:33:22.8193258+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeup.operators.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeup.operators.txt",
+    "creation": "2026-11-11T09:33:22.8425388+08:00",
+    "modified": "2026-11-11T09:33:22.8425388+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeup.writeink.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeup.writeink.txt",
+    "creation": "2026-11-11T09:33:22.8597384+08:00",
+    "modified": "2026-11-11T09:33:22.8597384+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeup.writeuvmap.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeup.writeuvmap.txt",
+    "creation": "2026-11-11T09:33:22.8700633+08:00",
+    "modified": "2026-11-11T09:33:22.8700633+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeuppresets.genericpresets.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeuppresets.genericpresets.txt",
+    "creation": "2026-11-11T09:33:23.7434794+08:00",
+    "modified": "2026-11-11T09:33:23.7434794+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeuppresets.loadpresets.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeuppresets.loadpresets.txt",
+    "creation": "2026-11-11T09:33:23.7485722+08:00",
+    "modified": "2026-11-11T09:33:23.7485722+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeuppresets.operators.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeuppresets.operators.init.txt",
+    "creation": "2026-11-11T09:33:23.7078003+08:00",
+    "modified": "2026-11-11T09:33:23.7078003+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeuppresets.overwritepresets.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeuppresets.overwritepresets.txt",
+    "creation": "2026-11-11T09:33:23.7454759+08:00",
+    "modified": "2026-11-11T09:33:23.7454759+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeuppresets.savenewpresets.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeuppresets.savenewpresets.txt",
+    "creation": "2026-11-11T09:33:23.7434794+08:00",
+    "modified": "2026-11-11T09:33:23.7434794+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeweight.importweights.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeweight.importweights.txt",
+    "creation": "2026-11-11T09:33:22.4211641+08:00",
+    "modified": "2026-11-11T09:33:22.4211641+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeweight.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeweight.init.txt",
+    "creation": "2026-11-11T09:33:22.386759+08:00",
+    "modified": "2026-11-11T09:33:22.386759+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeweight.makeweightpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeweight.makeweightpanel.txt",
+    "creation": "2026-11-11T09:33:22.3917713+08:00",
+    "modified": "2026-11-11T09:33:22.3917713+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeweight.operators.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeweight.operators.txt",
+    "creation": "2026-11-11T09:33:22.3984653+08:00",
+    "modified": "2026-11-11T09:33:22.3984653+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeweight.symmetrizeleft.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeweight.symmetrizeleft.txt",
+    "creation": "2026-11-11T09:33:22.4335707+08:00",
+    "modified": "2026-11-11T09:33:22.4335707+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeweight.symmetrizeright.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeweight.symmetrizeright.txt",
+    "creation": "2026-11-11T09:33:22.4376729+08:00",
+    "modified": "2026-11-11T09:33:22.4376729+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeweight.truncateweights.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeweight.truncateweights.txt",
+    "creation": "2026-11-11T09:33:22.4295578+08:00",
+    "modified": "2026-11-11T09:33:22.4295578+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.makeweight.writeweights.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.makeweight.writeweights.txt",
+    "creation": "2026-11-11T09:33:22.4261659+08:00",
+    "modified": "2026-11-11T09:33:22.4261659+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.material.enhancedskinmaterial.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.material.enhancedskinmaterial.txt",
+    "creation": "2026-11-11T09:33:20.1123619+08:00",
+    "modified": "2026-11-11T09:33:20.1123619+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.material.gameengine.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.material.gameengine.txt",
+    "creation": "2026-11-11T09:33:19.8230301+08:00",
+    "modified": "2026-11-11T09:33:19.8230301+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.material.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.material.init.txt",
+    "creation": "2026-11-11T09:33:20.061948+08:00",
+    "modified": "2026-11-11T09:33:20.061948+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.material.makeskinmaterial.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.material.makeskinmaterial.txt",
+    "creation": "2026-11-11T09:33:20.1038712+08:00",
+    "modified": "2026-11-11T09:33:20.1038712+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.material.mhmaterial.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.material.mhmaterial.txt",
+    "creation": "2026-11-11T09:33:20.1028609+08:00",
+    "modified": "2026-11-11T09:33:20.1028609+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.matops.createexportcopy.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.matops.createexportcopy.txt",
+    "creation": "2026-11-11T09:33:24.7762894+08:00",
+    "modified": "2026-11-11T09:33:24.7762894+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.matops.createv2skin.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.matops.createv2skin.txt",
+    "creation": "2026-11-11T09:33:24.4994006+08:00",
+    "modified": "2026-11-11T09:33:24.4994006+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.matops.exportopspanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.matops.exportopspanel.txt",
+    "creation": "2026-11-11T09:33:24.7309273+08:00",
+    "modified": "2026-11-11T09:33:24.7309273+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.matops.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.matops.init.txt",
+    "creation": "2026-11-11T09:33:24.4194071+08:00",
+    "modified": "2026-11-11T09:33:24.4194071+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.matops.matopspanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.matops.matopspanel.txt",
+    "creation": "2026-11-11T09:33:24.4541308+08:00",
+    "modified": "2026-11-11T09:33:24.4541308+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.matops.removemakeup.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.matops.removemakeup.txt",
+    "creation": "2026-11-11T09:33:24.5013999+08:00",
+    "modified": "2026-11-11T09:33:24.5013999+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.matops.setnormalmap.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.matops.setnormalmap.txt",
+    "creation": "2026-11-11T09:33:24.4661319+08:00",
+    "modified": "2026-11-11T09:33:24.4661319+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.model.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.model.init.txt",
+    "creation": "2026-11-11T09:33:20.2139833+08:00",
+    "modified": "2026-11-11T09:33:20.2139833+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.model.macrosubpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.model.macrosubpanel.txt",
+    "creation": "2026-11-11T09:33:20.2760026+08:00",
+    "modified": "2026-11-11T09:33:20.2760026+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.model.modelingicons.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.model.modelingicons.txt",
+    "creation": "2026-11-11T09:33:20.3106889+08:00",
+    "modified": "2026-11-11T09:33:20.3106889+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.model.modelpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.model.modelpanel.txt",
+    "creation": "2026-11-11T09:33:20.2244637+08:00",
+    "modified": "2026-11-11T09:33:20.2244637+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.model.modelsubpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.model.modelsubpanel.txt",
+    "creation": "2026-11-11T09:33:20.3136887+08:00",
+    "modified": "2026-11-11T09:33:20.3136887+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.model.operators.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.model.operators.txt",
+    "creation": "2026-11-11T09:33:20.356313+08:00",
+    "modified": "2026-11-11T09:33:20.356313+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.model.prunehuman.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.model.prunehuman.txt",
+    "creation": "2026-11-11T09:33:20.4103398+08:00",
+    "modified": "2026-11-11T09:33:20.4103398+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.model.refithuman.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.model.refithuman.txt",
+    "creation": "2026-11-11T09:33:20.3767225+08:00",
+    "modified": "2026-11-11T09:33:20.3767225+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.mpfb.classmanager.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.mpfb.classmanager.txt",
+    "creation": "2026-11-11T09:33:20.1497445+08:00",
+    "modified": "2026-11-11T09:33:20.1497445+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.mpfb.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.mpfb.init.txt",
+    "creation": "2026-11-11T09:33:20.1428878+08:00",
+    "modified": "2026-11-11T09:33:25.3326095+08:00",
+    "size": 159,
+    "sha256": "4F8A2E7AE62690A3034E7CEBF07812FEBC502505E09D44FDE7D25C5FA5F341B1"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.mpfbcontext.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.mpfbcontext.txt",
+    "creation": "2026-11-11T09:33:20.2052256+08:00",
+    "modified": "2026-11-11T09:33:20.2052256+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.MpfbOperator.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.MpfbOperator.txt",
+    "creation": "2026-11-11T09:33:20.1947463+08:00",
+    "modified": "2026-11-11T09:33:20.1947463+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.newhuman.createhuman.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.newhuman.createhuman.txt",
+    "creation": "2026-11-11T09:33:21.2222932+08:00",
+    "modified": "2026-11-11T09:33:21.2222932+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.newhuman.frompresetspanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.newhuman.frompresetspanel.txt",
+    "creation": "2026-11-11T09:33:21.1243123+08:00",
+    "modified": "2026-11-11T09:33:21.1243123+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.newhuman.humanfrommhm.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.newhuman.humanfrommhm.txt",
+    "creation": "2026-11-11T09:33:21.2639363+08:00",
+    "modified": "2026-11-11T09:33:21.2639363+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.newhuman.humanfrompresets.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.newhuman.humanfrompresets.txt",
+    "creation": "2026-11-11T09:33:21.2614152+08:00",
+    "modified": "2026-11-11T09:33:21.2614152+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.newhuman.importhuman.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.newhuman.importhuman.txt",
+    "creation": "2026-11-11T09:33:21.891217+08:00",
+    "modified": "2026-11-11T09:33:21.891217+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.newhuman.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.newhuman.init.txt",
+    "creation": "2026-11-11T09:33:21.1179595+08:00",
+    "modified": "2026-11-11T09:33:21.1179595+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.newhuman.newhumanpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.newhuman.newhumanpanel.txt",
+    "creation": "2026-11-11T09:33:21.1755501+08:00",
+    "modified": "2026-11-11T09:33:21.1755501+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.newhuman.operators.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.newhuman.operators.txt",
+    "creation": "2026-11-11T09:33:21.2173818+08:00",
+    "modified": "2026-11-11T09:33:21.2173818+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.nodemodel.v2.abstractgroupwrapper.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.nodemodel.v2.abstractgroupwrapper.txt",
+    "creation": "2026-11-11T09:33:19.3912617+08:00",
+    "modified": "2026-11-11T09:33:19.3912617+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.nodemodel.v2.abstractmaterialwrapper.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.nodemodel.v2.abstractmaterialwrapper.txt",
+    "creation": "2026-11-11T09:33:19.8109344+08:00",
+    "modified": "2026-11-11T09:33:19.8109344+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.nodemodel.v2.abstractnodewrapper.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.nodemodel.v2.abstractnodewrapper.txt",
+    "creation": "2026-11-11T09:33:18.6535694+08:00",
+    "modified": "2026-11-11T09:33:18.6535694+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.objectproperties.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.objectproperties.init.txt",
+    "creation": "2026-11-11T09:33:16.5523585+08:00",
+    "modified": "2026-11-11T09:33:16.5523585+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.pollstrategy.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.pollstrategy.txt",
+    "creation": "2026-11-11T09:33:20.2107826+08:00",
+    "modified": "2026-11-11T09:33:20.2107826+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.poseoperators.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.poseoperators.init.txt",
+    "creation": "2026-11-11T09:33:24.3132372+08:00",
+    "modified": "2026-11-11T09:33:24.3132372+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.poseops.apply_pose.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.poseops.apply_pose.txt",
+    "creation": "2026-11-11T09:33:24.3194877+08:00",
+    "modified": "2026-11-11T09:33:24.3194877+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.poseops.bonestratpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.poseops.bonestratpanel.txt",
+    "creation": "2026-11-11T09:33:24.7233838+08:00",
+    "modified": "2026-11-11T09:33:24.7233838+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.poseops.copy_pose.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.poseops.copy_pose.txt",
+    "creation": "2026-11-11T09:33:24.3422144+08:00",
+    "modified": "2026-11-11T09:33:24.3422144+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.poseops.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.poseops.init.txt",
+    "creation": "2026-11-11T09:33:24.277576+08:00",
+    "modified": "2026-11-11T09:33:24.277576+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.poseops.poseopspanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.poseops.poseopspanel.txt",
+    "creation": "2026-11-11T09:33:24.2805748+08:00",
+    "modified": "2026-11-11T09:33:24.2805748+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.righelpers.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.righelpers.init.txt",
+    "creation": "2026-11-11T09:33:22.9737642+08:00",
+    "modified": "2026-11-11T09:33:22.9737642+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.rigifyhelpers.gameenginerigifyhelpers.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.rigifyhelpers.gameenginerigifyhelpers.txt",
+    "creation": "2026-11-11T09:33:25.1380679+08:00",
+    "modified": "2026-11-11T09:33:25.1380679+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.rigifyhelpers.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.rigifyhelpers.init.txt",
+    "creation": "2026-11-11T09:33:25.1112239+08:00",
+    "modified": "2026-11-11T09:33:25.1112239+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.rigifyhelpers.rigifyhelpers.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.rigifyhelpers.rigifyhelpers.txt",
+    "creation": "2026-11-11T09:33:25.1212348+08:00",
+    "modified": "2026-11-11T09:33:25.1212348+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.rigifyrig.add_rigify_rig.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.rigifyrig.add_rigify_rig.txt",
+    "creation": "2026-11-11T09:33:23.2246034+08:00",
+    "modified": "2026-11-11T09:33:23.2246034+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.rigifyrig.generate_rigify_rig.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.rigifyrig.generate_rigify_rig.txt",
+    "creation": "2026-11-11T09:33:23.2391684+08:00",
+    "modified": "2026-11-11T09:33:23.2391684+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.rigifyrig.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.rigifyrig.init.txt",
+    "creation": "2026-11-11T09:33:23.17589+08:00",
+    "modified": "2026-11-11T09:33:23.17589+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.rigifyrig.operators.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.rigifyrig.operators.txt",
+    "creation": "2026-11-11T09:33:23.2198683+08:00",
+    "modified": "2026-11-11T09:33:23.2198683+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.rigifyrig.rigifyrigpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.rigifyrig.rigifyrigpanel.txt",
+    "creation": "2026-11-11T09:33:23.1800071+08:00",
+    "modified": "2026-11-11T09:33:23.1800071+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.rigops.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.rigops.init.txt",
+    "creation": "2026-11-11T09:33:25.0505334+08:00",
+    "modified": "2026-11-11T09:33:25.0505334+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.rigops.operators.converttorigify.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.rigops.operators.converttorigify.txt",
+    "creation": "2026-11-11T09:33:25.1570821+08:00",
+    "modified": "2026-11-11T09:33:25.1570821+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.rigopsoperators.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.rigopsoperators.init.txt",
+    "creation": "2026-11-11T09:33:25.0886524+08:00",
+    "modified": "2026-11-11T09:33:25.0886524+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.savenodes.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.savenodes.init.txt",
+    "creation": "2026-11-11T09:33:23.6016842+08:00",
+    "modified": "2026-11-11T09:33:23.6016842+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.savenodes.operators.savenodes.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.savenodes.operators.savenodes.txt",
+    "creation": "2026-11-11T09:33:20.600447+08:00",
+    "modified": "2026-11-11T09:33:20.600447+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.sculpt.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.sculpt.init.txt",
+    "creation": "2026-11-11T09:33:24.3708039+08:00",
+    "modified": "2026-11-11T09:33:24.3708039+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.sculpt.operators.setupsculpt.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.sculpt.operators.setupsculpt.txt",
+    "creation": "2026-11-11T09:33:24.4143741+08:00",
+    "modified": "2026-11-11T09:33:24.4143741+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.sculpt.sculptpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.sculpt.sculptpanel.txt",
+    "creation": "2026-11-11T09:33:24.3769801+08:00",
+    "modified": "2026-11-11T09:33:24.3769801+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.sculptoperators.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.sculptoperators.init.txt",
+    "creation": "2026-11-11T09:33:24.2326123+08:00",
+    "modified": "2026-11-11T09:33:24.2326123+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.services.animationservice.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.services.animationservice.txt",
+    "creation": "2026-11-11T09:33:19.9095854+08:00",
+    "modified": "2026-11-11T09:33:19.9095854+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.services.assetservice.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.services.assetservice.txt",
+    "creation": "2026-11-11T09:33:18.5628186+08:00",
+    "modified": "2026-11-11T09:33:18.5628186+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.services.clothesservice.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.services.clothesservice.txt",
+    "creation": "2026-11-11T09:33:20.0020309+08:00",
+    "modified": "2026-11-11T09:33:20.0020309+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.services.exportservice.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.services.exportservice.txt",
+    "creation": "2026-11-11T09:33:20.0220897+08:00",
+    "modified": "2026-11-11T09:33:20.0220897+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.services.faceservice.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.services.faceservice.txt",
+    "creation": "2026-11-11T09:33:20.0091155+08:00",
+    "modified": "2026-11-11T09:33:20.0091155+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.services.haireditorservice.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.services.haireditorservice.txt",
+    "creation": "2026-11-11T09:33:20.8153399+08:00",
+    "modified": "2026-11-11T09:33:20.8153399+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.services.humanservice.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.services.humanservice.txt",
+    "creation": "2026-11-11T09:33:20.1123619+08:00",
+    "modified": "2026-11-11T09:33:20.1123619+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.services.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.services.init.txt",
+    "creation": "2026-11-11T09:33:16.3168912+08:00",
+    "modified": "2026-11-11T09:33:16.3168912+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.services.locationservice.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.services.locationservice.txt",
+    "creation": "2026-11-11T09:33:16.3258996+08:00",
+    "modified": "2026-11-11T09:33:16.3810503+08:00",
+    "size": 1300,
+    "sha256": "F275B34A70B391340F03E2444DB1F0C8EB9C291E0432F10E441D6F63E72E4467"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.services.materialservice.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.services.materialservice.txt",
+    "creation": "2026-11-11T09:33:19.8240309+08:00",
+    "modified": "2026-11-11T09:33:19.8240309+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.services.meshservice.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.services.meshservice.txt",
+    "creation": "2026-11-11T09:33:18.6133167+08:00",
+    "modified": "2026-11-11T09:33:18.6133167+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.services.modifierservice.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.services.modifierservice.txt",
+    "creation": "2026-11-11T09:33:16.4223818+08:00",
+    "modified": "2026-11-11T09:33:16.4223818+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.services.nodeservice.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.services.nodeservice.txt",
+    "creation": "2026-11-11T09:33:16.45514+08:00",
+    "modified": "2026-11-11T09:33:16.45514+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.services.nodetreeservice.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.services.nodetreeservice.txt",
+    "creation": "2026-11-11T09:33:16.4541412+08:00",
+    "modified": "2026-11-11T09:33:16.4541412+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.services.objectservice.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.services.objectservice.txt",
+    "creation": "2026-11-11T09:33:16.623482+08:00",
+    "modified": "2026-11-11T09:33:16.623482+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.services.randomizationservice.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.services.randomizationservice.txt",
+    "creation": "2026-11-11T09:33:20.1418776+08:00",
+    "modified": "2026-11-11T09:33:20.1418776+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.services.rigservice.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.services.rigservice.txt",
+    "creation": "2026-11-11T09:33:19.9011981+08:00",
+    "modified": "2026-11-11T09:33:19.9011981+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.services.socketservice.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.services.socketservice.txt",
+    "creation": "2026-11-11T09:33:18.4861324+08:00",
+    "modified": "2026-11-11T09:33:18.4861324+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.services.systemservice.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.services.systemservice.txt",
+    "creation": "2026-11-11T09:33:18.5100405+08:00",
+    "modified": "2026-11-11T09:33:18.5100405+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.services.targetservice.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.services.targetservice.txt",
+    "creation": "2026-11-11T09:33:19.8633136+08:00",
+    "modified": "2026-11-11T09:33:19.8633136+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.services.uiservice.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.services.uiservice.txt",
+    "creation": "2026-11-11T09:33:18.516259+08:00",
+    "modified": "2026-11-11T09:33:18.516259+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.socketobject.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.socketobject.init.txt",
+    "creation": "2026-11-11T09:33:16.5721653+08:00",
+    "modified": "2026-11-11T09:33:16.5721653+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.socketobject.socketbodyobject.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.socketobject.socketbodyobject.txt",
+    "creation": "2026-11-11T09:33:21.8872129+08:00",
+    "modified": "2026-11-11T09:33:21.8872129+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.socketobject.socketmeshobject.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.socketobject.socketmeshobject.txt",
+    "creation": "2026-11-11T09:33:21.8707729+08:00",
+    "modified": "2026-11-11T09:33:21.8707729+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.standardrig.add_helpers.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.standardrig.add_helpers.txt",
+    "creation": "2026-11-11T09:33:23.1620418+08:00",
+    "modified": "2026-11-11T09:33:23.1620418+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.standardrig.add_standard_rig.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.standardrig.add_standard_rig.txt",
+    "creation": "2026-11-11T09:33:22.9435703+08:00",
+    "modified": "2026-11-11T09:33:22.9435703+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.standardrig.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.standardrig.init.txt",
+    "creation": "2026-11-11T09:33:22.9026697+08:00",
+    "modified": "2026-11-11T09:33:22.9026697+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.standardrig.operators.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.standardrig.operators.txt",
+    "creation": "2026-11-11T09:33:22.9295715+08:00",
+    "modified": "2026-11-11T09:33:22.9295715+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.standardrig.remove_helpers.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.standardrig.remove_helpers.txt",
+    "creation": "2026-11-11T09:33:23.1719795+08:00",
+    "modified": "2026-11-11T09:33:23.1719795+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.standardrig.standardrigpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.standardrig.standardrigpanel.txt",
+    "creation": "2026-11-11T09:33:22.9119583+08:00",
+    "modified": "2026-11-11T09:33:22.9119583+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.start_here.dismissstarthere.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.start_here.dismissstarthere.txt",
+    "creation": "2026-11-11T09:33:21.0663076+08:00",
+    "modified": "2026-11-11T09:33:21.0663076+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.start_here.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.start_here.init.txt",
+    "creation": "2026-11-11T09:33:21.0090571+08:00",
+    "modified": "2026-11-11T09:33:21.0090571+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.start_here.operators.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.start_here.operators.init.txt",
+    "creation": "2026-11-11T09:33:21.0218868+08:00",
+    "modified": "2026-11-11T09:33:21.0218868+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.start_here.startherepanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.start_here.startherepanel.txt",
+    "creation": "2026-11-11T09:33:21.0168817+08:00",
+    "modified": "2026-11-11T09:33:21.0168817+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.target loader.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.target loader.txt",
+    "creation": "2026-11-11T09:33:19.8775577+08:00",
+    "modified": "2026-11-11T09:33:19.8775577+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.abstractpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.abstractpanel.txt",
+    "creation": "2026-11-11T09:33:20.1777856+08:00",
+    "modified": "2026-11-11T09:33:20.1777856+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.aipanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.aipanel.txt",
+    "creation": "2026-11-11T09:33:24.9568211+08:00",
+    "modified": "2026-11-11T09:33:24.9568211+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.apply_assets.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.apply_assets.init.txt",
+    "creation": "2026-11-11T09:33:23.7535724+08:00",
+    "modified": "2026-11-11T09:33:23.7535724+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.assetspanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.assetspanel.txt",
+    "creation": "2026-11-11T09:33:23.7575739+08:00",
+    "modified": "2026-11-11T09:33:23.7575739+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.create_assets.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.create_assets.init.txt",
+    "creation": "2026-11-11T09:33:21.8967345+08:00",
+    "modified": "2026-11-11T09:33:21.8967345+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.createpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.createpanel.txt",
+    "creation": "2026-11-11T09:33:21.9012496+08:00",
+    "modified": "2026-11-11T09:33:21.9012496+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.developerpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.developerpanel.txt",
+    "creation": "2026-11-11T09:33:20.4193852+08:00",
+    "modified": "2026-11-11T09:33:20.4193852+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.enhancedsettings.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.enhancedsettings.txt",
+    "creation": "2026-11-11T09:33:23.501411+08:00",
+    "modified": "2026-11-11T09:33:23.501411+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.eyesettings.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.eyesettings.txt",
+    "creation": "2026-11-11T09:33:23.628939+08:00",
+    "modified": "2026-11-11T09:33:23.628939+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.haireditorpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.haireditorpanel.txt",
+    "creation": "2026-11-11T09:33:20.845165+08:00",
+    "modified": "2026-11-11T09:33:20.845165+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.hairproperties.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.hairproperties.txt",
+    "creation": "2026-11-11T09:33:20.8163387+08:00",
+    "modified": "2026-11-11T09:33:20.8163387+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.humanpresets.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.humanpresets.txt",
+    "creation": "2026-11-11T09:33:23.4212735+08:00",
+    "modified": "2026-11-11T09:33:23.4212735+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.humanpresetspanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.humanpresetspanel.txt",
+    "creation": "2026-11-11T09:33:23.4258045+08:00",
+    "modified": "2026-11-11T09:33:23.4258045+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.importerpresets.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.importerpresets.txt",
+    "creation": "2026-11-11T09:33:21.7523151+08:00",
+    "modified": "2026-11-11T09:33:21.7523151+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.init.txt",
+    "creation": "2026-11-11T09:33:20.1737589+08:00",
+    "modified": "2026-11-11T09:33:20.1737589+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.loadclothespanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.loadclothespanel.txt",
+    "creation": "2026-11-11T09:33:24.0401526+08:00",
+    "modified": "2026-11-11T09:33:24.0401526+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.makeuppanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.makeuppanel.txt",
+    "creation": "2026-11-11T09:33:22.8361627+08:00",
+    "modified": "2026-11-11T09:33:22.8361627+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.makeuppresets.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.makeuppresets.txt",
+    "creation": "2026-11-11T09:33:23.6881294+08:00",
+    "modified": "2026-11-11T09:33:23.6881294+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.makeuppresetspanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.makeuppresetspanel.txt",
+    "creation": "2026-11-11T09:33:23.697374+08:00",
+    "modified": "2026-11-11T09:33:23.697374+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.new_human.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.new_human.init.txt",
+    "creation": "2026-11-11T09:33:21.0703174+08:00",
+    "modified": "2026-11-11T09:33:21.0703174+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.new_human.randomize.applydetailtoall.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.new_human.randomize.applydetailtoall.txt",
+    "creation": "2026-11-11T09:33:21.5117662+08:00",
+    "modified": "2026-11-11T09:33:21.5117662+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.new_human.randomize.batchpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.new_human.randomize.batchpanel.txt",
+    "creation": "2026-11-11T09:33:21.4969108+08:00",
+    "modified": "2026-11-11T09:33:21.4969108+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.new_human.randomize.bodypartspanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.new_human.randomize.bodypartspanel.txt",
+    "creation": "2026-11-11T09:33:21.4647386+08:00",
+    "modified": "2026-11-11T09:33:21.4647386+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.new_human.randomize.breastpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.new_human.randomize.breastpanel.txt",
+    "creation": "2026-11-11T09:33:21.4108422+08:00",
+    "modified": "2026-11-11T09:33:21.4108422+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.new_human.randomize.characterbuilder.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.new_human.randomize.characterbuilder.txt",
+    "creation": "2026-11-11T09:33:21.5551393+08:00",
+    "modified": "2026-11-11T09:33:21.5551393+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.new_human.randomize.clothespanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.new_human.randomize.clothespanel.txt",
+    "creation": "2026-11-11T09:33:21.4697344+08:00",
+    "modified": "2026-11-11T09:33:21.4697344+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.new_human.randomize.createrandombatch.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.new_human.randomize.createrandombatch.txt",
+    "creation": "2026-11-11T09:33:21.5860744+08:00",
+    "modified": "2026-11-11T09:33:21.5860744+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.new_human.randomize.createrandomhuman.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.new_human.randomize.createrandomhuman.txt",
+    "creation": "2026-11-11T09:33:21.5561394+08:00",
+    "modified": "2026-11-11T09:33:21.5561394+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.new_human.randomize.creationpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.new_human.randomize.creationpanel.txt",
+    "creation": "2026-11-11T09:33:21.473251+08:00",
+    "modified": "2026-11-11T09:33:21.473251+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.new_human.randomize.detailspanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.new_human.randomize.detailspanel.txt",
+    "creation": "2026-11-11T09:33:21.4349365+08:00",
+    "modified": "2026-11-11T09:33:21.4349365+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.new_human.randomize.generalpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.new_human.randomize.generalpanel.txt",
+    "creation": "2026-11-11T09:33:21.4025653+08:00",
+    "modified": "2026-11-11T09:33:21.4025653+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.new_human.randomize.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.new_human.randomize.init.txt",
+    "creation": "2026-11-11T09:33:21.2690208+08:00",
+    "modified": "2026-11-11T09:33:21.2690208+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.new_human.randomize.loadpreset.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.new_human.randomize.loadpreset.txt",
+    "creation": "2026-11-11T09:33:21.5910809+08:00",
+    "modified": "2026-11-11T09:33:21.5910809+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.new_human.randomize.macrodetailspanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.new_human.randomize.macrodetailspanel.txt",
+    "creation": "2026-11-11T09:33:21.4055678+08:00",
+    "modified": "2026-11-11T09:33:21.4055678+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.new_human.randomize.operators.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.new_human.randomize.operators.init.txt",
+    "creation": "2026-11-11T09:33:21.5059124+08:00",
+    "modified": "2026-11-11T09:33:21.5059124+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.new_human.randomize.overwritepreset.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.new_human.randomize.overwritepreset.txt",
+    "creation": "2026-11-11T09:33:21.5950796+08:00",
+    "modified": "2026-11-11T09:33:21.5950796+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.new_human.randomize.presetspanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.new_human.randomize.presetspanel.txt",
+    "creation": "2026-11-11T09:33:21.3985515+08:00",
+    "modified": "2026-11-11T09:33:21.3985515+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.new_human.randomize.randomizepanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.new_human.randomize.randomizepanel.txt",
+    "creation": "2026-11-11T09:33:21.3937903+08:00",
+    "modified": "2026-11-11T09:33:21.3937903+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.new_human.randomize.randomizeproperties.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.new_human.randomize.randomizeproperties.txt",
+    "creation": "2026-11-11T09:33:21.2929203+08:00",
+    "modified": "2026-11-11T09:33:21.2929203+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.new_human.randomize.savenewpreset.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.new_human.randomize.savenewpreset.txt",
+    "creation": "2026-11-11T09:33:21.5994507+08:00",
+    "modified": "2026-11-11T09:33:21.5994507+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.new_human.randomize.skinpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.new_human.randomize.skinpanel.txt",
+    "creation": "2026-11-11T09:33:21.4591614+08:00",
+    "modified": "2026-11-11T09:33:21.4591614+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.newpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.newpanel.txt",
+    "creation": "2026-11-11T09:33:21.0756789+08:00",
+    "modified": "2026-11-11T09:33:21.0756789+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.nodedeveloperpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.nodedeveloperpanel.txt",
+    "creation": "2026-11-11T09:33:20.4669459+08:00",
+    "modified": "2026-11-11T09:33:20.4669459+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.operations.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.operations.init.txt",
+    "creation": "2026-11-11T09:33:24.0724811+08:00",
+    "modified": "2026-11-11T09:33:24.0724811+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.operationspanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.operationspanel.txt",
+    "creation": "2026-11-11T09:33:24.075998+08:00",
+    "modified": "2026-11-11T09:33:24.075998+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.presets.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.presets.init.txt",
+    "creation": "2026-11-11T09:33:23.3957532+08:00",
+    "modified": "2026-11-11T09:33:23.3957532+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.presetspanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.presetspanel.txt",
+    "creation": "2026-11-11T09:33:23.4179765+08:00",
+    "modified": "2026-11-11T09:33:23.4179765+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.rigging.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.rigging.init.txt",
+    "creation": "2026-11-11T09:33:22.8823327+08:00",
+    "modified": "2026-11-11T09:33:22.8823327+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.rigopspanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.rigopspanel.txt",
+    "creation": "2026-11-11T09:33:25.0560542+08:00",
+    "modified": "2026-11-11T09:33:25.0560542+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.rigpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.rigpanel.txt",
+    "creation": "2026-11-11T09:33:22.8883804+08:00",
+    "modified": "2026-11-11T09:33:22.8883804+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.system.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.system.init.txt",
+    "creation": "2026-11-11T09:33:25.163117+08:00",
+    "modified": "2026-11-11T09:33:25.163117+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.systemassets.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.systemassets.txt",
+    "creation": "2026-11-11T09:33:21.0134386+08:00",
+    "modified": "2026-11-11T09:33:21.0134386+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.ui.systempanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.ui.systempanel.txt",
+    "creation": "2026-11-11T09:33:25.1690675+08:00",
+    "modified": "2026-11-11T09:33:25.1690675+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.useexpression.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.useexpression.init.txt",
+    "creation": "2026-11-11T09:33:24.0061354+08:00",
+    "modified": "2026-11-11T09:33:24.0061354+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.useexpression.useexpressionpanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.useexpression.useexpressionpanel.txt",
+    "creation": "2026-11-11T09:33:24.02939+08:00",
+    "modified": "2026-11-11T09:33:24.02939+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.webresources.operators.init.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.webresources.operators.init.txt",
+    "creation": "2026-11-11T09:33:25.1995962+08:00",
+    "modified": "2026-11-11T09:33:25.1995962+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.webresources.webresource.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.webresources.webresource.txt",
+    "creation": "2026-11-11T09:33:25.2537378+08:00",
+    "modified": "2026-11-11T09:33:25.2537378+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "source": "C:\\Users\\赵元章\\AppData\\Roaming\\Blender Foundation\\Blender\\5.1\\mpfb\\logs\\separated.webresources.webresourcespanel.txt",
+    "destination": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-clean-base-research\\first-init-logs\\separated.webresources.webresourcespanel.txt",
+    "creation": "2026-11-11T09:33:25.1921278+08:00",
+    "modified": "2026-11-11T09:33:25.1921278+08:00",
+    "size": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  }
+]

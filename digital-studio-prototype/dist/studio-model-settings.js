@@ -1,0 +1,62 @@
+(() => {
+'use strict';
+const style=document.createElement('style');style.textContent=`
+.byok-dialog{width:min(520px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;box-sizing:border-box;padding:24px;border:1px solid #a7bd9b77;border-radius:14px;background:#0c292e;color:#e7f2e8;box-shadow:0 20px 70px #001b;font:14px/1.6 system-ui,'Microsoft Yahei',sans-serif}.byok-dialog::backdrop{background:#001015a8;backdrop-filter:blur(4px)}.byok-heading{display:flex;align-items:center;justify-content:space-between;gap:16px}.byok-heading h2{font-size:22px;margin:0}.byok-close{font-size:24px;border:0;background:none;color:#c4ddd2;cursor:pointer}.byok-intro{margin:8px 0 20px;color:#aec7bd;font-size:12px}.byok-dialog label{display:block;margin-top:13px;font-size:12px;color:#c6d8c8}.byok-dialog input,.byok-dialog select{box-sizing:border-box;width:100%;padding:10px 12px;margin-top:5px;border:1px solid #749d8d70;border-radius:6px;color:#eef6ec;background:#071e24;font:14px inherit}.byok-key-row{display:flex;align-items:center;gap:7px}.byok-key-row input{flex:1;min-width:0}.byok-dialog button:not(.byok-close){border:1px solid #9eaf8777;border-radius:5px;background:#24433c;color:#e7eed6;padding:8px 12px;font:inherit;cursor:pointer}.byok-dialog button:disabled{opacity:.5;cursor:default}.byok-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}.byok-actions .byok-save{background:#876933;border-color:#cfad70;color:#fff1d7}.byok-hint{font-size:11px;color:#9eb7ab;margin:7px 0}.byok-status{padding:10px 12px;margin-top:16px;background:#183b38;border-radius:5px;font-size:12px;white-space:pre-wrap}.byok-status.error{background:#4a2d2d;color:#ffd0c2}.byok-dialog :focus-visible{outline:2px solid #e0cb8e;outline-offset:2px}.fann-model-settings{font-size:11px!important;white-space:nowrap;border:1px solid #73998066!important;background:#173d38!important;color:#d7e5be!important;border-radius:5px!important;padding:6px 8px!important;cursor:pointer}`;document.head.append(style);
+const dialog=document.createElement('dialog');dialog.className='byok-dialog';dialog.setAttribute('aria-labelledby','byok-title');dialog.innerHTML=`<div class="byok-heading"><h2 id="byok-title">Fann 的大模型</h2><button type="button" class="byok-close" aria-label="关闭模型设置">×</button></div><p class="byok-intro">使用自己的 API Key 直接连接模型服务。Replit 仅提供任务数据，不转发问答。</p><form class="byok-form" hidden><label>服务商<select name="provider" aria-label="模型服务商"><option value="deepseek">DeepSeek · BYOK 直连</option><option value="custom">自定义 OpenAI 兼容服务</option></select></label><label class="byok-endpoint-label" hidden>接口地址<input name="base_url" aria-label="模型接口地址" type="url" value="https://api.deepseek.com/v1" placeholder="https://服务商地址/v1"></label><label class="byok-model-choice-label">可用模型<select name="model_choice" aria-label="可用模型"><option value="deepseek-flash">DeepSeek Flash · 日常问答（推荐）</option><option value="deepseek-v4-pro">DeepSeek V4 Pro · 复杂分析</option><option value="__manual__">手动填写 / 已有模型</option></select></label><label class="byok-custom-model">模型名称<input name="model" aria-label="模型名称" value="deepseek-chat" required maxlength="160"></label><p class="byok-hint byok-model-hint"></p><label>API Key<div class="byok-key-row"><input name="api_key" aria-label="模型 API Key" type="password" autocomplete="off" placeholder="粘贴你自己的 DeepSeek API Key"><button type="button" class="byok-show">显示</button></div></label><p class="byok-hint">密钥保存在本机，保存后不回显。留空可保留同一接口已保存的密钥。</p><div class="byok-actions"><button type="submit" class="byok-save">保存配置</button><button type="button" class="byok-test">测试连接</button><button type="button" class="byok-disable">停用模型</button></div><p class="byok-hint">测试连接会使用你自己的模型额度。未配置或连接失败时，不会转用 Replit AI Integration。</p></form><div class="byok-status" role="status" aria-live="polite">正在读取本机配置…</div><button type="button" class="byok-retry" hidden>重新检查后台</button>`;document.body.append(dialog);
+const form=dialog.querySelector('form'),status=dialog.querySelector('.byok-status'),retry=dialog.querySelector('.byok-retry'),key=form.elements.api_key;
+style.textContent+='\n.byok-dialog [hidden]{display:none!important}';
+let trigger,busy=false,ready=false,savedConfig=null,requestController=null,requestVersion=0;
+const errors={byok_backend_not_loaded:'尚未加载 BYOK 新版后台。请在原启动窗口停止并重新启动工作室，再点“重新检查后台”。本次没有发送模型请求。',byok_not_configured:'请先填写 API Key 并保存配置。',byok_auth_invalid:'API Key 无效，或没有该模型的访问权限。',byok_quota_exhausted:'该服务的额度不足，请检查服务商账户。',byok_rate_limited:'服务商请求较多，请稍后重试。',byok_model_not_found:'模型或接口地址不正确。',byok_invalid_endpoint:'请填写有效的模型接口地址，不能使用 Replit 代理。',byok_invalid_model:'请填写模型名称。',byok_invalid_key:'请检查 API Key 是否完整，且没有换行。',byok_key_unavailable:'本机密钥无法读取，请重新填写并保存。',byok_config_unavailable:'本机配置暂时无法读取或保存。',byok_invalid_response:'未能确认后台返回的结果，请重新检查配置。',byok_request_timeout:'读取或保存用时过长，结果尚未确认。请重新检查后台状态。',model_timeout:'模型响应超时，可稍后重试。'};
+function say(text,error=false){status.textContent=text;status.classList.toggle('error',error)}
+function lock(value){busy=value;form.setAttribute('aria-busy',String(value));for(const control of form.querySelectorAll('button,input,select'))control.disabled=value||!ready;retry.disabled=value}
+const modelPresets=new Set(['deepseek-flash','deepseek-v4-pro']);
+function modelHint(){const id=form.elements.model.value.trim(),deepseek=form.elements.provider.value==='deepseek';dialog.querySelector('.byok-model-hint').textContent=deepseek&&['deepseek-chat','deepseek-reasoner'].includes(id)?'当前是旧模型名称，建议从下拉框选择 DeepSeek Flash 或 V4 Pro 后保存。已有 Key 会保留。':deepseek&&id==='deepseek-flash'?'适合日常任务问答。选择后点击保存配置，才会用于后续提问。':deepseek&&id==='deepseek-v4-pro'?'适合较复杂的分析。选择后点击保存配置，才会用于后续提问。':'填写服务商实际提供的模型名称；保存后生效。'}
+function providerChanged(){const deepseek=form.elements.provider.value==='deepseek',id=form.elements.model.value.trim();dialog.querySelector('.byok-endpoint-label').hidden=deepseek;dialog.querySelector('.byok-model-choice-label').hidden=!deepseek;form.elements.model_choice.value=deepseek&&modelPresets.has(id)?id:'__manual__';dialog.querySelector('.byok-custom-model').hidden=deepseek&&modelPresets.has(id);modelHint()}
+form.elements.model_choice.onchange=()=>{const id=form.elements.model_choice.value;if(modelPresets.has(id)){form.elements.model.value=id;dialog.querySelector('.byok-custom-model').hidden=true}else{dialog.querySelector('.byok-custom-model').hidden=false;form.elements.model.focus()}modelHint()};
+form.elements.model.oninput=()=>{form.elements.model_choice.value='__manual__';modelHint()};
+form.elements.provider.onchange=providerChanged;
+dialog.querySelector('.byok-show').onclick=e=>{key.type=key.type==='password'?'text':'password';e.currentTarget.textContent=key.type==='text'?'隐藏':'显示'};
+function validate(value){if(value?.transport!=='byok'||value.replit_ai_enabled!==false)throw Object.assign(Error('backend'),{code:'byok_backend_not_loaded'});if(typeof value.configured!=='boolean'||typeof value.enabled!=='boolean')throw Object.assign(Error('response'),{code:'byok_invalid_response'});return value}
+function apply(value){savedConfig=validate(value);form.elements.provider.value=value.provider||'deepseek';form.elements.base_url.value=value.base_url||'https://api.deepseek.com/v1';form.elements.model.value=value.model||'deepseek-chat';key.value='';key.placeholder=value.key_saved?'已保存；留空保留原密钥':'粘贴你自己的 DeepSeek API Key';providerChanged();say(value.configured?'已配置 '+(value.provider==='deepseek'?'DeepSeek':value.model)+' · '+value.model+'。Replit AI Integration 已禁用。':value.enabled===false?'模型已停用。任务大屏和直接清单查询仍可使用。':'尚未配置 API Key。请填写后保存，再测试连接。')}
+function begin(){requestController?.abort();requestController=new AbortController();return {version:++requestVersion,controller:requestController}}
+function current(op){return dialog.open&&op.version===requestVersion}
+function configurationError(error,fallback){if(error.code==='byok_backend_not_loaded'){ready=false;form.hidden=true;retry.hidden=false}say(errors[error.code]||fallback,true)}
+async function request(method,body,path,op){
+ const timer=setTimeout(()=>op.controller.abort(),path.endsWith('/test')?25000:10000);
+ try{const r=await fetch(path,{method,signal:op.controller.signal,cache:'no-store',headers:{'Content-Type':'application/json'},...(body?{body:JSON.stringify(body)}:{})});let data;
+  try{data=await r.json()}catch(e){if(e.name==='AbortError')throw e;throw Object.assign(Error('response'),{code:r.status===404?'byok_backend_not_loaded':'byok_invalid_response'})}
+  if(!r.ok)throw Object.assign(Error('configuration'),{code:r.status===404?'byok_backend_not_loaded':data.code});return data;
+ }catch(e){if(e.name==='AbortError')throw Object.assign(Error('timeout'),{code:path.endsWith('/test')?'model_timeout':'byok_request_timeout'});throw e}finally{clearTimeout(timer)}
+}
+async function loadConfiguration(){
+ const op=begin();ready=false;savedConfig=null;form.hidden=true;retry.hidden=true;lock(true);say('正在读取本机配置…');
+ try{const value=await request('GET',null,'/api/studio/assistant/provider',op);if(!current(op))return;apply(value);ready=true;form.hidden=false}
+ catch(e){if(!current(op))return;say(errors[e.code]||'本机配置读取失败，请重新检查后台。',true);retry.hidden=false}
+ finally{if(current(op))lock(false)}
+}
+async function open(event){if(dialog.open)return;trigger=event?.currentTarget||document.activeElement;dialog.showModal();await loadConfiguration()}
+function close(){requestVersion++;requestController?.abort();key.value='';key.type='password';dialog.querySelector('.byok-show').textContent='显示';dialog.close();if(location.hash==='#model-settings'){try{history.replaceState(history.state,'',location.pathname+location.search)}catch{}}trigger?.isConnected&&trigger.focus({preventScroll:true})}
+dialog.querySelector('.byok-close').onclick=close;retry.onclick=()=>{if(!busy)loadConfiguration()};
+document.addEventListener('keydown',e=>{if(!dialog.open)return;if(e.key==='Escape'){e.preventDefault();e.stopImmediatePropagation();close()}else if(e.key==='Tab')e.stopImmediatePropagation()},true);
+function formConfig(){return {provider:form.elements.provider.value,base_url:form.elements.provider.value==='deepseek'?'https://api.deepseek.com/v1':form.elements.base_url.value.trim(),model:form.elements.model.value.trim()}}
+function dirty(){const value=formConfig();return Boolean(key.value)||['provider','base_url','model'].some(k=>value[k]!==savedConfig?.[k])}
+form.onsubmit=async e=>{
+ e.preventDefault();if(busy||!ready)return;const body={...formConfig(),api_key:key.value,enabled:true},op=begin();lock(true);say('正在保存本机配置…');
+ try{const value=await request('POST',body,'/api/studio/assistant/provider',op);if(!current(op))return;apply(value);say('配置已保存。可以测试连接，或返回 Fann 提问。');document.dispatchEvent(new Event('studio-byok-changed'))}
+ catch(error){if(current(op))configurationError(error,'配置保存尚未确认，请检查后重试。')}finally{if(current(op))lock(false)}
+};
+dialog.querySelector('.byok-disable').onclick=async()=>{
+ if(busy||!ready)return;const body={provider:savedConfig.provider,base_url:savedConfig.base_url,model:savedConfig.model,enabled:false},op=begin();lock(true);
+ try{const value=await request('POST',body,'/api/studio/assistant/provider',op);if(!current(op))return;apply(value);document.dispatchEvent(new Event('studio-byok-changed'))}
+ catch(e){if(current(op))configurationError(e,'停用结果尚未确认，请重新检查后台。')}finally{if(current(op))lock(false)}
+};
+dialog.querySelector('.byok-test').onclick=async()=>{
+ if(busy||!ready)return;if(dirty()){say('请先保存刚修改的服务商、接口、模型或密钥，再测试连接。',true);return}if(!savedConfig.configured||savedConfig.enabled===false){say(errors.byok_not_configured,true);return}
+ const op=begin();lock(true);say('正在直连模型服务测试…');
+ try{const fresh=validate(await request('GET',null,'/api/studio/assistant/provider',op));if(!current(op))return;if(!fresh.configured||fresh.enabled===false||['provider','base_url','model'].some(k=>fresh[k]!==savedConfig[k])){apply(fresh);say('后台配置已变化，已重新读取。请确认当前配置后再测试连接。',true);return}const result=await request('POST',{},'/api/studio/assistant/provider/test',op);if(!current(op))return;if(result?.ok!==true)throw Object.assign(Error('response'),{code:'byok_invalid_response'});say('连接成功：'+(result.model_info?.configured_model||result.model_info?.model||'模型')+'。本次使用自有密钥，未经过 Replit AI Integration。')}
+ catch(e){if(current(op))configurationError(e,'连接未成功，请检查配置及网络。')}finally{if(current(op))lock(false)}
+};
+globalThis.StudioModelSettings={open,errorMessage:code=>errors[code]};
+window.addEventListener('hashchange',()=>{if(location.hash==='#model-settings')open()});
+if(location.hash==='#model-settings')open();
+})();

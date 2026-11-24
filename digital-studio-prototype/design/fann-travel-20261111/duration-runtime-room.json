@@ -1,0 +1,68 @@
+{
+  "lastPlan": {
+    "calibrated": true,
+    "durationMs": 1671,
+    "distancePx": 405.44000000000005,
+    "bodyHeightPx": 414.1724944772273,
+    "distanceBodyHeights": 0.9789158029717799,
+    "averageSpeedBodyHeightsPerSecond": 0.5857224722687007,
+    "direction": "right",
+    "easing": "ease-in-out",
+    "reason": "distance_based_css_duration",
+    "host": "room"
+  },
+  "pause": {
+    "requested": {
+      "beforeX": 611.875,
+      "remaining": 1637.3999999761581,
+      "x": 611.875,
+      "pending": false
+    },
+    "committed": {
+      "remaining": 1637.3999999761581,
+      "x": 611.875
+    },
+    "pending_advance_px": 0,
+    "settled_drift_px": 0,
+    "rebuild_shift_px": -0.015625
+  },
+  "modes": [
+    "idle",
+    "start",
+    "settle",
+    "walk",
+    "plant",
+    "turn"
+  ],
+  "final": {
+    "mode": "idle",
+    "yaw": 3.141592653589793,
+    "walkPhase": 0.9375,
+    "walkTotal": 1.9375,
+    "idleTime": 2.8631999999999964,
+    "talkTime": 0,
+    "weights": {
+      "idle": 1,
+      "walk": 0,
+      "talk": 0
+    },
+    "speed": 2.47193265143707e-7,
+    "conversation": false,
+    "speechSerial": 0,
+    "pendingSpeech": null,
+    "gestureRemaining": 0,
+    "gestureDuration": 0,
+    "stop": null,
+    "turnTarget": 1.5707963267948966,
+    "headLead": 0,
+    "contactPhases": [
+      0.4375,
+      0.9375
+    ],
+    "modelScale": 1.7033253149437484,
+    "host": "room",
+    "x": 1128.875,
+    "height": 414.578125,
+    "time": 4087.5999999046326
+  }
+}

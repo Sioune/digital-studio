@@ -1,0 +1,241 @@
+{
+  "baseline": true,
+  "errors": [],
+  "answers": [
+    {
+      "question": "请按采集时间从新到旧，列出最近的20条选题，逐条编号并附每一条的任务卡片。只写标题即可。",
+      "status": 200,
+      "elapsed_ms": 9858,
+      "text": "1. 超 740 亿美元砸向 AI：马斯克的 SpaceX 不光造火箭，还要建超级算力帝国\n2. Microsoft Research Focus – Edition #98\n3. How Amplitude ships product improvements in 1–2 days with OpenAI\n4. Tokenomics at scale: Track and cap Amazon Bedrock spend per IAM principal with CUR 2.0 and AWS Budgets\n5. LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B\n6. Run agents securely and efficiently with the next generation AgentCore runtime\n7. AMD 发布肾上腺素 26.11.1 可选驱动：修复 SSD 异常写入问题，公布多项已知游戏兼容问题\n8. Build composable, interoperable multi-agent systems with A2A on AWS\n9. 黄仁勋辞任英伟达 CEO 重创全球 AI 概念股，AMD、博通逆势上涨\n10. 英伟达发布 GeForce 621.24 Game Ready 驱动：为《战锤 40000：战争黎明 4》优化，《燕云十六声》新增 DLSS 5\n11. 新华三发布全新国产双路旗舰服务器 R4930 G7，单线程 IPC 性能提升超 15%\n12. 科大讯飞星火语音基座大模型 SparkAudio 1.0 上线 API 服务，支持 99 种语言、202 种方言\n13. 广汽埃安 Ray 7 车型上市：华为 192 线激光雷达、搭文远知行 L4 级 Robotaxi 同源大模型，限时价 11.47 万元起\n14. 上下水版 2999 → 678 元：科沃斯全能基站扫拖机器人“地宝 mini2”破冰新低\n15. 多模态“源神”！MiniMax开源SOTA生图模型，原生4K，一张两毛\n16. iPhone Siri AI 体验：距离真正的 AI Phone，苹果还有多远？| 附开通指南\n17. 从通用大模型到学习过程智能，AI如何真正进入课堂？\n18. 马斯克Grok泄露自家机密！SpaceX特斯拉工资绩效全曝光\n19. 让AI真正懂业务：璇玑如何成为企业AI的语义基础设施\n20. Holiday Extras is rethinking what it can build with Codex",
+      "refs": [
+        {
+          "key": "topic:t_07169d6df82c0a87c9be3951",
+          "id": "t_07169d6df82c0a87c9be3951",
+          "title": "超 740 亿美元砸向 AI：马斯克的 SpaceX 不光造火箭，还要建超级算力帝国",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_3ed8f8cd29d8bc1742be7d95",
+          "id": "t_3ed8f8cd29d8bc1742be7d95",
+          "title": "Microsoft Research Focus – Edition #98",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_a491aa90d650ab2bf91e0a7d",
+          "id": "t_a491aa90d650ab2bf91e0a7d",
+          "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_b8142a42ae71ac2069bdf742",
+          "id": "t_b8142a42ae71ac2069bdf742",
+          "title": "Tokenomics at scale: Track and cap Amazon Bedrock spend per IAM principal with CUR 2.0 and AWS Budgets",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_84ec87286cb35a64f463f064",
+          "id": "t_84ec87286cb35a64f463f064",
+          "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_b603ae3c0fc621542d67e8a5",
+          "id": "t_b603ae3c0fc621542d67e8a5",
+          "title": "Run agents securely and efficiently with the next generation AgentCore runtime",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_eeddb019764cc83c403c0ecb",
+          "id": "t_eeddb019764cc83c403c0ecb",
+          "title": "AMD 发布肾上腺素 26.11.1 可选驱动：修复 SSD 异常写入问题，公布多项已知游戏兼容问题",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_5dd81c0834add665bafe09f4",
+          "id": "t_5dd81c0834add665bafe09f4",
+          "title": "Build composable, interoperable multi-agent systems with A2A on AWS",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_4b12fcf6de09f3d93d473752",
+          "id": "t_4b12fcf6de09f3d93d473752",
+          "title": "黄仁勋辞任英伟达 CEO 重创全球 AI 概念股，AMD、博通逆势上涨",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_7ecea3260e559dbdb2f3966e",
+          "id": "t_7ecea3260e559dbdb2f3966e",
+          "title": "英伟达发布 GeForce 621.24 Game Ready 驱动：为《战锤 40000：战争黎明 4》优化，《燕云十六声》新增 DLSS 5",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_6971bbc45c72309d2aeb3b22",
+          "id": "t_6971bbc45c72309d2aeb3b22",
+          "title": "新华三发布全新国产双路旗舰服务器 R4930 G7，单线程 IPC 性能提升超 15%",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_096c0b88bb5fc62b46977369",
+          "id": "t_096c0b88bb5fc62b46977369",
+          "title": "科大讯飞星火语音基座大模型 SparkAudio 1.0 上线 API 服务，支持 99 种语言、202 种方言",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_5e973475b9bd6bfcfca83c1a",
+          "id": "t_5e973475b9bd6bfcfca83c1a",
+          "title": "广汽埃安 Ray 7 车型上市：华为 192 线激光雷达、搭文远知行 L4 级 Robotaxi 同源大模型，限时价 11.47 万元起",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_27e90efe77e42a2b1b65cbbe",
+          "id": "t_27e90efe77e42a2b1b65cbbe",
+          "title": "上下水版 2999 → 678 元：科沃斯全能基站扫拖机器人“地宝 mini2”破冰新低",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_9ce01a17e019ed9e224f1e0e",
+          "id": "t_9ce01a17e019ed9e224f1e0e",
+          "title": "多模态“源神”！MiniMax开源SOTA生图模型，原生4K，一张两毛",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_3315e16d4d317638e795b000",
+          "id": "t_3315e16d4d317638e795b000",
+          "title": "iPhone Siri AI 体验：距离真正的 AI Phone，苹果还有多远？| 附开通指南",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_8bcb3bdfd90af28177f54c42",
+          "id": "t_8bcb3bdfd90af28177f54c42",
+          "title": "从通用大模型到学习过程智能，AI如何真正进入课堂？",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_85d9e922c9db8ccc07b125e7",
+          "id": "t_85d9e922c9db8ccc07b125e7",
+          "title": "马斯克Grok泄露自家机密！SpaceX特斯拉工资绩效全曝光",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_203ead1ccfc13e5be1b236d8",
+          "id": "t_203ead1ccfc13e5be1b236d8",
+          "title": "让AI真正懂业务：璇玑如何成为企业AI的语义基础设施",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_4922ca6fb0dd92994c349853",
+          "id": "t_4922ca6fb0dd92994c349853",
+          "title": "Holiday Extras is rethinking what it can build with Codex",
+          "stage": "topics"
+        }
+      ],
+      "request_id": "fa764bd7-42c5-416e-981b-2fea36371258"
+    },
+    {
+      "question": "刚才列表的第十七条选题叫什么，是否关联了制作？请只回答这一条，并提供任务卡片。",
+      "status": 200,
+      "elapsed_ms": 7725,
+      "text": "上轮列表第17条显示为《从通用大模型到学习过程智能，AI如何真正进入课堂？》。本次事实未提供该选题的对应记录或制作关联信息，因此无法确认是否关联制作，也无法提供任务卡片。",
+      "refs": [],
+      "request_id": "16f7af5e-d4fe-4e31-a0f6-7194d0502414"
+    }
+  ],
+  "sent": [
+    {
+      "question": "请按采集时间从新到旧，列出最近的20条选题，逐条编号并附每一条的任务卡片。只写标题即可。",
+      "history": [],
+      "stage": null,
+      "screen": {
+        "surface": "panorama",
+        "stage": null,
+        "scope": "all",
+        "query": "",
+        "observed_at": "2026-11-13T02:46:59.555Z",
+        "displayed_keys": []
+      }
+    },
+    {
+      "question": "刚才列表的第十七条选题叫什么，是否关联了制作？请只回答这一条，并提供任务卡片。",
+      "history": [
+        {
+          "role": "user",
+          "content": "请按采集时间从新到旧，列出最近的20条选题，逐条编号并附每一条的任务卡片。只写标题即可。"
+        },
+        {
+          "role": "assistant",
+          "content": "1. 超 740 亿美元砸向 AI：马斯克的 SpaceX 不光造火箭，还要建超级算力帝国\n2. Microsoft Research Focus – Edition #98\n3. How Amplitude ships product improvements in 1–2 days with OpenAI\n4. Tokenomics at scale: Track and cap Amazon Bedrock spend per IAM principal with CUR 2.0 and AWS Budgets\n5. LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B\n6. Run agents securely and efficiently with the next generation AgentCore runtime\n7. AMD 发布肾上腺素 26.11.1 可选驱动：修复 SSD 异常写入问题，公布多项已知游戏兼容问题\n8. Build composable, interoperable multi-agent systems with A2A on AWS\n9. 黄仁勋辞任英伟达 CEO 重创全球 AI 概念股，AMD、博通逆势上涨\n10. 英伟达发布 GeForce 621.24 Game Ready 驱动：为《战锤 40000：战争黎明 4》优化，《燕云十六声》新增 DLSS 5\n11. 新华三发布全新国产双路旗舰服务器 R4930 G7，单线程 IPC 性能提升超 15%\n12. 科大讯飞星火语音基座大模型 SparkAudio 1.0 上线 API 服务，支持 99 种语言、202 种方言\n13. 广汽埃安 Ray 7 车型上市：华为 192 线激光雷达、搭文远知行 L4 级 Robotaxi 同源大模型，限时价 11.47 万元起\n14. 上下水版 2999 → 678 元：科沃斯全能基站扫拖机器人“地宝 mini2”破冰新低\n15. 多模态“源神”！MiniMax开源SOTA生图模型，原生4K，一张两毛\n16. iPhone Siri AI 体验：距离真正的 AI Phone，苹果还有多远？| 附开通指南\n17. 从通用大模型到学习过程智能，AI如何真正进入课堂？\n18. 马斯克Grok泄露自家机密！SpaceX特斯拉工资绩效全曝光\n19. 让AI真正懂业务：璇玑如何成为企业AI的语义基础设施\n20. Holiday Extras is rethinking what it can build with Codex",
+          "refs": [
+            {
+              "key": "topic:t_07169d6df82c0a87c9be3951",
+              "id": "t_07169d6df82c0a87c9be3951",
+              "title": "超 740 亿美元砸向 AI：马斯克的 SpaceX 不光造火箭，还要建超级算力帝国",
+              "stage": "topics"
+            },
+            {
+              "key": "topic:t_3ed8f8cd29d8bc1742be7d95",
+              "id": "t_3ed8f8cd29d8bc1742be7d95",
+              "title": "Microsoft Research Focus – Edition #98",
+              "stage": "topics"
+            },
+            {
+              "key": "topic:t_a491aa90d650ab2bf91e0a7d",
+              "id": "t_a491aa90d650ab2bf91e0a7d",
+              "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
+              "stage": "topics"
+            },
+            {
+              "key": "topic:t_b8142a42ae71ac2069bdf742",
+              "id": "t_b8142a42ae71ac2069bdf742",
+              "title": "Tokenomics at scale: Track and cap Amazon Bedrock spend per IAM principal with CUR 2.0 and AWS Budgets",
+              "stage": "topics"
+            },
+            {
+              "key": "topic:t_84ec87286cb35a64f463f064",
+              "id": "t_84ec87286cb35a64f463f064",
+              "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+              "stage": "topics"
+            },
+            {
+              "key": "topic:t_b603ae3c0fc621542d67e8a5",
+              "id": "t_b603ae3c0fc621542d67e8a5",
+              "title": "Run agents securely and efficiently with the next generation AgentCore runtime",
+              "stage": "topics"
+            },
+            {
+              "key": "topic:t_eeddb019764cc83c403c0ecb",
+              "id": "t_eeddb019764cc83c403c0ecb",
+              "title": "AMD 发布肾上腺素 26.11.1 可选驱动：修复 SSD 异常写入问题，公布多项已知游戏兼容问题",
+              "stage": "topics"
+            },
+            {
+              "key": "topic:t_5dd81c0834add665bafe09f4",
+              "id": "t_5dd81c0834add665bafe09f4",
+              "title": "Build composable, interoperable multi-agent systems with A2A on AWS",
+              "stage": "topics"
+            }
+          ]
+        }
+      ],
+      "stage": null,
+      "screen": {
+        "surface": "panorama",
+        "stage": null,
+        "scope": "all",
+        "query": "",
+        "observed_at": "2026-11-13T02:47:01.969Z",
+        "displayed_keys": []
+      }
+    }
+  ],
+  "first_ref_count": 20,
+  "sent_ref_count": 8,
+  "expected": {
+    "key": "topic:t_8bcb3bdfd90af28177f54c42",
+    "id": "t_8bcb3bdfd90af28177f54c42",
+    "title": "从通用大模型到学习过程智能，AI如何真正进入课堂？",
+    "stage": "topics"
+  },
+  "actual": [],
+  "correct_ordinal": false,
+  "passed": true
+}

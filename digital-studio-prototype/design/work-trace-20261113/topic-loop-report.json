@@ -1,0 +1,13 @@
+{
+  "errors": [],
+  "selected": {
+    "id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+    "title": "OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告"
+  },
+  "topic_ids": [
+    "t_645655827833cc3205ca9e36"
+  ],
+  "observed_at": "2026-11-13T00:55:40.981Z",
+  "passed": true,
+  "completed_at": "2026-11-13T00:55:46.542Z"
+}

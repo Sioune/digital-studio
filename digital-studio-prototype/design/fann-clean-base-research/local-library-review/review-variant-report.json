@@ -1,0 +1,144 @@
+{
+  "purpose": "same source geometry with a review-only dark-brown hair shader tint",
+  "shader_linear_multiplier": [
+    0.045,
+    0.025,
+    0.015,
+    1
+  ],
+  "tinted_materials": [
+    "MI_Hair_2",
+    "MI_Hair_2.001",
+    "MI_Hair_2.002",
+    "MI_Hair_2.003"
+  ],
+  "source_images_changed": false,
+  "views": [
+    {
+      "file": "head-dark-brows-front.png",
+      "target": [
+        2.8810699603809553e-08,
+        -0.04184025153517723,
+        0.9416267275810242
+      ],
+      "direction": [
+        0,
+        -3,
+        0
+      ],
+      "scale": 0.245
+    },
+    {
+      "file": "Hair_Long-dark-front.png",
+      "target": [
+        2.8810699603809553e-08,
+        -0.04184025153517723,
+        0.9416267275810242
+      ],
+      "direction": [
+        0,
+        -3,
+        0
+      ],
+      "scale": 0.245
+    },
+    {
+      "file": "Hair_Long-dark-threequarter.png",
+      "target": [
+        2.8810699603809553e-08,
+        -0.04184025153517723,
+        0.9416267275810242
+      ],
+      "direction": [
+        1.3,
+        -3,
+        0
+      ],
+      "scale": 0.245
+    },
+    {
+      "file": "Hair_Buns-dark-front.png",
+      "target": [
+        2.8810699603809553e-08,
+        -0.04184025153517723,
+        0.9416267275810242
+      ],
+      "direction": [
+        0,
+        -3,
+        0
+      ],
+      "scale": 0.245
+    },
+    {
+      "file": "Hair_Buns-dark-threequarter.png",
+      "target": [
+        2.8810699603809553e-08,
+        -0.04184025153517723,
+        0.9416267275810242
+      ],
+      "direction": [
+        1.3,
+        -3,
+        0
+      ],
+      "scale": 0.245
+    },
+    {
+      "file": "hand-l-top.png",
+      "target": [
+        0.41007670760154724,
+        0.01499255932867527,
+        0.7908074855804443
+      ],
+      "direction": [
+        0,
+        -0.4,
+        3
+      ],
+      "scale": 0.18003880977630615
+    },
+    {
+      "file": "hand-l-palm.png",
+      "target": [
+        0.41007670760154724,
+        0.01499255932867527,
+        0.7908074855804443
+      ],
+      "direction": [
+        0,
+        0.4,
+        -3
+      ],
+      "scale": 0.18003880977630615
+    },
+    {
+      "file": "hand-r-top.png",
+      "target": [
+        -0.41007667779922485,
+        0.014992622658610344,
+        0.7908076047897339
+      ],
+      "direction": [
+        0,
+        -0.4,
+        3
+      ],
+      "scale": 0.18003885447978973
+    },
+    {
+      "file": "hand-r-palm.png",
+      "target": [
+        -0.41007667779922485,
+        0.014992622658610344,
+        0.7908076047897339
+      ],
+      "direction": [
+        0,
+        0.4,
+        -3
+      ],
+      "scale": 0.18003885447978973
+    }
+  ]
+}

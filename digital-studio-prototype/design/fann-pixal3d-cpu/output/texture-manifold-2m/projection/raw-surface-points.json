@@ -1,0 +1,24 @@
+{
+  "backend": "Open3D.t.geometry.RaycastingScene.compute_closest_points CPU",
+  "open3d_version": "0.19.0",
+  "raw_vertices": 2968158,
+  "raw_triangles": 7017936,
+  "torch_imported_in_worker": false,
+  "queries": 1593897,
+  "maximum_chunk_rows": 65536,
+  "query_frame": "decoder-grid",
+  "raw_frame_conversion": "inverse reference GLB rotation (-x,y,-z)",
+  "distance_mean": 8.43034649733454e-06,
+  "distance_p50": 3.0415255878324388e-06,
+  "distance_p95": 3.492399773676879e-05,
+  "distance_p99": 6.612014549318708e-05,
+  "distance_max": 0.0003174697048962116,
+  "elapsed_seconds": 6.85999999998603,
+  "worker_memory": {
+    "working_set_gib": 0.720184326171875,
+    "peak_working_set_gib": 1.2105216979980469,
+    "pagefile_gib": 1.1272811889648438,
+    "peak_pagefile_gib": 1.6536369323730469
+  },
+  "cuda_bvh_numerical_equivalence": "unverified"
+}

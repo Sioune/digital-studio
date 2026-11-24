@@ -1,0 +1,16 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path');
+const here=__dirname,source=JSON.parse(fs.readFileSync(path.join(here,'leg-calibration.json'),'utf8'));
+const left=source.flat_stance.Left.accepted_windows.find(w=>w.phases[0]===.125),right=source.flat_stance.Right.accepted_windows.find(w=>w.phases[0]===.625);
+if(!left||!right||source.samples_per_period!==64)throw Error('Expected measured support windows missing');
+source.measured_model_forward_stride=(left.model_forward_stride+right.model_forward_stride)/2;
+source.recommended_stride_host=source.measured_model_forward_stride*source.actor_scale/source.camera_vertical_span;
+source.recommended_stride_body_front=source.recommended_stride_host/source.body_to_host.front;
+const l=source.flat_stance.Left.minimum_y_samples,r=source.flat_stance.Right.minimum_y_samples;
+const low=l.slice(0,64).map((y,i)=>Math.min(y,r[i]));
+source.ground_correction=low.map((_,i)=>-Array.from({length:5},(_,k)=>low[(i+k-2+64)%64]).reduce((a,b)=>a+b,0)/5);
+const residual=low.map((y,i)=>y+source.ground_correction[i]);
+source.selection_note='Two equal-weighted sampled low-sole windows. Ground correction is a 5-sample circular average; experimental only.';
+source.correction_evidence={sample_count:64,residual_min:Math.min(...residual),residual_max:Math.max(...residual),correction_min:Math.min(...source.ground_correction),correction_max:Math.max(...source.ground_correction)};
+fs.writeFileSync(path.join(here,'leg-selected-calibration.json'),JSON.stringify(source,null,2));
+console.log(JSON.stringify({stride:source.measured_model_forward_stride,...source.correction_evidence}));

@@ -1,0 +1,165 @@
+{
+  "head_cutoff_m": 1.3088623046875,
+  "targets": [
+    {
+      "name": "eyes/l-eye-scale-incr",
+      "vertices": 627,
+      "nonzero_vertices": 594,
+      "max_displacement_mm_at_weight_1": 2.5884358211089573,
+      "mean_displacement_mm_at_weight_1": 1.3682957941265226,
+      "min_current_z_m": 1.395232915878296,
+      "max_current_z_m": 1.4320533275604248,
+      "affected_below_head_cutoff": 0
+    },
+    {
+      "name": "eyes/r-eye-scale-incr",
+      "vertices": 594,
+      "nonzero_vertices": 586,
+      "max_displacement_mm_at_weight_1": 2.5884358211089573,
+      "mean_displacement_mm_at_weight_1": 1.441300343139504,
+      "min_current_z_m": 1.395280122756958,
+      "max_current_z_m": 1.4320533275604248,
+      "affected_below_head_cutoff": 0
+    },
+    {
+      "name": "eyes/l-eye-height1-incr",
+      "vertices": 235,
+      "nonzero_vertices": 215,
+      "max_displacement_mm_at_weight_1": 3.0,
+      "mean_displacement_mm_at_weight_1": 1.1710638297872342,
+      "min_current_z_m": 1.4013434648513794,
+      "max_current_z_m": 1.4228302240371704,
+      "affected_below_head_cutoff": 0
+    },
+    {
+      "name": "eyes/r-eye-height1-incr",
+      "vertices": 215,
+      "nonzero_vertices": 200,
+      "max_displacement_mm_at_weight_1": 3.0,
+      "mean_displacement_mm_at_weight_1": 1.2730232558139536,
+      "min_current_z_m": 1.4016358852386475,
+      "max_current_z_m": 1.4228302240371704,
+      "affected_below_head_cutoff": 0
+    },
+    {
+      "name": "eyes/l-eye-height2-incr",
+      "vertices": 426,
+      "nonzero_vertices": 358,
+      "max_displacement_mm_at_weight_1": 2.9000000000000004,
+      "mean_displacement_mm_at_weight_1": 0.8044600938967137,
+      "min_current_z_m": 1.3932255506515503,
+      "max_current_z_m": 1.4270364046096802,
+      "affected_below_head_cutoff": 0
+    },
+    {
+      "name": "eyes/r-eye-height2-incr",
+      "vertices": 358,
+      "nonzero_vertices": 306,
+      "max_displacement_mm_at_weight_1": 2.9000000000000004,
+      "mean_displacement_mm_at_weight_1": 0.9427374301675978,
+      "min_current_z_m": 1.3932255506515503,
+      "max_current_z_m": 1.426222801208496,
+      "affected_below_head_cutoff": 0
+    },
+    {
+      "name": "eyes/l-eye-height3-incr",
+      "vertices": 536,
+      "nonzero_vertices": 488,
+      "max_displacement_mm_at_weight_1": 3.4000000000000004,
+      "mean_displacement_mm_at_weight_1": 0.9759892872606668,
+      "min_current_z_m": 1.3908917903900146,
+      "max_current_z_m": 1.4397504329681396,
+      "affected_below_head_cutoff": 0
+    },
+    {
+      "name": "eyes/r-eye-height3-incr",
+      "vertices": 536,
+      "nonzero_vertices": 488,
+      "max_displacement_mm_at_weight_1": 3.4000000000000004,
+      "mean_displacement_mm_at_weight_1": 0.9759892872606668,
+      "min_current_z_m": 1.3908917903900146,
+      "max_current_z_m": 1.4397504329681396,
+      "affected_below_head_cutoff": 0
+    },
+    {
+      "name": "nose/nose-flaring-decr",
+      "vertices": 158,
+      "nonzero_vertices": 134,
+      "max_displacement_mm_at_weight_1": 3.2249030993194197,
+      "mean_displacement_mm_at_weight_1": 0.991030323437866,
+      "min_current_z_m": 1.370425820350647,
+      "max_current_z_m": 1.380391001701355,
+      "affected_below_head_cutoff": 0
+    },
+    {
+      "name": "nose/nose-nostrils-width-decr",
+      "vertices": 208,
+      "nonzero_vertices": 198,
+      "max_displacement_mm_at_weight_1": 2.4331050121192876,
+      "mean_displacement_mm_at_weight_1": 1.2251633573889842,
+      "min_current_z_m": 1.3631422519683838,
+      "max_current_z_m": 1.3879294395446777,
+      "affected_below_head_cutoff": 0
+    },
+    {
+      "name": "chin/chin-bones-decr",
+      "vertices": 13209,
+      "nonzero_vertices": 178,
+      "max_displacement_mm_at_weight_1": 8.511169132381285,
+      "mean_displacement_mm_at_weight_1": 0.03266370354954201,
+      "min_current_z_m": 2.8136128094047308e-08,
+      "max_current_z_m": 1.5186277627944946,
+      "affected_below_head_cutoff": 0
+    },
+    {
+      "name": "chin/chin-width-decr",
+      "vertices": 179,
+      "nonzero_vertices": 142,
+      "max_displacement_mm_at_weight_1": 5.10881590977792,
+      "mean_displacement_mm_at_weight_1": 1.3456995609590205,
+      "min_current_z_m": 0.7483141422271729,
+      "max_current_z_m": 1.345352053642273,
+      "affected_below_head_cutoff": 1
+    },
+    {
+      "name": "chin/chin-jaw-drop-decr",
+      "vertices": 60,
+      "nonzero_vertices": 50,
+      "max_displacement_mm_at_weight_1": 4.259107887809371,
+      "mean_displacement_mm_at_weight_1": 1.5749317379292795,
+      "min_current_z_m": 1.3163230419158936,
+      "max_current_z_m": 1.3350093364715576,
+      "affected_below_head_cutoff": 0
+    },
+    {
+      "name": "mouth/mouth-upperlip-middle-down",
+      "vertices": 119,
+      "nonzero_vertices": 91,
+      "max_displacement_mm_at_weight_1": 2.3021728866442674,
+      "mean_displacement_mm_at_weight_1": 0.6355864443100381,
+      "min_current_z_m": 0.7483141422271729,
+      "max_current_z_m": 1.3672581911087036,
+      "affected_below_head_cutoff": 1
+    },
+    {
+      "name": "mouth/mouth-lowerlip-middle-up",
+      "vertices": 53,
+      "nonzero_vertices": 53,
+      "max_displacement_mm_at_weight_1": 5.000999900019996,
+      "mean_displacement_mm_at_weight_1": 1.4014327859806512,
+      "min_current_z_m": 1.330374836921692,
+      "max_current_z_m": 1.3505513668060303,
+      "affected_below_head_cutoff": 0
+    },
+    {
+      "name": "mouth/mouth-angles-up",
+      "vertices": 428,
+      "nonzero_vertices": 414,
+      "max_displacement_mm_at_weight_1": 5.3,
+      "mean_displacement_mm_at_weight_1": 2.969158878504673,
+      "min_current_z_m": 1.3318071365356445,
+      "max_current_z_m": 1.3670371770858765,
+      "affected_below_head_cutoff": 0
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "model": "design\\fann-pixal3d-cpu\\output\\texture-manifold-2m\\Fann-Pixal3D-CPU-textured.glb",
+  "sha256": "66eb0b285d867197ea948c968a2c93fa4b910c5423e82aebc05ff767230b1c9f",
+  "display_alignment_yaw_degrees": 180.0,
+  "source_blender_bounds": [
+    [
+      -0.2655542194843292,
+      -0.07816487550735474,
+      -0.43808022141456604
+    ],
+    [
+      0.26532286405563354,
+      0.09335783123970032,
+      0.45592865347862244
+    ]
+  ],
+  "rendered_files": [
+    "pbr-front.png",
+    "pbr-threequarter.png",
+    "pbr-side.png",
+    "pbr-back.png",
+    "pbr-face.png"
+  ],
+  "materials": [
+    "Material_0"
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-character\\candidate-v2\\Fann-clean-character.glb",
+  "source_sha256": "7a467607c891576933eac0a3ded8c3c5a8912b6d6540dca2bd702668944a5b47",
+  "bones": 52,
+  "mesh_inventory_matches": true,
+  "mesh_objects": [
+    "Fann_Clean_Body",
+    "Fann_Clean_Eyebrows",
+    "Fann_Clean_Eyelashes",
+    "Fann_Clean_Eyes",
+    "Fann_Clean_Hair",
+    "Fann_Hair_Cyan_Clip",
+    "Fann_Hair_Fringe_Fine",
+    "Fann_Hair_Side_Part_Fringe",
+    "Fann_Uniform_Belt",
+    "Fann_Uniform_Belt_Trim",
+    "Fann_Uniform_Buckle",
+    "Fann_Uniform_Buckle_Cyan",
+    "Fann_Uniform_Collar_Trim",
+    "Fann_Uniform_Jacket",
+    "Fann_Uniform_Left_Cuff_Trim",
+    "Fann_Uniform_Left_Hem",
+    "Fann_Uniform_Left_Rolled_Cuff",
+    "Fann_Uniform_Official_Sneakers",
+    "Fann_Uniform_Right_Cuff_Trim",
+    "Fann_Uniform_Right_Hem",
+    "Fann_Uniform_Right_Rolled_Cuff",
+    "Fann_Uniform_Stand_Collar",
+    "Fann_Uniform_Trousers"
+  ],
+  "glb_streams": [
+    {
+      "mesh": "Fann_Clean_Body_Mesh.001",
+      "vertices": 11943,
+      "triangles": 22228,
+      "weight_sum_min": 0.9999998211860657,
+      "weight_sum_max": 1.0000001192092896,
+      "maximum_positive_influences": 4
+    },
+    {
+      "mesh": "eyebrow004.001",
+      "vertices": 124,
+      "triangles": 192,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_positive_influences": 1
+    },
+    {
+      "mesh": "eyelashes02.001",
+      "vertices": 250,
+      "triangles": 368,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_positive_influences": 1
+    },
+    {
+      "mesh": "high-poly.001",
+      "vertices": 1076,
+      "triangles": 2040,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_positive_influences": 1
+    },
+    {
+      "mesh": "ponytail01.002",
+      "vertices": 3902,
+      "triangles": 5352,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_positive_influences": 1
+    },
+    {
+      "mesh": "Fann_Hair_Cyan_Clip mesh.002",
+      "vertices": 192,
+      "triangles": 380,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_positive_influences": 1
+    },
+    {
+      "mesh": "Fann_Hair_Fringe_Fine mesh.002",
+      "vertices": 768,
+      "triangles": 1532,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_positive_influences": 1
+    },
+    {
+      "mesh": "Fann_Hair_Side_Part_Fringe mesh.002",
+      "vertices": 768,
+      "triangles": 1532,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_positive_influences": 1
+    },
+    {
+      "mesh": "Fann_Uniform_Belt_Mesh.001",
+      "vertices": 168,
+      "triangles": 336,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0000001192092896,
+      "maximum_positive_influences": 4
+    },
+    {
+      "mesh": "Fann_Uniform_Belt_Trim_Mesh.001",
+      "vertices": 1008,
+      "triangles": 1008,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0000001192092896,
+      "maximum_positive_influences": 4
+    },
+    {
+      "mesh": "Cube.001",
+      "vertices": 116,
+      "triangles": 188,
+      "weight_sum_min": 0.9999999403953552,
+      "weight_sum_max": 1.0,
+      "maximum_positive_influences": 2
+    },
+    {
+      "mesh": "Fann_Uniform_Buckle_Cyan_Mesh.001",
+      "vertices": 4,
+      "triangles": 2,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_positive_influences": 2
+    },
+    {
+      "mesh": "Fann_Uniform_Collar_Trim_Mesh.001",
+      "vertices": 600,
+      "triangles": 600,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0000001192092896,
+      "maximum_positive_influences": 4
+    },
+    {
+      "mesh": "Fann_Uniform_Jacket_Mesh.001",
+      "vertices": 14642,
+      "triangles": 19600,
+      "weight_sum_min": 0.9999998211860657,
+      "weight_sum_max": 1.0000001192092896,
+      "maximum_positive_influences": 4
+    },
+    {
+      "mesh": "Fann_Uniform_Left_Cuff_Trim_Mesh.001",
+      "vertices": 288,
+      "triangles": 288,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_positive_influences": 1
+    },
+    {
+      "mesh": "Fann_Uniform_Left_Hem_Mesh.001",
+      "vertices": 80,
+      "triangles": 160,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_positive_influences": 2
+    },
+    {
+      "mesh": "Fann_Uniform_Left_Rolled_Cuff_Mesh.001",
+      "vertices": 48,
+      "triangles": 96,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_positive_influences": 1
+    },
+    {
+      "mesh": "shoes05.001",
+      "vertices": 1738,
+      "triangles": 3064,
+      "weight_sum_min": 0.9999999403953552,
+      "weight_sum_max": 1.0000001192092896,
+      "maximum_positive_influences": 3
+    },
+    {
+      "mesh": "Fann_Uniform_Right_Cuff_Trim_Mesh.001",
+      "vertices": 288,
+      "triangles": 288,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_positive_influences": 1
+    },
+    {
+      "mesh": "Fann_Uniform_Right_Hem_Mesh.001",
+      "vertices": 80,
+      "triangles": 160,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_positive_influences": 2
+    },
+    {
+      "mesh": "Fann_Uniform_Right_Rolled_Cuff_Mesh.001",
+      "vertices": 48,
+      "triangles": 96,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_positive_influences": 1
+    },
+    {
+      "mesh": "Fann_Uniform_Stand_Collar_Mesh.001",
+      "vertices": 100,
+      "triangles": 196,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0000001192092896,
+      "maximum_positive_influences": 4
+    },
+    {
+      "mesh": "Fann_Uniform_Trousers_Mesh.001",
+      "vertices": 13008,
+      "triangles": 17696,
+      "weight_sum_min": 0.9999998807907104,
+      "weight_sum_max": 1.0000001192092896,
+      "maximum_positive_influences": 4
+    }
+  ],
+  "imported_weights": [
+    {
+      "mesh": "Fann_Clean_Body",
+      "vertices": 11943,
+      "weight_sum_min": 0.9999998733401299,
+      "weight_sum_max": 1.0000001194275683,
+      "maximum_influences": 4
+    },
+    {
+      "mesh": "Fann_Clean_Eyebrows",
+      "vertices": 124,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_influences": 1
+    },
+    {
+      "mesh": "Fann_Clean_Eyelashes",
+      "vertices": 250,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_influences": 1
+    },
+    {
+      "mesh": "Fann_Clean_Eyes",
+      "vertices": 1076,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_influences": 1
+    },
+    {
+      "mesh": "Fann_Clean_Hair",
+      "vertices": 3902,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_influences": 1
+    },
+    {
+      "mesh": "Fann_Hair_Cyan_Clip",
+      "vertices": 192,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_influences": 1
+    },
+    {
+      "mesh": "Fann_Hair_Fringe_Fine",
+      "vertices": 768,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_influences": 1
+    },
+    {
+      "mesh": "Fann_Hair_Side_Part_Fringe",
+      "vertices": 768,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_influences": 1
+    },
+    {
+      "mesh": "Fann_Uniform_Belt",
+      "vertices": 168,
+      "weight_sum_min": 0.999999962747097,
+      "weight_sum_max": 1.0000000949949026,
+      "maximum_influences": 4
+    },
+    {
+      "mesh": "Fann_Uniform_Belt_Trim",
+      "vertices": 1008,
+      "weight_sum_min": 0.999999962747097,
+      "weight_sum_max": 1.0000000949949026,
+      "maximum_influences": 4
+    },
+    {
+      "mesh": "Fann_Uniform_Buckle",
+      "vertices": 116,
+      "weight_sum_min": 0.9999999403953552,
+      "weight_sum_max": 1.0000000149011612,
+      "maximum_influences": 2
+    },
+    {
+      "mesh": "Fann_Uniform_Buckle_Cyan",
+      "vertices": 4,
+      "weight_sum_min": 1.0000000149011612,
+      "weight_sum_max": 1.0000000149011612,
+      "maximum_influences": 2
+    },
+    {
+      "mesh": "Fann_Uniform_Collar_Trim",
+      "vertices": 600,
+      "weight_sum_min": 0.9999999701976776,
+      "weight_sum_max": 1.0000000894069672,
+      "maximum_influences": 4
+    },
+    {
+      "mesh": "Fann_Uniform_Jacket",
+      "vertices": 14642,
+      "weight_sum_min": 0.9999998733401299,
+      "weight_sum_max": 1.0000001192092896,
+      "maximum_influences": 4
+    },
+    {
+      "mesh": "Fann_Uniform_Left_Cuff_Trim",
+      "vertices": 288,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_influences": 1
+    },
+    {
+      "mesh": "Fann_Uniform_Left_Hem",
+      "vertices": 80,
+      "weight_sum_min": 0.9999999701976776,
+      "weight_sum_max": 1.0000000298023224,
+      "maximum_influences": 2
+    },
+    {
+      "mesh": "Fann_Uniform_Left_Rolled_Cuff",
+      "vertices": 48,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_influences": 1
+    },
+    {
+      "mesh": "Fann_Uniform_Official_Sneakers",
+      "vertices": 1738,
+      "weight_sum_min": 0.999999912455678,
+      "weight_sum_max": 1.0000000894069672,
+      "maximum_influences": 3
+    },
+    {
+      "mesh": "Fann_Uniform_Right_Cuff_Trim",
+      "vertices": 288,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_influences": 1
+    },
+    {
+      "mesh": "Fann_Uniform_Right_Hem",
+      "vertices": 80,
+      "weight_sum_min": 0.9999999701976776,
+      "weight_sum_max": 1.0000000298023224,
+      "maximum_influences": 2
+    },
+    {
+      "mesh": "Fann_Uniform_Right_Rolled_Cuff",
+      "vertices": 48,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "maximum_influences": 1
+    },
+    {
+      "mesh": "Fann_Uniform_Stand_Collar",
+      "vertices": 100,
+      "weight_sum_min": 0.9999999701976776,
+      "weight_sum_max": 1.0000000894069672,
+      "maximum_influences": 4
+    },
+    {
+      "mesh": "Fann_Uniform_Trousers",
+      "vertices": 13008,
+      "weight_sum_min": 0.9999998994171619,
+      "weight_sum_max": 1.0000001145526767,
+      "maximum_influences": 4
+    }
+  ],
+  "poses": {
+    "Fann_Tech_Idle": {
+      "frames": 121,
+      "duration_seconds": 5.0,
+      "all_evaluated_vertices_finite": true,
+      "bounds_over_clip": [
+        [
+          -0.26982009410858154,
+          -0.3094181716442108,
+          1.6391277313232422e-07
+        ],
+        [
+          0.27048057317733765,
+          0.11914778500795364,
+          1.526070237159729
+        ]
+      ]
+    },
+    "Fann_Tech_Walk_InPlace": {
+      "frames": 33,
+      "duration_seconds": 1.3333333333333333,
+      "all_evaluated_vertices_finite": true,
+      "bounds_over_clip": [
+        [
+          -0.30968576669692993,
+          -0.5192749500274658,
+          -5.122274160385132e-08
+        ],
+        [
+          0.28863292932510376,
+          0.32486024498939514,
+          1.5230822563171387
+        ]
+      ]
+    },
+    "Fann_Talk": {
+      "frames": 121,
+      "duration_seconds": 5.0,
+      "all_evaluated_vertices_finite": true,
+      "bounds_over_clip": [
+        [
+          -0.269819974899292,
+          -0.41536083817481995,
+          1.6391277313232422e-07
+        ],
+        [
+          0.27048057317733765,
+          0.11759569495916367,
+          1.5264153480529785
+        ]
+      ]
+    }
+  },
+  "sampled_frames_total": 275,
+  "physical_body": {
+    "frozen_vertices": 11134,
+    "native_body_ids": 13380,
+    "source_helpers_in_frozen_body": 0,
+    "all_frozen_ids_belong_to_native_body": true
+  },
+  "per_object_triangle_totals_match": true,
+  "triangles": 77402,
+  "scope": "all actual skin streams, all reimported mesh weights, complete clip frames and physical-body helper provenance"
+}

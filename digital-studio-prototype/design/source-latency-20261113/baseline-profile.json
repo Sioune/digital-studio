@@ -1,0 +1,134 @@
+{
+  "node": "v24.14.0",
+  "env_proxy_enabled": false,
+  "requests": [
+    {
+      "id": 1,
+      "kind": "pipeline",
+      "cursor": false,
+      "bytes": 802514,
+      "reused": false,
+      "dns_ms": 14,
+      "tcp_ms": 407,
+      "tls_ms": 789,
+      "headers_ms": 1550,
+      "status": 200,
+      "encoding": "identity",
+      "content_length": null,
+      "items": 25,
+      "total_ms": 13148,
+      "outcome": "ok"
+    },
+    {
+      "id": 2,
+      "kind": "topics",
+      "cursor": false,
+      "bytes": 128481,
+      "reused": false,
+      "dns_ms": 6,
+      "tcp_ms": 358,
+      "tls_ms": 2054,
+      "headers_ms": 3172,
+      "status": 200,
+      "encoding": "identity",
+      "content_length": null,
+      "items": 100,
+      "total_ms": 8049,
+      "outcome": "ok"
+    },
+    {
+      "id": 3,
+      "kind": "production",
+      "cursor": false,
+      "bytes": 77712,
+      "reused": false,
+      "dns_ms": 5,
+      "tcp_ms": 378,
+      "tls_ms": 760,
+      "headers_ms": 2737,
+      "status": 200,
+      "encoding": "identity",
+      "content_length": null,
+      "items": 27,
+      "total_ms": 3888,
+      "outcome": "ok"
+    },
+    {
+      "id": 4,
+      "kind": "topics",
+      "cursor": true,
+      "bytes": 131746,
+      "reused": true,
+      "headers_ms": 537,
+      "status": 200,
+      "encoding": "identity",
+      "content_length": null,
+      "items": 100,
+      "total_ms": 1889,
+      "outcome": "ok"
+    },
+    {
+      "id": 5,
+      "kind": "topics",
+      "cursor": true,
+      "bytes": 144698,
+      "reused": true,
+      "headers_ms": 494,
+      "status": 200,
+      "encoding": "identity",
+      "content_length": null,
+      "items": 100,
+      "total_ms": 2120,
+      "outcome": "ok"
+    },
+    {
+      "id": 6,
+      "kind": "topics",
+      "cursor": true,
+      "bytes": 134689,
+      "reused": true,
+      "headers_ms": 507,
+      "status": 200,
+      "encoding": "identity",
+      "content_length": null,
+      "items": 93,
+      "total_ms": 3279,
+      "outcome": "ok"
+    },
+    {
+      "id": 7,
+      "kind": "pipeline",
+      "cursor": true,
+      "bytes": 183297,
+      "reused": true,
+      "headers_ms": 638,
+      "status": 200,
+      "encoding": "identity",
+      "content_length": null,
+      "items": 5,
+      "total_ms": 4040,
+      "outcome": "ok"
+    }
+  ],
+  "ms": 17270,
+  "feeds": {
+    "pipeline": {
+      "status": "ok",
+      "observed_at": "2026-11-13T06:38:44.435Z",
+      "count": 30,
+      "error": null
+    },
+    "topics": {
+      "status": "ok",
+      "observed_at": "2026-11-13T06:38:45.563Z",
+      "count": 393,
+      "error": null
+    },
+    "production": {
+      "status": "ok",
+      "observed_at": "2026-11-13T06:38:45.464Z",
+      "count": 27,
+      "error": null
+    }
+  }
+}

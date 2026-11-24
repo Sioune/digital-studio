@@ -1,0 +1,111 @@
+{
+  "source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\clean-pbr-v1\\Fann-clean-pbr.blend",
+  "head_cutoff_m": 1.3088623046875,
+  "lower_body_exactly_unchanged": true,
+  "lower_body_vertices_compared": 13790,
+  "max_combined_displacement_mm": 1.6697922945022583,
+  "changed_vertices": 2316,
+  "applied_targets": [
+    {
+      "target": "eyes/l-eye-scale-incr",
+      "shape_key": "l-eye-scale-incr",
+      "weight": 0.48,
+      "max_weighted_displacement_mm": 1.242447018623352
+    },
+    {
+      "target": "eyes/r-eye-scale-incr",
+      "shape_key": "r-eye-scale-incr",
+      "weight": 0.48,
+      "max_weighted_displacement_mm": 1.242447018623352
+    },
+    {
+      "target": "eyes/l-eye-height1-incr",
+      "shape_key": "l-eye-height1-incr",
+      "weight": 0.08,
+      "max_weighted_displacement_mm": 0.24000166356563568
+    },
+    {
+      "target": "eyes/r-eye-height1-incr",
+      "shape_key": "r-eye-height1-incr",
+      "weight": 0.08,
+      "max_weighted_displacement_mm": 0.24000166356563568
+    },
+    {
+      "target": "eyes/l-eye-height2-incr",
+      "shape_key": "l-eye-height2-incr",
+      "weight": 0.3,
+      "max_weighted_displacement_mm": 0.8700013160705566
+    },
+    {
+      "target": "eyes/r-eye-height2-incr",
+      "shape_key": "r-eye-height2-incr",
+      "weight": 0.3,
+      "max_weighted_displacement_mm": 0.8700013160705566
+    },
+    {
+      "target": "eyes/l-eye-height3-incr",
+      "shape_key": "l-eye-height3-incr",
+      "weight": 0.08,
+      "max_weighted_displacement_mm": 0.27199745178222656
+    },
+    {
+      "target": "eyes/r-eye-height3-incr",
+      "shape_key": "r-eye-height3-incr",
+      "weight": 0.08,
+      "max_weighted_displacement_mm": 0.27199745178222656
+    },
+    {
+      "target": "nose/nose-flaring-decr",
+      "shape_key": "nose-flaring-decr",
+      "weight": 0.16,
+      "max_weighted_displacement_mm": 0.5159834623336792
+    },
+    {
+      "target": "nose/nose-nostrils-width-decr",
+      "shape_key": "nose-nostrils-width-decr",
+      "weight": 0.12,
+      "max_weighted_displacement_mm": 0.29197150468826294
+    },
+    {
+      "target": "chin/chin-bones-decr",
+      "shape_key": "chin-bones-decr",
+      "weight": 0.1,
+      "max_weighted_displacement_mm": 0.8511165380477905
+    },
+    {
+      "target": "chin/chin-width-decr",
+      "shape_key": "chin-width-decr",
+      "weight": 0.08,
+      "max_weighted_displacement_mm": 0.40870553255081177
+    },
+    {
+      "target": "mouth/mouth-upperlip-middle-down",
+      "shape_key": "mouth-upperlip-middle-down",
+      "weight": 0.12,
+      "max_weighted_displacement_mm": 0.27626359462738037
+    },
+    {
+      "target": "mouth/mouth-lowerlip-middle-up",
+      "shape_key": "mouth-lowerlip-middle-up",
+      "weight": 0.16,
+      "max_weighted_displacement_mm": 0.8001591563224792
+    },
+    {
+      "target": "mouth/mouth-angles-up",
+      "shape_key": "mouth-angles-up",
+      "weight": 0.08,
+      "max_weighted_displacement_mm": 0.42400357127189636
+    }
+  ],
+  "refit_objects": [
+    "Fann_Clean_Eyes",
+    "Fann_Clean_Hair",
+    "Fann_Clean_Eyebrows",
+    "Fann_Clean_Eyelashes"
+  ],
+  "notes": [
+    "Head-only morph keys remain editable",
+    "Official skin and hair textures are packed",
+    "Torso and limbs preserve the v1 clothing interface"
+  ]
+}

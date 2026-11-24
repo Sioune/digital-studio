@@ -1,0 +1,135 @@
+{
+  "source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-rig\\candidate-v2-manifold\\Fann-Pixal3D-rig-candidate.glb",
+  "candidate": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-rig\\candidate-v3-repaired\\Fann-Pixal3D-rig-candidate.glb",
+  "source_sha256": "dcc6117e8f28880d7cbf1d8171de70b0f5c3d0a851f90f3de1870708c7a2de46",
+  "candidate_sha256": "7589b1961f306aed69ca3d974b6aebeec95fd6ebbc98a278a9241296c2bd1404",
+  "body_streams_equal": {
+    "POSITION": true,
+    "NORMAL": true,
+    "TEXCOORD_0": true,
+    "JOINTS_0": true,
+    "WEIGHTS_0": true,
+    "indices": true
+  },
+  "source_body_streams": {
+    "POSITION": {
+      "count": 2484051,
+      "type": "VEC3",
+      "componentType": 5126,
+      "normalized": false,
+      "sha256": "5bbb9ae142ab88e9e6568aab6d24725c7bf65f2618f48a68985bb0e1c0337613"
+    },
+    "NORMAL": {
+      "count": 2484051,
+      "type": "VEC3",
+      "componentType": 5126,
+      "normalized": false,
+      "sha256": "a1653c74381dbbe20b02fc466272fb92e693b86288abe64757dc0d330b63409f"
+    },
+    "TEXCOORD_0": {
+      "count": 2484051,
+      "type": "VEC2",
+      "componentType": 5126,
+      "normalized": false,
+      "sha256": "a9e9208cb082dcd116d1e2740d75f1bd80c4b27f46ff0a964a723e09fe11731f"
+    },
+    "JOINTS_0": {
+      "count": 2484051,
+      "type": "VEC4",
+      "componentType": 5121,
+      "normalized": false,
+      "sha256": "a747597259fd51c547137a8b570394a21809e36f7b3cf4b632f0cef46a16fc45"
+    },
+    "WEIGHTS_0": {
+      "count": 2484051,
+      "type": "VEC4",
+      "componentType": 5126,
+      "normalized": false,
+      "sha256": "f8c59c7a08b0fde5801d98127e2ab5e8fa0953d2242a46027819933c65acbe5d"
+    },
+    "indices": {
+      "count": 5999304,
+      "type": "SCALAR",
+      "componentType": 5125,
+      "normalized": false,
+      "sha256": "612e3339b4c58fdb0c125b9ffe9a498b985ab3a064dd490543e1661180dba1fb"
+    }
+  },
+  "candidate_body_streams": {
+    "POSITION": {
+      "count": 2484051,
+      "type": "VEC3",
+      "componentType": 5126,
+      "normalized": false,
+      "sha256": "5bbb9ae142ab88e9e6568aab6d24725c7bf65f2618f48a68985bb0e1c0337613"
+    },
+    "NORMAL": {
+      "count": 2484051,
+      "type": "VEC3",
+      "componentType": 5126,
+      "normalized": false,
+      "sha256": "a1653c74381dbbe20b02fc466272fb92e693b86288abe64757dc0d330b63409f"
+    },
+    "TEXCOORD_0": {
+      "count": 2484051,
+      "type": "VEC2",
+      "componentType": 5126,
+      "normalized": false,
+      "sha256": "a9e9208cb082dcd116d1e2740d75f1bd80c4b27f46ff0a964a723e09fe11731f"
+    },
+    "JOINTS_0": {
+      "count": 2484051,
+      "type": "VEC4",
+      "componentType": 5121,
+      "normalized": false,
+      "sha256": "a747597259fd51c547137a8b570394a21809e36f7b3cf4b632f0cef46a16fc45"
+    },
+    "WEIGHTS_0": {
+      "count": 2484051,
+      "type": "VEC4",
+      "componentType": 5126,
+      "normalized": false,
+      "sha256": "f8c59c7a08b0fde5801d98127e2ab5e8fa0953d2242a46027819933c65acbe5d"
+    },
+    "indices": {
+      "count": 5999304,
+      "type": "SCALAR",
+      "componentType": 5125,
+      "normalized": false,
+      "sha256": "612e3339b4c58fdb0c125b9ffe9a498b985ab3a064dd490543e1661180dba1fb"
+    }
+  },
+  "skin_streams_equal": true,
+  "animation_streams_equal": {
+    "Fann_Tech_Idle": true,
+    "Fann_Tech_Walk_InPlace": true,
+    "Fann_Talk": true
+  },
+  "source_native_default_bounds": [
+    [
+      -0.2963283272748156,
+      0.0006456622445166984,
+      -0.09574237549006182
+    ],
+    [
+      0.29632850281645795,
+      0.9986932178359706,
+      0.09574103093899249
+    ]
+  ],
+  "candidate_native_default_bounds": [
+    [
+      -0.2963283272748156,
+      0.0006456622445166984,
+      -0.09574237549006182
+    ],
+    [
+      0.29632850281645795,
+      0.9986932178359706,
+      0.09574103093899249
+    ]
+  ],
+  "native_default_bounds_equal": true,
+  "native_default_bounds_max_difference": 0.0,
+  "calibration_streams_identical": true
+}

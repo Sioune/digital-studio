@@ -1,0 +1,43 @@
+{
+  "baseline_ms": 17270,
+  "compressed_ms": 5640,
+  "baseline_wire_bytes": 1603137,
+  "compressed_wire_bytes": 239455,
+  "wire_reduction_percent": 85.1,
+  "first_pipeline_baseline": {
+    "id": 1,
+    "kind": "pipeline",
+    "cursor": false,
+    "bytes": 802514,
+    "reused": false,
+    "dns_ms": 14,
+    "tcp_ms": 407,
+    "tls_ms": 789,
+    "headers_ms": 1550,
+    "status": 200,
+    "encoding": "identity",
+    "content_length": null,
+    "items": 25,
+    "total_ms": 13148,
+    "outcome": "ok"
+  },
+  "first_pipeline_compressed": {
+    "id": 1,
+    "kind": "pipeline",
+    "cursor": false,
+    "bytes": 83919,
+    "reused": false,
+    "dns_ms": 30,
+    "tcp_ms": 370,
+    "tls_ms": 737,
+    "headers_ms": 1361,
+    "status": 200,
+    "encoding": "br",
+    "content_length": null,
+    "decoded_bytes": 802514,
+    "items": 25,
+    "total_ms": 2645,
+    "outcome": "ok"
+  },
+  "same_counts": true
+}

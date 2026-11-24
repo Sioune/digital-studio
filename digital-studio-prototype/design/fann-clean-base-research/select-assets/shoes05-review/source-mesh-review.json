@@ -1,0 +1,33 @@
+{
+  "source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\clothes\\shoes05\\shoes05.obj",
+  "source_sha256": "5726aabac42ff489998d0a769545dea013961bbb71b9c6024d75170181a98818",
+  "official_texture": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\clothes\\shoes05\\shoes05_diffuse.png",
+  "texture_sha256": "7fe5ea2600f6578cdf017da3392ae13aedabea8e8cc1dd6302a8f57e8fb7e5af",
+  "source_bounds_before_normalization": [
+    [
+      -2.5826001167297363,
+      -2.2766005992889404,
+      -8.347399711608887
+    ],
+    [
+      2.5826001167297363,
+      0.52359938621521,
+      -6.015100002288818
+    ]
+  ],
+  "geometry": [
+    {
+      "name": "shoes05",
+      "vertices": 1594,
+      "polygons": 1532,
+      "triangles": 3064,
+      "uv_layers": 1
+    }
+  ],
+  "material_choice": "official shoes05 diffuse image; neutral roughness .7",
+  "source_geometry_modified": false,
+  "rendered": [
+    "shoes05-source-PBR.png",
+    "shoes05-source-clay.png"
+  ]
+}

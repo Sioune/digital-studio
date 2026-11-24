@@ -1,0 +1,26 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict'),{chromium}=require('playwright'),{createStudioServer}=require('../studio-server.cjs'),listenBrowser=require('./helpers/listen-browser.cjs');
+const png=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=','base64'),url=(id,version='a')=>'/api/studio/cover/'+id+'/cover_4x3/'+version.repeat(64);
+function fixture(){
+ const stamp=new Date().toISOString(),link=(topic,id,current=false)=>({topic_id:topic,job_id:id,workspace_section:current?'in_progress':'completed'}),topic=(id,jobs=[])=>({id,title:id==='same-title'?'选题 single':'选题 '+id,topic_status:'pending',production_jobs_status:'known',production_jobs:jobs,stage_urls:{topics:'https://topicv.replit.app/?topic='+id}});
+ const topics=[{...topic('native',[link('native','old')]),cover_url:url('native')},topic('single',[link('single','old')]),topic('current',[link('current','old'),link('current','active',true)]),topic('ambiguous',[link('ambiguous','old'),link('ambiguous','other')]),topic('same-title'),topic('broken',[link('broken','bad')])];
+ return {version:1,status:'ok',observed_at:stamp,topics_status:'ok',topics_observed_at:stamp,topics,production_status:'ok',production_observed_at:stamp,production:[],works:['old','active','other','bad'].map(id=>({id,title:'视频 '+id,cover_url:url(id),stages:{archive:{state:'done',active:false,updated_at:stamp}}}))};
+}
+async function setup(t){const data=fixture(),provider=()=>data;provider.askAssistant=async()=>({answer:'本次选题查询结果。',refs:data.topics.map(r=>({key:'topic:'+r.id,stage:'topics'}))});const server=createStudioServer({getSnapshot:provider,getCover:async id=>{if(id==='bad')throw Error('source image unavailable');return {body:png,contentType:'image/png'}}});await listenBrowser(server);const browser=await chromium.launch();t.after(async()=>{await browser.close();await new Promise(r=>server.close(r))});const p=await browser.newPage({viewport:{width:1500,height:1000}});await p.route('**/fann-3d.js',r=>r.abort());await p.goto('http://127.0.0.1:'+server.address().port);await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');await p.locator('.fann-mini').click();
+ const ask=async()=>{await p.getByLabel('输入工作或进度问题').fill('比较这些选题当前的制作关联');await p.locator('.fann-chat-form button').click();await p.waitForFunction(()=>document.querySelector('.fann-chat-form')?.getAttribute('aria-busy')==='false');await p.locator('.fann-bubble').last().locator('img').evaluateAll(images=>{for(const img of images)img.loading='eager'});await p.waitForFunction(()=>[...document.querySelector('.fann-bubble:last-child')?.querySelectorAll('img')||[]].every(img=>img.complete&&img.naturalWidth>0))};
+ const card=id=>p.locator('.fann-bubble').last().locator('.fann-result-entry').nth(data.topics.findIndex(t=>t.id===id));return {p,data,ask,card};
+}
+test('Fann uses native art first and borrows only the exact unambiguous or current linked video cover',async t=>{
+ const s=await setup(t);await s.ask();assert.equal(await s.card('native').locator('img').getAttribute('src'),url('native'));assert.equal(await s.card('native').locator('[data-cover-origin]').count(),0);
+ assert.equal(await s.card('single').locator('img').getAttribute('src'),url('old'));assert.equal(await s.card('current').locator('img').getAttribute('src'),url('active'));assert.equal(await s.card('single').locator('[data-cover-origin=linked_video]').count(),1);assert.match(await s.card('single').innerText(),/关联视频/);
+ assert.equal(await s.card('ambiguous').locator('img').count(),0);assert.equal(await s.card('same-title').locator('img').count(),0);assert.equal(await s.card('single').locator('a.fann-match-card').getAttribute('href'),'https://topicv.replit.app/?topic=single');
+});
+test('a failed image removes its entire frame and provenance label while leaving the task usable',async t=>{
+ const s=await setup(t);await s.ask();assert.equal(await s.card('broken').locator('img').count(),0);assert.equal(await s.card('broken').locator('.fann-cover-frame').count(),0);assert.equal(await s.card('broken').locator('.fann-cover-origin').count(),0);assert.equal(await s.card('broken').locator('.fann-locate').isEnabled(),true);
+ await s.p.setViewportSize({width:390,height:844});assert.equal(await s.p.locator('.fann-chat').evaluate(e=>e.scrollWidth>e.clientWidth),false);const rect=await s.card('single').locator('.fann-cover-frame').boundingBox();assert.ok(rect.width>rect.height);
+});
+test('new questions follow changed cover versions and exact associations; unavailable video sources stop supplying borrowed art',async t=>{
+ const s=await setup(t);await s.ask();s.data.works.find(w=>w.id==='old').cover_url=url('old','b');await s.ask();assert.equal(await s.card('single').locator('img').getAttribute('src'),url('old','b'));
+ s.data.topics.find(t=>t.id==='single').production_jobs=[{topic_id:'single',job_id:'other',workspace_section:'completed'}];await s.ask();assert.equal(await s.card('single').locator('img').getAttribute('src'),url('other'));
+ s.data.pipeline_status='unavailable';s.data.pipeline_observed_at=s.data.observed_at;await s.ask();assert.equal(await s.card('single').locator('img').count(),0);assert.equal(await s.card('native').locator('img').getAttribute('src'),url('native'));
+});

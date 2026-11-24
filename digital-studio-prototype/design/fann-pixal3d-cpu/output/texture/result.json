@@ -1,0 +1,123 @@
+{
+  "state_sha256": "e5cecbbf497dbf2e4094d6ebe51b252475af2330b261a34b622a2c0b4416e334",
+  "shape_sha256": "7c8a0cfc17dfa5ba755c1739e213417d7ceb7ed11a20e0e64cb675a1c83b2419",
+  "weights_sha256": "97ea69addea2ecd9312910f5f548234665eef51c088386180b7cd5b258645e3c",
+  "texture_resolution": 2048,
+  "torch": "2.4.1+cpu",
+  "threads": 6,
+  "temporary_mib": 64,
+  "input_latents_denormalized_again": false,
+  "subdivision_predicted": false,
+  "guide_contract": "shape bool masks and exact parent-major coordinate order",
+  "precision": "FP32 entry/output/LayerNorm affine, FP16 torso boundaries, FP32 sparse-conv accumulation",
+  "output_transform": "decoded * 0.5 + 0.5, unclamped until material image baking",
+  "cuda_bitwise_equivalence": "unverified",
+  "reference_sources": {
+    "model_repository": "TencentARC/Pixal3D",
+    "model_revision": "b0cb2e1b794cab9aa0ac38a95d794a4d9337437f",
+    "official_space_revision": "40a1519aadf70a82110a500997c19b626668a144",
+    "decoder_path": "trellis2/models/sc_vaes/sparse_unet_vae.py",
+    "child_operator_path": "trellis2/modules/sparse/spatial/spatial2channel.py",
+    "grid_sampler_repository": "JeffreyXiang/FlexGEMM",
+    "grid_sampler_revision": "6dd94a859c26ee8246888502eada3dd8ad85532e",
+    "grid_sampler_path": "flex_gemm/ops/grid_sample/grid_sample_torch.py",
+    "grid_sampler_source_sha256": "8ceb447d3acd484d26edd459ba0abdc470c089d25ca4727a75a5e95aad528a43"
+  },
+  "state_resolution": 1536,
+  "input_voxels": 6365,
+  "output_voxels": 2976007,
+  "checkpoint": {
+    "parameters": 284,
+    "storage_dtype": "F16",
+    "entry_output_norm_execution": "FP32",
+    "torso_execution": "FP16 boundaries"
+  },
+  "available_physical_gib_at_start": 9.501766204833984,
+  "decoded_channel_ranges": [
+    [
+      -0.05932426452636719,
+      1.0276401042938232
+    ],
+    [
+      -0.048081278800964355,
+      0.9640904068946838
+    ],
+    [
+      -0.02642524242401123,
+      1.007830023765564
+    ],
+    [
+      -0.03273540735244751,
+      1.0796494483947754
+    ],
+    [
+      -0.01803433895111084,
+      1.072983980178833
+    ],
+    [
+      -0.060586392879486084,
+      1.1393051147460938
+    ]
+  ],
+  "mesh_preparation": {
+    "raw": {
+      "vertices": 2968158,
+      "faces": 7017936
+    },
+    "uv_input_vertices": 230324,
+    "uv_input_faces": 922038,
+    "target_face_budget": 250000,
+    "degenerate_faces_removed": 0,
+    "tiny_fragment_faces_removed": 53869,
+    "tiny_fragments_removed": 49188,
+    "tiny_fragment_rule": "fewer than 8 faces and bbox diagonal < .0015 in normalized decoder frame",
+    "single_triangle_quad_hole_faces_added": 3909,
+    "official_cuda_cumesh_equivalence": "unverified; fast_simplification 0.2.0 CPU QEM and bounded small-hole repair"
+  },
+  "uv_vertices": 1519873,
+  "faces": 834348,
+  "sampling": {
+    "queries": 1011359,
+    "all_corners_missing_queries": 2021,
+    "zero_weight_queries": 2021,
+    "partially_missing_queries": 377697,
+    "all_corners_missing_fraction": 0.0019983012955834675,
+    "zero_weight_fraction": 0.0019983012955834675,
+    "present_corner_fraction": 0.8974101926220066,
+    "query_rows_per_chunk": 65536,
+    "all_missing_rule": "zero; no nearest-neighbor replacement",
+    "existing_corner_rule": "weighted sum / clamp_min(total present weight,1e-12)"
+  },
+  "material_maps": [
+    "base-color.png",
+    "metallic-roughness.png"
+  ],
+  "output_glb_sha256": "a4bdb324d4c1c09d41954c85ec5a39c5e1302082fd262d0326727a360d05d382",
+  "output_glb_bytes": 75961300,
+  "elapsed_seconds": 513.75,
+  "process_memory": {
+    "working_set_gib": 2.6215476989746094,
+    "peak_working_set_gib": 3.908924102783203,
+    "pagefile_gib": 3.3093605041503906,
+    "peak_pagefile_gib": 4.735218048095703
+  },
+  "export_frame": "same (-x,y,-z) rotation as raw geometry; no added front-alignment rotation",
+  "normal_map": "not produced by the six-channel texture decoder; mesh vertex normals used",
+  "rig": "unrigged; no skeleton or animations added",
+  "normal_repair": {
+    "input_uv_vertices": 1663963,
+    "input_faces": 922038,
+    "shared_geometry_vertices": 230324,
+    "output_uv_vertices": 1519873,
+    "output_faces": 834348,
+    "duplicate_faces_removed": 87690,
+    "degenerate_faces_removed": 0,
+    "shared_winding_consistent_before": false,
+    "shared_winding_consistent_after": false,
+    "shared_geometry_watertight_after": false,
+    "zero_length_vertex_normals": 0,
+    "uv_associations": "each surviving vertex retains its UV; each face only reverses/cycles vertex order",
+    "vertex_normals": "recomputed across exact-position shared geometry and exported explicitly",
+    "unrepaired_backup": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-cpu\\output\\texture\\Fann-Pixal3D-CPU-textured-before-normal-repair.glb"
+  }
+}

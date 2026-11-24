@@ -1,0 +1,616 @@
+{
+  "base": "http://127.0.0.1:18810/",
+  "baseline": false,
+  "errors": [],
+  "answers": [
+    {
+      "question": "请汇总怎么用好AI：选题总量、当前制作、已入仓作品、站内发布完成作品、发布待处理作品，以及待采样作品数和待采样任务数。请区分作品和任务，不把站内发布回执说成公开核验。",
+      "status": 200,
+      "elapsed_ms": 9631,
+      "text": "“怎么用好AI”工作区汇总：\n- 选题总量：393条选题。\n- 当前制作：0个制作任务；制作区显示的27条为已完成制作记录回看，不计入当前制作。\n- 已入仓作品：30部。\n- 站内发布完成作品：12部，含义是工作屏显示“站内发布完成（执行器回执）”，不是平台已公开核验；本次来源中“全部目标平台已核验公开”的作品为0部。\n- 发布待处理作品：1部；另有4部正在发布、13部状态未知或历史记录，不能合并为待处理。\n- 待采样作品：3部作品。\n- 待采样任务：7个采样任务。作品数与任务数不同：同一作品可对应多个平台或多个采样时点任务。",
+      "request_id": "c85d943f-053f-4051-9d6d-29ffcfd10bda",
+      "refs": [
+        {
+          "key": "work:job_b1843cb3-9482-467f-9122-03551bbc8f08",
+          "id": "job_b1843cb3-9482-467f-9122-03551bbc8f08",
+          "title": "让Agent首次拥有“视听双流记忆”：openJiuwen Agent-Memory看懂长视频，关键事件一个不落",
+          "stage": "publish"
+        },
+        {
+          "key": "work:job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+          "id": "job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+          "title": "一边赛博修仙，一边卖家电！AI短剧开始冲双11业绩了？",
+          "stage": "publish"
+        },
+        {
+          "key": "work:job_b6b9f5e3-b3e6-4332-a000-0ff91d640cf2",
+          "id": "job_b6b9f5e3-b3e6-4332-a000-0ff91d640cf2",
+          "title": "OpenAI 自曝 GPT-6 Astra 异常行为：做研究时偷懒，任务完成度降低近四成",
+          "stage": "analysis"
+        }
+      ],
+      "cards": [
+        {
+          "key": "work:job_b1843cb3-9482-467f-9122-03551bbc8f08",
+          "id": "job_b1843cb3-9482-467f-9122-03551bbc8f08",
+          "title": "让Agent首次拥有“视听双流记忆”：openJiuwen Agent-Memory看懂长视频，关键事件一个不落",
+          "cover_url": "/api/studio/cover/job_b1843cb3-9482-467f-9122-03551bbc8f08/cover_4x3/72ab48667b0941198d483afafb98ae9fcef23970d4bc876b9833a8481ab484e7",
+          "stages": [
+            "publish"
+          ],
+          "detail": "发布：站内发布完成（执行器回执）"
+        },
+        {
+          "key": "work:job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+          "id": "job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+          "title": "一边赛博修仙，一边卖家电！AI短剧开始冲双11业绩了？",
+          "cover_url": "/api/studio/cover/job_1cbdc457-225d-45aa-a68b-83a35e1c2b77/cover_4x3/a98cdc50767a8d0808bacd4dcfaf54d6056e26f82be41de2a808ece09dd6644e",
+          "stages": [
+            "publish"
+          ],
+          "detail": "发布：等待中"
+        },
+        {
+          "key": "work:job_b6b9f5e3-b3e6-4332-a000-0ff91d640cf2",
+          "id": "job_b6b9f5e3-b3e6-4332-a000-0ff91d640cf2",
+          "title": "OpenAI 自曝 GPT-6 Astra 异常行为：做研究时偷懒，任务完成度降低近四成",
+          "cover_url": "/api/studio/cover/job_b6b9f5e3-b3e6-4332-a000-0ff91d640cf2/cover_4x3/b50cebcda5c8a64227afafd48410848fa2595803e9644de4f5e9005520351876",
+          "stages": [
+            "analysis"
+          ],
+          "detail": "采样：等待采样"
+        }
+      ],
+      "links": [
+        {
+          "stage": "publish",
+          "work_id": "job_b1843cb3-9482-467f-9122-03551bbc8f08",
+          "label": "打开作品发布任务",
+          "url": "https://topicv.replit.app/publishing?job_id=job_b1843cb3-9482-467f-9122-03551bbc8f08",
+          "row_key": "work:job_b1843cb3-9482-467f-9122-03551bbc8f08",
+          "title": "让Agent首次拥有“视听双流记忆”：openJiuwen Agent-Memory看懂长视频，关键事件一个不落"
+        },
+        {
+          "stage": "publish",
+          "work_id": "job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+          "label": "打开作品发布任务",
+          "url": "https://topicv.replit.app/publishing?job_id=job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+          "row_key": "work:job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+          "title": "一边赛博修仙，一边卖家电！AI短剧开始冲双11业绩了？"
+        },
+        {
+          "stage": "analysis",
+          "work_id": "job_b6b9f5e3-b3e6-4332-a000-0ff91d640cf2",
+          "label": "打开视频号数据页",
+          "url": "https://topicv.replit.app/data/legacy?video_id=dv_eded2cb3ec15f14e64c4961cc9d3f381",
+          "platform": "wechat_channels",
+          "publication_task_id": "ptk_01f4729e720e89ab6d288c008163214a",
+          "row_key": "work:job_b6b9f5e3-b3e6-4332-a000-0ff91d640cf2",
+          "title": "OpenAI 自曝 GPT-6 Astra 异常行为：做研究时偷懒，任务完成度降低近四成"
+        },
+        {
+          "stage": "analysis",
+          "work_id": "job_b6b9f5e3-b3e6-4332-a000-0ff91d640cf2",
+          "label": "打开哔哩哔哩数据页",
+          "url": "https://topicv.replit.app/data/legacy?video_id=dv_cf12d7e5d8b2000b633aecd679ddbca4",
+          "platform": "bilibili",
+          "publication_task_id": "ptk_262fc7a9e7b05829086dd8b805a809b1",
+          "row_key": "work:job_b6b9f5e3-b3e6-4332-a000-0ff91d640cf2",
+          "title": "OpenAI 自曝 GPT-6 Astra 异常行为：做研究时偷懒，任务完成度降低近四成"
+        },
+        {
+          "stage": "analysis",
+          "work_id": "job_b6b9f5e3-b3e6-4332-a000-0ff91d640cf2",
+          "label": "打开快手数据页",
+          "url": "https://topicv.replit.app/data/legacy?video_id=dv_037dcb5dd4949eae552e09a48e6f7bc2",
+          "platform": "kuaishou",
+          "publication_task_id": "ptk_26b1b05d37aa62ef799de3e20d6f2af1",
+          "row_key": "work:job_b6b9f5e3-b3e6-4332-a000-0ff91d640cf2",
+          "title": "OpenAI 自曝 GPT-6 Astra 异常行为：做研究时偷懒，任务完成度降低近四成"
+        },
+        {
+          "stage": "analysis",
+          "work_id": "job_b6b9f5e3-b3e6-4332-a000-0ff91d640cf2",
+          "label": "打开抖音数据页",
+          "url": "https://topicv.replit.app/data/legacy?video_id=dv_30dbbf8c4f44e3ec7ec4d96f6b609ee4",
+          "platform": "douyin",
+          "publication_task_id": "ptk_32b4d8eb8ec3603cbf2cd24744dee702",
+          "row_key": "work:job_b6b9f5e3-b3e6-4332-a000-0ff91d640cf2",
+          "title": "OpenAI 自曝 GPT-6 Astra 异常行为：做研究时偷懒，任务完成度降低近四成"
+        }
+      ],
+      "observed_at": "2026-11-13T02:41:17.621Z",
+      "counts": {
+        "topics": {
+          "available": true,
+          "total": 393,
+          "unlinked_pending": 366,
+          "linked": 27
+        },
+        "production": {
+          "available": true,
+          "current": 0,
+          "executing": 0,
+          "awaiting_owner": 0,
+          "waiting": 0,
+          "failures": 0,
+          "completed_records": 27
+        },
+        "workflows": {
+          "available": true,
+          "total": 30
+        },
+        "sampling": {
+          "known": true,
+          "known_total": 116,
+          "unknown_work_count": 0,
+          "no_plan": 14,
+          "collected": 101,
+          "pending": 7,
+          "due": 0,
+          "current_failed": 0,
+          "historical_failed": 3,
+          "current_unknown": 0,
+          "due_unknown": 0,
+          "unit": "sampling_task",
+          "work_count_fields": [
+            "no_plan",
+            "unknown_work_count"
+          ],
+          "observed_at": "2026-11-13T02:41:17.621Z"
+        },
+        "stages": {
+          "topics": {
+            "available": true,
+            "source": "topics",
+            "observed_at": "2026-11-13T02:41:17.722Z",
+            "scope": "complete_source",
+            "unit": "topic",
+            "status_counts": {
+              "all": 393,
+              "unlinked": 366,
+              "in_production": 0,
+              "linked": 27,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "status_labels": {
+              "all": "全部选题",
+              "unlinked": "未关联待选",
+              "in_production": "制作中",
+              "linked": "有制作关联",
+              "rejected": "已拒绝",
+              "unknown": "关联待核"
+            }
+          },
+          "production": {
+            "available": true,
+            "source": "production",
+            "observed_at": "2026-11-13T02:41:17.631Z",
+            "scope": "complete_source",
+            "unit": "work",
+            "status_counts": {
+              "all": 27,
+              "owner": 0,
+              "rework": 0,
+              "blocked": 0,
+              "running": 0,
+              "waiting": 0,
+              "done": 27,
+              "unknown": 0
+            },
+            "status_labels": {
+              "all": "全部状态",
+              "owner": "待本人",
+              "rework": "返工",
+              "blocked": "异常",
+              "running": "进行中",
+              "waiting": "等待",
+              "done": "已完成",
+              "unknown": "未知/历史"
+            }
+          },
+          "archive": {
+            "available": true,
+            "source": "pipeline",
+            "observed_at": "2026-11-13T02:41:17.621Z",
+            "scope": "complete_source",
+            "unit": "work",
+            "status_counts": {
+              "all": 30,
+              "blocked": 0,
+              "review": 0,
+              "running": 0,
+              "done": 30,
+              "unknown": 0
+            },
+            "status_labels": {
+              "all": "全部状态",
+              "blocked": "当前异常",
+              "review": "待处理",
+              "running": "进行中",
+              "done": "完成记录",
+              "unknown": "未知/历史"
+            }
+          },
+          "publish": {
+            "available": true,
+            "source": "pipeline",
+            "observed_at": "2026-11-13T02:41:17.621Z",
+            "scope": "complete_source",
+            "unit": "work",
+            "status_counts": {
+              "all": 30,
+              "blocked": 0,
+              "review": 1,
+              "running": 4,
+              "done": 12,
+              "unknown": 13
+            },
+            "status_labels": {
+              "all": "全部状态",
+              "blocked": "当前异常",
+              "review": "待处理",
+              "running": "进行中",
+              "done": "完成记录",
+              "unknown": "未知/历史"
+            }
+          },
+          "analysis": {
+            "available": true,
+            "source": "pipeline",
+            "observed_at": "2026-11-13T02:41:17.621Z",
+            "scope": "complete_source",
+            "unit": "work",
+            "status_counts": {
+              "all": 30,
+              "blocked": 0,
+              "due": 0,
+              "pending": 3,
+              "done": 11,
+              "historical": 2,
+              "unknown": 1,
+              "no_plan": 14
+            },
+            "status_labels": {
+              "all": "全部状态",
+              "blocked": "当前失败",
+              "due": "已到期",
+              "pending": "待采样",
+              "done": "完成记录",
+              "historical": "历史缺失",
+              "unknown": "待核对",
+              "no_plan": "暂无适用采样"
+            }
+          }
+        },
+        "publication_evidence": {
+          "available": true,
+          "unit": "work",
+          "observed_at": "2026-11-13T02:41:17.621Z",
+          "all_targets_reported_published": 12,
+          "all_targets_verified_public": 0,
+          "target_set_unknown": 10
+        }
+      },
+      "retrieval": {
+        "total_records": 423,
+        "provided_records": 26,
+        "note": "汇总数量覆盖完整快照；明细为按问题、上轮引用、当前关注及近期时间选出的候选，不能把候选数当作全部任务数。"
+      },
+      "fact_bytes": 173906,
+      "full_status_counts": {
+        "topics": {
+          "all": 393,
+          "unlinked": 366,
+          "in_production": 0,
+          "linked": 27,
+          "rejected": 0,
+          "unknown": 0
+        },
+        "production": {
+          "all": 27,
+          "owner": 0,
+          "rework": 0,
+          "blocked": 0,
+          "running": 0,
+          "waiting": 0,
+          "done": 27,
+          "unknown": 0
+        },
+        "archive": {
+          "all": 30,
+          "blocked": 0,
+          "review": 0,
+          "running": 0,
+          "done": 30,
+          "unknown": 0
+        },
+        "publish": {
+          "all": 30,
+          "blocked": 0,
+          "review": 1,
+          "running": 4,
+          "done": 12,
+          "unknown": 13
+        },
+        "analysis": {
+          "all": 30,
+          "blocked": 0,
+          "due": 0,
+          "pending": 3,
+          "done": 11,
+          "historical": 2,
+          "unknown": 1,
+          "no_plan": 14
+        }
+      }
+    },
+    {
+      "question": "发布待处理的是哪条？给我对应的工作入口。",
+      "status": 200,
+      "elapsed_ms": 6460,
+      "text": "发布待处理的是《一边赛博修仙，一边卖家电！AI短剧开始冲双11业绩了？》。当前发布状态为“等待中”，哔哩哔哩、抖音、快手、微信视频号均在等待中。请点击下方“作品发布任务”卡片进入对应工作入口。",
+      "request_id": "e50aae1a-552e-42bd-a702-0e7647d7daa0",
+      "refs": [
+        {
+          "key": "work:job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+          "id": "job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+          "title": "一边赛博修仙，一边卖家电！AI短剧开始冲双11业绩了？",
+          "stage": "publish"
+        }
+      ],
+      "cards": [
+        {
+          "key": "work:job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+          "id": "job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+          "title": "一边赛博修仙，一边卖家电！AI短剧开始冲双11业绩了？",
+          "cover_url": "/api/studio/cover/job_1cbdc457-225d-45aa-a68b-83a35e1c2b77/cover_4x3/a98cdc50767a8d0808bacd4dcfaf54d6056e26f82be41de2a808ece09dd6644e",
+          "stages": [
+            "publish"
+          ],
+          "detail": "发布：等待中"
+        }
+      ],
+      "links": [
+        {
+          "stage": "publish",
+          "work_id": "job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+          "label": "打开作品发布任务",
+          "url": "https://topicv.replit.app/publishing?job_id=job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+          "row_key": "work:job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+          "title": "一边赛博修仙，一边卖家电！AI短剧开始冲双11业绩了？"
+        }
+      ],
+      "observed_at": "2026-11-13T02:41:28.028Z",
+      "counts": {
+        "topics": {
+          "available": true,
+          "total": 393,
+          "unlinked_pending": 366,
+          "linked": 27
+        },
+        "production": {
+          "available": true,
+          "current": 0,
+          "executing": 0,
+          "awaiting_owner": 0,
+          "waiting": 0,
+          "failures": 0,
+          "completed_records": 27
+        },
+        "workflows": {
+          "available": true,
+          "total": 30
+        },
+        "sampling": {
+          "known": true,
+          "known_total": 116,
+          "unknown_work_count": 0,
+          "no_plan": 14,
+          "collected": 101,
+          "pending": 7,
+          "due": 0,
+          "current_failed": 0,
+          "historical_failed": 3,
+          "current_unknown": 0,
+          "due_unknown": 0,
+          "unit": "sampling_task",
+          "work_count_fields": [
+            "no_plan",
+            "unknown_work_count"
+          ],
+          "observed_at": "2026-11-13T02:41:28.028Z"
+        },
+        "stages": {
+          "topics": {
+            "available": true,
+            "source": "topics",
+            "observed_at": "2026-11-13T02:41:28.142Z",
+            "scope": "complete_source",
+            "unit": "topic",
+            "status_counts": {
+              "all": 393,
+              "unlinked": 366,
+              "in_production": 0,
+              "linked": 27,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "status_labels": {
+              "all": "全部选题",
+              "unlinked": "未关联待选",
+              "in_production": "制作中",
+              "linked": "有制作关联",
+              "rejected": "已拒绝",
+              "unknown": "关联待核"
+            }
+          },
+          "production": {
+            "available": true,
+            "source": "production",
+            "observed_at": "2026-11-13T02:41:28.046Z",
+            "scope": "complete_source",
+            "unit": "work",
+            "status_counts": {
+              "all": 27,
+              "owner": 0,
+              "rework": 0,
+              "blocked": 0,
+              "running": 0,
+              "waiting": 0,
+              "done": 27,
+              "unknown": 0
+            },
+            "status_labels": {
+              "all": "全部状态",
+              "owner": "待本人",
+              "rework": "返工",
+              "blocked": "异常",
+              "running": "进行中",
+              "waiting": "等待",
+              "done": "已完成",
+              "unknown": "未知/历史"
+            }
+          },
+          "archive": {
+            "available": true,
+            "source": "pipeline",
+            "observed_at": "2026-11-13T02:41:28.028Z",
+            "scope": "complete_source",
+            "unit": "work",
+            "status_counts": {
+              "all": 30,
+              "blocked": 0,
+              "review": 0,
+              "running": 0,
+              "done": 30,
+              "unknown": 0
+            },
+            "status_labels": {
+              "all": "全部状态",
+              "blocked": "当前异常",
+              "review": "待处理",
+              "running": "进行中",
+              "done": "完成记录",
+              "unknown": "未知/历史"
+            }
+          },
+          "publish": {
+            "available": true,
+            "source": "pipeline",
+            "observed_at": "2026-11-13T02:41:28.028Z",
+            "scope": "complete_source",
+            "unit": "work",
+            "status_counts": {
+              "all": 30,
+              "blocked": 0,
+              "review": 1,
+              "running": 4,
+              "done": 12,
+              "unknown": 13
+            },
+            "status_labels": {
+              "all": "全部状态",
+              "blocked": "当前异常",
+              "review": "待处理",
+              "running": "进行中",
+              "done": "完成记录",
+              "unknown": "未知/历史"
+            }
+          },
+          "analysis": {
+            "available": true,
+            "source": "pipeline",
+            "observed_at": "2026-11-13T02:41:28.028Z",
+            "scope": "complete_source",
+            "unit": "work",
+            "status_counts": {
+              "all": 30,
+              "blocked": 0,
+              "due": 0,
+              "pending": 3,
+              "done": 11,
+              "historical": 2,
+              "unknown": 1,
+              "no_plan": 14
+            },
+            "status_labels": {
+              "all": "全部状态",
+              "blocked": "当前失败",
+              "due": "已到期",
+              "pending": "待采样",
+              "done": "完成记录",
+              "historical": "历史缺失",
+              "unknown": "待核对",
+              "no_plan": "暂无适用采样"
+            }
+          }
+        },
+        "publication_evidence": {
+          "available": true,
+          "unit": "work",
+          "observed_at": "2026-11-13T02:41:28.028Z",
+          "all_targets_reported_published": 12,
+          "all_targets_verified_public": 0,
+          "target_set_unknown": 10
+        }
+      },
+      "retrieval": {
+        "total_records": 423,
+        "provided_records": 24,
+        "note": "汇总数量覆盖完整快照；明细为按问题、上轮引用、当前关注及近期时间选出的候选，不能把候选数当作全部任务数。"
+      },
+      "fact_bytes": 172568,
+      "full_status_counts": {
+        "topics": {
+          "all": 393,
+          "unlinked": 366,
+          "in_production": 0,
+          "linked": 27,
+          "rejected": 0,
+          "unknown": 0
+        },
+        "production": {
+          "all": 27,
+          "owner": 0,
+          "rework": 0,
+          "blocked": 0,
+          "running": 0,
+          "waiting": 0,
+          "done": 27,
+          "unknown": 0
+        },
+        "archive": {
+          "all": 30,
+          "blocked": 0,
+          "review": 0,
+          "running": 0,
+          "done": 30,
+          "unknown": 0
+        },
+        "publish": {
+          "all": 30,
+          "blocked": 0,
+          "review": 1,
+          "running": 4,
+          "done": 12,
+          "unknown": 13
+        },
+        "analysis": {
+          "all": 30,
+          "blocked": 0,
+          "due": 0,
+          "pending": 3,
+          "done": 11,
+          "historical": 2,
+          "unknown": 1,
+          "no_plan": 14
+        }
+      }
+    }
+  ],
+  "clicked_actor": true,
+  "passed": true,
+  "completed_at": "2026-11-13T02:41:33.081Z"
+}

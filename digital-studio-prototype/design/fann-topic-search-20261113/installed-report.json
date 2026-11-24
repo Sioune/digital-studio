@@ -1,0 +1,212 @@
+{
+  "baseline": false,
+  "errors": [],
+  "answers": [
+    {
+      "question": "查找“OpenAI”的未关联制作选题，列出20条",
+      "ms": 2248,
+      "text": "关键词「OpenAI」 · 未关联待选 · 按采集时间从新到旧，本批 20 条（每批最多 20 条）。本次匹配 25 条（选题库 393 条），本轮已浏览 20 条，尚有 5 条未浏览。",
+      "page": {
+        "available": true,
+        "scope": "filtered_topics",
+        "query": "OpenAI",
+        "status_filter": "unlinked",
+        "source_observed_at": "2026-11-13T03:34:49.443Z",
+        "limit": 20,
+        "total": 25,
+        "library_total": 393,
+        "shown": 20,
+        "seen_current": 20,
+        "remaining": 5,
+        "has_more": true,
+        "limited": false
+      },
+      "request_id": "ec48aed3-5ba7-41e6-a99a-096c6b75e54e",
+      "refs": [
+        {
+          "key": "topic:t_a491aa90d650ab2bf91e0a7d",
+          "id": "t_a491aa90d650ab2bf91e0a7d",
+          "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_37e4452e64c861cffe83ba46",
+          "id": "t_37e4452e64c861cffe83ba46",
+          "title": "Cogent and OpenAI build cyber defense factories for enterprises",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_9092d5eb66f29547408d30e0",
+          "id": "t_9092d5eb66f29547408d30e0",
+          "title": "Singapore Airlines elevates travel & work with OpenAI technology",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_1a543055a02f9816518cc039",
+          "id": "t_1a543055a02f9816518cc039",
+          "title": "OpenAI and Poland’s NASK partner to advance AI safety and security",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_1cfb6291fa158d05a5bad0e6",
+          "id": "t_1cfb6291fa158d05a5bad0e6",
+          "title": "OpenAI acquires Orchestra Bio",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_39cad894cdd240fbe2dba606",
+          "id": "t_39cad894cdd240fbe2dba606",
+          "title": "How AT&T is rethinking in-house legal work with OpenAI",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_6400feb681472530a689e8c5",
+          "id": "t_6400feb681472530a689e8c5",
+          "title": "What FDE means at OpenAI",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_742d30efdc4090c11a97794f",
+          "id": "t_742d30efdc4090c11a97794f",
+          "title": "How Ultrafast cut incident investigation from hours to minutes at OpenAI",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_821400044d359ce7d472164d",
+          "id": "t_821400044d359ce7d472164d",
+          "title": "研究显示 OpenAI ChatGPT 占全球 AI 聊天机器人流量超 81%，断层领跑",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_95dedf578de78f3ec264f66e",
+          "id": "t_95dedf578de78f3ec264f66e",
+          "title": "OpenAI models are coming to Google Cloud",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_1e3ebf94e41ebe19793bfa16",
+          "id": "t_1e3ebf94e41ebe19793bfa16",
+          "title": "Retell uses OpenAI models to help power 100M monthly calls",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_7e73eebe3e909303c4c59a7d",
+          "id": "t_7e73eebe3e909303c4c59a7d",
+          "title": "How Fanatics and OpenAI streamline the fan experience",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_a395c7da350b5086cc15f6b6",
+          "id": "t_a395c7da350b5086cc15f6b6",
+          "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_c417f8e3d39d0b893c07541b",
+          "id": "t_c417f8e3d39d0b893c07541b",
+          "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_a0a44ed09dc9a1089b4e099f",
+          "id": "t_a0a44ed09dc9a1089b4e099f",
+          "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_a8e215d1c3fca63aee0ffd81",
+          "id": "t_a8e215d1c3fca63aee0ffd81",
+          "title": "Franklin Templeton uses OpenAI to support investment research",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_db9792e954d447010915e606",
+          "id": "t_db9792e954d447010915e606",
+          "title": "Merge builds product and business tools with OpenAI technology",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_fcf363d4403de62b351e27cf",
+          "id": "t_fcf363d4403de62b351e27cf",
+          "title": "OpenAI CEO 奥尔特曼警示：未来人类可能无法从 AI 手中夺回控制权",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_1be4fdd8e6ca80f0ec012771",
+          "id": "t_1be4fdd8e6ca80f0ec012771",
+          "title": "OpenAI to acquire Pierre Computer Company, Inc.",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_277870ffc8d71544c0465c13",
+          "id": "t_277870ffc8d71544c0465c13",
+          "title": "Scaling Git at OpenAI",
+          "stage": "topics"
+        }
+      ],
+      "full_match_count": 25
+    },
+    {
+      "question": "下一批选题",
+      "ms": 2298,
+      "text": "关键词「OpenAI」 · 未关联待选 · 按采集时间从新到旧，本批 5 条（每批最多 20 条）。本次匹配 25 条（选题库 393 条），本轮已浏览 25 条，尚有 0 条未浏览。",
+      "page": {
+        "available": true,
+        "scope": "filtered_topics",
+        "query": "OpenAI",
+        "status_filter": "unlinked",
+        "source_observed_at": "2026-11-13T03:34:52.318Z",
+        "limit": 20,
+        "total": 25,
+        "library_total": 393,
+        "shown": 5,
+        "seen_current": 25,
+        "remaining": 0,
+        "has_more": false,
+        "limited": false
+      },
+      "request_id": "30a25802-32b5-4c2f-adeb-23b8439c4532",
+      "refs": [
+        {
+          "key": "topic:t_945f879ef3a469b4aebe760c",
+          "id": "t_945f879ef3a469b4aebe760c",
+          "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_019edb616369c3322f4c44a5",
+          "id": "t_019edb616369c3322f4c44a5",
+          "title": "原 Uber 总裁 Jill Hazelbaker 加入 OpenAI：美国政界出身，担任首席企业事务官",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_0d297090385ad5a7245151aa",
+          "id": "t_0d297090385ad5a7245151aa",
+          "title": "Preparing our next security sprint to harden OpenAI",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_10f08c7ebe2e818c655b310a",
+          "id": "t_10f08c7ebe2e818c655b310a",
+          "title": "Cloudflare links vulnerability discovery to defense with OpenAI",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_34e7d62615202d0de65fe802",
+          "id": "t_34e7d62615202d0de65fe802",
+          "title": "How Cisco defends at machine speed with OpenAI",
+          "stage": "topics"
+        }
+      ],
+      "full_match_count": 25
+    }
+  ],
+  "graph": {
+    "observed_at": "2026-11-13T03:34:54.721Z",
+    "total": 25,
+    "shown": 25,
+    "query": "OpenAI",
+    "status": "unlinked"
+  },
+  "passed": true
+}

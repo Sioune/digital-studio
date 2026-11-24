@@ -1,0 +1,50 @@
+{
+  "base": "http://127.0.0.1:18810/",
+  "answers": [
+    {
+      "question": "现在有多少在制作？请区分当前制作和已经完成的记录。",
+      "status": 200,
+      "ms": 5051,
+      "request_id": "631444e1-f3db-473b-b5c4-f9740a9c11b0",
+      "text": "当前制作任务为 0 条。已完成的制作记录为 27 条，属于历史完成记录，不计入正在制作。制作屏之所以仍可能显示作品，是因为当前制作为空时会展示这些已完成记录供回看。",
+      "refs": [],
+      "counts": null,
+      "view": "工作室全景",
+      "feed_times": {
+        "pipeline": "2026-11-13T00:08:33.980Z",
+        "topics": "2026-11-13T00:08:33.790Z",
+        "production": "2026-11-13T00:08:33.690Z"
+      }
+    },
+    {
+      "question": "给我最近的两个选题，并提供可以打开的任务入口。",
+      "status": 200,
+      "ms": 7087,
+      "request_id": "2717c3fa-4ca1-40f2-87d1-f54d5015ad59",
+      "text": "按已提供记录的制作更新时间，最近两条选题是：\n1. OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告（制作记录更新于 11月12日 20:14）\n2. 实测 MiniMax H3 Image：GPT 的效果加上 MJ 的审美，居然被它开源了（制作记录更新于 11月12日 20:14）\n\n两条均为历史完成的制作记录；可点击下方“制作”任务卡片进入对应原站任务。",
+      "refs": [
+        {
+          "key": "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+          "id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+          "title": "OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告",
+          "stage": "production"
+        },
+        {
+          "key": "work:job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+          "id": "job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+          "title": "实测 MiniMax H3 Image：GPT 的效果加上 MJ 的审美，居然被它开源了",
+          "stage": "production"
+        }
+      ],
+      "counts": null,
+      "view": "工作室全景",
+      "feed_times": {
+        "pipeline": "2026-11-13T00:08:39.427Z",
+        "topics": "2026-11-13T00:08:39.119Z",
+        "production": "2026-11-13T00:08:39.210Z"
+      }
+    }
+  ],
+  "errors": [],
+  "completed_at": "2026-11-13T00:08:44.930Z"
+}

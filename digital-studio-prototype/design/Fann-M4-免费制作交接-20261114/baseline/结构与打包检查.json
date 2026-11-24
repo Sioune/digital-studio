@@ -1,0 +1,50 @@
+{
+  "captured_date": "2026-11-14",
+  "source": "dist/fann-3d.glb",
+  "bytes": 15425912,
+  "sha256": "0d3c516e1656973827d63f6101acc345e486d06d09d371562c1b57d8cc4a1063",
+  "generator": "Khronos glTF Blender I/O v5.1.20",
+  "meshes": 1,
+  "skins": [
+    {
+      "name": "Fann_Rig",
+      "joints": 53
+    }
+  ],
+  "morph_targets": 0,
+  "clips": [
+    {
+      "name": "Fann_Tech_Walk_InPlace",
+      "channels": 159
+    },
+    {
+      "name": "Fann_Tech_Idle",
+      "channels": 159
+    },
+    {
+      "name": "Fann_Talk",
+      "channels": 159
+    }
+  ],
+  "existing_three_revision": "183",
+  "source_inspection": {
+    "host": "Windows",
+    "blender": "5.1.2",
+    "files": [
+      {
+        "file": "editable-source/Fann-clean-assembled.blend",
+        "objects": 24,
+        "file_images": 13,
+        "packed_file_images": 13
+      },
+      {
+        "file": "editable-source/Fann-clean-pbr-v2.blend",
+        "file_images": 5,
+        "packed_file_images": 5
+      }
+    ],
+    "saved_or_modified": false
+  },
+  "mac_validation": "pending",
+  "user_visual_approval": "pending"
+}

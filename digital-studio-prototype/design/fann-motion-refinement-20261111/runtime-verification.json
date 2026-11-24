@@ -1,0 +1,212 @@
+{
+  "tested_at": "2026-11-10T21:36:01.954Z",
+  "actual_css_transition": "left 2.2s ease-in-out",
+  "view": "same orthographic camera and light settings in two panes",
+  "paused_phase_preserved": true,
+  "paused_css_position_preserved": true,
+  "planted_phase": 0.9375,
+  "planted_yaw": 1.5707963267948966,
+  "stayed_in_room": true,
+  "click_query_dialog": true,
+  "idle_dialog_returns_to_listening": true,
+  "per_reply_gesture_returns_to_listening": true,
+  "rendered_canvases": 2,
+  "page_errors": [],
+  "trace": [
+    {
+      "mode": "idle",
+      "phase": 0,
+      "total": 0,
+      "yaw": 3.141592653589793,
+      "x": 381,
+      "height": 244.796875,
+      "weights": {
+        "idle": 1,
+        "walk": 0,
+        "talk": 0
+      }
+    },
+    {
+      "mode": "start",
+      "phase": 0.09097798638386778,
+      "total": 0.09097798638386778,
+      "yaw": 1.5707963267948966,
+      "x": 396.8125,
+      "height": 244.796875,
+      "weights": {
+        "idle": 0.047122720770327864,
+        "walk": 0.9528772792296721,
+        "talk": 0
+      }
+    },
+    {
+      "mode": "walk",
+      "phase": 0.37586853860765923,
+      "total": 0.37586853860765923,
+      "yaw": 1.5707963267948966,
+      "x": 446.328125,
+      "height": 244.796875,
+      "weights": {
+        "idle": 0.002218701124598099,
+        "walk": 0.9977812988754019,
+        "talk": 0
+      }
+    },
+    {
+      "mode": "walk",
+      "phase": 0.8110705465961017,
+      "total": 0.8110705465961017,
+      "yaw": 1.5707963267948966,
+      "x": 521.96875,
+      "height": 244.796875,
+      "weights": {
+        "idle": 0.00010737677288252812,
+        "walk": 0.9998926232271175,
+        "talk": 0
+      }
+    },
+    {
+      "mode": "walk",
+      "phase": 0.27971505550825837,
+      "total": 1.2797150555082584,
+      "yaw": 1.5707963267948966,
+      "x": 603.421875,
+      "height": 244.796875,
+      "weights": {
+        "idle": 0.000003830558281459062,
+        "walk": 0.9999961694417185,
+        "talk": 0
+      }
+    },
+    {
+      "mode": "walk",
+      "phase": 0.5546267969725542,
+      "total": 1.5546267969725542,
+      "yaw": 1.5707963267948966,
+      "x": 651.203125,
+      "height": 244.796875,
+      "weights": {
+        "idle": 1.5718642221163037e-7,
+        "walk": 0.9999998428135778,
+        "talk": 0
+      }
+    },
+    {
+      "mode": "walk",
+      "phase": 0.5911258705613389,
+      "total": 1.591125870561339,
+      "yaw": 1.5707963267948966,
+      "x": 659.765625,
+      "height": 244.796875,
+      "weights": {
+        "idle": 6.825603371396483e-8,
+        "walk": 0.9999999317439663,
+        "talk": 0
+      }
+    },
+    {
+      "mode": "walk",
+      "phase": 0.5911258705613389,
+      "total": 1.591125870561339,
+      "yaw": 1.5707963267948966,
+      "x": 659.765625,
+      "height": 244.796875,
+      "weights": {
+        "idle": 6.825603371396483e-8,
+        "walk": 0.9999999317439663,
+        "talk": 0
+      }
+    },
+    {
+      "mode": "settle",
+      "phase": 0.908155531084023,
+      "total": 1.908155531084023,
+      "yaw": 1.5707963267948966,
+      "x": 662.9375,
+      "height": 244.796875,
+      "weights": {
+        "idle": 2.963924028431819e-8,
+        "walk": 0.9999999703607597,
+        "talk": 0
+      }
+    },
+    {
+      "mode": "plant",
+      "phase": 0.9375,
+      "total": 1.9375,
+      "yaw": 1.5707963267948966,
+      "x": 662.9375,
+      "height": 244.796875,
+      "weights": {
+        "idle": 0.8753817269437275,
+        "walk": 0.12461827305627253,
+        "talk": 0
+      }
+    },
+    {
+      "mode": "turn",
+      "phase": 0.9375,
+      "total": 1.9375,
+      "yaw": 3.141592653589793,
+      "x": 662.9375,
+      "height": 244.796875,
+      "weights": {
+        "idle": 1,
+        "walk": 0,
+        "talk": 0
+      }
+    }
+  ],
+  "review_sequence": [
+    {
+      "elapsed": 1811,
+      "mode": "walk",
+      "phase": 0.9043532674312287,
+      "yaw": 4.71238898038469,
+      "files": [
+        "runtime-sequence-00-official.png",
+        "runtime-sequence-00-candidate.png"
+      ]
+    },
+    {
+      "elapsed": 2864,
+      "mode": "settle",
+      "phase": 0.22984890325408713,
+      "yaw": 4.71238898038469,
+      "files": [
+        "runtime-sequence-01-official.png",
+        "runtime-sequence-01-candidate.png"
+      ]
+    },
+    {
+      "elapsed": 3130,
+      "mode": "plant",
+      "phase": 0.4375,
+      "yaw": 4.71238898038469,
+      "files": [
+        "runtime-sequence-02-official.png",
+        "runtime-sequence-02-candidate.png"
+      ]
+    },
+    {
+      "elapsed": 3797,
+      "mode": "turn",
+      "phase": 0.4375,
+      "yaw": 4.637238980384686,
+      "files": [
+        "runtime-sequence-03-official.png",
+        "runtime-sequence-03-candidate.png"
+      ]
+    },
+    {
+      "elapsed": 4614,
+      "mode": "idle",
+      "phase": 0.4375,
+      "yaw": 3.141592653589793,
+      "files": [
+        "runtime-sequence-04-official.png",
+        "runtime-sequence-04-candidate.png"
+      ]
+    }
+  ]
+}

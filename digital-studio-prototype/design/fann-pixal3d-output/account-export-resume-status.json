@@ -1,0 +1,7 @@
+{
+  "phase": "export_failed",
+  "state_path": "/home/user/app/tmp/state_1794233204977_8764.npz",
+  "session_id": "fann_e5c86b09bd6f4c3ba7859d6bd61625e1",
+  "error_type": "AppError",
+  "diagnostic": "The requested GPU duration (240s) is larger than the maximum allowed"
+}

@@ -1,0 +1,73 @@
+{
+  "scope": "source ankle-bone height and speed heuristics, not verified sole contact; horizontal endpoint drift per qualifying window, same scene coordinates and proportional source scale",
+  "thresholds": {
+    "height_above_lowest": 0.015,
+    "per_frame_horizontal": 0.005,
+    "min_frames": 3
+  },
+  "windows": [
+    {
+      "side": "foot_left",
+      "start": 64,
+      "end": 75,
+      "samples": 12,
+      "source_horizontal": 0.029144857890424758,
+      "fann_horizontal": 0.01733001602487619,
+      "scaled_source_horizontal": 0.017054285245182564
+    },
+    {
+      "side": "foot_left",
+      "start": 100,
+      "end": 105,
+      "samples": 6,
+      "source_horizontal": 0.0039560166741347096,
+      "fann_horizontal": 0.005731429890266879,
+      "scaled_source_horizontal": 0.002314886456096167
+    },
+    {
+      "side": "foot_left",
+      "start": 108,
+      "end": 110,
+      "samples": 3,
+      "source_horizontal": 0.007153831503801282,
+      "fann_horizontal": 0.002557013621012757,
+      "scaled_source_horizontal": 0.004186106637421052
+    },
+    {
+      "side": "foot_right",
+      "start": 50,
+      "end": 56,
+      "samples": 7,
+      "source_horizontal": 0.00843605576176715,
+      "fann_horizontal": 0.007589873471559809,
+      "scaled_source_horizontal": 0.004936407713715776
+    },
+    {
+      "side": "foot_right",
+      "start": 81,
+      "end": 87,
+      "samples": 7,
+      "source_horizontal": 0.006057825592207492,
+      "fann_horizontal": 0.013360781757197166,
+      "scaled_source_horizontal": 0.0035447723232514233
+    },
+    {
+      "side": "foot_right",
+      "start": 89,
+      "end": 91,
+      "samples": 3,
+      "source_horizontal": 0.008653698828396192,
+      "fann_horizontal": 0.0015257877230437135,
+      "scaled_source_horizontal": 0.0050637628359772365
+    },
+    {
+      "side": "foot_right",
+      "start": 116,
+      "end": 129,
+      "samples": 14,
+      "source_horizontal": 0.019956605028880317,
+      "fann_horizontal": 0.01882568256728856,
+      "scaled_source_horizontal": 0.011677724968416703
+    }
+  ]
+}

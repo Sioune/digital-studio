@@ -1,0 +1,26 @@
+{
+  "errors": [],
+  "source": {
+    "observed_at": "2026-11-12T21:54:56.004Z",
+    "pipeline_observed_at": "2026-11-12T21:54:57.157Z",
+    "feeds": {
+      "pipeline": {
+        "known": true,
+        "observed_at": "2026-11-12T21:54:57.157Z"
+      },
+      "topics": {
+        "known": true,
+        "observed_at": "2026-11-12T21:54:56.004Z"
+      },
+      "production": {
+        "known": true,
+        "observed_at": "2026-11-12T21:54:56.085Z"
+      }
+    },
+    "works": 30,
+    "topics": 365,
+    "production": 27
+  },
+  "passed": true,
+  "completed_at": "2026-11-12T21:54:58.777Z"
+}

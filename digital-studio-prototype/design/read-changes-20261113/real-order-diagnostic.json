@@ -1,0 +1,601 @@
+[
+  {
+    "topics": "2026-11-12T23:43:46.074Z",
+    "production": "2026-11-12T23:43:46.162Z",
+    "changed": 27,
+    "first": [
+      {
+        "id": "t_645655827833cc3205ca9e36",
+        "before_label": "待处理 · 交付完成，待发布",
+        "after_label": "待处理 · 交付完成，待发布 · 预览已通过，待接续",
+        "before_job": {
+          "job_id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+          "topic_id": "t_645655827833cc3205ca9e36",
+          "workspace_section": "completed",
+          "workspace_sections": [
+            "completed"
+          ],
+          "workspace_badge": "交付完成，待发布",
+          "status": "approved",
+          "status_label": "口播稿已批准",
+          "label": "交付完成，待发布",
+          "updated_at": "2026-11-12T20:14:21.317Z",
+          "status_updated_at": "2026-11-12T20:14:21.317Z",
+          "production_url": "https://topicv.replit.app/production?job=job_937888e2-8a6c-4e2e-b928-d71d28f76ab9"
+        },
+        "after_job": {
+          "job_id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+          "topic_id": "t_645655827833cc3205ca9e36",
+          "workspace_section": "completed",
+          "workspace_sections": [
+            "completed"
+          ],
+          "workspace_badge": "交付完成，待发布",
+          "status": "approved",
+          "status_label": "口播稿已批准",
+          "label": "交付完成，待发布",
+          "updated_at": "2026-11-12T20:14:21.317Z",
+          "status_updated_at": "2026-11-12T20:14:21.317Z",
+          "production_url": "https://topicv.replit.app/production?job=job_937888e2-8a6c-4e2e-b928-d71d28f76ab9"
+        },
+        "production": {
+          "id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+          "title": "OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告",
+          "updated_at": "2026-11-12T20:14:21.317Z",
+          "stages": {
+            "topics": {
+              "state": "done",
+              "active": false,
+              "updated_at": "2026-11-11T02:17:58.683Z",
+              "reason": "production_job_created_for_topic",
+              "next_step": null,
+              "source": [
+                "production_jobs",
+                "dispositions"
+              ]
+            },
+            "production": {
+              "state": "done",
+              "active": false,
+              "updated_at": "2026-11-12T20:14:21.317Z",
+              "reason": "package_review_approved",
+              "next_step": null,
+              "source": [
+                "production_jobs",
+                "production_milestones",
+                "production_stages",
+                "grok_production_leases",
+                "grok_production_events",
+                "grok_production_artifacts"
+              ],
+              "nodes": [
+                {
+                  "node": "source",
+                  "label": "来源核验",
+                  "state": "done",
+                  "raw_status": "approved",
+                  "reason": "node_approved",
+                  "updated_at": "2026-11-11T03:43:42.112Z"
+                },
+                {
+                  "node": "script",
+                  "label": "口播稿",
+                  "state": "done",
+                  "raw_status": "approved",
+                  "reason": "node_approved",
+                  "updated_at": "2026-11-11T03:43:47.867Z"
+                },
+                {
+                  "node": "cover",
+                  "label": "封面",
+                  "state": "not_started",
+                  "raw_status": null,
+                  "reason": "no_milestone_recorded_for_current_revision",
+                  "updated_at": null
+                },
+                {
+                  "node": "video",
+                  "label": "视频",
+                  "state": "not_started",
+                  "raw_status": null,
+                  "reason": "no_milestone_recorded_for_current_revision",
+                  "updated_at": null
+                },
+                {
+                  "node": "promotion",
+                  "label": "宣发文案",
+                  "state": "not_started",
+                  "raw_status": null,
+                  "reason": "no_milestone_recorded_for_current_revision",
+                  "updated_at": null
+                },
+                {
+                  "node": "delivery",
+                  "label": "交付",
+                  "state": "not_started",
+                  "raw_status": null,
+                  "reason": "no_milestone_recorded_for_current_revision",
+                  "updated_at": null
+                }
+              ]
+            },
+            "archive": {
+              "state": "done",
+              "active": false,
+              "updated_at": "2026-11-12T20:14:20.058Z",
+              "reason": "ready_for_publication",
+              "next_step": null,
+              "source": [
+                "warehouse_items",
+                "warehouse_files",
+                "grok_package_reviews",
+                "grok_production_artifacts"
+              ],
+              "version_match": "verified"
+            },
+            "publish": {
+              "state": "cancelled",
+              "active": false,
+              "updated_at": "2026-11-12T15:22:46.250Z",
+              "reason": "all_platform_tasks_cancelled",
+              "next_step": null,
+              "source": [
+                "publication_tasks",
+                "publication_receipts",
+                "publication_events",
+                "release_packages",
+                "publishing_plans"
+              ]
+            },
+            "analysis": {
+              "state": "unknown",
+              "active": false,
+              "updated_at": null,
+              "reason": null,
+              "next_step": null
+            }
+          },
+          "publish": {
+            "updated_at": "2026-11-12T15:22:46.250Z",
+            "target_platforms": [],
+            "recorded_target_platforms": [],
+            "platforms": [
+              {
+                "name": "bilibili",
+                "status": "unknown",
+                "conflict": false,
+                "reported_status": "cancelled",
+                "evidence_level": "none",
+                "updated_at": "2026-11-12T15:22:26.376Z",
+                "official_evidence_verified": false,
+                "external_post_id": null,
+                "platform_url": null,
+                "published_at": null
+              },
+              {
+                "name": "douyin",
+                "status": "unknown",
+                "conflict": false,
+                "reported_status": "cancelled",
+                "evidence_level": "none",
+                "updated_at": "2026-11-12T15:22:46.250Z",
+                "official_evidence_verified": false,
+                "external_post_id": null,
+                "platform_url": null,
+                "published_at": null
+              },
+              {
+                "name": "kuaishou",
+                "status": "unknown",
+                "conflict": false,
+                "reported_status": "cancelled",
+                "evidence_level": "none",
+                "updated_at": "2026-11-12T15:22:37.246Z",
+                "official_evidence_verified": false,
+                "external_post_id": null,
+                "platform_url": null,
+                "published_at": null
+              },
+              {
+                "name": "wechat_channels",
+                "status": "unknown",
+                "conflict": false,
+                "reported_status": "cancelled",
+                "evidence_level": "none",
+                "updated_at": "2026-11-12T15:22:09.161Z",
+                "official_evidence_verified": false,
+                "external_post_id": null,
+                "platform_url": null,
+                "published_at": null
+              }
+            ],
+            "entry": {
+              "url": "https://topicv.replit.app/publishing?job_id=job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+              "work_id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+              "identity_type": "job_id",
+              "identity_value": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9"
+            }
+          },
+          "analysis": {
+            "kind": "publication_sampling",
+            "status": "unknown",
+            "updated_at": "2026-11-12T20:14:26.691Z",
+            "reason": null,
+            "next_step": null,
+            "source_state": "not_applicable",
+            "source_reason": "nothing_published_yet",
+            "source_updated_at": null,
+            "collection_tasks_status": "known",
+            "collection_tasks": [],
+            "collection_summary": {
+              "total": 0,
+              "pending": 0,
+              "in_progress": 0,
+              "collected": 0,
+              "failed": 0,
+              "missed": 0,
+              "cancelled": 0,
+              "unknown": 0,
+              "current": 0,
+              "current_unknown": 0,
+              "due": 0,
+              "due_unknown": 0,
+              "next_due_at": null,
+              "windows": []
+            },
+            "historical_samples": {
+              "count": 0,
+              "is_current_work": false
+            },
+            "sample_series": [],
+            "records": []
+          },
+          "cover_url": "/api/studio/cover/job_937888e2-8a6c-4e2e-b928-d71d28f76ab9/cover_4x3/e56919bcc38ed315de4cacd8e497364c67deda45c0d6f6c888233234d4afbfd0",
+          "production_detail": {
+            "kind": "production_facts",
+            "work_id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+            "observed_at": "2026-11-12T23:43:46.474Z",
+            "revision": 1,
+            "next_step": null,
+            "nodes_status": "known",
+            "nodes": [
+              {
+                "node": "source",
+                "label": "来源核验",
+                "state": "done",
+                "raw_status": "approved",
+                "reason": "node_approved",
+                "artifact_version": 1,
+                "artifact_hash": "7f3329505b4208af605ca3d50081151754b5e3fe735ff60fff98d4c9373e9fdc",
+                "updated_at": "2026-11-11T03:43:42.112Z",
+                "basis": "production_milestones"
+              },
+              {
+                "node": "script",
+                "label": "口播稿",
+                "state": "done",
+                "raw_status": "approved",
+                "reason": "node_approved",
+                "artifact_version": 1,
+                "artifact_hash": "7f3329505b4208af605ca3d50081151754b5e3fe735ff60fff98d4c9373e9fdc",
+                "updated_at": "2026-11-11T03:43:47.867Z",
+                "basis": "production_milestones"
+              },
+              {
+                "node": "cover",
+                "label": "封面",
+                "state": "not_started",
+                "raw_status": null,
+                "reason": "no_milestone_recorded_for_current_revision",
+                "artifact_version": null,
+                "artifact_hash": null,
+                "updated_at": null,
+                "basis": "none"
+              },
+              {
+                "node": "video",
+                "label": "视频",
+                "state": "not_started",
+                "raw_status": null,
+                "reason": "no_milestone_recorded_for_current_revision",
+                "artifact_version": null,
+                "artifact_hash": null,
+                "updated_at": null,
+                "basis": "none"
+              },
+              {
+                "node": "promotion",
+                "label": "宣发文案",
+                "state": "not_started",
+                "raw_status": null,
+                "reason": "no_milestone_recorded_for_current_revision",
+                "artifact_version": null,
+                "artifact_hash": null,
+                "updated_at": null,
+                "basis": "none"
+              },
+              {
+                "node": "delivery",
+                "label": "交付",
+                "state": "not_started",
+                "raw_status": null,
+                "reason": "no_milestone_recorded_for_current_revision",
+                "artifact_version": null,
+                "artifact_hash": null,
+                "updated_at": null,
+                "basis": "none"
+              }
+            ],
+            "preview": {
+              "status": "known",
+              "stage": "voice_review",
+              "projection_state": "projected",
+              "projection_reason": null,
+              "owner_decision": "approve",
+              "decided_at": "2026-11-12T17:01:14.907Z",
+              "artifact_sha256": "194952b6b07b3054b2dea37fa349cb1a74545530b3bbcb5ccca49fed6d862745",
+              "reviews": [
+                {
+                  "review_id": "human_preview_feedback_25c467072e9aa21755ae077f23f6df56d70f5ebfc2aa5b89c2e50e18c18ce92e",
+                  "revision": 1,
+                  "owner_decision": "approve",
+                  "created_at": "2026-11-12T17:01:14.907Z",
+                  "evidence_level": "owner_decision"
+                },
+                {
+                  "review_id": "human_preview_feedback_fb59156a26e986628ad28e7167f69cc1a8bea90271c2430901702f031bcba30a",
+                  "revision": 1,
+                  "owner_decision": "approve",
+                  "created_at": "2026-11-12T16:25:38.164Z",
+                  "evidence_level": "owner_decision"
+                },
+                {
+                  "review_id": "human_preview_feedback_4256486bd94acdd76b1557bfdd38ac239df3dd10ea20b746cb6bec6a55c5974d",
+                  "revision": 1,
+                  "owner_decision": "approve",
+                  "created_at": "2026-11-12T10:23:26.083Z",
+                  "evidence_level": "owner_decision"
+                },
+                {
+                  "review_id": "human_preview_feedback_61ec59b8e3e3e30e37f03a38c50ab3e91545318311c40008cb96b5830aa34e90",
+                  "revision": 1,
+                  "owner_decision": "approve",
+                  "created_at": "2026-11-11T04:56:32.039Z",
+                  "evidence_level": "owner_decision"
+                }
+              ]
+            },
+            "packaging": {
+              "status": "known",
+              "state": "approved",
+              "reason": null,
+              "missing_kinds_status": "known",
+              "missing_kinds": [],
+              "owner_decision": "approve",
+              "decided_at": "2026-11-12T20:14:21.317Z",
+              "package_hash": "7c774912aa405dfe9d3d1845c0f8adcd98e6049ca7190caee7c242004b6ad8c5",
+              "version_relation": "current_package"
+            },
+            "deliverables": {
+              "status": "known",
+              "items": [
+                {
+                  "artifact_id": null,
+                  "kind": "promotion",
+                  "state": "verified",
+                  "bound_revision": null,
+                  "sha256": "6df29fd0f035237112b8093f67445e9939955a510d8b4a9c7a32f589f690670a",
+                  "byte_size": 2551,
+                  "created_at": "2026-11-12T17:06:12.740Z",
+                  "verified_at": "2026-11-12T17:06:12.740Z",
+                  "evidence_level": "executor_reported_site_verified_hash"
+                },
+                {
+                  "artifact_id": null,
+                  "kind": "cover_4x3",
+                  "state": "verified",
+                  "bound_revision": null,
+                  "sha256": "e56919bcc38ed315de4cacd8e497364c67deda45c0d6f6c888233234d4afbfd0",
+                  "byte_size": 1637897,
+                  "created_at": "2026-11-12T17:06:09.619Z",
+                  "verified_at": "2026-11-12T17:06:11.596Z",
+                  "evidence_level": "executor_reported_site_verified_hash"
+                },
+                {
+                  "artifact_id": null,
+                  "kind": "cover_3x4",
+                  "state": "verified",
+                  "bound_revision": null,
+                  "sha256": "4e643a7add909fe3538452509234ede61e7fed2b0430f10eb74260df26c766e3",
+                  "byte_size": 1581759,
+                  "created_at": "2026-11-12T17:06:06.309Z",
+                  "verified_at": "2026-11-12T17:06:08.372Z",
+                  "evidence_level": "executor_reported_site_verified_hash"
+                },
+                {
+                  "artifact_id": null,
+                  "kind": "video_final",
+                  "state": "verified",
+                  "bound_revision": null,
+                  "sha256": "194952b6b07b3054b2dea37fa349cb1a74545530b3bbcb5ccca49fed6d862745",
+                  "byte_size": 10528490,
+                  "created_at": "2026-11-12T16:38:35.206Z",
+                  "verified_at": "2026-11-12T16:38:39.089Z",
+                  "evidence_level": "executor_reported_site_verified_hash"
+                },
+                {
+                  "artifact_id": null,
+                  "kind": "video_draft",
+                  "state": "verified",
+                  "bound_revision": null,
+                  "sha256": "be5036b3f1c8084ed1b90dbf5998294208aa42f873f2bae54a136adaf88d2376",
+                  "byte_size": 10528441,
+                  "created_at": "2026-11-12T16:11:05.149Z",
+                  "verified_at": "2026-11-12T16:11:07.920Z",
+                  "evidence_level": "executor_reported_site_verified_hash"
+                }
+              ]
+            },
+            "execution": {
+              "status": "known",
+              "state": "released",
+              "active": false,
+              "phase": "package_ready",
+              "phase_at": "2026-11-12T17:06:14.628Z",
+              "events": [
+                {
+                  "phase": "package_ready",
+                  "status": "done",
+                  "blocked_reason": null,
+                  "next_node": null,
+                  "occurred_at": "2026-11-12T17:06:14.467Z",
+                  "received_at": "2026-11-12T17:06:14.628Z",
+                  "evidence_level": "executor_reported"
+                },
+                {
+                  "phase": "package_ready",
+                  "status": "started",
+                  "blocked_reason": null,
+                  "next_node": null,
+                  "occurred_at": "2026-11-12T17:06:04.868Z",
+                  "received_at": "2026-11-12T17:06:05.019Z",
+                  "evidence_level": "executor_reported"
+                },
+                {
+                  "phase": "voice_swap",
+                  "status": "done",
+                  "blocked_reason": null,
+                  "next_node": null,
+                  "occurred_at": "2026-11-12T16:38:49.629Z",
+                  "received_at": "2026-11-12T16:38:49.853Z",
+                  "evidence_level": "executor_reported"
+                },
+                {
+                  "phase": "voice_swap",
+                  "status": "started",
+                  "blocked_reason": null,
+                  "next_node": null,
+                  "occurred_at": "2026-11-12T16:38:33.424Z",
+                  "received_at": "2026-11-12T16:38:33.650Z",
+                  "evidence_level": "executor_reported"
+                },
+                {
+                  "phase": "voice_swap",
+                  "status": "started",
+                  "blocked_reason": null,
+                  "next_node": null,
+                  "occurred_at": "2026-11-12T16:36:34.206Z",
+                  "received_at": "2026-11-12T16:36:34.423Z",
+                  "evidence_level": "executor_reported"
+                },
+                {
+                  "phase": "edit_compose",
+                  "status": "done",
+                  "blocked_reason": null,
+                  "next_node": null,
+                  "occurred_at": "2026-11-12T16:11:03.390Z",
+                  "received_at": "2026-11-12T16:11:03.601Z",
+                  "evidence_level": "executor_reported"
+                },
+                {
+                  "phase": "edit_compose",
+                  "status": "progress",
+                  "blocked_reason": null,
+                  "next_node": null,
+                  "occurred_at": "2026-11-12T16:11:01.738Z",
+                  "received_at": "2026-11-12T16:11:01.952Z",
+                  "evidence_level": "executor_reported"
+                },
+                {
+                  "phase": "edit_compose",
+                  "status": "done",
+                  "blocked_reason": null,
+                  "next_node": null,
+                  "occurred_at": "2026-11-11T03:58:47.804Z",
+                  "received_at": "2026-11-11T03:58:48.531Z",
+                  "evidence_level": "executor_reported"
+                },
+                {
+                  "phase": "edit_compose",
+                  "status": "progress",
+                  "blocked_reason": null,
+                  "next_node": null,
+                  "occurred_at": "2026-11-11T03:58:45.916Z",
+                  "received_at": "2026-11-11T03:58:46.646Z",
+                  "evidence_level": "executor_reported"
+                },
+                {
+                  "phase": "edit_compose",
+                  "status": "started",
+                  "blocked_reason": null,
+                  "next_node": null,
+                  "occurred_at": "2026-11-11T03:47:02.000Z",
+                  "received_at": "2026-11-11T03:47:03.016Z",
+                  "evidence_level": "executor_reported"
+                }
+              ]
+            },
+            "current_package": {
+              "status": "known",
+              "package_hash": "7c774912aa405dfe9d3d1845c0f8adcd98e6049ca7190caee7c242004b6ad8c5",
+              "review_state": "approved",
+              "archived": true,
+              "warehouse_item_id": "wh_952ba8cde550c85cb6a60a7c223ee04d",
+              "warehouse_revision": 2
+            }
+          },
+          "stage_urls": {
+            "topics": "https://topicv.replit.app/?topic=t_645655827833cc3205ca9e36",
+            "production": "https://topicv.replit.app/production?job=job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+            "archive": "https://topicv.replit.app/warehouse?item=wh_952ba8cde550c85cb6a60a7c223ee04d",
+            "publish": "https://topicv.replit.app/publishing?job_id=job_937888e2-8a6c-4e2e-b928-d71d28f76ab9"
+          },
+          "production_workspace": {
+            "section": "completed",
+            "sections": [
+              "completed"
+            ],
+            "label": "交付完成，待发布",
+            "status": "approved",
+            "status_label": "口播稿已批准",
+            "current_stage": null,
+            "current_stage_reason": "no_current_node_record",
+            "execution_condition": "approved",
+            "updated_at": "2026-11-12T20:14:21.317Z",
+            "progress": {
+              "clone": {
+                "state": "not_applicable",
+                "label": null,
+                "reason": "当前任务没有自动换声请求。",
+                "updated_at": null,
+                "binding_state": "not_applicable",
+                "waiting_label": null,
+                "retry_label": null,
+                "next_step": null
+              },
+              "preview": {
+                "state": "approved_pending",
+                "label": "预览已通过，待接续",
+                "reason": "当前修订尚无正式视频节点，预览审核暂未接续。",
+                "updated_at": null
+              },
+              "execution": {
+                "state": "not_applicable",
+                "label": null,
+                "reason": null,
+                "updated_at": "2026-11-12T20:14:21.317Z",
+                "binding_state": "not_applicable"
+              },
+              "owner_review": {
+                "state": "not_applicable",
+                "label": null,
+                "reason": "当前没有待本人审核或打回的制作关口。",
+                "updated_at": null
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+]

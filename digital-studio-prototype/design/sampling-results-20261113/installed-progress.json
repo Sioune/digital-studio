@@ -1,0 +1,174 @@
+{
+  "base": "http://127.0.0.1:18810/",
+  "errors": [],
+  "initial": {
+    "id": "job_1c3e8bfd-848b-4462-8bc2-0430ed9c5b63",
+    "title": "AI零帧起手写算子，反超DeepSeek人类手写巅峰：快了9.8%！",
+    "observed_at": "2026-11-12T20:43:58.716Z",
+    "metrics": [
+      {
+        "platform": "douyin",
+        "publication_task_id": "ptk_b8c050827c41ef0287fb7d2adb723e78",
+        "primary": {
+          "metric": "plays",
+          "label": "播放",
+          "unit": "source_count",
+          "value": 529,
+          "observed_at": "2026-11-06T21:42:06.000Z",
+          "target_hours": 48,
+          "point_count": 2,
+          "previous_value": 502,
+          "previous_observed_at": "2026-11-05T14:01:20.000Z",
+          "delta": 27
+        }
+      },
+      {
+        "platform": "wechat_channels",
+        "publication_task_id": "ptk_b1195a4d38d09582f61be4293cc3b294",
+        "primary": {
+          "metric": "plays",
+          "label": "播放",
+          "unit": "source_count",
+          "value": 272,
+          "observed_at": "2026-11-06T21:44:49.000Z",
+          "target_hours": 48,
+          "point_count": 2,
+          "previous_value": 266,
+          "previous_observed_at": "2026-11-05T14:10:55.000Z",
+          "delta": 6
+        }
+      },
+      {
+        "platform": "bilibili",
+        "publication_task_id": "ptk_df2344c54ad02b8b8150ccc0cf0964b3",
+        "primary": {
+          "metric": "plays",
+          "label": "播放",
+          "unit": "source_count",
+          "value": 127,
+          "observed_at": "2026-11-06T14:16:28.000Z",
+          "target_hours": 48,
+          "point_count": 2,
+          "previous_value": 126,
+          "previous_observed_at": "2026-11-05T13:48:20.000Z",
+          "delta": 1
+        }
+      },
+      {
+        "platform": "kuaishou",
+        "publication_task_id": "ptk_eea33133d55879a1add1e55e71b11631",
+        "primary": {
+          "metric": "plays",
+          "label": "播放",
+          "unit": "source_count",
+          "value": 332,
+          "observed_at": "2026-11-06T14:29:27.228Z",
+          "target_hours": 48,
+          "point_count": 2,
+          "previous_value": 128,
+          "previous_observed_at": "2026-11-05T13:54:02.000Z",
+          "delta": 204
+        }
+      }
+    ]
+  },
+  "answer": {
+    "status": 200,
+    "text": "作品名称：AI零帧起手写算子，反超DeepSeek人类手写巅峰：快了9.8%！\n\n四个平台最近一次计划采样的播放及相对前一次变化如下：\n- 哔哩哔哩：127，较前一次+1；采样北京时间 2026-11-06 22:16。\n- 抖音：529，较前一次+27；采样北京时间 2026-11-07 05:42。\n- 快手：332，较前一次+204；采样北京时间 2026-11-06 22:29。\n- 微信视频号：272，较前一次+6；采样北京时间 2026-11-07 05:44。\n\n这些不是现在的实时播放，而是该作品各平台计划采样任务中最近一次实际采到的指标。变化值是同一平台、同一发布任务的两次实际采样差值，不代表固定24小时增长。",
+    "request_id": "4b810a26-ca5f-4922-8ee3-d0abd85e2d0e",
+    "view_context": {
+      "surface": "detail",
+      "stage": "analysis",
+      "scope": "all",
+      "query": "",
+      "status_filter": "all",
+      "observed_at": "2026-11-12T20:43:58.716Z",
+      "displayed_keys": [
+        "work:job_1c3e8bfd-848b-4462-8bc2-0430ed9c5b63"
+      ],
+      "selected_key": "work:job_1c3e8bfd-848b-4462-8bc2-0430ed9c5b63",
+      "label": "采样工作详情",
+      "available": true,
+      "source_observed_at": "2026-11-12T20:44:03.811Z",
+      "matched_count": 1,
+      "matched_record_keys": [
+        "work:job_1c3e8bfd-848b-4462-8bc2-0430ed9c5b63"
+      ],
+      "displayed_records": [
+        {
+          "position": 1,
+          "key": "work:job_1c3e8bfd-848b-4462-8bc2-0430ed9c5b63",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        }
+      ],
+      "guide": "这是用户提问时所看的范围，统计已用本次最新来源重新计算。status_filter是当前状态标记，matched_count为筛选后完整结果数；各标记可能重叠，数量不能相加。这里/这些作品默认指本范围；明确问全工作室或其它环节时服从问题。单条搜索结果可对应这条；多条且指代不明时先澄清。屏上第几条按displayed_records的身份顺序查询最新事实，移出范围要说明变化；普通连续追问第一条优先沿用上轮回答顺序。浏览器记录不代替来源事实；available=false或未提供明细时不得推断完成、正常或零任务。",
+      "matched_records_provided": 1
+    },
+    "metrics": [
+      {
+        "platform": "douyin",
+        "primary": {
+          "metric": "plays",
+          "label": "播放",
+          "unit": "source_count",
+          "value": 529,
+          "observed_at": "2026-11-06T21:42:06.000Z",
+          "target_hours": 48,
+          "point_count": 2,
+          "previous_value": 502,
+          "previous_observed_at": "2026-11-05T14:01:20.000Z",
+          "delta": 27
+        }
+      },
+      {
+        "platform": "wechat_channels",
+        "primary": {
+          "metric": "plays",
+          "label": "播放",
+          "unit": "source_count",
+          "value": 272,
+          "observed_at": "2026-11-06T21:44:49.000Z",
+          "target_hours": 48,
+          "point_count": 2,
+          "previous_value": 266,
+          "previous_observed_at": "2026-11-05T14:10:55.000Z",
+          "delta": 6
+        }
+      },
+      {
+        "platform": "bilibili",
+        "primary": {
+          "metric": "plays",
+          "label": "播放",
+          "unit": "source_count",
+          "value": 127,
+          "observed_at": "2026-11-06T14:16:28.000Z",
+          "target_hours": 48,
+          "point_count": 2,
+          "previous_value": 126,
+          "previous_observed_at": "2026-11-05T13:48:20.000Z",
+          "delta": 1
+        }
+      },
+      {
+        "platform": "kuaishou",
+        "primary": {
+          "metric": "plays",
+          "label": "播放",
+          "unit": "source_count",
+          "value": 332,
+          "observed_at": "2026-11-06T14:29:27.228Z",
+          "target_hours": 48,
+          "point_count": 2,
+          "previous_value": 128,
+          "previous_observed_at": "2026-11-05T13:54:02.000Z",
+          "delta": 204
+        }
+      }
+    ]
+  },
+  "passed": true,
+  "completed_at": "2026-11-12T20:44:11.822Z"
+}

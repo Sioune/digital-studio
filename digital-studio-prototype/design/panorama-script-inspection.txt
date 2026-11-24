@@ -1,0 +1,170 @@
+
+const data={input:{name:'选题与需求',state:'● 示例运行中',summary:'收集需求、整理参考信息，并为任务建立明确的输入。',task:'确定视频选题方向',up:'需求输入',next:'中央调度'},dispatch:{name:'中央调度',state:'● 示例运行中',summary:'根据任务类型与依赖，把工作分配到相应的生产工位。',task:'拆分并分配任务',up:'选题与需求',next:'内容生产'},create:{name:'内容生产',state:'● 示例需关注',summary:'素材准备与内容生成正在进行；示例中的关键视觉素材等待确认。',task:'视觉素材等待确认',up:'中央调度',next:'质量校验'},review:{name:'质量校验',state:'● 示例检查中',summary:'检查内容质量、连续性和交付要求。',task:'审核内容初版',up:'内容生产',next:'交付与归档'},delivery:{name:'交付与归档',state:'● 示例等待中',summary:'等待前序环节完成后整理成果与过程记录。',task:'整理交付材料',up:'质量校验',next:'成果归档'}};
+const panel=document.querySelector('#detail');
+function choose(id,stage){if(id==='workflow'){return}const d=data[id];
+for(const [key,val] of Object.entries({dname:d.name,dstate:d.state,dsummary:d.summary,dtask:d.task,dup:d.up,dnext:d.next}))document.getElementById(key).textContent=val;
+panel.classList.add('open');
+panel.setAttribute('aria-hidden','false')}document.querySelectorAll('.hit').forEach(e=>{e.addEventListener('click',()=>choose(e.dataset.id,e.dataset.stage));
+e.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();
+choose(e.dataset.id,e.dataset.stage)}})});
+document.querySelector('.close').addEventListener('click',()=>{panel.classList.remove('open');
+panel.setAttribute('aria-hidden','true')});
+const svg=document.querySelector('svg');
+const motion=document.querySelector('#motion');
+let paused=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(paused){svg.pauseAnimations();
+document.querySelector('#app').classList.add('paused');
+motion.textContent='播放动画'}motion.addEventListener('click',()=>{paused=!paused;
+document.querySelector('#app').classList.toggle('paused',paused);
+paused?svg.pauseAnimations():svg.unpauseAnimations();
+motion.textContent=paused?'播放动画':'暂停动画'});
+
+
+const fallbackStages=[{id:'topics',label:'选题抓取',summary:'采集与筛选官方来源的选题'},{id:'production',label:'选题制作',summary:'策划、脚本、素材、剪辑与成片'},{id:'archive',label:'视频归仓',summary:'核验并保存成品、工程与原素材'},{id:'publish',label:'平台发布',summary:'核对平台作品与公开时间'},{id:'analysis',label:'数据分析',summary:'收集发布后指标并复盘'}].map(x=>({...x,status:'未核验',source:'尚未取得可靠数据',updated_at:null,records:[],actions:[]}));
+
+let workflowData={source_note:'连接不可用或尚未核验',generated_at:null,stages:fallbackStages};
+let selectedStage='topics';
+const workflow=document.querySelector('#workflow');
+
+function safeText(id,value){document.getElementById(id).textContent=value||'未知'}
+function renderWorkflow(){const stages=Array.isArray(workflowData.stages)&&workflowData.stages.length?workflowData.stages:fallbackStages;
+let item=stages.find(x=>x.id===selectedStage)||stages[0];
+selectedStage=item.id;
+safeText('wf-note',workflowData.source_note||'来源状态未核验');
+safeText('wf-time',workflowData.generated_at);
+const track=document.getElementById('wf-track');
+track.replaceChildren();
+stages.forEach((stage,i)=>{const b=document.createElement('button');
+b.className='wf-node'+(stage.id===selectedStage?' selected':'');
+b.setAttribute('aria-pressed',String(stage.id===selectedStage));
+const index=document.createElement('span');
+index.className='wf-index';
+index.textContent='0'+(i+1)+' / STAGE';
+const orb=document.createElement('span');
+orb.className='wf-orb';
+const title=document.createElement('strong');
+title.textContent=stage.label||stage.id;
+const status=document.createElement('small');
+status.textContent=stage.status||'未核验';
+b.append(index,orb,title,status);
+b.addEventListener('click',()=>{selectedStage=stage.id;
+renderWorkflow()});
+track.append(b)});
+safeText('wf-name',item.label);
+safeText('wf-state',item.status||'未核验');
+safeText('wf-summary',item.summary);
+safeText('wf-source',item.source);
+safeText('wf-updated',item.updated_at);
+const records=document.getElementById('wf-records');
+records.replaceChildren();
+if(!Array.isArray(item.records)||!item.records.length){const empty=document.createElement('div');
+empty.className='wf-record';
+empty.textContent='暂无可核验记录。连接恢复后可显示任务、证据及具体进度。';
+records.append(empty)}else item.records.forEach(r=>{const row=document.createElement('div');
+row.className='wf-record';
+const title=document.createElement('strong');
+title.textContent=r.title||'记录';
+const content=document.createElement('div');
+content.textContent=[r.detail,r.source,r.time].filter(Boolean).join(' · ');
+row.append(title,content);
+if(r.url&&/^https?:\/\//i.test(r.url)){const link=document.createElement('a');
+link.href=r.url;
+link.target='_blank';
+link.rel='noopener noreferrer';
+link.textContent='查看来源 ↗';
+row.append(link)}records.append(row)});
+const actions=document.getElementById('wf-actions');
+actions.replaceChildren();
+const a=document.createElement('button');
+a.className='wf-action';
+a.disabled=true;
+a.textContent='人工干预 · 暂不可用';
+actions.append(a);
+const reason=document.createElement('p');
+reason.className='wf-note';
+reason.textContent=(item.actions&&item.actions[0]&&item.actions[0].reason)||'尚未接入执行接口与操作回执。';
+actions.append(reason)}
+async function loadWorkflow(){try{const response=await fetch('./data.json',{cache:'no-store'});
+if(!response.ok)throw Error('unavailable');
+const next=await response.json();
+if(!Array.isArray(next.stages))throw Error('invalid');
+workflowData=next}catch(e){workflowData={source_note:'数据文件不可读取，显示未核验状态',generated_at:null,stages:fallbackStages}}renderWorkflow()}
+let workflowTrigger=null;
+function openWorkflow(stage){workflowTrigger=document.activeElement;
+selectedStage=stage||'topics';
+panel.classList.remove('open');
+panel.setAttribute('aria-hidden','true');
+workflow.classList.add('open');
+workflow.setAttribute('aria-hidden','false');
+loadWorkflow();
+document.getElementById('wf-close').focus()}
+function closeWorkflow(){workflow.classList.remove('open');
+workflow.setAttribute('aria-hidden','true');
+if(workflowTrigger&&workflowTrigger.focus)workflowTrigger.focus()}document.getElementById('wf-close').addEventListener('click',closeWorkflow);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&workflow.classList.contains('open'))closeWorkflow()});
+
+
+const demonstrations={
+ working:{position:1,summary:'演示 A：制作等待本人审阅',states:[['done','已选定'],['review','待审阅'],['unknown','未开始'],['unknown','未开始'],['unknown','未开始']]},
+ blocked:{position:3,summary:'演示 B：发布部分阻塞，其余平台保留各自状态',states:[['done','已选定'],['done','已完成'],['done','已归仓'],['blocked','部分阻塞'],['unknown','未采集']]},
+ complete:{position:4,summary:'演示 C：目标平台全部公开，正在采集数据',states:[['done','已选定'],['done','已完成'],['done','已归仓'],['done','4 / 4 公开'],['running','采集中']]},
+ unknown:{position:null,summary:'演示 D：数据失联，停留在最后模拟位置',states:[['unknown','未知'],['unknown','未知'],['unknown','未知'],['unknown','未知'],['unknown','未知']]}
+};
+
+const stageIds=['topics','production','archive','publish','analysis'],positions=[1178,1263,1357,1453,1543];
+
+function updateDemonstration(){const v=demonstrations[document.getElementById('demo-work').value];
+document.getElementById('demo-summary').textContent=v.summary+' · 模拟，非真实任务';
+v.states.forEach((entry,i)=>{const node=document.getElementById('screen-'+stageIds[i]);
+node.dataset.state=entry[0];
+node.querySelector('.screen-sub').textContent=entry[1];
+});
+const hit=document.querySelectorAll('.screen-hit');
+v.states.forEach((entry,i)=>{hit[i].setAttribute('aria-label', ['选题抓取','选题制作','视频归仓','平台发布','数据分析'][i]+'：演示'+entry[1]+'，打开模拟详情');
+});
+const palette={working:['#54727a','#54727a','#54727a','#54727a'],blocked:['#7ce9ae','#7ce9ae','#ff776e','#ffcb75'],complete:['#7ce9ae','#7ce9ae','#7ce9ae','#7ce9ae'],unknown:['#849a9e','#849a9e','#849a9e','#849a9e']};
+document.querySelectorAll('#screen-publish .platform').forEach((rect,i)=>{rect.style.stroke=palette[document.getElementById('demo-work').value][i];
+rect.style.fill=palette[document.getElementById('demo-work').value][i]+'55';
+});
+if(v.position!==null)document.getElementById('console-robot').style.transform='translate('+positions[v.position]+'px,720px)';
+}
+document.getElementById('demo-work').addEventListener('change',updateDemonstration);
+
+
+const demoNames=['选题抓取','选题制作','视频归仓','平台发布','数据分析'];
+let demoTrigger=null,demoStage='topics';
+
+const explanations={working:['演示：选题已经选定，准备进入制作。','演示：普通版等待本人审阅，机器人在制作屏前等候。','演示：前序步骤未完成，归仓尚未开始。','演示：尚未进入平台发布。','演示：尚未开始采集数据。'],blocked:['演示：选题已选定。','演示：制作已完成。','演示：成品已归仓。','演示：两个平台显示正常，一个阻塞，一个等待人工处理。','演示：发布未完成，尚未开始采集。'],complete:['演示：选题已选定。','演示：制作已完成。','演示：成品已归仓。','演示：四个目标平台均已公开。','演示：正在进行发布后数据采集。'],unknown:['演示：连接失联，选题状态未知。','演示：连接失联，制作状态未知。','演示：连接失联，归仓状态未知。','演示：连接失联，发布状态未知。','演示：连接失联，采集状态未知。']};
+
+function openDemoDetail(stage){demoTrigger=document.activeElement;
+demoStage=stage||'topics';
+const idx=stageIds.indexOf(demoStage),key=document.getElementById('demo-work').value,scenario=demonstrations[key];
+document.getElementById('demo-detail-name').textContent=demoNames[idx];
+document.getElementById('demo-detail-state').textContent='模拟状态：'+scenario.states[idx][1];
+document.getElementById('demo-detail-work').textContent=document.getElementById('demo-work').selectedOptions[0].textContent;
+document.getElementById('demo-detail-explanation').textContent=explanations[key][idx];
+const d=document.getElementById('demo-detail');
+d.classList.add('open');
+d.setAttribute('aria-hidden','false');
+document.getElementById('demo-close').focus()}
+function closeDemoDetail(restore=true){const d=document.getElementById('demo-detail');
+d.classList.remove('open');
+d.setAttribute('aria-hidden','true');
+if(restore&&demoTrigger)demoTrigger.focus()}
+document.getElementById('demo-close').addEventListener('click',()=>closeDemoDetail());
+document.getElementById('demo-snapshot').addEventListener('click',()=>{const trigger=demoTrigger;
+closeDemoDetail(false);
+openWorkflow(demoStage);
+workflowTrigger=trigger});
+document.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&document.getElementById('demo-detail').classList.contains('open'))closeDemoDetail()});
+
+const zoomButton=document.getElementById('zoom-console');
+zoomButton.addEventListener('click',()=>{const viewport=document.querySelector('.viewport');
+viewport.scrollLeft=0;
+viewport.scrollTop=0;
+const zoomed=viewport.classList.toggle('console-zoom');
+viewport.scrollLeft=0;
+viewport.scrollTop=0;
+zoomButton.setAttribute('aria-pressed',String(zoomed));
+zoomButton.textContent=zoomed?'返回全景':'放大工作站'});
+

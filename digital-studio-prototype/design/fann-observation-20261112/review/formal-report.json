@@ -1,0 +1,11 @@
+{
+  "verified_at": "2026-11-12T13:54:24.102Z",
+  "base": "http://127.0.0.1:18810/",
+  "hashes": {
+    "fann-3d.js": "d4b8ab3e30c4dac892c271c65e958f96eb12eb65b06f9bc6de3e9f683ff3a869",
+    "fann-motion-controller.js": "7714e760e91ac97680feb85a27ff5c2346708ef0899f4bb655fd39c56237094a"
+  },
+  "renderer": "3d",
+  "dialogueVisible": true,
+  "errors": []
+}

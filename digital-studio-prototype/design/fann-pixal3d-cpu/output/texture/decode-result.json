@@ -1,0 +1,51 @@
+{
+  "state_sha256": "e5cecbbf497dbf2e4094d6ebe51b252475af2330b261a34b622a2c0b4416e334",
+  "shape_sha256": "7c8a0cfc17dfa5ba755c1739e213417d7ceb7ed11a20e0e64cb675a1c83b2419",
+  "weights_sha256": "97ea69addea2ecd9312910f5f548234665eef51c088386180b7cd5b258645e3c",
+  "texture_resolution": 2048,
+  "torch": "2.4.1+cpu",
+  "threads": 6,
+  "temporary_mib": 64,
+  "input_latents_denormalized_again": false,
+  "subdivision_predicted": false,
+  "guide_contract": "shape bool masks and exact parent-major coordinate order",
+  "precision": "FP32 entry/output/LayerNorm affine, FP16 torso boundaries, FP32 sparse-conv accumulation",
+  "output_transform": "decoded * 0.5 + 0.5, unclamped until material image baking",
+  "cuda_bitwise_equivalence": "unverified",
+  "state_resolution": 1536,
+  "input_voxels": 6365,
+  "output_voxels": 2976007,
+  "checkpoint": {
+    "parameters": 284,
+    "storage_dtype": "F16",
+    "entry_output_norm_execution": "FP32",
+    "torso_execution": "FP16 boundaries"
+  },
+  "available_physical_gib_at_start": 9.290302276611328,
+  "decoded_channel_ranges": [
+    [
+      -0.05932426452636719,
+      1.0276401042938232
+    ],
+    [
+      -0.048081278800964355,
+      0.9640904068946838
+    ],
+    [
+      -0.02642524242401123,
+      1.007830023765564
+    ],
+    [
+      -0.03273540735244751,
+      1.0796494483947754
+    ],
+    [
+      -0.01803433895111084,
+      1.072983980178833
+    ],
+    [
+      -0.060586392879486084,
+      1.1393051147460938
+    ]
+  ]
+}

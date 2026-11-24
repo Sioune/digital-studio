@@ -1,0 +1,38 @@
+{
+  "source_page": "https://static.makehumancommunity.org/assets/assetpacks/hair02.html",
+  "source_url": "https://files2.makehumancommunity.org/asset_packs/hair02/hair02_ccby.zip",
+  "author": "Elvaerwyn",
+  "license": "CC-BY; retain original per-file license declarations",
+  "files": [
+    {
+      "path": "hair/elvs_lara_hair/elvs_lara_hair.thumb",
+      "bytes": 20868,
+      "sha256": "2496d84fce6a106799d0b671bfb288e4782db3d7c4f8b18a170190f4ec861406"
+    },
+    {
+      "path": "hair/elvs_lara_hair/elvs_laracroft_hair1a.mhmat",
+      "bytes": 880,
+      "sha256": "3e79dd30b35982bec16d98273224d25802c2816481a6bd7b0f737bfb0e5e8d91"
+    },
+    {
+      "path": "hair/elvs_lara_hair/elvs_laracroft_hair1a.obj",
+      "bytes": 1348492,
+      "sha256": "70682a57d16f33ae5548954d6248cadb12a5c89c61a9d615222b8bafe6428e81"
+    },
+    {
+      "path": "hair/elvs_lara_hair/larahairtexture1.png",
+      "bytes": 2774190,
+      "sha256": "d67471a04802ec55755b5147edbfa480146ef7451b210d412b4aae0e356d78c2"
+    },
+    {
+      "path": "hair/elvs_lara_hair/normals2.png",
+      "bytes": 3449341,
+      "sha256": "d63a620eb798a09bea498bdc9ffe29d357d8ab9bb9e0ec76bd2197bdb5b92904"
+    },
+    {
+      "path": "hair/elvs_lara_hair/elvs_lara_hair.mhclo",
+      "bytes": 991293,
+      "sha256": "f3e9025341ca89285f5a9e609ad01c494b696bf3bc661fea98902db52c2695f5"
+    }
+  ]
+}

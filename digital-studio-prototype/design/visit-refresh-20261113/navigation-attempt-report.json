@@ -1,0 +1,56 @@
+{
+  "errors": [],
+  "reads": [
+    {
+      "kind": "foreground",
+      "pipeline": "2026-11-13T06:16:46.428Z",
+      "works": 30
+    },
+    {
+      "kind": "network-recovery",
+      "pipeline": "2026-11-13T06:17:09.500Z",
+      "works": 0
+    },
+    {
+      "kind": "controlled-restore",
+      "pipeline": "2026-11-13T06:18:40.474Z",
+      "works": 30
+    }
+  ],
+  "page_events": [
+    {
+      "persisted": false,
+      "at": 1794550675703
+    }
+  ],
+  "coalesced_requests": 1,
+  "first_answer": {
+    "text": "入仓 · 完成记录：完整匹配 30 条，本批 20 条（每批最多20条），本轮已浏览 20 条，尚有 10 条未浏览。当前问题优先，按本环节记录更新时间排序。",
+    "work_page": {
+      "available": true,
+      "stage": "archive",
+      "scope": "all",
+      "query": "",
+      "status_filter": "done",
+      "unit": "work",
+      "source_observed_at": "2026-11-13T06:17:38.935Z",
+      "total": 30,
+      "source_total": 30,
+      "limit": 20,
+      "shown": 20,
+      "seen_current": 20,
+      "remaining": 10,
+      "has_more": true,
+      "limited": false
+    },
+    "feeds": {
+      "pipeline": "2026-11-13T06:17:38.935Z",
+      "topics": "2026-11-13T06:17:38.418Z",
+      "production": "2026-11-13T06:17:38.513Z"
+    },
+    "pipeline_status": "ok",
+    "pipeline_works": 30
+  },
+  "actual_bfcache": false,
+  "controlled_restore_requests": 1
+}

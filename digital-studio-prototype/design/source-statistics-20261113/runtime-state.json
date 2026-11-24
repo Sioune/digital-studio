@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-11-13T10:20:31.657Z",
+  "local_url": "http://127.0.0.1:18810/",
+  "provider_http_status": 404,
+  "byok": {
+    "configured": false,
+    "key_saved": false,
+    "provider": "deepseek",
+    "model": "deepseek-chat"
+  },
+  "model_called": false
+}

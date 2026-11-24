@@ -1,0 +1,4327 @@
+{
+  "geometry_source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\small-hole-caps-v2\\surface.npz",
+  "geometry_sha256": "9fd9f7c337c00128499f27abce8241a6dfb490f5c161ef9023be14c163881ab9",
+  "decoded_texture_source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-cpu\\output\\texture\\decoded-texture.npz",
+  "decoded_texture_sha256": "ff73190e878b8f988e884eb3013172f7ba82eece6507e7c70e4cf264133caf89",
+  "sampling": "4 nearest real decoded voxels at retained boundary vertices, inverse-square XYZ weighting, then 4 boundary neighbors per tile texel in XY",
+  "attribute_layout": "RGB, metallic, roughness, alpha",
+  "nearest_voxel_distance_quantiles": [
+    6.315155166269657e-06,
+    0.00020942633469376738,
+    0.00044866886019430413,
+    0.0005509814764889645
+  ],
+  "source_attribute_means": [
+    0.5275277716489298,
+    0.4601430944439738,
+    0.4326077456125406,
+    0.17788863635158184,
+    0.858951828909441,
+    0.9728589911046555
+  ],
+  "atlas_size": 512,
+  "loop_tiles": 273,
+  "tile_size": 30,
+  "padding_pixels": 3,
+  "gaussian_sigma_per_tile": 0.55,
+  "alpha_mode": "OPAQUE matching base export convention",
+  "positions_faces_normals_and_source_ids_preserved": true,
+  "base_modified": false,
+  "coincident_vertices_welded": false,
+  "decoder_to_glb_rotation": [
+    -1,
+    1,
+    -1
+  ],
+  "review_yaw_baked_into_asset": false,
+  "caps_glb": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\small-hole-caps-v2\\Fann-face-neck-small-hole-caps-PBR.glb",
+  "caps_sha256": "81756e751a7dfb71dd7d3de9c373877d215092147788d131ed2acc6592d80f63",
+  "caps_bytes": 133640,
+  "caps_counts": {
+    "POSITION": 1522,
+    "TEXCOORD_0": 1522,
+    "NORMAL": 1522,
+    "triangles": 976,
+    "materials": 1,
+    "images": 2
+  },
+  "forehead_source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\forehead-patch-v2\\Fann-forehead-patch-PBR.glb",
+  "forehead_sha256": "241c70e9137a792cc002c70325e4d810fc1c88c53b5e7b846116d91cba3e3cc6",
+  "combined_glb": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\small-hole-caps-v2\\Fann-small-repairs-v2-PBR.glb",
+  "combined_sha256": "40c8ec86fa7e75c62da502aceeae23d1644e11726d3959794515f404f5452fb7",
+  "combined_bytes": 195368,
+  "combined_counts": {
+    "meshes": [
+      {
+        "name": "Fann visible face-neck source-hole caps",
+        "POSITION": 1522,
+        "TEXCOORD_0": 1522,
+        "NORMAL": 1522,
+        "faces": 976
+      },
+      {
+        "name": "Fann fitted forehead v2",
+        "POSITION": 352,
+        "TEXCOORD_0": 352,
+        "NORMAL": 352,
+        "faces": 645
+      }
+    ],
+    "materials": 2,
+    "images": 4
+  },
+  "tile_records": [
+    {
+      "source_loop": 7251,
+      "tile": 0,
+      "pixel_origin": [
+        0,
+        0
+      ],
+      "source_vertex_ids": [
+        281214,
+        281215,
+        281220,
+        281221,
+        281222,
+        281225
+      ]
+    },
+    {
+      "source_loop": 7252,
+      "tile": 1,
+      "pixel_origin": [
+        30,
+        0
+      ],
+      "source_vertex_ids": [
+        281229,
+        281230,
+        281231,
+        281234,
+        281235,
+        281237
+      ]
+    },
+    {
+      "source_loop": 7253,
+      "tile": 2,
+      "pixel_origin": [
+        60,
+        0
+      ],
+      "source_vertex_ids": [
+        281240,
+        281242,
+        281243,
+        281244,
+        281245,
+        281248
+      ]
+    },
+    {
+      "source_loop": 7254,
+      "tile": 3,
+      "pixel_origin": [
+        90,
+        0
+      ],
+      "source_vertex_ids": [
+        281246,
+        281247,
+        344126,
+        344128,
+        344130,
+        344131
+      ]
+    },
+    {
+      "source_loop": 7308,
+      "tile": 4,
+      "pixel_origin": [
+        120,
+        0
+      ],
+      "source_vertex_ids": [
+        282867,
+        282868,
+        282870,
+        282871,
+        282873,
+        282874
+      ]
+    },
+    {
+      "source_loop": 7309,
+      "tile": 5,
+      "pixel_origin": [
+        150,
+        0
+      ],
+      "source_vertex_ids": [
+        282877,
+        282878,
+        282879,
+        282881,
+        282882,
+        282883
+      ]
+    },
+    {
+      "source_loop": 7310,
+      "tile": 6,
+      "pixel_origin": [
+        180,
+        0
+      ],
+      "source_vertex_ids": [
+        282892,
+        282893,
+        282894,
+        282895,
+        282897,
+        282898
+      ]
+    },
+    {
+      "source_loop": 7375,
+      "tile": 7,
+      "pixel_origin": [
+        210,
+        0
+      ],
+      "source_vertex_ids": [
+        285204,
+        285205,
+        285206,
+        285208,
+        285214,
+        285229
+      ]
+    },
+    {
+      "source_loop": 7376,
+      "tile": 8,
+      "pixel_origin": [
+        240,
+        0
+      ],
+      "source_vertex_ids": [
+        285219,
+        285220,
+        285222,
+        285223,
+        285224,
+        285228
+      ]
+    },
+    {
+      "source_loop": 7377,
+      "tile": 9,
+      "pixel_origin": [
+        270,
+        0
+      ],
+      "source_vertex_ids": [
+        285226,
+        285227,
+        285322,
+        285323,
+        285324,
+        285325
+      ]
+    },
+    {
+      "source_loop": 7521,
+      "tile": 10,
+      "pixel_origin": [
+        300,
+        0
+      ],
+      "source_vertex_ids": [
+        289452,
+        289453,
+        289454,
+        289455,
+        289456,
+        289474
+      ]
+    },
+    {
+      "source_loop": 7522,
+      "tile": 11,
+      "pixel_origin": [
+        330,
+        0
+      ],
+      "source_vertex_ids": [
+        289460,
+        289463,
+        289464,
+        289465,
+        289466,
+        289467
+      ]
+    },
+    {
+      "source_loop": 7587,
+      "tile": 12,
+      "pixel_origin": [
+        360,
+        0
+      ],
+      "source_vertex_ids": [
+        291962,
+        291963,
+        291964,
+        291971
+      ]
+    },
+    {
+      "source_loop": 7685,
+      "tile": 13,
+      "pixel_origin": [
+        390,
+        0
+      ],
+      "source_vertex_ids": [
+        294545,
+        294546,
+        294547,
+        294548,
+        294549,
+        294551
+      ]
+    },
+    {
+      "source_loop": 9047,
+      "tile": 14,
+      "pixel_origin": [
+        420,
+        0
+      ],
+      "source_vertex_ids": [
+        346156,
+        346164,
+        346165,
+        346166
+      ]
+    },
+    {
+      "source_loop": 9128,
+      "tile": 15,
+      "pixel_origin": [
+        450,
+        0
+      ],
+      "source_vertex_ids": [
+        348402,
+        348403,
+        348404,
+        348405
+      ]
+    },
+    {
+      "source_loop": 9131,
+      "tile": 16,
+      "pixel_origin": [
+        480,
+        0
+      ],
+      "source_vertex_ids": [
+        348601,
+        348602,
+        348603,
+        348631
+      ]
+    },
+    {
+      "source_loop": 9299,
+      "tile": 17,
+      "pixel_origin": [
+        0,
+        30
+      ],
+      "source_vertex_ids": [
+        353410,
+        353411,
+        353412,
+        353413,
+        353415,
+        353453
+      ]
+    },
+    {
+      "source_loop": 9300,
+      "tile": 18,
+      "pixel_origin": [
+        30,
+        30
+      ],
+      "source_vertex_ids": [
+        353416,
+        353417,
+        353419,
+        353428,
+        353429,
+        353472
+      ]
+    },
+    {
+      "source_loop": 9301,
+      "tile": 19,
+      "pixel_origin": [
+        60,
+        30
+      ],
+      "source_vertex_ids": [
+        353430,
+        353431,
+        353432,
+        353433,
+        353435,
+        353484
+      ]
+    },
+    {
+      "source_loop": 9413,
+      "tile": 20,
+      "pixel_origin": [
+        90,
+        30
+      ],
+      "source_vertex_ids": [
+        357358,
+        357359,
+        357360,
+        357363
+      ]
+    },
+    {
+      "source_loop": 9416,
+      "tile": 21,
+      "pixel_origin": [
+        120,
+        30
+      ],
+      "source_vertex_ids": [
+        357374,
+        357378,
+        357379,
+        357388
+      ]
+    },
+    {
+      "source_loop": 9490,
+      "tile": 22,
+      "pixel_origin": [
+        150,
+        30
+      ],
+      "source_vertex_ids": [
+        360678,
+        360679,
+        360681,
+        360682,
+        360683,
+        360685
+      ]
+    },
+    {
+      "source_loop": 9808,
+      "tile": 23,
+      "pixel_origin": [
+        180,
+        30
+      ],
+      "source_vertex_ids": [
+        374920,
+        505551,
+        505552,
+        505555
+      ]
+    },
+    {
+      "source_loop": 10088,
+      "tile": 24,
+      "pixel_origin": [
+        210,
+        30
+      ],
+      "source_vertex_ids": [
+        394170,
+        394178,
+        394180,
+        394181
+      ]
+    },
+    {
+      "source_loop": 10095,
+      "tile": 25,
+      "pixel_origin": [
+        240,
+        30
+      ],
+      "source_vertex_ids": [
+        394257,
+        394258,
+        394289,
+        394341
+      ]
+    },
+    {
+      "source_loop": 10223,
+      "tile": 26,
+      "pixel_origin": [
+        270,
+        30
+      ],
+      "source_vertex_ids": [
+        403150,
+        403187,
+        403188,
+        403189
+      ]
+    },
+    {
+      "source_loop": 10257,
+      "tile": 27,
+      "pixel_origin": [
+        300,
+        30
+      ],
+      "source_vertex_ids": [
+        404888,
+        404890,
+        405017,
+        405090
+      ]
+    },
+    {
+      "source_loop": 10267,
+      "tile": 28,
+      "pixel_origin": [
+        330,
+        30
+      ],
+      "source_vertex_ids": [
+        405956,
+        405957,
+        405959,
+        405963
+      ]
+    },
+    {
+      "source_loop": 10397,
+      "tile": 29,
+      "pixel_origin": [
+        360,
+        30
+      ],
+      "source_vertex_ids": [
+        415050,
+        415051,
+        415052,
+        415130
+      ]
+    },
+    {
+      "source_loop": 10408,
+      "tile": 30,
+      "pixel_origin": [
+        390,
+        30
+      ],
+      "source_vertex_ids": [
+        415755,
+        415756,
+        415764,
+        415768
+      ]
+    },
+    {
+      "source_loop": 10422,
+      "tile": 31,
+      "pixel_origin": [
+        420,
+        30
+      ],
+      "source_vertex_ids": [
+        416750,
+        416751,
+        416752,
+        416754
+      ]
+    },
+    {
+      "source_loop": 10435,
+      "tile": 32,
+      "pixel_origin": [
+        450,
+        30
+      ],
+      "source_vertex_ids": [
+        417393,
+        417402,
+        417412,
+        417454
+      ]
+    },
+    {
+      "source_loop": 10436,
+      "tile": 33,
+      "pixel_origin": [
+        480,
+        30
+      ],
+      "source_vertex_ids": [
+        417485,
+        417492,
+        417628,
+        417633
+      ]
+    },
+    {
+      "source_loop": 11724,
+      "tile": 34,
+      "pixel_origin": [
+        0,
+        60
+      ],
+      "source_vertex_ids": [
+        474937,
+        474938,
+        474940,
+        474941,
+        474942,
+        474943
+      ]
+    },
+    {
+      "source_loop": 11799,
+      "tile": 35,
+      "pixel_origin": [
+        30,
+        60
+      ],
+      "source_vertex_ids": [
+        476389,
+        476390,
+        476394,
+        476399,
+        476400,
+        476403
+      ]
+    },
+    {
+      "source_loop": 11800,
+      "tile": 36,
+      "pixel_origin": [
+        60,
+        60
+      ],
+      "source_vertex_ids": [
+        476406,
+        476408,
+        476409,
+        476411,
+        476412,
+        476487
+      ]
+    },
+    {
+      "source_loop": 11871,
+      "tile": 37,
+      "pixel_origin": [
+        90,
+        60
+      ],
+      "source_vertex_ids": [
+        478272,
+        481039,
+        481042,
+        481053,
+        481054,
+        481061
+      ]
+    },
+    {
+      "source_loop": 11955,
+      "tile": 38,
+      "pixel_origin": [
+        120,
+        60
+      ],
+      "source_vertex_ids": [
+        480939,
+        480941,
+        484649,
+        484650,
+        484651,
+        484652
+      ]
+    },
+    {
+      "source_loop": 11956,
+      "tile": 39,
+      "pixel_origin": [
+        150,
+        60
+      ],
+      "source_vertex_ids": [
+        480979,
+        480980,
+        480981,
+        480983,
+        480984,
+        480986
+      ]
+    },
+    {
+      "source_loop": 11957,
+      "tile": 40,
+      "pixel_origin": [
+        180,
+        60
+      ],
+      "source_vertex_ids": [
+        481009,
+        481010,
+        481011,
+        481012,
+        481015,
+        481017
+      ]
+    },
+    {
+      "source_loop": 11958,
+      "tile": 41,
+      "pixel_origin": [
+        210,
+        60
+      ],
+      "source_vertex_ids": [
+        481046,
+        481047,
+        481048,
+        481049,
+        481050,
+        481055
+      ]
+    },
+    {
+      "source_loop": 12027,
+      "tile": 42,
+      "pixel_origin": [
+        240,
+        60
+      ],
+      "source_vertex_ids": [
+        484171,
+        484173,
+        484175,
+        484176,
+        484177,
+        484179
+      ]
+    },
+    {
+      "source_loop": 12150,
+      "tile": 43,
+      "pixel_origin": [
+        270,
+        60
+      ],
+      "source_vertex_ids": [
+        489418,
+        489419,
+        489432,
+        702153
+      ]
+    },
+    {
+      "source_loop": 12274,
+      "tile": 44,
+      "pixel_origin": [
+        300,
+        60
+      ],
+      "source_vertex_ids": [
+        493808,
+        493809,
+        493948,
+        493950,
+        493951,
+        493957
+      ]
+    },
+    {
+      "source_loop": 12277,
+      "tile": 45,
+      "pixel_origin": [
+        330,
+        60
+      ],
+      "source_vertex_ids": [
+        493961,
+        493962,
+        493966,
+        493967,
+        493969,
+        493970
+      ]
+    },
+    {
+      "source_loop": 12415,
+      "tile": 46,
+      "pixel_origin": [
+        360,
+        60
+      ],
+      "source_vertex_ids": [
+        497983,
+        497985,
+        497991,
+        497995
+      ]
+    },
+    {
+      "source_loop": 12417,
+      "tile": 47,
+      "pixel_origin": [
+        390,
+        60
+      ],
+      "source_vertex_ids": [
+        498014,
+        498015,
+        498016,
+        708851,
+        708976,
+        708977
+      ]
+    },
+    {
+      "source_loop": 12605,
+      "tile": 48,
+      "pixel_origin": [
+        420,
+        60
+      ],
+      "source_vertex_ids": [
+        504870,
+        504872,
+        504873,
+        504874
+      ]
+    },
+    {
+      "source_loop": 12618,
+      "tile": 49,
+      "pixel_origin": [
+        450,
+        60
+      ],
+      "source_vertex_ids": [
+        505411,
+        505418,
+        505486,
+        505699
+      ]
+    },
+    {
+      "source_loop": 12714,
+      "tile": 50,
+      "pixel_origin": [
+        480,
+        60
+      ],
+      "source_vertex_ids": [
+        509768,
+        509772,
+        509778,
+        509784
+      ]
+    },
+    {
+      "source_loop": 12724,
+      "tile": 51,
+      "pixel_origin": [
+        0,
+        90
+      ],
+      "source_vertex_ids": [
+        510037,
+        510038,
+        510047,
+        510110,
+        510111,
+        510112
+      ]
+    },
+    {
+      "source_loop": 12858,
+      "tile": 52,
+      "pixel_origin": [
+        30,
+        90
+      ],
+      "source_vertex_ids": [
+        516697,
+        516698,
+        516755,
+        516756,
+        516758,
+        516759
+      ]
+    },
+    {
+      "source_loop": 12864,
+      "tile": 53,
+      "pixel_origin": [
+        60,
+        90
+      ],
+      "source_vertex_ids": [
+        516773,
+        516774,
+        516775,
+        516847
+      ]
+    },
+    {
+      "source_loop": 12890,
+      "tile": 54,
+      "pixel_origin": [
+        90,
+        90
+      ],
+      "source_vertex_ids": [
+        517753,
+        517754,
+        517755,
+        517767
+      ]
+    },
+    {
+      "source_loop": 12891,
+      "tile": 55,
+      "pixel_origin": [
+        120,
+        90
+      ],
+      "source_vertex_ids": [
+        517805,
+        517807,
+        517814,
+        517864
+      ]
+    },
+    {
+      "source_loop": 12902,
+      "tile": 56,
+      "pixel_origin": [
+        150,
+        90
+      ],
+      "source_vertex_ids": [
+        518441,
+        518442,
+        518443,
+        518445,
+        518446,
+        518447
+      ]
+    },
+    {
+      "source_loop": 12903,
+      "tile": 57,
+      "pixel_origin": [
+        180,
+        90
+      ],
+      "source_vertex_ids": [
+        518457,
+        518458,
+        518459,
+        518460,
+        518462,
+        518473
+      ]
+    },
+    {
+      "source_loop": 13134,
+      "tile": 58,
+      "pixel_origin": [
+        210,
+        90
+      ],
+      "source_vertex_ids": [
+        532246,
+        532333,
+        532335,
+        532336
+      ]
+    },
+    {
+      "source_loop": 13136,
+      "tile": 59,
+      "pixel_origin": [
+        240,
+        90
+      ],
+      "source_vertex_ids": [
+        532280,
+        532281,
+        532282,
+        532284,
+        532286,
+        532288,
+        532517,
+        532612,
+        532614,
+        532615
+      ]
+    },
+    {
+      "source_loop": 13151,
+      "tile": 60,
+      "pixel_origin": [
+        270,
+        90
+      ],
+      "source_vertex_ids": [
+        533086,
+        533087,
+        533090,
+        533137
+      ]
+    },
+    {
+      "source_loop": 13436,
+      "tile": 61,
+      "pixel_origin": [
+        300,
+        90
+      ],
+      "source_vertex_ids": [
+        554143,
+        554144,
+        554145,
+        554163
+      ]
+    },
+    {
+      "source_loop": 13465,
+      "tile": 62,
+      "pixel_origin": [
+        330,
+        90
+      ],
+      "source_vertex_ids": [
+        556920,
+        556922,
+        557008,
+        557177
+      ]
+    },
+    {
+      "source_loop": 15691,
+      "tile": 63,
+      "pixel_origin": [
+        360,
+        90
+      ],
+      "source_vertex_ids": [
+        692572,
+        692573,
+        692574,
+        692575,
+        692577,
+        692578
+      ]
+    },
+    {
+      "source_loop": 15692,
+      "tile": 64,
+      "pixel_origin": [
+        390,
+        90
+      ],
+      "source_vertex_ids": [
+        692581,
+        692582,
+        692583,
+        692584,
+        692586,
+        694983
+      ]
+    },
+    {
+      "source_loop": 15693,
+      "tile": 65,
+      "pixel_origin": [
+        420,
+        90
+      ],
+      "source_vertex_ids": [
+        692587,
+        692589,
+        692590,
+        692591,
+        692592,
+        692598
+      ]
+    },
+    {
+      "source_loop": 15694,
+      "tile": 66,
+      "pixel_origin": [
+        450,
+        90
+      ],
+      "source_vertex_ids": [
+        692595,
+        692596,
+        692597,
+        692599,
+        692600,
+        692604
+      ]
+    },
+    {
+      "source_loop": 15772,
+      "tile": 67,
+      "pixel_origin": [
+        480,
+        90
+      ],
+      "source_vertex_ids": [
+        694957,
+        694958,
+        694959,
+        694972,
+        694973,
+        869274
+      ]
+    },
+    {
+      "source_loop": 15773,
+      "tile": 68,
+      "pixel_origin": [
+        0,
+        120
+      ],
+      "source_vertex_ids": [
+        694960,
+        694961,
+        694962,
+        694964,
+        694965,
+        694967
+      ]
+    },
+    {
+      "source_loop": 15851,
+      "tile": 69,
+      "pixel_origin": [
+        30,
+        120
+      ],
+      "source_vertex_ids": [
+        697390,
+        697391,
+        697392,
+        697394,
+        697397,
+        697398
+      ]
+    },
+    {
+      "source_loop": 15917,
+      "tile": 70,
+      "pixel_origin": [
+        60,
+        120
+      ],
+      "source_vertex_ids": [
+        699667,
+        699668,
+        699669,
+        699689,
+        699690,
+        700777
+      ]
+    },
+    {
+      "source_loop": 15918,
+      "tile": 71,
+      "pixel_origin": [
+        90,
+        120
+      ],
+      "source_vertex_ids": [
+        699676,
+        699677,
+        699678,
+        699680,
+        699682,
+        699705
+      ]
+    },
+    {
+      "source_loop": 15919,
+      "tile": 72,
+      "pixel_origin": [
+        120,
+        120
+      ],
+      "source_vertex_ids": [
+        699694,
+        699695,
+        699696,
+        699697,
+        699698,
+        699700
+      ]
+    },
+    {
+      "source_loop": 15934,
+      "tile": 73,
+      "pixel_origin": [
+        150,
+        120
+      ],
+      "source_vertex_ids": [
+        700591,
+        700592,
+        700593,
+        700675,
+        700676,
+        701020
+      ]
+    },
+    {
+      "source_loop": 15938,
+      "tile": 74,
+      "pixel_origin": [
+        180,
+        120
+      ],
+      "source_vertex_ids": [
+        700768,
+        700769,
+        700790,
+        700791,
+        700792,
+        700794
+      ]
+    },
+    {
+      "source_loop": 15939,
+      "tile": 75,
+      "pixel_origin": [
+        210,
+        120
+      ],
+      "source_vertex_ids": [
+        700771,
+        700772,
+        700773,
+        700775,
+        700776,
+        700784
+      ]
+    },
+    {
+      "source_loop": 15940,
+      "tile": 76,
+      "pixel_origin": [
+        240,
+        120
+      ],
+      "source_vertex_ids": [
+        700779,
+        700781,
+        700785,
+        700786,
+        700787,
+        870681
+      ]
+    },
+    {
+      "source_loop": 15943,
+      "tile": 77,
+      "pixel_origin": [
+        270,
+        120
+      ],
+      "source_vertex_ids": [
+        701016,
+        701017,
+        701018,
+        701037,
+        701038,
+        701067
+      ]
+    },
+    {
+      "source_loop": 15946,
+      "tile": 78,
+      "pixel_origin": [
+        300,
+        120
+      ],
+      "source_vertex_ids": [
+        701146,
+        701147,
+        701148,
+        871015,
+        871017,
+        871018
+      ]
+    },
+    {
+      "source_loop": 15978,
+      "tile": 79,
+      "pixel_origin": [
+        330,
+        120
+      ],
+      "source_vertex_ids": [
+        702792,
+        702793,
+        702835,
+        702836,
+        702838,
+        702841
+      ]
+    },
+    {
+      "source_loop": 16075,
+      "tile": 80,
+      "pixel_origin": [
+        360,
+        120
+      ],
+      "source_vertex_ids": [
+        704810,
+        704811,
+        704812,
+        704813,
+        704817,
+        704834
+      ]
+    },
+    {
+      "source_loop": 16085,
+      "tile": 81,
+      "pixel_origin": [
+        390,
+        120
+      ],
+      "source_vertex_ids": [
+        705131,
+        705132,
+        705133,
+        705137,
+        705138,
+        708828
+      ]
+    },
+    {
+      "source_loop": 16087,
+      "tile": 82,
+      "pixel_origin": [
+        420,
+        120
+      ],
+      "source_vertex_ids": [
+        705218,
+        705219,
+        705258,
+        705272
+      ]
+    },
+    {
+      "source_loop": 16199,
+      "tile": 83,
+      "pixel_origin": [
+        450,
+        120
+      ],
+      "source_vertex_ids": [
+        708095,
+        708096,
+        708099,
+        713369
+      ]
+    },
+    {
+      "source_loop": 16214,
+      "tile": 84,
+      "pixel_origin": [
+        480,
+        120
+      ],
+      "source_vertex_ids": [
+        708496,
+        708501,
+        708502,
+        708504,
+        708515,
+        708517
+      ]
+    },
+    {
+      "source_loop": 16218,
+      "tile": 85,
+      "pixel_origin": [
+        0,
+        150
+      ],
+      "source_vertex_ids": [
+        708586,
+        708587,
+        708589,
+        708590,
+        708591,
+        873134
+      ]
+    },
+    {
+      "source_loop": 16235,
+      "tile": 86,
+      "pixel_origin": [
+        30,
+        150
+      ],
+      "source_vertex_ids": [
+        708818,
+        708819,
+        708820,
+        708821,
+        708822,
+        708825
+      ]
+    },
+    {
+      "source_loop": 16236,
+      "tile": 87,
+      "pixel_origin": [
+        60,
+        150
+      ],
+      "source_vertex_ids": [
+        708837,
+        708838,
+        708839,
+        708841,
+        708842,
+        708843
+      ]
+    },
+    {
+      "source_loop": 16237,
+      "tile": 88,
+      "pixel_origin": [
+        90,
+        150
+      ],
+      "source_vertex_ids": [
+        708848,
+        708849,
+        708850,
+        708852,
+        708854,
+        708864
+      ]
+    },
+    {
+      "source_loop": 16241,
+      "tile": 89,
+      "pixel_origin": [
+        120,
+        150
+      ],
+      "source_vertex_ids": [
+        709045,
+        709046,
+        709047,
+        709053
+      ]
+    },
+    {
+      "source_loop": 16352,
+      "tile": 90,
+      "pixel_origin": [
+        150,
+        150
+      ],
+      "source_vertex_ids": [
+        712838,
+        712839,
+        712840,
+        712841,
+        712842,
+        713055
+      ]
+    },
+    {
+      "source_loop": 16360,
+      "tile": 91,
+      "pixel_origin": [
+        180,
+        150
+      ],
+      "source_vertex_ids": [
+        713154,
+        713216,
+        713224,
+        713286
+      ]
+    },
+    {
+      "source_loop": 16364,
+      "tile": 92,
+      "pixel_origin": [
+        210,
+        150
+      ],
+      "source_vertex_ids": [
+        713422,
+        713424,
+        713425,
+        713426,
+        713430,
+        713431,
+        713432,
+        713433,
+        713435,
+        713437
+      ]
+    },
+    {
+      "source_loop": 16365,
+      "tile": 93,
+      "pixel_origin": [
+        240,
+        150
+      ],
+      "source_vertex_ids": [
+        713449,
+        713450,
+        713451,
+        713452,
+        713453,
+        713462
+      ]
+    },
+    {
+      "source_loop": 16366,
+      "tile": 94,
+      "pixel_origin": [
+        270,
+        150
+      ],
+      "source_vertex_ids": [
+        713456,
+        713457,
+        713458,
+        713461,
+        713463,
+        713465
+      ]
+    },
+    {
+      "source_loop": 16367,
+      "tile": 95,
+      "pixel_origin": [
+        300,
+        150
+      ],
+      "source_vertex_ids": [
+        713479,
+        713480,
+        717198,
+        717199,
+        717203,
+        717204
+      ]
+    },
+    {
+      "source_loop": 16464,
+      "tile": 96,
+      "pixel_origin": [
+        330,
+        150
+      ],
+      "source_vertex_ids": [
+        717061,
+        717062,
+        717063,
+        717064,
+        717065,
+        717075
+      ]
+    },
+    {
+      "source_loop": 16465,
+      "tile": 97,
+      "pixel_origin": [
+        360,
+        150
+      ],
+      "source_vertex_ids": [
+        717066,
+        717068,
+        717076,
+        717077,
+        717078,
+        717080
+      ]
+    },
+    {
+      "source_loop": 16468,
+      "tile": 98,
+      "pixel_origin": [
+        390,
+        150
+      ],
+      "source_vertex_ids": [
+        717185,
+        717186,
+        717187,
+        717189,
+        717190,
+        717200
+      ]
+    },
+    {
+      "source_loop": 16469,
+      "tile": 99,
+      "pixel_origin": [
+        420,
+        150
+      ],
+      "source_vertex_ids": [
+        717192,
+        717193,
+        717195,
+        717196,
+        717197,
+        717202
+      ]
+    },
+    {
+      "source_loop": 16470,
+      "tile": 100,
+      "pixel_origin": [
+        450,
+        150
+      ],
+      "source_vertex_ids": [
+        717211,
+        717212,
+        717213,
+        717214,
+        717215,
+        717217
+      ]
+    },
+    {
+      "source_loop": 16471,
+      "tile": 101,
+      "pixel_origin": [
+        480,
+        150
+      ],
+      "source_vertex_ids": [
+        717232,
+        717233,
+        717234,
+        717236,
+        717237,
+        721082
+      ]
+    },
+    {
+      "source_loop": 16568,
+      "tile": 102,
+      "pixel_origin": [
+        0,
+        180
+      ],
+      "source_vertex_ids": [
+        721088,
+        721089,
+        721090,
+        721091,
+        721093,
+        721094
+      ]
+    },
+    {
+      "source_loop": 16569,
+      "tile": 103,
+      "pixel_origin": [
+        30,
+        180
+      ],
+      "source_vertex_ids": [
+        721097,
+        721098,
+        721099,
+        721100,
+        721101,
+        721102
+      ]
+    },
+    {
+      "source_loop": 16822,
+      "tile": 104,
+      "pixel_origin": [
+        60,
+        180
+      ],
+      "source_vertex_ids": [
+        736453,
+        736454,
+        736455,
+        736487,
+        736832
+      ]
+    },
+    {
+      "source_loop": 16829,
+      "tile": 105,
+      "pixel_origin": [
+        90,
+        180
+      ],
+      "source_vertex_ids": [
+        736878,
+        736879,
+        736880,
+        736937,
+        737005,
+        748272
+      ]
+    },
+    {
+      "source_loop": 16831,
+      "tile": 106,
+      "pixel_origin": [
+        120,
+        180
+      ],
+      "source_vertex_ids": [
+        736946,
+        736948,
+        736949,
+        736957,
+        736958,
+        736961
+      ]
+    },
+    {
+      "source_loop": 16835,
+      "tile": 107,
+      "pixel_origin": [
+        150,
+        180
+      ],
+      "source_vertex_ids": [
+        737191,
+        737201,
+        737206,
+        737207
+      ]
+    },
+    {
+      "source_loop": 18960,
+      "tile": 108,
+      "pixel_origin": [
+        180,
+        180
+      ],
+      "source_vertex_ids": [
+        868834,
+        868835,
+        868839,
+        868840,
+        868841,
+        868842
+      ]
+    },
+    {
+      "source_loop": 18961,
+      "tile": 109,
+      "pixel_origin": [
+        210,
+        180
+      ],
+      "source_vertex_ids": [
+        868847,
+        868849,
+        869286,
+        869287,
+        869289,
+        869290
+      ]
+    },
+    {
+      "source_loop": 18975,
+      "tile": 110,
+      "pixel_origin": [
+        240,
+        180
+      ],
+      "source_vertex_ids": [
+        869263,
+        869264,
+        870128,
+        870129,
+        870131,
+        870132
+      ]
+    },
+    {
+      "source_loop": 18976,
+      "tile": 111,
+      "pixel_origin": [
+        270,
+        180
+      ],
+      "source_vertex_ids": [
+        869291,
+        869292,
+        869293,
+        869294,
+        869295,
+        869298
+      ]
+    },
+    {
+      "source_loop": 19001,
+      "tile": 112,
+      "pixel_origin": [
+        300,
+        180
+      ],
+      "source_vertex_ids": [
+        870093,
+        870094,
+        870095,
+        870097,
+        870098,
+        870099
+      ]
+    },
+    {
+      "source_loop": 19008,
+      "tile": 113,
+      "pixel_origin": [
+        330,
+        180
+      ],
+      "source_vertex_ids": [
+        870399,
+        870400,
+        870402,
+        870403,
+        870405,
+        870455
+      ]
+    },
+    {
+      "source_loop": 19009,
+      "tile": 114,
+      "pixel_origin": [
+        360,
+        180
+      ],
+      "source_vertex_ids": [
+        870406,
+        870408,
+        870409,
+        870413,
+        870414,
+        870462
+      ]
+    },
+    {
+      "source_loop": 19011,
+      "tile": 115,
+      "pixel_origin": [
+        390,
+        180
+      ],
+      "source_vertex_ids": [
+        870429,
+        870430,
+        870432,
+        870433,
+        870434,
+        870450
+      ]
+    },
+    {
+      "source_loop": 19025,
+      "tile": 116,
+      "pixel_origin": [
+        420,
+        180
+      ],
+      "source_vertex_ids": [
+        870966,
+        870967,
+        870968,
+        870969,
+        870970,
+        870971
+      ]
+    },
+    {
+      "source_loop": 19027,
+      "tile": 117,
+      "pixel_origin": [
+        450,
+        180
+      ],
+      "source_vertex_ids": [
+        871088,
+        871089,
+        871090,
+        871093,
+        871094,
+        871198
+      ]
+    },
+    {
+      "source_loop": 19031,
+      "tile": 118,
+      "pixel_origin": [
+        480,
+        180
+      ],
+      "source_vertex_ids": [
+        871252,
+        871253,
+        871290,
+        999804,
+        999806,
+        999807
+      ]
+    },
+    {
+      "source_loop": 19054,
+      "tile": 119,
+      "pixel_origin": [
+        0,
+        210
+      ],
+      "source_vertex_ids": [
+        872368,
+        872369,
+        872371,
+        872373,
+        872374,
+        872375
+      ]
+    },
+    {
+      "source_loop": 19060,
+      "tile": 120,
+      "pixel_origin": [
+        30,
+        210
+      ],
+      "source_vertex_ids": [
+        872741,
+        872742,
+        872743,
+        872746
+      ]
+    },
+    {
+      "source_loop": 19079,
+      "tile": 121,
+      "pixel_origin": [
+        60,
+        210
+      ],
+      "source_vertex_ids": [
+        872977,
+        872978,
+        872979,
+        872982,
+        872989
+      ]
+    },
+    {
+      "source_loop": 19082,
+      "tile": 122,
+      "pixel_origin": [
+        90,
+        210
+      ],
+      "source_vertex_ids": [
+        873104,
+        873105,
+        873106,
+        873124
+      ]
+    },
+    {
+      "source_loop": 19086,
+      "tile": 123,
+      "pixel_origin": [
+        120,
+        210
+      ],
+      "source_vertex_ids": [
+        873144,
+        873323,
+        873324,
+        873325,
+        873327,
+        1000893
+      ]
+    },
+    {
+      "source_loop": 19089,
+      "tile": 124,
+      "pixel_origin": [
+        150,
+        210
+      ],
+      "source_vertex_ids": [
+        873338,
+        873339,
+        873341,
+        873686,
+        873688,
+        1000920
+      ]
+    },
+    {
+      "source_loop": 19106,
+      "tile": 125,
+      "pixel_origin": [
+        180,
+        210
+      ],
+      "source_vertex_ids": [
+        873628,
+        873629,
+        873632,
+        873634,
+        873635,
+        873636
+      ]
+    },
+    {
+      "source_loop": 19108,
+      "tile": 126,
+      "pixel_origin": [
+        210,
+        210
+      ],
+      "source_vertex_ids": [
+        873675,
+        873676,
+        873677,
+        873680,
+        873681,
+        873683
+      ]
+    },
+    {
+      "source_loop": 19109,
+      "tile": 127,
+      "pixel_origin": [
+        240,
+        210
+      ],
+      "source_vertex_ids": [
+        873691,
+        873710,
+        873711,
+        873713,
+        873715,
+        873716
+      ]
+    },
+    {
+      "source_loop": 19110,
+      "tile": 128,
+      "pixel_origin": [
+        270,
+        210
+      ],
+      "source_vertex_ids": [
+        873700,
+        873701,
+        873702,
+        873703,
+        873705,
+        873706
+      ]
+    },
+    {
+      "source_loop": 19128,
+      "tile": 129,
+      "pixel_origin": [
+        300,
+        210
+      ],
+      "source_vertex_ids": [
+        874775,
+        874776,
+        874777,
+        874784,
+        874813,
+        1001857
+      ]
+    },
+    {
+      "source_loop": 19159,
+      "tile": 130,
+      "pixel_origin": [
+        330,
+        210
+      ],
+      "source_vertex_ids": [
+        876123,
+        876124,
+        876126,
+        876128,
+        876130,
+        1002286
+      ]
+    },
+    {
+      "source_loop": 19253,
+      "tile": 131,
+      "pixel_origin": [
+        360,
+        210
+      ],
+      "source_vertex_ids": [
+        881388,
+        881389,
+        881391,
+        881392,
+        881393,
+        881425
+      ]
+    },
+    {
+      "source_loop": 19254,
+      "tile": 132,
+      "pixel_origin": [
+        390,
+        210
+      ],
+      "source_vertex_ids": [
+        881398,
+        881399,
+        881400,
+        881402,
+        881403,
+        881431
+      ]
+    },
+    {
+      "source_loop": 19255,
+      "tile": 133,
+      "pixel_origin": [
+        420,
+        210
+      ],
+      "source_vertex_ids": [
+        881404,
+        881405,
+        881407,
+        881408
+      ]
+    },
+    {
+      "source_loop": 19256,
+      "tile": 134,
+      "pixel_origin": [
+        450,
+        210
+      ],
+      "source_vertex_ids": [
+        881426,
+        881427,
+        881428,
+        881429,
+        881432,
+        881433
+      ]
+    },
+    {
+      "source_loop": 19437,
+      "tile": 135,
+      "pixel_origin": [
+        480,
+        210
+      ],
+      "source_vertex_ids": [
+        889646,
+        889647,
+        889932,
+        889933,
+        889935,
+        889943
+      ]
+    },
+    {
+      "source_loop": 19439,
+      "tile": 136,
+      "pixel_origin": [
+        0,
+        240
+      ],
+      "source_vertex_ids": [
+        889663,
+        889664,
+        889670,
+        889671,
+        889673,
+        889911
+      ]
+    },
+    {
+      "source_loop": 19591,
+      "tile": 137,
+      "pixel_origin": [
+        30,
+        240
+      ],
+      "source_vertex_ids": [
+        903126,
+        903127,
+        903128,
+        903129,
+        903132,
+        903136
+      ]
+    },
+    {
+      "source_loop": 19592,
+      "tile": 138,
+      "pixel_origin": [
+        60,
+        240
+      ],
+      "source_vertex_ids": [
+        903220,
+        903226,
+        903229,
+        903232,
+        903233,
+        903234
+      ]
+    },
+    {
+      "source_loop": 21041,
+      "tile": 139,
+      "pixel_origin": [
+        90,
+        240
+      ],
+      "source_vertex_ids": [
+        998039,
+        998040,
+        998077,
+        998078,
+        998081,
+        998083
+      ]
+    },
+    {
+      "source_loop": 21042,
+      "tile": 140,
+      "pixel_origin": [
+        120,
+        240
+      ],
+      "source_vertex_ids": [
+        998046,
+        998047,
+        998049,
+        998050,
+        998051,
+        998111
+      ]
+    },
+    {
+      "source_loop": 21053,
+      "tile": 141,
+      "pixel_origin": [
+        150,
+        240
+      ],
+      "source_vertex_ids": [
+        998865,
+        998866,
+        998867,
+        998871,
+        998873,
+        998874
+      ]
+    },
+    {
+      "source_loop": 21064,
+      "tile": 142,
+      "pixel_origin": [
+        180,
+        240
+      ],
+      "source_vertex_ids": [
+        999096,
+        999097,
+        999098,
+        999099,
+        999101,
+        999102
+      ]
+    },
+    {
+      "source_loop": 21070,
+      "tile": 143,
+      "pixel_origin": [
+        210,
+        240
+      ],
+      "source_vertex_ids": [
+        999500,
+        999501,
+        999510,
+        999511,
+        999514,
+        999520
+      ]
+    },
+    {
+      "source_loop": 21072,
+      "tile": 144,
+      "pixel_origin": [
+        240,
+        240
+      ],
+      "source_vertex_ids": [
+        999542,
+        999543,
+        999546,
+        999547,
+        999550,
+        999551
+      ]
+    },
+    {
+      "source_loop": 21073,
+      "tile": 145,
+      "pixel_origin": [
+        270,
+        240
+      ],
+      "source_vertex_ids": [
+        999548,
+        999549,
+        999552,
+        999553,
+        999554,
+        999555
+      ]
+    },
+    {
+      "source_loop": 21076,
+      "tile": 146,
+      "pixel_origin": [
+        300,
+        240
+      ],
+      "source_vertex_ids": [
+        999768,
+        999769,
+        999770,
+        999771,
+        999777,
+        1128143
+      ]
+    },
+    {
+      "source_loop": 21084,
+      "tile": 147,
+      "pixel_origin": [
+        330,
+        240
+      ],
+      "source_vertex_ids": [
+        1000073,
+        1000074,
+        1000076,
+        1000077,
+        1000079,
+        1000390
+      ]
+    },
+    {
+      "source_loop": 21085,
+      "tile": 148,
+      "pixel_origin": [
+        360,
+        240
+      ],
+      "source_vertex_ids": [
+        1000080,
+        1000081,
+        1000082,
+        1000596,
+        1000597,
+        1000606
+      ]
+    },
+    {
+      "source_loop": 21099,
+      "tile": 149,
+      "pixel_origin": [
+        390,
+        240
+      ],
+      "source_vertex_ids": [
+        1000635,
+        1000636,
+        1000859,
+        1000860,
+        1000861,
+        1000862
+      ]
+    },
+    {
+      "source_loop": 21100,
+      "tile": 150,
+      "pixel_origin": [
+        420,
+        240
+      ],
+      "source_vertex_ids": [
+        1000639,
+        1000640,
+        1000641,
+        1000642,
+        1000644,
+        1000864
+      ]
+    },
+    {
+      "source_loop": 21121,
+      "tile": 151,
+      "pixel_origin": [
+        450,
+        240
+      ],
+      "source_vertex_ids": [
+        1000868,
+        1000869,
+        1000874,
+        1000875,
+        1000876,
+        1000888
+      ]
+    },
+    {
+      "source_loop": 21123,
+      "tile": 152,
+      "pixel_origin": [
+        480,
+        240
+      ],
+      "source_vertex_ids": [
+        1000901,
+        1000903,
+        1000904,
+        1000905,
+        1000906,
+        1000908
+      ]
+    },
+    {
+      "source_loop": 21124,
+      "tile": 153,
+      "pixel_origin": [
+        0,
+        270
+      ],
+      "source_vertex_ids": [
+        1000922,
+        1000923,
+        1000924,
+        1000925,
+        1000926,
+        1000929
+      ]
+    },
+    {
+      "source_loop": 21141,
+      "tile": 154,
+      "pixel_origin": [
+        30,
+        270
+      ],
+      "source_vertex_ids": [
+        1001283,
+        1001284,
+        1001285,
+        1001294,
+        1001306,
+        1001307,
+        1133337,
+        1133338,
+        1133340,
+        1133341
+      ]
+    },
+    {
+      "source_loop": 21142,
+      "tile": 155,
+      "pixel_origin": [
+        60,
+        270
+      ],
+      "source_vertex_ids": [
+        1001295,
+        1001296,
+        1001298,
+        1001299,
+        1001300,
+        1001302,
+        1001303,
+        1001304,
+        1001305,
+        1001319
+      ]
+    },
+    {
+      "source_loop": 21143,
+      "tile": 156,
+      "pixel_origin": [
+        90,
+        270
+      ],
+      "source_vertex_ids": [
+        1001313,
+        1001314,
+        1001316,
+        1001317,
+        1001318,
+        1001336
+      ]
+    },
+    {
+      "source_loop": 21144,
+      "tile": 157,
+      "pixel_origin": [
+        120,
+        270
+      ],
+      "source_vertex_ids": [
+        1001320,
+        1001321,
+        1001324,
+        1001325,
+        1001327,
+        1001329
+      ]
+    },
+    {
+      "source_loop": 21146,
+      "tile": 158,
+      "pixel_origin": [
+        150,
+        270
+      ],
+      "source_vertex_ids": [
+        1001334,
+        1001335,
+        1001338,
+        1001339,
+        1001342,
+        1001668
+      ]
+    },
+    {
+      "source_loop": 21156,
+      "tile": 159,
+      "pixel_origin": [
+        180,
+        270
+      ],
+      "source_vertex_ids": [
+        1001798,
+        1001799,
+        1001800,
+        1001802,
+        1001803,
+        1001807
+      ]
+    },
+    {
+      "source_loop": 21157,
+      "tile": 160,
+      "pixel_origin": [
+        210,
+        270
+      ],
+      "source_vertex_ids": [
+        1001815,
+        1001817,
+        1001818,
+        1001819,
+        1001820,
+        1001824
+      ]
+    },
+    {
+      "source_loop": 21161,
+      "tile": 161,
+      "pixel_origin": [
+        240,
+        270
+      ],
+      "source_vertex_ids": [
+        1002169,
+        1002170,
+        1002171,
+        1002173
+      ]
+    },
+    {
+      "source_loop": 21162,
+      "tile": 162,
+      "pixel_origin": [
+        270,
+        270
+      ],
+      "source_vertex_ids": [
+        1002182,
+        1002183,
+        1002184,
+        1002185
+      ]
+    },
+    {
+      "source_loop": 21165,
+      "tile": 163,
+      "pixel_origin": [
+        300,
+        270
+      ],
+      "source_vertex_ids": [
+        1002230,
+        1002231,
+        1002232,
+        1002240
+      ]
+    },
+    {
+      "source_loop": 21168,
+      "tile": 164,
+      "pixel_origin": [
+        330,
+        270
+      ],
+      "source_vertex_ids": [
+        1002281,
+        1002283,
+        1002284,
+        1002292
+      ]
+    },
+    {
+      "source_loop": 21175,
+      "tile": 165,
+      "pixel_origin": [
+        360,
+        270
+      ],
+      "source_vertex_ids": [
+        1002419,
+        1002420,
+        1002468,
+        1002470,
+        1002488,
+        1134231
+      ]
+    },
+    {
+      "source_loop": 21177,
+      "tile": 166,
+      "pixel_origin": [
+        390,
+        270
+      ],
+      "source_vertex_ids": [
+        1002503,
+        1002504,
+        1002505,
+        1002507,
+        1002508,
+        1002509
+      ]
+    },
+    {
+      "source_loop": 21178,
+      "tile": 167,
+      "pixel_origin": [
+        420,
+        270
+      ],
+      "source_vertex_ids": [
+        1002512,
+        1002520,
+        1002521,
+        1002522,
+        1002523,
+        1002524
+      ]
+    },
+    {
+      "source_loop": 21180,
+      "tile": 168,
+      "pixel_origin": [
+        450,
+        270
+      ],
+      "source_vertex_ids": [
+        1002518,
+        1002519,
+        1002525,
+        1004514,
+        1004515,
+        1004516
+      ]
+    },
+    {
+      "source_loop": 21228,
+      "tile": 169,
+      "pixel_origin": [
+        480,
+        270
+      ],
+      "source_vertex_ids": [
+        1004490,
+        1004491,
+        1004507,
+        1004508,
+        1004509,
+        1004510
+      ]
+    },
+    {
+      "source_loop": 21333,
+      "tile": 170,
+      "pixel_origin": [
+        0,
+        300
+      ],
+      "source_vertex_ids": [
+        1009330,
+        1009331,
+        1009332,
+        1009341,
+        1009342,
+        1018124
+      ]
+    },
+    {
+      "source_loop": 21334,
+      "tile": 171,
+      "pixel_origin": [
+        30,
+        300
+      ],
+      "source_vertex_ids": [
+        1009333,
+        1009334,
+        1009335,
+        1009336,
+        1009338,
+        1009339
+      ]
+    },
+    {
+      "source_loop": 23038,
+      "tile": 172,
+      "pixel_origin": [
+        60,
+        300
+      ],
+      "source_vertex_ids": [
+        1127431,
+        1127432,
+        1127434,
+        1127435,
+        1127437,
+        1127464
+      ]
+    },
+    {
+      "source_loop": 23039,
+      "tile": 173,
+      "pixel_origin": [
+        90,
+        300
+      ],
+      "source_vertex_ids": [
+        1127458,
+        1127459,
+        1127460,
+        1127461,
+        1127462,
+        1254062
+      ]
+    },
+    {
+      "source_loop": 23041,
+      "tile": 174,
+      "pixel_origin": [
+        120,
+        300
+      ],
+      "source_vertex_ids": [
+        1127486,
+        1127487,
+        1127488,
+        1127490,
+        1127491,
+        1127492,
+        1127598,
+        1127599
+      ]
+    },
+    {
+      "source_loop": 23042,
+      "tile": 175,
+      "pixel_origin": [
+        150,
+        300
+      ],
+      "source_vertex_ids": [
+        1127502,
+        1127503,
+        1127504,
+        1127506,
+        1127507,
+        1127509
+      ]
+    },
+    {
+      "source_loop": 23043,
+      "tile": 176,
+      "pixel_origin": [
+        180,
+        300
+      ],
+      "source_vertex_ids": [
+        1127512,
+        1127514,
+        1127515,
+        1127516,
+        1127518,
+        1127519,
+        1127523,
+        1127530,
+        1127531,
+        1127532
+      ]
+    },
+    {
+      "source_loop": 23044,
+      "tile": 177,
+      "pixel_origin": [
+        210,
+        300
+      ],
+      "source_vertex_ids": [
+        1127574,
+        1127575,
+        1127576,
+        1127577,
+        1127579,
+        1127580
+      ]
+    },
+    {
+      "source_loop": 23045,
+      "tile": 178,
+      "pixel_origin": [
+        240,
+        300
+      ],
+      "source_vertex_ids": [
+        1127582,
+        1127584,
+        1127585,
+        1127586,
+        1127587,
+        1127591
+      ]
+    },
+    {
+      "source_loop": 23046,
+      "tile": 179,
+      "pixel_origin": [
+        270,
+        300
+      ],
+      "source_vertex_ids": [
+        1127600,
+        1127601,
+        1127610,
+        1127612,
+        1127613,
+        1127616
+      ]
+    },
+    {
+      "source_loop": 23047,
+      "tile": 180,
+      "pixel_origin": [
+        300,
+        300
+      ],
+      "source_vertex_ids": [
+        1127603,
+        1127604,
+        1127605,
+        1127607,
+        1127608,
+        1127609
+      ]
+    },
+    {
+      "source_loop": 23055,
+      "tile": 181,
+      "pixel_origin": [
+        330,
+        300
+      ],
+      "source_vertex_ids": [
+        1127939,
+        1127941,
+        1127943,
+        1127975,
+        1127976,
+        1127977,
+        1127979,
+        1127980,
+        1127981,
+        1128041
+      ]
+    },
+    {
+      "source_loop": 23138,
+      "tile": 182,
+      "pixel_origin": [
+        360,
+        300
+      ],
+      "source_vertex_ids": [
+        1130748,
+        1130750,
+        1130752
+      ]
+    },
+    {
+      "source_loop": 23150,
+      "tile": 183,
+      "pixel_origin": [
+        390,
+        300
+      ],
+      "source_vertex_ids": [
+        1131475,
+        1131476,
+        1131478,
+        1131483
+      ]
+    },
+    {
+      "source_loop": 23188,
+      "tile": 184,
+      "pixel_origin": [
+        420,
+        300
+      ],
+      "source_vertex_ids": [
+        1132033,
+        1132034,
+        1132035,
+        1132037,
+        1132042,
+        1259265
+      ]
+    },
+    {
+      "source_loop": 23198,
+      "tile": 185,
+      "pixel_origin": [
+        450,
+        300
+      ],
+      "source_vertex_ids": [
+        1132326,
+        1132327,
+        1132328,
+        1132329
+      ]
+    },
+    {
+      "source_loop": 23199,
+      "tile": 186,
+      "pixel_origin": [
+        480,
+        300
+      ],
+      "source_vertex_ids": [
+        1132334,
+        1132335,
+        1132679,
+        1132680,
+        1132681,
+        1132682
+      ]
+    },
+    {
+      "source_loop": 23200,
+      "tile": 187,
+      "pixel_origin": [
+        0,
+        330
+      ],
+      "source_vertex_ids": [
+        1132346,
+        1132348,
+        1132356,
+        1132357,
+        1132366,
+        1259499
+      ]
+    },
+    {
+      "source_loop": 23201,
+      "tile": 188,
+      "pixel_origin": [
+        30,
+        330
+      ],
+      "source_vertex_ids": [
+        1132372,
+        1132373,
+        1132374,
+        1132375
+      ]
+    },
+    {
+      "source_loop": 23203,
+      "tile": 189,
+      "pixel_origin": [
+        60,
+        330
+      ],
+      "source_vertex_ids": [
+        1132395,
+        1132396,
+        1132397,
+        1132455,
+        1132456,
+        1132457
+      ]
+    },
+    {
+      "source_loop": 23205,
+      "tile": 190,
+      "pixel_origin": [
+        90,
+        330
+      ],
+      "source_vertex_ids": [
+        1132442,
+        1132443,
+        1132444,
+        1132445
+      ]
+    },
+    {
+      "source_loop": 23206,
+      "tile": 191,
+      "pixel_origin": [
+        120,
+        330
+      ],
+      "source_vertex_ids": [
+        1132446,
+        1132448,
+        1132449,
+        1132453
+      ]
+    },
+    {
+      "source_loop": 23207,
+      "tile": 192,
+      "pixel_origin": [
+        150,
+        330
+      ],
+      "source_vertex_ids": [
+        1132463,
+        1132465,
+        1132466,
+        1132467
+      ]
+    },
+    {
+      "source_loop": 23208,
+      "tile": 193,
+      "pixel_origin": [
+        180,
+        330
+      ],
+      "source_vertex_ids": [
+        1132550,
+        1132551,
+        1132577,
+        1132664
+      ]
+    },
+    {
+      "source_loop": 23209,
+      "tile": 194,
+      "pixel_origin": [
+        210,
+        330
+      ],
+      "source_vertex_ids": [
+        1132641,
+        1132642,
+        1132643,
+        1132703
+      ]
+    },
+    {
+      "source_loop": 23212,
+      "tile": 195,
+      "pixel_origin": [
+        240,
+        330
+      ],
+      "source_vertex_ids": [
+        1132684,
+        1132685,
+        1132686,
+        1132688,
+        1132696,
+        1133261
+      ]
+    },
+    {
+      "source_loop": 23231,
+      "tile": 196,
+      "pixel_origin": [
+        270,
+        330
+      ],
+      "source_vertex_ids": [
+        1133268,
+        1133269,
+        1133270,
+        1133272,
+        1133273,
+        1133278
+      ]
+    },
+    {
+      "source_loop": 23234,
+      "tile": 197,
+      "pixel_origin": [
+        300,
+        330
+      ],
+      "source_vertex_ids": [
+        1133347,
+        1133348,
+        1133349,
+        1133351,
+        1133352,
+        1133789
+      ]
+    },
+    {
+      "source_loop": 23246,
+      "tile": 198,
+      "pixel_origin": [
+        330,
+        330
+      ],
+      "source_vertex_ids": [
+        1133797,
+        1133798,
+        1133868,
+        1133869,
+        1133871,
+        1133872
+      ]
+    },
+    {
+      "source_loop": 23252,
+      "tile": 199,
+      "pixel_origin": [
+        360,
+        330
+      ],
+      "source_vertex_ids": [
+        1134004,
+        1134005,
+        1134006,
+        1134007,
+        1134008,
+        1134009
+      ]
+    },
+    {
+      "source_loop": 23255,
+      "tile": 200,
+      "pixel_origin": [
+        390,
+        330
+      ],
+      "source_vertex_ids": [
+        1134153,
+        1134154,
+        1134155,
+        1134156,
+        1134157,
+        1134158
+      ]
+    },
+    {
+      "source_loop": 23258,
+      "tile": 201,
+      "pixel_origin": [
+        420,
+        330
+      ],
+      "source_vertex_ids": [
+        1134173,
+        1134174,
+        1134175,
+        1134176,
+        1134178,
+        1134181
+      ]
+    },
+    {
+      "source_loop": 23261,
+      "tile": 202,
+      "pixel_origin": [
+        450,
+        330
+      ],
+      "source_vertex_ids": [
+        1134204,
+        1134212,
+        1134219
+      ]
+    },
+    {
+      "source_loop": 23264,
+      "tile": 203,
+      "pixel_origin": [
+        480,
+        330
+      ],
+      "source_vertex_ids": [
+        1134227,
+        1134228,
+        1134229,
+        1134230,
+        1134233,
+        1134234
+      ]
+    },
+    {
+      "source_loop": 23303,
+      "tile": 204,
+      "pixel_origin": [
+        0,
+        360
+      ],
+      "source_vertex_ids": [
+        1136790,
+        1136791,
+        1136792,
+        1136794,
+        1136795,
+        1136797
+      ]
+    },
+    {
+      "source_loop": 23358,
+      "tile": 205,
+      "pixel_origin": [
+        30,
+        360
+      ],
+      "source_vertex_ids": [
+        1140087,
+        1140088,
+        1140089,
+        1140090,
+        1140092,
+        1140105
+      ]
+    },
+    {
+      "source_loop": 23359,
+      "tile": 206,
+      "pixel_origin": [
+        60,
+        360
+      ],
+      "source_vertex_ids": [
+        1140094,
+        1140095,
+        1140096,
+        1140097,
+        1140098,
+        1140106
+      ]
+    },
+    {
+      "source_loop": 23367,
+      "tile": 207,
+      "pixel_origin": [
+        90,
+        360
+      ],
+      "source_vertex_ids": [
+        1140432,
+        1140433,
+        1140434,
+        1140435,
+        1140436,
+        1140474
+      ]
+    },
+    {
+      "source_loop": 23374,
+      "tile": 208,
+      "pixel_origin": [
+        120,
+        360
+      ],
+      "source_vertex_ids": [
+        1140791,
+        1140792,
+        1143314,
+        1143315,
+        1143316,
+        1143317
+      ]
+    },
+    {
+      "source_loop": 23481,
+      "tile": 209,
+      "pixel_origin": [
+        150,
+        360
+      ],
+      "source_vertex_ids": [
+        1143523,
+        1143524,
+        1143528,
+        1143529,
+        1143531,
+        1143551
+      ]
+    },
+    {
+      "source_loop": 23482,
+      "tile": 210,
+      "pixel_origin": [
+        180,
+        360
+      ],
+      "source_vertex_ids": [
+        1143537,
+        1143538,
+        1143540,
+        1143683,
+        1143684,
+        1149696
+      ]
+    },
+    {
+      "source_loop": 25102,
+      "tile": 211,
+      "pixel_origin": [
+        210,
+        360
+      ],
+      "source_vertex_ids": [
+        1254064,
+        1254065,
+        1254066,
+        1254068,
+        1254069,
+        1254071
+      ]
+    },
+    {
+      "source_loop": 25103,
+      "tile": 212,
+      "pixel_origin": [
+        240,
+        360
+      ],
+      "source_vertex_ids": [
+        1254110,
+        1254111,
+        1254112,
+        1254113,
+        1254114,
+        1254164
+      ]
+    },
+    {
+      "source_loop": 25104,
+      "tile": 213,
+      "pixel_origin": [
+        270,
+        360
+      ],
+      "source_vertex_ids": [
+        1254245,
+        1254246,
+        1254248,
+        1254249,
+        1254250,
+        1254251
+      ]
+    },
+    {
+      "source_loop": 25105,
+      "tile": 214,
+      "pixel_origin": [
+        300,
+        360
+      ],
+      "source_vertex_ids": [
+        1254265,
+        1254266,
+        1254267,
+        1254270,
+        1254271,
+        1254274
+      ]
+    },
+    {
+      "source_loop": 25107,
+      "tile": 215,
+      "pixel_origin": [
+        330,
+        360
+      ],
+      "source_vertex_ids": [
+        1254339,
+        1254340,
+        1254342,
+        1254343,
+        1254344,
+        1347799
+      ]
+    },
+    {
+      "source_loop": 25112,
+      "tile": 216,
+      "pixel_origin": [
+        360,
+        360
+      ],
+      "source_vertex_ids": [
+        1254420,
+        1254424,
+        1254426,
+        1254449
+      ]
+    },
+    {
+      "source_loop": 25113,
+      "tile": 217,
+      "pixel_origin": [
+        390,
+        360
+      ],
+      "source_vertex_ids": [
+        1254431,
+        1254432,
+        1254458
+      ]
+    },
+    {
+      "source_loop": 25116,
+      "tile": 218,
+      "pixel_origin": [
+        420,
+        360
+      ],
+      "source_vertex_ids": [
+        1254564,
+        1254565,
+        1254755,
+        1254756,
+        1254759,
+        1254761
+      ]
+    },
+    {
+      "source_loop": 25118,
+      "tile": 219,
+      "pixel_origin": [
+        450,
+        360
+      ],
+      "source_vertex_ids": [
+        1254751,
+        1254753,
+        1254754,
+        1254757,
+        1254758,
+        1254764
+      ]
+    },
+    {
+      "source_loop": 25122,
+      "tile": 220,
+      "pixel_origin": [
+        480,
+        360
+      ],
+      "source_vertex_ids": [
+        1254838,
+        1254839,
+        1254841,
+        1254842,
+        1254844,
+        1254845
+      ]
+    },
+    {
+      "source_loop": 25124,
+      "tile": 221,
+      "pixel_origin": [
+        0,
+        390
+      ],
+      "source_vertex_ids": [
+        1254899,
+        1254900,
+        1254902,
+        1254904,
+        1254905,
+        1254907
+      ]
+    },
+    {
+      "source_loop": 25205,
+      "tile": 222,
+      "pixel_origin": [
+        30,
+        390
+      ],
+      "source_vertex_ids": [
+        1257288,
+        1257289,
+        1257290,
+        1257292,
+        1257293,
+        1257359
+      ]
+    },
+    {
+      "source_loop": 25210,
+      "tile": 223,
+      "pixel_origin": [
+        60,
+        390
+      ],
+      "source_vertex_ids": [
+        1257410,
+        1257411,
+        1257413,
+        1257450,
+        1257451,
+        1257576
+      ]
+    },
+    {
+      "source_loop": 25213,
+      "tile": 224,
+      "pixel_origin": [
+        90,
+        390
+      ],
+      "source_vertex_ids": [
+        1257434,
+        1257436,
+        1257437,
+        1257441,
+        1257445,
+        1257446
+      ]
+    },
+    {
+      "source_loop": 25220,
+      "tile": 225,
+      "pixel_origin": [
+        120,
+        390
+      ],
+      "source_vertex_ids": [
+        1257577,
+        1257587,
+        1257588,
+        1257589
+      ]
+    },
+    {
+      "source_loop": 25281,
+      "tile": 226,
+      "pixel_origin": [
+        150,
+        390
+      ],
+      "source_vertex_ids": [
+        1259092,
+        1259095,
+        1259097
+      ]
+    },
+    {
+      "source_loop": 25298,
+      "tile": 227,
+      "pixel_origin": [
+        180,
+        390
+      ],
+      "source_vertex_ids": [
+        1259210,
+        1259266,
+        1259267,
+        1259299,
+        1259368,
+        1259371
+      ]
+    },
+    {
+      "source_loop": 25307,
+      "tile": 228,
+      "pixel_origin": [
+        210,
+        390
+      ],
+      "source_vertex_ids": [
+        1259369,
+        1259370,
+        1259375,
+        1259376,
+        1259377,
+        1259378
+      ]
+    },
+    {
+      "source_loop": 25381,
+      "tile": 229,
+      "pixel_origin": [
+        240,
+        390
+      ],
+      "source_vertex_ids": [
+        1261312,
+        1261314,
+        1261502,
+        1261503,
+        1261504,
+        1261505
+      ]
+    },
+    {
+      "source_loop": 25398,
+      "tile": 230,
+      "pixel_origin": [
+        270,
+        390
+      ],
+      "source_vertex_ids": [
+        1262050,
+        1262051,
+        1262052,
+        1262060,
+        1262061,
+        1262063,
+        1262067,
+        1262068
+      ]
+    },
+    {
+      "source_loop": 25401,
+      "tile": 231,
+      "pixel_origin": [
+        300,
+        390
+      ],
+      "source_vertex_ids": [
+        1262090,
+        1262091,
+        1262092,
+        1262093,
+        1262094,
+        1262096
+      ]
+    },
+    {
+      "source_loop": 25402,
+      "tile": 232,
+      "pixel_origin": [
+        330,
+        390
+      ],
+      "source_vertex_ids": [
+        1262098,
+        1262099,
+        1262100,
+        1262101,
+        1262102
+      ]
+    },
+    {
+      "source_loop": 25407,
+      "tile": 233,
+      "pixel_origin": [
+        360,
+        390
+      ],
+      "source_vertex_ids": [
+        1262250,
+        1262253,
+        1262268,
+        1262272
+      ]
+    },
+    {
+      "source_loop": 25423,
+      "tile": 234,
+      "pixel_origin": [
+        390,
+        390
+      ],
+      "source_vertex_ids": [
+        1262620,
+        1262621,
+        1262622,
+        1262625
+      ]
+    },
+    {
+      "source_loop": 25425,
+      "tile": 235,
+      "pixel_origin": [
+        420,
+        390
+      ],
+      "source_vertex_ids": [
+        1262656,
+        1262657,
+        1262658,
+        1262663
+      ]
+    },
+    {
+      "source_loop": 25426,
+      "tile": 236,
+      "pixel_origin": [
+        450,
+        390
+      ],
+      "source_vertex_ids": [
+        1262674,
+        1262675,
+        1262676,
+        1262677,
+        1262678,
+        1262681
+      ]
+    },
+    {
+      "source_loop": 25427,
+      "tile": 237,
+      "pixel_origin": [
+        480,
+        390
+      ],
+      "source_vertex_ids": [
+        1262688,
+        1262689,
+        1262690,
+        1262691,
+        1262692,
+        1262694
+      ]
+    },
+    {
+      "source_loop": 25467,
+      "tile": 238,
+      "pixel_origin": [
+        0,
+        420
+      ],
+      "source_vertex_ids": [
+        1265468,
+        1265469,
+        1265470,
+        1265471,
+        1265472,
+        1265473
+      ]
+    },
+    {
+      "source_loop": 25468,
+      "tile": 239,
+      "pixel_origin": [
+        30,
+        420
+      ],
+      "source_vertex_ids": [
+        1265475,
+        1265476,
+        1265477,
+        1265479,
+        1265480,
+        1269208
+      ]
+    },
+    {
+      "source_loop": 25518,
+      "tile": 240,
+      "pixel_origin": [
+        60,
+        420
+      ],
+      "source_vertex_ids": [
+        1269050,
+        1269054,
+        1269055,
+        1269056,
+        1269057,
+        1269058
+      ]
+    },
+    {
+      "source_loop": 25520,
+      "tile": 241,
+      "pixel_origin": [
+        90,
+        420
+      ],
+      "source_vertex_ids": [
+        1269204,
+        1269205,
+        1269206,
+        1272557,
+        1272559,
+        1272618
+      ]
+    },
+    {
+      "source_loop": 25526,
+      "tile": 242,
+      "pixel_origin": [
+        120,
+        420
+      ],
+      "source_vertex_ids": [
+        1269704,
+        1269710,
+        1269995,
+        1269996,
+        1269997,
+        1272782
+      ]
+    },
+    {
+      "source_loop": 25527,
+      "tile": 243,
+      "pixel_origin": [
+        150,
+        420
+      ],
+      "source_vertex_ids": [
+        1269855,
+        1269856,
+        1269858,
+        1269883,
+        1269884,
+        1272605
+      ]
+    },
+    {
+      "source_loop": 25529,
+      "tile": 244,
+      "pixel_origin": [
+        180,
+        420
+      ],
+      "source_vertex_ids": [
+        1269889,
+        1269891,
+        1269892,
+        1269893,
+        1269896,
+        1269900
+      ]
+    },
+    {
+      "source_loop": 25532,
+      "tile": 245,
+      "pixel_origin": [
+        210,
+        420
+      ],
+      "source_vertex_ids": [
+        1270052,
+        1270053,
+        1270054,
+        1270055,
+        1270058,
+        1270064
+      ]
+    },
+    {
+      "source_loop": 25632,
+      "tile": 246,
+      "pixel_origin": [
+        240,
+        420
+      ],
+      "source_vertex_ids": [
+        1273265,
+        1273266,
+        1273285,
+        1273336
+      ]
+    },
+    {
+      "source_loop": 26752,
+      "tile": 247,
+      "pixel_origin": [
+        270,
+        420
+      ],
+      "source_vertex_ids": [
+        1347718,
+        1347720,
+        1485466
+      ]
+    },
+    {
+      "source_loop": 26757,
+      "tile": 248,
+      "pixel_origin": [
+        300,
+        420
+      ],
+      "source_vertex_ids": [
+        1347989,
+        1347990,
+        1348024,
+        1485588,
+        1485590,
+        1485591
+      ]
+    },
+    {
+      "source_loop": 26770,
+      "tile": 249,
+      "pixel_origin": [
+        330,
+        420
+      ],
+      "source_vertex_ids": [
+        1348578,
+        1348583,
+        1348584,
+        1348585,
+        1348587,
+        1348588,
+        1348589,
+        1348590,
+        1348592,
+        1348593
+      ]
+    },
+    {
+      "source_loop": 26806,
+      "tile": 250,
+      "pixel_origin": [
+        360,
+        420
+      ],
+      "source_vertex_ids": [
+        1351132,
+        1351134,
+        1351189,
+        1351218
+      ]
+    },
+    {
+      "source_loop": 26848,
+      "tile": 251,
+      "pixel_origin": [
+        390,
+        420
+      ],
+      "source_vertex_ids": [
+        1353033,
+        1353035,
+        1353040,
+        1353072
+      ]
+    },
+    {
+      "source_loop": 26880,
+      "tile": 252,
+      "pixel_origin": [
+        420,
+        420
+      ],
+      "source_vertex_ids": [
+        1354956,
+        1354967,
+        1354968,
+        1354975
+      ]
+    },
+    {
+      "source_loop": 26881,
+      "tile": 253,
+      "pixel_origin": [
+        450,
+        420
+      ],
+      "source_vertex_ids": [
+        1355057,
+        1355060,
+        1355065,
+        1355066
+      ]
+    },
+    {
+      "source_loop": 26882,
+      "tile": 254,
+      "pixel_origin": [
+        480,
+        420
+      ],
+      "source_vertex_ids": [
+        1355076,
+        1355077,
+        1355078,
+        1355079,
+        1355082,
+        1355085
+      ]
+    },
+    {
+      "source_loop": 26883,
+      "tile": 255,
+      "pixel_origin": [
+        0,
+        450
+      ],
+      "source_vertex_ids": [
+        1355083,
+        1355084,
+        1355087,
+        1355088,
+        1355090,
+        1355091
+      ]
+    },
+    {
+      "source_loop": 26987,
+      "tile": 256,
+      "pixel_origin": [
+        30,
+        450
+      ],
+      "source_vertex_ids": [
+        1361708,
+        1361709,
+        1361710,
+        1377534,
+        1377535,
+        1377536
+      ]
+    },
+    {
+      "source_loop": 27016,
+      "tile": 257,
+      "pixel_origin": [
+        60,
+        450
+      ],
+      "source_vertex_ids": [
+        1363817,
+        1363823,
+        1363825,
+        1363827
+      ]
+    },
+    {
+      "source_loop": 27019,
+      "tile": 258,
+      "pixel_origin": [
+        90,
+        450
+      ],
+      "source_vertex_ids": [
+        1364005,
+        1364310,
+        1364323,
+        1364326
+      ]
+    },
+    {
+      "source_loop": 27263,
+      "tile": 259,
+      "pixel_origin": [
+        120,
+        450
+      ],
+      "source_vertex_ids": [
+        1383422,
+        1383423,
+        1383424,
+        1383425,
+        1383452,
+        1383455
+      ]
+    },
+    {
+      "source_loop": 28574,
+      "tile": 260,
+      "pixel_origin": [
+        150,
+        450
+      ],
+      "source_vertex_ids": [
+        1484496,
+        1484497,
+        1484501,
+        1484503,
+        1484504,
+        1484727
+      ]
+    },
+    {
+      "source_loop": 28576,
+      "tile": 261,
+      "pixel_origin": [
+        180,
+        450
+      ],
+      "source_vertex_ids": [
+        1484576,
+        1484578,
+        1484579,
+        1484581,
+        1484582,
+        1484583
+      ]
+    },
+    {
+      "source_loop": 28577,
+      "tile": 262,
+      "pixel_origin": [
+        210,
+        450
+      ],
+      "source_vertex_ids": [
+        1484586,
+        1484587,
+        1484589,
+        1484590,
+        1484591,
+        1484735
+      ]
+    },
+    {
+      "source_loop": 28581,
+      "tile": 263,
+      "pixel_origin": [
+        240,
+        450
+      ],
+      "source_vertex_ids": [
+        1485119,
+        1485120,
+        1485122,
+        1485124,
+        1485125,
+        1485138
+      ]
+    },
+    {
+      "source_loop": 28587,
+      "tile": 264,
+      "pixel_origin": [
+        270,
+        450
+      ],
+      "source_vertex_ids": [
+        1485568,
+        1485570,
+        1485571,
+        1485581,
+        1485582,
+        1485587
+      ]
+    },
+    {
+      "source_loop": 28593,
+      "tile": 265,
+      "pixel_origin": [
+        300,
+        450
+      ],
+      "source_vertex_ids": [
+        1485706,
+        1485709,
+        1485710,
+        1485744,
+        1485745,
+        1486033
+      ]
+    },
+    {
+      "source_loop": 28594,
+      "tile": 266,
+      "pixel_origin": [
+        330,
+        450
+      ],
+      "source_vertex_ids": [
+        1485707,
+        1485708,
+        1485712,
+        1485782,
+        1485783,
+        1486032
+      ]
+    },
+    {
+      "source_loop": 28600,
+      "tile": 267,
+      "pixel_origin": [
+        360,
+        450
+      ],
+      "source_vertex_ids": [
+        1486152,
+        1486153,
+        1486180,
+        1486181,
+        1486182,
+        1486183
+      ]
+    },
+    {
+      "source_loop": 28616,
+      "tile": 268,
+      "pixel_origin": [
+        390,
+        450
+      ],
+      "source_vertex_ids": [
+        1487133,
+        1487136,
+        1487142,
+        1487155
+      ]
+    },
+    {
+      "source_loop": 28617,
+      "tile": 269,
+      "pixel_origin": [
+        420,
+        450
+      ],
+      "source_vertex_ids": [
+        1487172,
+        1487176,
+        1487179,
+        1487181
+      ]
+    },
+    {
+      "source_loop": 28656,
+      "tile": 270,
+      "pixel_origin": [
+        450,
+        450
+      ],
+      "source_vertex_ids": [
+        1489329,
+        1489330,
+        1489331,
+        1489332,
+        1489350,
+        1489353
+      ]
+    },
+    {
+      "source_loop": 28657,
+      "tile": 271,
+      "pixel_origin": [
+        480,
+        450
+      ],
+      "source_vertex_ids": [
+        1489333,
+        1489354,
+        1489414,
+        1489504
+      ]
+    },
+    {
+      "source_loop": 28659,
+      "tile": 272,
+      "pixel_origin": [
+        0,
+        480
+      ],
+      "source_vertex_ids": [
+        1489453,
+        1492735,
+        1492736,
+        1492754
+      ]
+    }
+  ]
+}

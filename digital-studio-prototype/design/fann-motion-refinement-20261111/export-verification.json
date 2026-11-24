@@ -1,0 +1,72 @@
+{
+  "official": {
+    "bytes": 10772944,
+    "sha256": "8b389f62a8eae1ef32a2a3227de415e9a38349cf09da6bb2990ab74f68a012a6",
+    "bones": 53,
+    "vertices": 24332,
+    "actions": {
+      "Fann_Tech_Idle": {
+        "seconds": 2.5,
+        "left_max_drift": 0.008763482823236217,
+        "right_max_drift": 0.007990351635642387,
+        "left_loop_gap": 8.157723203410872e-05,
+        "right_loop_gap": 3.256540985758663e-05,
+        "min_ground": -8.057650120463222e-07,
+        "max_ground": -8.385359251406044e-08
+      },
+      "Fann_Talk": {
+        "seconds": 2.9166666666666665,
+        "left_max_drift": 0.006716116342233936,
+        "right_max_drift": 0.0061895596563058125,
+        "left_loop_gap": 6.862627827924165e-07,
+        "right_loop_gap": 6.262588612040906e-07,
+        "min_ground": -9.40761310630478e-07,
+        "max_ground": -5.396577762439847e-08
+      },
+      "Fann_Tech_Walk_InPlace": {
+        "seconds": 1.3333333333333333,
+        "left_max_drift": 0.4082649756217333,
+        "right_max_drift": 0.3889014707027194,
+        "left_loop_gap": 3.075565016351684e-07,
+        "right_loop_gap": 4.953375500021774e-07,
+        "min_ground": -8.51430741022341e-07,
+        "max_ground": -1.8617538444232196e-07
+      }
+    }
+  },
+  "candidate": {
+    "bytes": 10755520,
+    "sha256": "e6fb0a5e23cc359f9a66eeb8d7632f7c8886ca3b2af84622521e3bbfb3690101",
+    "bones": 53,
+    "vertices": 24332,
+    "actions": {
+      "Fann_Tech_Idle": {
+        "seconds": 5.0,
+        "left_max_drift": 0.00040891369826724725,
+        "right_max_drift": 0.001801680416430712,
+        "left_loop_gap": 0.0,
+        "right_loop_gap": 0.0,
+        "min_ground": -8.932978380471468e-05,
+        "max_ground": 0.0005427516298368573
+      },
+      "Fann_Talk": {
+        "seconds": 5.0,
+        "left_max_drift": 0.00040891369826724725,
+        "right_max_drift": 0.001801680416430712,
+        "left_loop_gap": 0.0,
+        "right_loop_gap": 0.0,
+        "min_ground": -8.932978380471468e-05,
+        "max_ground": 0.0005427516298368573
+      },
+      "Fann_Tech_Walk_InPlace": {
+        "seconds": 1.3333333333333333,
+        "left_max_drift": 0.4082652196248983,
+        "right_max_drift": 0.38890152917120235,
+        "left_loop_gap": 3.6378370570342845e-07,
+        "right_loop_gap": 5.120885454845304e-07,
+        "min_ground": 0.0006448294734582305,
+        "max_ground": 0.0006456463597714901
+      }
+    }
+  }
+}

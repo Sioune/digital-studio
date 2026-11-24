@@ -1,0 +1,18 @@
+{
+  "front-face": {
+    "mean_absolute_difference": 6.48148170512286e-06,
+    "maximum_absolute_difference": 1.0
+  },
+  "threequarter-face": {
+    "mean_absolute_difference": 8.024690941965673e-06,
+    "maximum_absolute_difference": 1.0
+  },
+  "side-face": {
+    "mean_absolute_difference": 3.703703669089009e-06,
+    "maximum_absolute_difference": 1.0
+  },
+  "back-full": {
+    "mean_absolute_difference": 1.7361111304126098e-06,
+    "maximum_absolute_difference": 1.0
+  }
+}

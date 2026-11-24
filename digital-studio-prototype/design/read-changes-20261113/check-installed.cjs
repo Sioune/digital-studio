@@ -1,0 +1,17 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),{chromium}=require('playwright'),Changes=require('../../dist/snapshot-changes.js');
+(async()=>{
+ const base='http://127.0.0.1:18810/',browser=await chromium.launch(),report={errors:[],actual_source_checks:[]},tracker=Changes.create();
+ try{
+  const p=await browser.newPage({viewport:{width:1600,height:1100}});p.on('pageerror',e=>report.errors.push(e.message));const ready=()=>p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready',null,{timeout:45000});
+  const first=p.waitForResponse(r=>r.url().endsWith('/api/studio/live')&&r.status()===200);await p.goto(base,{waitUntil:'domcontentloaded'});const initial=await(await first).json();await ready();tracker.observe(initial);
+  const open=p.waitForResponse(r=>r.url().endsWith('/api/studio/live'));await p.locator('.screen-hit[data-stage=production]').click();const second=await(await open).json();await ready();tracker.observe(second);
+  const again=p.waitForResponse(r=>r.url().endsWith('/api/studio/live'));await p.evaluate(()=>window.dispatchEvent(new Event('focus')));const latest=await(await again).json();await ready();tracker.observe(latest);
+  for(const stage of ['topics','production','archive','publish','analysis']){const expected=tracker.list(stage),button=p.locator('.zone-monitor .recent-open[data-stage='+stage+']');assert.equal(await button.isVisible(),expected.length>0);if(expected.length)assert.match(await button.innerText(),new RegExp(' '+expected.length+'$'));report.actual_source_checks.push({stage,detected_records:expected.length})}
+  await p.screenshot({path:path.join(__dirname,'actual-healthy-read.png')});report.source_times={initial:initial.observed_at,latest:latest.observed_at};
+  const selected=latest.production.slice(0,2);assert.equal(selected.length,2);const keys=selected.map(w=>'work:'+w.id),started=Date.now();
+  const response=await p.request.post(base+'api/studio/assistant',{data:{question:'这是验证程序选定的两条作品。请只说明这两条当前的制作进度；不要推断之前的进度或变化发生时间。',screen:{surface:'focus',stage:'production',scope:'all',selected_keys:keys,selection_truncated:false,displayed_keys:keys}}});const answer=await response.json();report.selection_test={controlled_selection:true,actual_change_claimed:false,status:response.status(),elapsed_ms:Date.now()-started,keys,text:answer.text,view_context:answer.view_context,request_id:answer.request_id};assert.equal(response.status(),200);assert.equal(answer.view_context.matched_count,2);assert.equal(answer.view_context.status_counts.all,2);assert.equal(answer.view_context.status_counts.done,2);assert.deepEqual(answer.view_context.matched_record_keys.slice().sort(),keys.slice().sort());assert.doesNotMatch(answer.text,/刚刚(?:新建|创建|完成)|current_job_count|selected_keys|节点显示未开始/);
+  for(const file of ['snapshot-changes.js','live-mode.js'])assert.equal(await(await p.request.get(base+file)).text(),fs.readFileSync(path.join(__dirname,'../../dist',file),'utf8'));
+  assert.deepEqual(report.errors,[]);report.passed=true;report.completed_at=new Date().toISOString();console.log(JSON.stringify({passed:true,actual_source_checks:report.actual_source_checks,model_ms:report.selection_test.elapsed_ms,request_id:answer.request_id}));
+ }finally{fs.writeFileSync(path.join(__dirname,'installed-report.json'),JSON.stringify(report,null,2));await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1});

@@ -1,0 +1,283 @@
+{
+  "retrieved_utc": "2026-11-11T01:59:36.037280+00:00",
+  "assets": [
+    {
+      "role": "skin",
+      "source_page": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+      "official_zip": "https://files2.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "material_license_header": "# This is a material file for MakeHuman\n#\n# This asset was explicitly released as CC0 in september 2020. The license\n# text for CC0 can be found in the root of this repository.\n#\n# The copyright holders at the point of the release to CC0 were:\n#\n# Copyright (C) 2020 Data Collection AB, https://www.datacollection.se\n# Copyright (C) 2020 Joel Palmius\n# Copyright (C) 2020 Jonas Hauquier\n#\n# The primary legal contact for MakeHuman is Data Collection AB.\n#\n# For more information, see homepage at http://www.makehumancommunity.org\n",
+      "entry_path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\skins\\young_asian_female\\young_asian_female.mhmat",
+      "files": [
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\skins\\young_asian_female\\young_asian_female.mhmat",
+          "zip_entry": "skins/young_asian_female/young_asian_female.mhmat",
+          "bytes": 1459,
+          "sha256": "2baeded5fdfd31acc187e83b278f9c4e4cbb59a7ffedf50ebcffcc44e4eab220",
+          "crc32_verified": true
+        },
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\skins\\young_asian_female\\young_asian_female.thumb",
+          "zip_entry": "skins/young_asian_female/young_asian_female.thumb",
+          "bytes": 79011,
+          "sha256": "736d4ed1967431c989c5629655aa65f162a3e325d5aed7cd75ca3c2cc8f91a8d",
+          "crc32_verified": true
+        },
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\skins\\young_asian_female\\young_lightskinned_female_diffuse3.png",
+          "zip_entry": "skins/young_asian_female/young_lightskinned_female_diffuse3.png",
+          "bytes": 3884420,
+          "sha256": "1d82f782b7d2da732229633bd2d14754d873fff53cdb1d088977bcf67ae19dde",
+          "crc32_verified": true
+        }
+      ],
+      "images": [
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\skins\\young_asian_female\\young_lightskinned_female_diffuse3.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "mode": "RGB"
+        }
+      ]
+    },
+    {
+      "role": "hair",
+      "source_page": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+      "official_zip": "https://files2.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "material_license_header": "# This is a material file for MakeHuman\n#\n# This asset was explicitly released as CC0 in september 2020. The license\n# text for CC0 can be found in the root of this repository.\n#\n# The copyright holders at the point of the release to CC0 were:\n#\n# Copyright (C) 2020 Data Collection AB, https://www.datacollection.se\n# Copyright (C) 2020 Joel Palmius\n# Copyright (C) 2020 Jonas Hauquier\n#\n# The primary legal contact for MakeHuman is Data Collection AB.\n#\n# For more information, see homepage at http://www.makehumancommunity.org\n",
+      "entry_path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\hair\\ponytail01\\ponytail01.mhclo",
+      "files": [
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\hair\\ponytail01\\ponytail01.mhmat",
+          "zip_entry": "hair/ponytail01/ponytail01.mhmat",
+          "bytes": 1305,
+          "sha256": "b145f5a7c9606859ad523f5113482a1cf989cf0e26dccc2ea95c377cb1c2557f",
+          "crc32_verified": true
+        },
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\hair\\ponytail01\\ponytail01.thumb",
+          "zip_entry": "hair/ponytail01/ponytail01.thumb",
+          "bytes": 47981,
+          "sha256": "1dd14d9ce1c7bb7368f49757e3299a961190ea374c8dc140ff964b5f437d3383",
+          "crc32_verified": true
+        },
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\hair\\ponytail01\\ponytail01.mhclo",
+          "zip_entry": "hair/ponytail01/ponytail01.mhclo",
+          "bytes": 252080,
+          "sha256": "97fc50b12bcb3b1c7b33edddd8d427a2604ffb06fe79b31132bf47f82d7afbac",
+          "crc32_verified": true
+        },
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\hair\\ponytail01\\ponytail01.obj",
+          "zip_entry": "hair/ponytail01/ponytail01.obj",
+          "bytes": 264384,
+          "sha256": "d9f5fe96fbedbc8006220d87aad0e4a33d15286eb6b21f5929661cdc490ebf5a",
+          "crc32_verified": true
+        },
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\hair\\ponytail01\\ponytail01_diffuse.png",
+          "zip_entry": "hair/ponytail01/ponytail01_diffuse.png",
+          "bytes": 3910782,
+          "sha256": "dcb364300cac06ce8bef91b2f7c0970baf310898bbdd06b0c6b884ee9306eb97",
+          "crc32_verified": true
+        }
+      ],
+      "images": [
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\hair\\ponytail01\\ponytail01_diffuse.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "mode": "RGBA"
+        }
+      ]
+    },
+    {
+      "role": "eyebrows",
+      "source_page": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+      "official_zip": "https://files2.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "material_license_header": "# This is a material file for MakeHuman\n#\n# This asset was explicitly released as CC0 in september 2020. The license\n# text for CC0 can be found in the root of this repository.\n#\n# The copyright holders at the point of the release to CC0 were:\n#\n# Copyright (C) 2020 Data Collection AB, https://www.datacollection.se\n# Copyright (C) 2020 Joel Palmius\n# Copyright (C) 2020 Jonas Hauquier\n#\n# The primary legal contact for MakeHuman is Data Collection AB.\n#\n# For more information, see homepage at http://www.makehumancommunity.org\n",
+      "entry_path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\eyebrows\\eyebrow004\\eyebrow004.mhclo",
+      "files": [
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\eyebrows\\eyebrow004\\eyebrow004.mhmat",
+          "zip_entry": "eyebrows/eyebrow004/eyebrow004.mhmat",
+          "bytes": 1098,
+          "sha256": "e84a531d1a5cf4229e5c1985c97be0e515c7d5119ed98438a8850f05002d3e00",
+          "crc32_verified": true
+        },
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\eyebrows\\eyebrow004\\eyebrow004.obj",
+          "zip_entry": "eyebrows/eyebrow004/eyebrow004.obj",
+          "bytes": 8227,
+          "sha256": "f46d623621f28bbad757465721bcc7bbe816f0958d7a4b0f925b0e27733944e1",
+          "crc32_verified": true
+        },
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\eyebrows\\eyebrow004\\eyebrow004.mhclo",
+          "zip_entry": "eyebrows/eyebrow004/eyebrow004.mhclo",
+          "bytes": 9147,
+          "sha256": "c0d0c3a0e457ecf6a6a969bb57d1ddd42909845ad612d7ca3b129d265dd6c157",
+          "crc32_verified": true
+        },
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\eyebrows\\eyebrow004\\eyebrow004.png",
+          "zip_entry": "eyebrows/eyebrow004/eyebrow004.png",
+          "bytes": 88931,
+          "sha256": "899b2ae3d6d46bef093b8da0fa2e2c21f07f7565b5e13c57139d1288a3a8e27e",
+          "crc32_verified": true
+        },
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\eyebrows\\eyebrow004\\eyebrow004.thumb",
+          "zip_entry": "eyebrows/eyebrow004/eyebrow004.thumb",
+          "bytes": 136616,
+          "sha256": "87b1903a5d55759e06956090a1620b236d4da553f61a20b4e30205b4efdf43cc",
+          "crc32_verified": true
+        }
+      ],
+      "images": [
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\eyebrows\\eyebrow004\\eyebrow004.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA"
+        }
+      ]
+    },
+    {
+      "role": "eyelashes",
+      "source_page": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+      "official_zip": "https://files2.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "material_license_header": "# This is a material file for MakeHuman\n#\n# This asset was explicitly released as CC0 in september 2020. The license\n# text for CC0 can be found in the root of this repository.\n#\n# The copyright holders at the point of the release to CC0 were:\n#\n# Copyright (C) 2020 Data Collection AB, https://www.datacollection.se\n# Copyright (C) 2020 Joel Palmius\n# Copyright (C) 2020 Jonas Hauquier\n#\n# The primary legal contact for MakeHuman is Data Collection AB.\n#\n# For more information, see homepage at http://www.makehumancommunity.org\n",
+      "entry_path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\eyelashes\\eyelashes02\\eyelashes02.mhclo",
+      "files": [
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\eyelashes\\eyelashes02\\eyelashes02.mhmat",
+          "zip_entry": "eyelashes/eyelashes02/eyelashes02.mhmat",
+          "bytes": 1074,
+          "sha256": "b4866317918a984e4a20a1ce67b56e7186da6dc5d5436fe0c36f1f058d7dcc6f",
+          "crc32_verified": true
+        },
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\eyelashes\\eyelashes02\\eyelashes02.mhclo",
+          "zip_entry": "eyelashes/eyelashes02/eyelashes02.mhclo",
+          "bytes": 6717,
+          "sha256": "51b858de6005bf9476035a739a695726b2227b853daf60cbf0f6b5eb9f70628e",
+          "crc32_verified": true
+        },
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\eyelashes\\eyelashes02\\eyelashes02.obj",
+          "zip_entry": "eyelashes/eyelashes02/eyelashes02.obj",
+          "bytes": 18832,
+          "sha256": "331595b4e19a179be1fe603edc58ba6d088ab7898007b7e8321428efcbaf2eba",
+          "crc32_verified": true
+        },
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\eyelashes\\eyelashes02\\eyelashes02.thumb",
+          "zip_entry": "eyelashes/eyelashes02/eyelashes02.thumb",
+          "bytes": 140984,
+          "sha256": "48dae6fa3b3df136e16b52e1e277c0ca4424ecc821553750e5c04ef3341fbd2f",
+          "crc32_verified": true
+        },
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\eyelashes\\eyelashes02\\eyelashes02.png",
+          "zip_entry": "eyelashes/eyelashes02/eyelashes02.png",
+          "bytes": 132278,
+          "sha256": "6375eb8934d86d49eb2a37589e179614fb557dd92a772ced11e269ad6d72d79d",
+          "crc32_verified": true
+        }
+      ],
+      "images": [
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\eyelashes\\eyelashes02\\eyelashes02.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA"
+        }
+      ]
+    },
+    {
+      "role": "white_sneakers",
+      "source_page": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+      "official_zip": "https://files2.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "material_license_header": "# This is a material file for MakeHuman\n#\n# This asset was explicitly released as CC0 in september 2020. The license\n# text for CC0 can be found in the root of this repository.\n#\n# The copyright holders at the point of the release to CC0 were:\n#\n# Copyright (C) 2020 Data Collection AB, https://www.datacollection.se\n# Copyright (C) 2020 Joel Palmius\n# Copyright (C) 2020 Jonas Hauquier\n#\n# The primary legal contact for MakeHuman is Data Collection AB.\n#\n# For more information, see homepage at http://www.makehumancommunity.org\n",
+      "entry_path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\clothes\\shoes05\\shoes05.mhclo",
+      "files": [
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\clothes\\shoes05\\shoes05.mhmat",
+          "zip_entry": "clothes/shoes05/shoes05.mhmat",
+          "bytes": 1184,
+          "sha256": "e59a9cc4d4c9a56cf9025beb26ca549986c97065cdb675d4f59bd9c5a27dbe8d",
+          "crc32_verified": true
+        },
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\clothes\\shoes05\\shoes05.mhclo",
+          "zip_entry": "clothes/shoes05/shoes05.mhclo",
+          "bytes": 110217,
+          "sha256": "75fc467264b085d7a05ce0c9b5628bb364b246392c59524c556fa09f92b6cb16",
+          "crc32_verified": true
+        },
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\clothes\\shoes05\\shoes05.mhw",
+          "zip_entry": "clothes/shoes05/shoes05.mhw",
+          "bytes": 309023,
+          "sha256": "7963030c66988b4164003b3b02e4ef42a83069fa32fe09362e0c14ae2b730e25",
+          "crc32_verified": true
+        },
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\clothes\\shoes05\\shoes05.thumb",
+          "zip_entry": "clothes/shoes05/shoes05.thumb",
+          "bytes": 41218,
+          "sha256": "f5d86e0427638e592c787f91a0427ae09df51f0a4d34665a069cfa3fcbc451b8",
+          "crc32_verified": true
+        },
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\clothes\\shoes05\\shoes05.obj",
+          "zip_entry": "clothes/shoes05/shoes05.obj",
+          "bytes": 125457,
+          "sha256": "5726aabac42ff489998d0a769545dea013961bbb71b9c6024d75170181a98818",
+          "crc32_verified": true
+        },
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\clothes\\shoes05\\shoes05_diffuse.png",
+          "zip_entry": "clothes/shoes05/shoes05_diffuse.png",
+          "bytes": 1291907,
+          "sha256": "7fe5ea2600f6578cdf017da3392ae13aedabea8e8cc1dd6302a8f57e8fb7e5af",
+          "crc32_verified": true
+        }
+      ],
+      "images": [
+        {
+          "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\clothes\\shoes05\\shoes05_diffuse.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA"
+        }
+      ]
+    }
+  ],
+  "official_zip_entries_used": 24,
+  "extraction": "HTTP 206 byte ranges from official ZIP central directory; every extracted entry checked against recorded ZIP CRC",
+  "white_sneaker_mesh_review": "shoes05-review/source-mesh-review.json",
+  "selections": "eyebrow004 and eyelashes02 chosen from actual official close-ups; shoes05 chosen from six actual official shoe previews",
+  "hair_limitation": "ponytail01 source is a low tied straight ponytail; matching Fann high gathered side-falling silhouette requires the authorized separate hair modelling branch"
+}

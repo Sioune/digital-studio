@@ -1,0 +1,28 @@
+{
+  "face": {
+    "roi": [
+      300,
+      440,
+      610,
+      700
+    ],
+    "pixels_changed_over_8": 716,
+    "dark_pixels_before_under_55": 15176,
+    "dark_pixels_after_under_55": 15278,
+    "pixels_brightened_over_20": 195,
+    "pixels_darkened_over_20": 153
+  },
+  "neck": {
+    "roi": [
+      360,
+      685,
+      550,
+      840
+    ],
+    "pixels_changed_over_8": 231,
+    "dark_pixels_before_under_55": 3974,
+    "dark_pixels_after_under_55": 3971,
+    "pixels_brightened_over_20": 130,
+    "pixels_darkened_over_20": 0
+  }
+}

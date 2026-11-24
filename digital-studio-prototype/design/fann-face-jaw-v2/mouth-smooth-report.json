@@ -1,0 +1,7 @@
+{
+  "scope": "bounded local mesh depth smoothing below mouth; isolated prototype",
+  "changed_vertices": 116,
+  "max_world_displacement": 0.0015000030398368835,
+  "max_allowed": 0.0015,
+  "actions": "original"
+}

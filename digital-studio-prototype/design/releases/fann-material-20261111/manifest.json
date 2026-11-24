@@ -1,0 +1,8 @@
+{
+  "applied_at": "2026-11-10T23:17:15.342Z",
+  "source_sha256": "e6fb0a5e23cc359f9a66eeb8d7632f7c8886ca3b2af84622521e3bbfb3690101",
+  "candidate_sha256": "7a90a9b26d72ddb6772b9f140bb954e4172a3332b0d6da826b2e0a66179f327e",
+  "scope": "Front-face material refinement, original mesh, skin, bones and animation streams retained byte-for-byte",
+  "verification": "345 non-image buffer views and geometry, skin, animation metadata preserved",
+  "calibration": "The foot-stride calibration continues to reference its measured original asset. All geometry and animation bytes are identical in this texture derivative."
+}

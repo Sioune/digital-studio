@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-11-13T09:54:35.384Z",
+  "http_status": 200,
+  "model_endpoint_called": false,
+  "feeds": {
+    "pipeline": {
+      "status": "ok",
+      "observed_at": "2026-11-13T09:54:32.029Z",
+      "count": 30
+    },
+    "topics": {
+      "status": "ok",
+      "observed_at": "2026-11-13T09:54:32.193Z",
+      "count": 393
+    },
+    "production": {
+      "status": "ok",
+      "observed_at": "2026-11-13T09:54:32.038Z",
+      "count": 27
+    }
+  }
+}

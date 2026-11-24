@@ -1,0 +1,27 @@
+{
+  "source_sha256": "7a90a9b26d72ddb6772b9f140bb954e4172a3332b0d6da826b2e0a66179f327e",
+  "output_sha256": "7dcb23582ee2244bcce2296f3bc2033dcbc95269674c96c69045223dac7b4f65",
+  "idle_mix": 0.2,
+  "edits": [
+    {
+      "node": "mixamorig:LeftLeg",
+      "view": 19,
+      "keys": 33
+    },
+    {
+      "node": "mixamorig:LeftUpLeg",
+      "view": 16,
+      "keys": 33
+    },
+    {
+      "node": "mixamorig:RightLeg",
+      "view": 34,
+      "keys": 33
+    },
+    {
+      "node": "mixamorig:RightUpLeg",
+      "view": 31,
+      "keys": 33
+    }
+  ]
+}

@@ -1,0 +1,3467 @@
+{
+  "scope": "Faces classified by skin weights > 0.5 at every vertex; evaluated mesh proximity and triangle overlap, not complete garment collision or watertight containment.",
+  "versions": {
+    "v4": [
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 0.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.00014592531078960747,
+        "overlap_face_pairs": 93
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 0.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.014518051408231258,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 0.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 1.4698498489451595e-05,
+        "overlap_face_pairs": 75
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 0.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.013787718489766121,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 1.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 4.516934041021159e-06,
+        "overlap_face_pairs": 64
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 1.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.012113763019442558,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 1.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.00012181030615465716,
+        "overlap_face_pairs": 63
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 1.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.010174513794481754,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 2.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.00011004422412952408,
+        "overlap_face_pairs": 55
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 2.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.007921718060970306,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 2.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0002594829711597413,
+        "overlap_face_pairs": 47
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 2.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.005294889211654663,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 3.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 2.820695772243198e-05,
+        "overlap_face_pairs": 47
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 3.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.002500717295333743,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 3.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 2.1240170099190436e-05,
+        "overlap_face_pairs": 50
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 3.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 4.62765310658142e-05,
+        "overlap_face_pairs": 10
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 4.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 2.775836765067652e-05,
+        "overlap_face_pairs": 52
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 4.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 1.3769531506113708e-05,
+        "overlap_face_pairs": 37
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 4.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 4.262572474544868e-05,
+        "overlap_face_pairs": 50
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 4.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 9.043583122547716e-05,
+        "overlap_face_pairs": 45
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 5.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 2.2379888832801953e-05,
+        "overlap_face_pairs": 51
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 5.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 2.4083592506940477e-05,
+        "overlap_face_pairs": 54
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 5.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 7.43562777643092e-05,
+        "overlap_face_pairs": 51
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 5.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 8.3152212027926e-05,
+        "overlap_face_pairs": 72
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 6.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 1.4315799489850178e-05,
+        "overlap_face_pairs": 51
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 6.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 2.1414274669950828e-05,
+        "overlap_face_pairs": 172
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 6.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.00021936306438874453,
+        "overlap_face_pairs": 45
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 6.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 1.7117379684350453e-05,
+        "overlap_face_pairs": 270
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 7.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 7.415346044581383e-05,
+        "overlap_face_pairs": 65
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 7.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 3.242637831135653e-06,
+        "overlap_face_pairs": 109
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 7.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 1.2780684301105794e-05,
+        "overlap_face_pairs": 66
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 7.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 8.31344150356017e-05,
+        "overlap_face_pairs": 114
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 8.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 2.5513953005429357e-05,
+        "overlap_face_pairs": 58
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 8.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 6.1183018260635436e-06,
+        "overlap_face_pairs": 107
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 8.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 2.331357609364204e-05,
+        "overlap_face_pairs": 63
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 8.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 1.3063179721939377e-05,
+        "overlap_face_pairs": 104
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 9.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.00015199081099126488,
+        "overlap_face_pairs": 73
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 9.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.0001583430712344125,
+        "overlap_face_pairs": 71
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 9.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0001615495712030679,
+        "overlap_face_pairs": 65
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 9.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 3.669541183626279e-05,
+        "overlap_face_pairs": 77
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 10.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 7.637240196345374e-05,
+        "overlap_face_pairs": 60
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 10.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 5.645088822348043e-05,
+        "overlap_face_pairs": 98
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 10.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 7.354650006163865e-05,
+        "overlap_face_pairs": 64
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 10.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 3.7467852962436154e-05,
+        "overlap_face_pairs": 97
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 11.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 1.565953243698459e-05,
+        "overlap_face_pairs": 91
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 11.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 2.791459883155767e-05,
+        "overlap_face_pairs": 108
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 11.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 3.414840466575697e-05,
+        "overlap_face_pairs": 97
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 11.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 8.629587682662532e-05,
+        "overlap_face_pairs": 89
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 12.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 9.014553143060766e-06,
+        "overlap_face_pairs": 85
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 12.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 9.582438360666856e-05,
+        "overlap_face_pairs": 74
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 12.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 9.071749809663743e-05,
+        "overlap_face_pairs": 86
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 12.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.0002042670821538195,
+        "overlap_face_pairs": 71
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 13.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.000133830719278194,
+        "overlap_face_pairs": 59
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 13.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 7.465969247277826e-05,
+        "overlap_face_pairs": 68
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 13.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 6.099160964367911e-05,
+        "overlap_face_pairs": 55
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 13.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 3.999027103418484e-05,
+        "overlap_face_pairs": 90
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 14.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 6.396629760274664e-05,
+        "overlap_face_pairs": 45
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 14.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 1.616208282939624e-05,
+        "overlap_face_pairs": 97
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 14.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.00017497084627393633,
+        "overlap_face_pairs": 41
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 14.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 6.665181444986956e-06,
+        "overlap_face_pairs": 94
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 15.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0001235395175172016,
+        "overlap_face_pairs": 36
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 15.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 4.261191406840226e-06,
+        "overlap_face_pairs": 91
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 15.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0002612121170386672,
+        "overlap_face_pairs": 25
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 15.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 2.5752329747774638e-05,
+        "overlap_face_pairs": 89
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 16.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0003708716540131718,
+        "overlap_face_pairs": 20
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 16.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 5.474449790199287e-05,
+        "overlap_face_pairs": 75
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 16.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0005845639389008284,
+        "overlap_face_pairs": 16
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 16.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 1.9829722077702172e-05,
+        "overlap_face_pairs": 73
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 17.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0007187271257862449,
+        "overlap_face_pairs": 16
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 17.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 6.037564048710919e-07,
+        "overlap_face_pairs": 46
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 17.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0010713937226682901,
+        "overlap_face_pairs": 16
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 17.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.00020023535762447864,
+        "overlap_face_pairs": 49
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 18.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0010414615971967578,
+        "overlap_face_pairs": 16
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 18.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 8.959682418208104e-06,
+        "overlap_face_pairs": 51
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 18.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0001777277357177809,
+        "overlap_face_pairs": 16
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 18.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 3.6045432239006914e-07,
+        "overlap_face_pairs": 69
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 19.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0006439578137360513,
+        "overlap_face_pairs": 20
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 19.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 1.2708067515632138e-05,
+        "overlap_face_pairs": 65
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 19.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 7.557839126093313e-05,
+        "overlap_face_pairs": 25
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 19.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.00026566264568828046,
+        "overlap_face_pairs": 60
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 20.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 1.0881112757488154e-05,
+        "overlap_face_pairs": 39
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 20.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 1.3052268741375883e-06,
+        "overlap_face_pairs": 59
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 20.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.00012101890024496242,
+        "overlap_face_pairs": 53
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 20.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.0001959348883247003,
+        "overlap_face_pairs": 57
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 21.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 3.060272501897998e-05,
+        "overlap_face_pairs": 74
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 21.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 1.0373834811616689e-05,
+        "overlap_face_pairs": 58
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 21.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 1.7802054799176403e-06,
+        "overlap_face_pairs": 166
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 21.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.0002004449488595128,
+        "overlap_face_pairs": 69
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 22.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 1.5941141100483947e-05,
+        "overlap_face_pairs": 138
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 22.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.00012320737005211413,
+        "overlap_face_pairs": 65
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 22.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.00014632339298259467,
+        "overlap_face_pairs": 90
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 22.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.0004666067543439567,
+        "overlap_face_pairs": 64
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 23.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 1.5870551578700542e-05,
+        "overlap_face_pairs": 75
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 23.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 1.4628016288043e-05,
+        "overlap_face_pairs": 54
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 23.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 5.3967345593264326e-05,
+        "overlap_face_pairs": 67
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 23.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.00011384522076696157,
+        "overlap_face_pairs": 49
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 24.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 2.434937414363958e-05,
+        "overlap_face_pairs": 114
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 24.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 2.2381878807209432e-05,
+        "overlap_face_pairs": 57
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 24.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 6.498191851278534e-06,
+        "overlap_face_pairs": 118
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 24.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 6.699485675198957e-05,
+        "overlap_face_pairs": 85
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 25.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.00010303055751137435,
+        "overlap_face_pairs": 79
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 25.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 2.4743154426687397e-05,
+        "overlap_face_pairs": 92
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 25.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.00018448798800818622,
+        "overlap_face_pairs": 56
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 25.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 1.6052479622885585e-05,
+        "overlap_face_pairs": 97
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 26.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0006424409803003073,
+        "overlap_face_pairs": 47
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 26.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.00012867619807366282,
+        "overlap_face_pairs": 91
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 26.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.00014734003343619406,
+        "overlap_face_pairs": 47
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 26.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.00010822376498254016,
+        "overlap_face_pairs": 80
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 27.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0006240832735784352,
+        "overlap_face_pairs": 50
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 27.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 7.67153178458102e-05,
+        "overlap_face_pairs": 97
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 27.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0008066517766565084,
+        "overlap_face_pairs": 51
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 27.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 2.9760094548691995e-05,
+        "overlap_face_pairs": 92
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 28.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0004571358149405569,
+        "overlap_face_pairs": 52
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 28.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 1.1171749974892009e-05,
+        "overlap_face_pairs": 152
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 28.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.00031282423879019916,
+        "overlap_face_pairs": 45
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 28.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 5.101526403450407e-05,
+        "overlap_face_pairs": 159
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 29.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0004623053246177733,
+        "overlap_face_pairs": 42
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 29.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 5.763678200310096e-05,
+        "overlap_face_pairs": 91
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 29.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 3.9475773405683867e-07,
+        "overlap_face_pairs": 60
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 29.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.00024519037106074393,
+        "overlap_face_pairs": 60
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 30.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0002131804940290749,
+        "overlap_face_pairs": 93
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 30.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 6.68626744300127e-05,
+        "overlap_face_pairs": 50
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 30.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.000214009327464737,
+        "overlap_face_pairs": 87
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 30.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 8.763652294874191e-05,
+        "overlap_face_pairs": 46
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 31.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 5.738476465921849e-05,
+        "overlap_face_pairs": 90
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 31.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.00027987477369606495,
+        "overlap_face_pairs": 15
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 31.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 3.3252017601625994e-05,
+        "overlap_face_pairs": 85
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 31.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.00886483769863844,
+        "overlap_face_pairs": 0
+      }
+    ],
+    "v5": [
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 0.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0036939375568181276,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 0.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.024401109665632248,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 0.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.003915838897228241,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 0.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.023702742531895638,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 1.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.005329501815140247,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 1.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.021975791081786156,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 1.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0058201756328344345,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 1.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.0200010035187006,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 2.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.006254319567233324,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 2.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.01809091866016388,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 2.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.006715323776006699,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 2.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.01623367890715599,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 3.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0071824160404503345,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 3.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.014485041610896587,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 3.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.007627970073372126,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 3.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.012686659581959248,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 4.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.00805592816323042,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 4.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.010653141885995865,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 4.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.008470256812870502,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 4.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.00827793963253498,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 5.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.008868593722581863,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 5.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.005398889072239399,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 5.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.009245214983820915,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 5.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.0026501426473259926,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 6.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.009197686798870564,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 6.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.0002531838254071772,
+        "overlap_face_pairs": 4
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 6.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.009149786084890366,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 6.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.00024125103664118797,
+        "overlap_face_pairs": 33
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 7.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.009336517192423344,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 7.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 1.1251168871240225e-05,
+        "overlap_face_pairs": 73
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 7.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.009217575192451477,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 7.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.00012728170258924365,
+        "overlap_face_pairs": 70
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 8.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.00985168106853962,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 8.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 2.9358407118706964e-06,
+        "overlap_face_pairs": 53
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 8.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.010413454845547676,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 8.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 1.0063682566396892e-05,
+        "overlap_face_pairs": 45
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 9.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.010872241109609604,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 9.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 8.043869456741959e-05,
+        "overlap_face_pairs": 45
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 9.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.01126650907099247,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 9.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.00014907198783475906,
+        "overlap_face_pairs": 49
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 10.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.011667480692267418,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 10.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 8.320381311932579e-05,
+        "overlap_face_pairs": 42
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 10.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.011702985502779484,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 10.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 6.03119442530442e-05,
+        "overlap_face_pairs": 35
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 11.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.011614554561674595,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 11.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 1.746853013173677e-05,
+        "overlap_face_pairs": 22
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 11.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.010344786569476128,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 11.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.00010217638919129968,
+        "overlap_face_pairs": 18
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 12.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.009713944979012012,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 12.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.0003116415173280984,
+        "overlap_face_pairs": 8
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 12.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.010557585395872593,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 12.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.0005425383569672704,
+        "overlap_face_pairs": 6
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 13.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.012098709121346474,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 13.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.00026014295872300863,
+        "overlap_face_pairs": 6
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 13.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.011456979438662529,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 13.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.00016736716497689486,
+        "overlap_face_pairs": 6
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 14.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.011516304686665535,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 14.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.0003850066277664155,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 14.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.01250064093619585,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 14.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.000982589670456946,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 15.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0139993941411376,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 15.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.0014865450793877244,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 15.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.01455591432750225,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 15.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.002026662463322282,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 16.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.015252006240189075,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 16.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.0030679309275001287,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 16.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.015391666442155838,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 16.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.004810614511370659,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 17.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.015378814190626144,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 17.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.0064714024774730206,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 17.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.01551499217748642,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 17.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.008258756250143051,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 18.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0154874911531806,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 18.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.010046691633760929,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 18.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.015119016170501709,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 18.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.011232027783989906,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 19.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.014424718916416168,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 19.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.011429582722485065,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 19.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.013680215924978256,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 19.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.011597023345530033,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 20.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.012137840501964092,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 20.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.011737118475139141,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 20.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.009578640572726727,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 20.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.011713960207998753,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 21.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.007713178172707558,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 21.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.011537991464138031,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 21.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.005434698425233364,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 21.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.011301249265670776,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 22.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0015167861711233854,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 22.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.010879898443818092,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 22.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0018696849001571536,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 22.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.010253014974296093,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 23.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 7.886639650678262e-05,
+        "overlap_face_pairs": 6
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 23.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.008785939775407314,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 23.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0003854756068903953,
+        "overlap_face_pairs": 18
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 23.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.007020837627351284,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 24.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 4.837182132177986e-05,
+        "overlap_face_pairs": 24
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 24.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.0056450869888067245,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 24.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 5.9896643506363034e-05,
+        "overlap_face_pairs": 24
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 24.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.0041989777237176895,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 25.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.00016245251754298806,
+        "overlap_face_pairs": 12
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 25.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.0027591201942414045,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 25.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0011944328434765339,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 25.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.0016355731058865786,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 26.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0015560726169496775,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 26.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.002056571189314127,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 26.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0009113666601479053,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 26.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.0031788197811692953,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 27.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0013406281359493732,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 27.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.002956547774374485,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 27.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.001428885036148131,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 27.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.0014407919952645898,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 28.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0018454716773703694,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 28.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.002071244642138481,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 28.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0029675906989723444,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 28.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.00381911126896739,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 29.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0027201571501791477,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 29.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.0028527064714580774,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 29.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0009264311520382762,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 29.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.00562681769952178,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 30.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 5.5487427744083107e-05,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 30.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.007006241474300623,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 30.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.000611255643889308,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 30.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.007970234379172325,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 31.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0006914213881827891,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 31.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.01211421936750412,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 31.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0019335455726832151,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 31.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.019520221278071404,
+        "overlap_face_pairs": 0
+      }
+    ],
+    "v6": [
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 0.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.021367650479078293,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 0.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.03430281579494476,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 0.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.021827546879649162,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 0.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.03363783657550812,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 1.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.02323606237769127,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 1.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.032089266926050186,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 1.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.02400176040828228,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 1.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.030494315549731255,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 2.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.024461161345243454,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 2.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.029067613184452057,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 2.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.024948332458734512,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 2.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.027696948498487473,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 3.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.025442510843276978,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 3.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.026418741792440414,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 3.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.025915002450346947,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 3.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.024972504004836082,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 4.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.026364421471953392,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 4.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.023565249517560005,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 4.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.026800166815519333,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 4.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.022085245698690414,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 5.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.027215495705604553,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 5.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.02008158154785633,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 5.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.02729574590921402,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 5.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.016906261444091797,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 6.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.02725115418434143,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 6.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.014243501238524914,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 6.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.02728699892759323,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 6.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.012087355367839336,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 7.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.027173494920134544,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 7.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.008109568618237972,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 7.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.0271013081073761,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 7.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.007881960831582546,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 8.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.027449175715446472,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 8.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.008381226100027561,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 8.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.027871225029230118,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 8.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.006405209191143513,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 9.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.027969272807240486,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 9.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.006260647438466549,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 9.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.027737045660614967,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 9.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.0073247142136096954,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 10.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.027725012972950935,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 10.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.009116738103330135,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 10.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.027771446853876114,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 10.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.01081156451255083,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 11.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.027785159647464752,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 11.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.0124079380184412,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 11.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.02767307125031948,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 11.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.013796628452837467,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 12.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.027149900794029236,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 12.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.01510594878345728,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 12.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.027216047048568726,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 12.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.015937544405460358,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 13.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.02799616940319538,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 13.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.016560815274715424,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 13.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.027556201443076134,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 13.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.017288561910390854,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 14.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.027337107807397842,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 14.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.017989076673984528,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 14.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.02758222632110119,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 14.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.01870700530707836,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 15.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.028597470372915268,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 15.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.01934446208178997,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 15.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.030127977952361107,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 15.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.0199894979596138,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 16.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.030216317623853683,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 16.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.021031077951192856,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 16.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.030172277241945267,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 16.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.02275032550096512,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 17.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.030135629698634148,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 17.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.02428537607192993,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 17.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.03019050695002079,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 17.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.02548237517476082,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 18.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.030167128890752792,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 18.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.027017679065465927,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 18.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.02998981438577175,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 18.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.028333058580756187,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 19.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.029720939695835114,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 19.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.02923300676047802,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 19.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.028754718601703644,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 19.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.029482977464795113,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 20.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.026631448417901993,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 20.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.029594555497169495,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 20.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.024789201095700264,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 20.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.029551217332482338,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 21.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.023881832137703896,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 21.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.02936878800392151,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 21.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.020458290353417397,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 21.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.029097270220518112,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 22.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.018956728279590607,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 22.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.028465067967772484,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 22.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.01933201029896736,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 22.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.027256159111857414,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 23.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.017634987831115723,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 23.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.025973472744226456,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 23.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.015876149758696556,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 23.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.02484486997127533,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 24.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.015333318151533604,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 24.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.02359320968389511,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 24.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.01542918011546135,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 24.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.02229653298854828,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 25.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.015316447243094444,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 25.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.021019168198108673,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 25.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.01648365706205368,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 25.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.01950439065694809,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 26.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.01844995841383934,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 26.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.019186515361070633,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 26.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.018872711807489395,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 26.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.020178578794002533,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 27.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.01903691701591015,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 27.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.01995319314301014,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 27.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.019305236637592316,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 27.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.01940208487212658,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 28.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.01964220404624939,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 28.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.018641920760273933,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 28.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.01968374289572239,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 28.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.020152511075139046,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 29.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.018371136859059334,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 29.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.019061092287302017,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 29.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.017765959724783897,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 29.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.01980486325919628,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 30.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.01810869388282299,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 30.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.021949181333184242,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 30.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.018513107672333717,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 30.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.02310047298669815,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 31.0,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.018557647243142128,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 31.0,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.025279760360717773,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Left",
+        "frame": 31.5,
+        "hand_faces": 857,
+        "leg_faces": 2010,
+        "minimum_vertex_to_leg": 0.019691722467541695,
+        "overlap_face_pairs": 0
+      },
+      {
+        "object": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+        "side": "Right",
+        "frame": 31.5,
+        "hand_faces": 857,
+        "leg_faces": 2179,
+        "minimum_vertex_to_leg": 0.030472762882709503,
+        "overlap_face_pairs": 0
+      }
+    ]
+  }
+}

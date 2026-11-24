@@ -1,0 +1,82 @@
+{
+  "base": "http://127.0.0.1:18810/",
+  "errors": [],
+  "stages": [
+    {
+      "stage": "archive",
+      "observed_at": "2026-11-13T00:54:45.075Z",
+      "id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9"
+    },
+    {
+      "stage": "publish",
+      "observed_at": "2026-11-13T00:54:47.687Z",
+      "id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9"
+    },
+    {
+      "stage": "analysis",
+      "observed_at": "2026-11-13T00:54:58.151Z",
+      "id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9"
+    }
+  ],
+  "selected": {
+    "id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+    "title": "OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告"
+  },
+  "answer": {
+    "status": 200,
+    "text": "当前定位的作品《OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告》没有可确认的平台公开发布记录。哔哩哔哩、抖音、快手和微信视频号均为“待核对”，且均未提供平台公开核验或公开时间。该发布记录标注为“历史：已取消”，属于历史状态，不表示当前发布异常。",
+    "ms": 6964,
+    "request_id": "b4a8f2d1-05ce-40a1-983d-7bb0f256b37a",
+    "view_context": {
+      "surface": "focus",
+      "stage": "publish",
+      "scope": "all",
+      "query": "",
+      "status_filter": "all",
+      "observed_at": "2026-11-13T00:54:47.872Z",
+      "displayed_keys": [
+        "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9"
+      ],
+      "selected_key": "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+      "trace_origin": "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+      "selected_keys": [
+        "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9"
+      ],
+      "selection_truncated": false,
+      "selection_kind": "related",
+      "association_available": true,
+      "association_complete": true,
+      "label": "发布工作屏 · 已定位作品 · 关联作品",
+      "available": true,
+      "source_observed_at": "2026-11-13T00:54:51.103Z",
+      "matched_count": 1,
+      "status_counts": {
+        "all": 1,
+        "blocked": 0,
+        "review": 0,
+        "running": 0,
+        "done": 0,
+        "unknown": 1
+      },
+      "matched_record_keys": [
+        "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9"
+      ],
+      "displayed_records": [
+        {
+          "position": 1,
+          "key": "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        }
+      ],
+      "guide": "这是用户提问时所看的范围，统计已用本次最新来源重新计算。status_filter是当前状态标记，matched_count为筛选后完整结果数，status_counts覆盖同一完整匹配集，不能用有限候选明细替代它；各标记可能重叠，数量不能相加。这里/这些作品默认指本范围；明确问全工作室或其它环节时服从问题。单条搜索结果可对应这条；多条且指代不明时先澄清。屏上第几条按displayed_records的身份顺序查询最新事实，移出范围要说明变化；普通连续追问第一条优先沿用上轮回答顺序。浏览器记录不代替来源事实；available=false或未提供明细时不得推断完成、正常或零任务。",
+      "matched_records_provided": 1,
+      "selection_keys_count": 1,
+      "selection_keys_truncated": false
+    }
+  },
+  "returned_to_original": true,
+  "passed": true,
+  "completed_at": "2026-11-13T00:55:03.591Z"
+}

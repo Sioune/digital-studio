@@ -1,0 +1,116 @@
+{
+  "base": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\clean-pbr-v2\\Fann-clean-pbr-v2.blend",
+  "base_sha256": "98b1889f5c0401e6a19aa6de38f3893bcc766e02491996d9ac48e732612c308f",
+  "uniform": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-character\\uniform-v2-final\\Fann-clean-uniform-clay.blend",
+  "uniform_sha256": "2fa8b8ff103c54e8a3d8525e4e7135fdae7aaec7a278752c72fbe60e6e8a6f1b",
+  "target_rig": "Fann_Clean_Mixamo_Rig",
+  "target_bones": 52,
+  "objects": [
+    {
+      "name": "Fann_Uniform_Trousers",
+      "vertices": 1125,
+      "weight_sum_min": 0.9999999403953552,
+      "weight_sum_max": 1.0000000661239028,
+      "parent": "Fann_Clean_Mixamo_Rig"
+    },
+    {
+      "name": "Fann_Uniform_Stand_Collar",
+      "vertices": 50,
+      "weight_sum_min": 0.9999999701976776,
+      "weight_sum_max": 1.0000000298023224,
+      "parent": "Fann_Clean_Mixamo_Rig"
+    },
+    {
+      "name": "Fann_Uniform_Right_Rolled_Cuff",
+      "vertices": 24,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "parent": "Fann_Clean_Mixamo_Rig"
+    },
+    {
+      "name": "Fann_Uniform_Right_Hem",
+      "vertices": 40,
+      "weight_sum_min": 0.9999999701976776,
+      "weight_sum_max": 1.0000000298023224,
+      "parent": "Fann_Clean_Mixamo_Rig"
+    },
+    {
+      "name": "Fann_Uniform_Right_Cuff_Trim",
+      "vertices": 288,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "parent": "Fann_Clean_Mixamo_Rig"
+    },
+    {
+      "name": "Fann_Uniform_Left_Rolled_Cuff",
+      "vertices": 24,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "parent": "Fann_Clean_Mixamo_Rig"
+    },
+    {
+      "name": "Fann_Uniform_Left_Hem",
+      "vertices": 40,
+      "weight_sum_min": 0.9999999701976776,
+      "weight_sum_max": 1.0000000298023224,
+      "parent": "Fann_Clean_Mixamo_Rig"
+    },
+    {
+      "name": "Fann_Uniform_Left_Cuff_Trim",
+      "vertices": 288,
+      "weight_sum_min": 1.0,
+      "weight_sum_max": 1.0,
+      "parent": "Fann_Clean_Mixamo_Rig"
+    },
+    {
+      "name": "Fann_Uniform_Jacket",
+      "vertices": 1246,
+      "weight_sum_min": 0.9999999348074198,
+      "weight_sum_max": 1.000000063329935,
+      "parent": "Fann_Clean_Mixamo_Rig"
+    },
+    {
+      "name": "Fann_Uniform_Collar_Trim",
+      "vertices": 600,
+      "weight_sum_min": 0.9999999701976776,
+      "weight_sum_max": 1.0000000298023224,
+      "parent": "Fann_Clean_Mixamo_Rig"
+    },
+    {
+      "name": "Fann_Uniform_Buckle_Cyan",
+      "vertices": 4,
+      "weight_sum_min": 1.0000000149011612,
+      "weight_sum_max": 1.0000000149011612,
+      "parent": "Fann_Clean_Mixamo_Rig"
+    },
+    {
+      "name": "Fann_Uniform_Buckle",
+      "vertices": 8,
+      "weight_sum_min": 1.0000000149011612,
+      "weight_sum_max": 1.0000000149011612,
+      "parent": "Fann_Clean_Mixamo_Rig"
+    },
+    {
+      "name": "Fann_Uniform_Belt_Trim",
+      "vertices": 1008,
+      "weight_sum_min": 0.999999962747097,
+      "weight_sum_max": 1.000000037252903,
+      "parent": "Fann_Clean_Mixamo_Rig"
+    },
+    {
+      "name": "Fann_Uniform_Belt",
+      "vertices": 84,
+      "weight_sum_min": 0.999999962747097,
+      "weight_sum_max": 1.000000037252903,
+      "parent": "Fann_Clean_Mixamo_Rig"
+    }
+  ],
+  "shoes": {
+    "source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\clothes\\shoes05\\shoes05.mhclo",
+    "object": "Fann_Uniform_Official_Sneakers",
+    "vertices": 1594,
+    "faces": 1532
+  },
+  "output": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-character\\uniform-v2-final\\wearable-combined.blend",
+  "scope": "uniform merge and native weight validation. Final animation, helper removal and GLB review follow integration."
+}

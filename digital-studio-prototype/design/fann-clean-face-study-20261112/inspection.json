@@ -1,0 +1,665 @@
+[
+  {
+    "name": "Fann_Clean_Body",
+    "vertices": 11134,
+    "uv": [
+      "UVMap"
+    ],
+    "materials": [
+      {
+        "name": "Fann_Skin_PBR_CC0",
+        "nodes": [
+          [
+            "Principled BSDF",
+            "BSDF_PRINCIPLED",
+            ""
+          ],
+          [
+            "Material Output",
+            "OUTPUT_MATERIAL",
+            ""
+          ],
+          [
+            "Official CC0 young Asian female diffuse",
+            "TEX_IMAGE",
+            "young_lightskinned_female_diffuse3.png"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fann_Clean_Eyebrows",
+    "vertices": 124,
+    "uv": [
+      "UVMap"
+    ],
+    "materials": [
+      {
+        "name": "Fann_Clean_Body.eyebrow004",
+        "nodes": [
+          [
+            "Material Output",
+            "OUTPUT_MATERIAL",
+            ""
+          ],
+          [
+            "Principled BSDF",
+            "BSDF_PRINCIPLED",
+            ""
+          ],
+          [
+            "DiffuseTexture",
+            "TEX_IMAGE",
+            "eyebrow004.png"
+          ],
+          [
+            "AlphaMapTexture",
+            "TEX_IMAGE",
+            "eyebrow004.png"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fann_Clean_Eyelashes",
+    "vertices": 250,
+    "uv": [
+      "UVMap"
+    ],
+    "materials": [
+      {
+        "name": "Fann_Clean_Body.eyelashes02",
+        "nodes": [
+          [
+            "Material Output",
+            "OUTPUT_MATERIAL",
+            ""
+          ],
+          [
+            "Principled BSDF",
+            "BSDF_PRINCIPLED",
+            ""
+          ],
+          [
+            "DiffuseTexture",
+            "TEX_IMAGE",
+            "eyelashes02.png"
+          ],
+          [
+            "AlphaMapTexture",
+            "TEX_IMAGE",
+            "eyelashes02.png"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fann_Clean_Eyes",
+    "vertices": 1064,
+    "uv": [
+      "UVMap"
+    ],
+    "materials": [
+      {
+        "name": "Fann_Clean_Body.high-poly",
+        "nodes": [
+          [
+            "Material Output",
+            "OUTPUT_MATERIAL",
+            ""
+          ],
+          [
+            "Principled BSDF",
+            "BSDF_PRINCIPLED",
+            ""
+          ],
+          [
+            "DiffuseTexture",
+            "TEX_IMAGE",
+            "brown_eye.png"
+          ],
+          [
+            "AlphaMapTexture",
+            "TEX_IMAGE",
+            "brown_eye.png"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fann_Clean_Hair",
+    "vertices": 3718,
+    "uv": [
+      "UVMap"
+    ],
+    "materials": [
+      {
+        "name": "Fann_Clean_Body.ponytail01.001",
+        "nodes": [
+          [
+            "Material Output",
+            "OUTPUT_MATERIAL",
+            ""
+          ],
+          [
+            "Principled BSDF",
+            "BSDF_PRINCIPLED",
+            ""
+          ],
+          [
+            "DiffuseTexture",
+            "TEX_IMAGE",
+            "ponytail01_diffuse.png.001"
+          ],
+          [
+            "AlphaMapTexture",
+            "TEX_IMAGE",
+            "ponytail01_diffuse.png.001"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fann_Hair_Cyan_Clip",
+    "vertices": 192,
+    "uv": [
+      "Official dark strand patch"
+    ],
+    "materials": [
+      {
+        "name": "Fann cyan hair clip",
+        "nodes": [
+          [
+            "Principled BSDF",
+            "BSDF_PRINCIPLED",
+            ""
+          ],
+          [
+            "Material Output",
+            "OUTPUT_MATERIAL",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fann_Hair_Fringe_Fine",
+    "vertices": 768,
+    "uv": [
+      "Official dark strand patch"
+    ],
+    "materials": [
+      {
+        "name": "Fann sculpted locks from official CC0 hair image",
+        "nodes": [
+          [
+            "Principled BSDF",
+            "BSDF_PRINCIPLED",
+            ""
+          ],
+          [
+            "Material Output",
+            "OUTPUT_MATERIAL",
+            ""
+          ],
+          [
+            "Image Texture",
+            "TEX_IMAGE",
+            "ponytail01_diffuse.png.001"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fann_Hair_Side_Part_Fringe",
+    "vertices": 768,
+    "uv": [
+      "Official dark strand patch"
+    ],
+    "materials": [
+      {
+        "name": "Fann sculpted locks from official CC0 hair image",
+        "nodes": [
+          [
+            "Principled BSDF",
+            "BSDF_PRINCIPLED",
+            ""
+          ],
+          [
+            "Material Output",
+            "OUTPUT_MATERIAL",
+            ""
+          ],
+          [
+            "Image Texture",
+            "TEX_IMAGE",
+            "ponytail01_diffuse.png.001"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fann_Uniform_Belt",
+    "vertices": 168,
+    "uv": [],
+    "materials": [
+      {
+        "name": "Fann uniform navy",
+        "nodes": [
+          [
+            "Principled BSDF",
+            "BSDF_PRINCIPLED",
+            ""
+          ],
+          [
+            "Material Output",
+            "OUTPUT_MATERIAL",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fann_Uniform_Belt_Trim",
+    "vertices": 1008,
+    "uv": [],
+    "materials": [
+      {
+        "name": "Fann uniform champagne trim",
+        "nodes": [
+          [
+            "Principled BSDF",
+            "BSDF_PRINCIPLED",
+            ""
+          ],
+          [
+            "Material Output",
+            "OUTPUT_MATERIAL",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fann_Uniform_Buckle",
+    "vertices": 96,
+    "uv": [
+      "UVMap"
+    ],
+    "materials": [
+      {
+        "name": "Fann uniform champagne trim",
+        "nodes": [
+          [
+            "Principled BSDF",
+            "BSDF_PRINCIPLED",
+            ""
+          ],
+          [
+            "Material Output",
+            "OUTPUT_MATERIAL",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fann_Uniform_Buckle_Cyan",
+    "vertices": 4,
+    "uv": [],
+    "materials": [
+      {
+        "name": "Fann uniform cyan",
+        "nodes": [
+          [
+            "Principled BSDF",
+            "BSDF_PRINCIPLED",
+            ""
+          ],
+          [
+            "Material Output",
+            "OUTPUT_MATERIAL",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fann_Uniform_Collar_Trim",
+    "vertices": 600,
+    "uv": [],
+    "materials": [
+      {
+        "name": "Fann uniform champagne trim",
+        "nodes": [
+          [
+            "Principled BSDF",
+            "BSDF_PRINCIPLED",
+            ""
+          ],
+          [
+            "Material Output",
+            "OUTPUT_MATERIAL",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fann_Uniform_Jacket",
+    "vertices": 9796,
+    "uv": [
+      "UVMap"
+    ],
+    "materials": [
+      {
+        "name": "Fann uniform shirt continuous design",
+        "nodes": [
+          [
+            "Principled BSDF",
+            "BSDF_PRINCIPLED",
+            ""
+          ],
+          [
+            "Material Output",
+            "OUTPUT_MATERIAL",
+            ""
+          ],
+          [
+            "Image Texture",
+            "TEX_IMAGE",
+            "shirt-base-color.png"
+          ],
+          [
+            "Image Texture.001",
+            "TEX_IMAGE",
+            "shirt-metallic-roughness.png"
+          ],
+          [
+            "Image Texture.002",
+            "TEX_IMAGE",
+            "shirt-emission.png"
+          ],
+          [
+            "Separate Color",
+            "SEPARATE_COLOR",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fann_Uniform_Left_Cuff_Trim",
+    "vertices": 288,
+    "uv": [],
+    "materials": [
+      {
+        "name": "Fann uniform champagne trim",
+        "nodes": [
+          [
+            "Principled BSDF",
+            "BSDF_PRINCIPLED",
+            ""
+          ],
+          [
+            "Material Output",
+            "OUTPUT_MATERIAL",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fann_Uniform_Left_Hem",
+    "vertices": 80,
+    "uv": [],
+    "materials": [
+      {
+        "name": "Fann uniform navy",
+        "nodes": [
+          [
+            "Principled BSDF",
+            "BSDF_PRINCIPLED",
+            ""
+          ],
+          [
+            "Material Output",
+            "OUTPUT_MATERIAL",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fann_Uniform_Left_Rolled_Cuff",
+    "vertices": 48,
+    "uv": [],
+    "materials": [
+      {
+        "name": "Fann uniform ivory",
+        "nodes": [
+          [
+            "Principled BSDF",
+            "BSDF_PRINCIPLED",
+            ""
+          ],
+          [
+            "Material Output",
+            "OUTPUT_MATERIAL",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fann_Uniform_Official_Sneakers",
+    "vertices": 1594,
+    "uv": [
+      "UVMap"
+    ],
+    "materials": [
+      {
+        "name": "Fann_Clean_Body.shoes05",
+        "nodes": [
+          [
+            "Material Output",
+            "OUTPUT_MATERIAL",
+            ""
+          ],
+          [
+            "Principled BSDF",
+            "BSDF_PRINCIPLED",
+            ""
+          ],
+          [
+            "DiffuseTexture",
+            "TEX_IMAGE",
+            "shoes05_diffuse.png"
+          ],
+          [
+            "AlphaMapTexture",
+            "TEX_IMAGE",
+            "shoes05_diffuse.png"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fann_Uniform_Right_Cuff_Trim",
+    "vertices": 288,
+    "uv": [],
+    "materials": [
+      {
+        "name": "Fann uniform champagne trim",
+        "nodes": [
+          [
+            "Principled BSDF",
+            "BSDF_PRINCIPLED",
+            ""
+          ],
+          [
+            "Material Output",
+            "OUTPUT_MATERIAL",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fann_Uniform_Right_Hem",
+    "vertices": 80,
+    "uv": [],
+    "materials": [
+      {
+        "name": "Fann uniform navy",
+        "nodes": [
+          [
+            "Principled BSDF",
+            "BSDF_PRINCIPLED",
+            ""
+          ],
+          [
+            "Material Output",
+            "OUTPUT_MATERIAL",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fann_Uniform_Right_Rolled_Cuff",
+    "vertices": 48,
+    "uv": [],
+    "materials": [
+      {
+        "name": "Fann uniform ivory",
+        "nodes": [
+          [
+            "Principled BSDF",
+            "BSDF_PRINCIPLED",
+            ""
+          ],
+          [
+            "Material Output",
+            "OUTPUT_MATERIAL",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fann_Uniform_Stand_Collar",
+    "vertices": 100,
+    "uv": [],
+    "materials": [
+      {
+        "name": "Fann uniform navy",
+        "nodes": [
+          [
+            "Principled BSDF",
+            "BSDF_PRINCIPLED",
+            ""
+          ],
+          [
+            "Material Output",
+            "OUTPUT_MATERIAL",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fann_Uniform_Trousers",
+    "vertices": 8846,
+    "uv": [
+      "UVMap"
+    ],
+    "materials": [
+      {
+        "name": "Fann uniform pants continuous design",
+        "nodes": [
+          [
+            "Principled BSDF",
+            "BSDF_PRINCIPLED",
+            ""
+          ],
+          [
+            "Material Output",
+            "OUTPUT_MATERIAL",
+            ""
+          ],
+          [
+            "Image Texture",
+            "TEX_IMAGE",
+            "pants-base-color.png"
+          ],
+          [
+            "Image Texture.001",
+            "TEX_IMAGE",
+            "pants-metallic-roughness.png"
+          ],
+          [
+            "Image Texture.002",
+            "TEX_IMAGE",
+            "pants-emission.png"
+          ],
+          [
+            "Separate Color",
+            "SEPARATE_COLOR",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "rig": "Fann_Clean_Mixamo_Rig",
+    "bone": "mixamorig:Neck",
+    "head": [
+      0.0,
+      0.0013876270968466997,
+      1.2810163497924805
+    ],
+    "tail": [
+      0.0,
+      -0.008265749551355839,
+      1.3372498750686646
+    ]
+  },
+  {
+    "rig": "Fann_Clean_Mixamo_Rig",
+    "bone": "mixamorig:Head",
+    "head": [
+      -2.795085310935974e-05,
+      -0.024725008755922318,
+      1.3338623046875
+    ],
+    "tail": [
+      0.0,
+      -0.019491881132125854,
+      1.5133131742477417
+    ]
+  }
+]

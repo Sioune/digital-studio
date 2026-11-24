@@ -1,0 +1,88 @@
+{
+  "base_surface": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\raw-manifold-2m\\explicit-normals\\surface.npz",
+  "base_sha256": "99025d76c6b728f88f7bd8f40cd6dd0065d56b75bdc49512b043b4cff7d11493",
+  "base_modified": false,
+  "control_samples": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\raw-manifold-2m\\boundary-analysis\\skin-control-samples.npz",
+  "control_samples_sha256": "51f9e83812f85a8900e23ccf6bc97a9992e1a6accc01119c5d80941f8abda06d",
+  "control_vertices": 1600,
+  "control_source_vertex_ids_preserved": true,
+  "control_color_selection": "nearest decoded voxel RGB, R>.45, R>1.12G, G>1.04B, G>.20, distance<.003",
+  "control_geometry_selection": "abs(x)<.035, .365<y<.392, z>.06 in decoder frame",
+  "skin_color_reference_rgb_median": [
+    0.6474454998970032,
+    0.4987644553184509,
+    0.4152544140815735
+  ],
+  "control_colors_are_final_material": false,
+  "geometry_method": "robust convex quadratic fit to retained local skin positions",
+  "basis": "1, x/.025, (y-.38)/.025, (x/.025)^2, (x/.025)*(y-.38)/.025, ((y-.38)/.025)^2",
+  "coefficients": [
+    0.08128743292673891,
+    0.007163652295512893,
+    -0.010363989699391238,
+    -0.0164121405593262,
+    0.0014543424236134511,
+    -0.012338927143404383
+  ],
+  "soft_l1_scale": 0.0015,
+  "control_rmse": 0.0011694276009288729,
+  "hessian_eigenvalues": [
+    -52.921810874687395,
+    -39.08160577405045
+  ],
+  "manual_boundary_xy": [
+    [
+      -0.026,
+      0.373
+    ],
+    [
+      -0.006,
+      0.3695
+    ],
+    [
+      0.017,
+      0.3705
+    ],
+    [
+      0.028,
+      0.376
+    ],
+    [
+      0.025,
+      0.403
+    ],
+    [
+      -0.015,
+      0.403
+    ],
+    [
+      -0.028,
+      0.392
+    ]
+  ],
+  "grid_spacing": 0.0025,
+  "new_vertices": 328,
+  "new_faces": 601,
+  "patch_bounds": [
+    [
+      -0.028,
+      0.3695,
+      0.044077294881662926
+    ],
+    [
+      0.028,
+      0.403,
+      0.08411247423221418
+    ]
+  ],
+  "base_vertices_moved": 0,
+  "base_faces_deleted": 0,
+  "topology_welded": false,
+  "normal_method": "analytic front-positive-Z derivative of fitted local surface",
+  "final_texture_or_material_assigned": false,
+  "npz": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\forehead-patch-v1\\surface.npz",
+  "npz_sha256": "16076137cd38e7e94634f7e008adcc0a2d180e93145a2d5881b96f6711b30762",
+  "glb": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\forehead-patch-v1\\Fann-forehead-patch.glb",
+  "glb_sha256": "e9d9665a075f5db61262e5b22a20fd66c995adf979c7cd84bc3f280474944cae",
+  "base_sha256_after": "99025d76c6b728f88f7bd8f40cd6dd0065d56b75bdc49512b043b4cff7d11493"
+}

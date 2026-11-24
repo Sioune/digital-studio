@@ -1,0 +1,30 @@
+{
+  "source": "design\\fann-pixal3d-surface\\poisson\\raw-manifold-2m\\explicit-normals\\Fann-raw-preserved-normals.glb",
+  "source_sha256": "bb7586b815e9732ca7ed1f08ce834b0ec7038b553203b14e2d88584dc7901e85",
+  "extra_geometry": [
+    {
+      "source": "design\\fann-pixal3d-surface\\poisson\\central-face-v2\\central-patch.glb",
+      "sha256": "e7ba3cb82a8e14d9fd768a259259487b4e7449cdc24b1b53344f5effac3ff771"
+    }
+  ],
+  "source_blender_bounds": [
+    [
+      -0.2655542194843292,
+      -0.07816487550735474,
+      -0.43808022141456604
+    ],
+    [
+      0.26532286405563354,
+      0.09335783123970032,
+      0.45592865347862244
+    ]
+  ],
+  "normalized_review_height": 1,
+  "review_alignment_yaw_radians": 3.141592653589793,
+  "shading": "same neutral clay, Workbench studio light and cavity",
+  "textures_used": false,
+  "rendered_files": [
+    "design\\fann-pixal3d-surface\\poisson\\central-face-v2\\review\\face.png",
+    "design\\fann-pixal3d-surface\\poisson\\central-face-v2\\review\\face-threequarter.png"
+  ]
+}

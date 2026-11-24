@@ -1,0 +1,32 @@
+{
+  "scenario": "controlled_pipeline_failure_with_real_current_feeds",
+  "errors": [],
+  "source": {
+    "observed_at": "2026-11-12T21:46:03.016Z",
+    "topics": 365,
+    "production": 27,
+    "pipeline_status": "unavailable"
+  },
+  "displayed": 24,
+  "answer": {
+    "status": 200,
+    "text": "目前“怎么用好AI”工作区仍可查询的独立数据源是：选题与制作。选题数据可用，汇总为365条，其中338条为未关联制作的待选题、27条已关联；制作数据可用，当前制作任务为0条，另有27条完成制作记录可供回看。当前屏幕显示的是“制作工作屏·完成记录”，这27条完成记录不计入当前制作。\n\n归仓、发布和采样不能确认都是零：流程来源当前不可用，因此归仓与发布的数量、状态均未知；采样也处于未知状态。来源不可用或没有记录，不能据此当作零。以上仅覆盖“怎么用好AI”工作区，不代表整个工作室其他未接入工位。",
+    "request_id": "d5062782-1573-4bef-b73f-77b7ad099d7d",
+    "source_times": {
+      "pipeline": {
+        "available": false,
+        "observed_at": null
+      },
+      "topics": {
+        "available": true,
+        "observed_at": "2026-11-12T21:46:09.401Z"
+      },
+      "production": {
+        "available": true,
+        "observed_at": "2026-11-12T21:46:09.312Z"
+      }
+    }
+  },
+  "passed": true,
+  "completed_at": "2026-11-12T21:46:14.031Z"
+}

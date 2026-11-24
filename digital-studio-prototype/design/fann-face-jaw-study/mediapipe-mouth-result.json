@@ -1,0 +1,87 @@
+{
+  "scope": "single-view image-space model estimates; not manually validated anatomical or 3D correspondences",
+  "results": {
+    "current": {
+      "detected": true,
+      "landmarks": {
+        "left_corner": [
+          409.52900648117065,
+          480.15135526657104
+        ],
+        "right_corner": [
+          491.46448373794556,
+          481.46939277648926
+        ],
+        "upper_lip": [
+          450.09816884994507,
+          481.5503418445587
+        ],
+        "lower_lip": [
+          450.5321502685547,
+          484.26318168640137
+        ],
+        "upper_border": [
+          450.59351921081543,
+          467.44680404663086
+        ],
+        "lower_border": [
+          450.22364258766174,
+          506.4466595649719
+        ]
+      }
+    },
+    "pixal": {
+      "detected": true,
+      "landmarks": {
+        "left_corner": [
+          417.3827826976776,
+          624.4943261146545
+        ],
+        "right_corner": [
+          504.6466827392578,
+          626.134604215622
+        ],
+        "upper_lip": [
+          462.45317459106445,
+          626.9616901874542
+        ],
+        "lower_lip": [
+          462.8084063529968,
+          627.8696179389954
+        ],
+        "upper_border": [
+          463.1460964679718,
+          614.2182469367981
+        ],
+        "lower_border": [
+          462.35881447792053,
+          649.5860695838928
+        ]
+      }
+    }
+  },
+  "image_space_fit": {
+    "method": "2D similarity only, estimated on same six points",
+    "matrix": [
+      [
+        0.9609214030941887,
+        0.0018193883236999216,
+        5.190702647036611
+      ],
+      [
+        -0.0018193883236999216,
+        0.9609214030941887,
+        -119.26573151672073
+      ]
+    ],
+    "residuals_px": {
+      "left_corner": 2.1318127631587904,
+      "right_corner": 0.20919691086580838,
+      "upper_lip": 1.0114297279499493,
+      "lower_lip": 1.162122489277423,
+      "upper_border": 2.7671748704349497,
+      "lower_border": 2.393126814247527
+    },
+    "warning": "in-sample image alignment only; does not establish 3D alignment, stitching, surface orientation or identity"
+  }
+}

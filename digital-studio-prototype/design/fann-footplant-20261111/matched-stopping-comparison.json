@@ -1,0 +1,745 @@
+{
+  "at": "2026-11-11T03:10:14.304Z",
+  "model_sha256": "7a90a9b26d72ddb6772b9f140bb954e4172a3332b0d6da826b2e0a66179f327e",
+  "scope": "same input and exact starting gait phase; actual controllers and Three skinned vertices; stationary actor, 20ms simulated frames; nearest sole patch treated as ground only if its initial mean y is within .01 world unit; no animation quality or contact guarantee",
+  "clearSupportPhases": 19,
+  "lowerGroundDrift": 15,
+  "rows": [
+    {
+      "phase": 0,
+      "current": {
+        "startPhase": 0,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.03192627671293274,
+        "maxGroundX": 0.6638749671409878,
+        "minHeight": -0.0076017218831584766,
+        "maxHeight": 0.03451326618627868,
+        "stopFrames": 32
+      },
+      "freeze": {
+        "startPhase": 0,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.03192627671293274,
+        "maxGroundX": 0.26856817915111286,
+        "minHeight": 0.0037295038869984737,
+        "maxHeight": 0.03192628535063547,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.03125,
+      "current": {
+        "startPhase": 0.03125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.025460935115385313,
+        "maxGroundX": 0.6112162112259985,
+        "minHeight": -0.0076017218831584766,
+        "maxHeight": 0.03451326618627868,
+        "stopFrames": 32
+      },
+      "freeze": {
+        "startPhase": 0.03125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.025460935115385313,
+        "maxGroundX": 0.21893293190539134,
+        "minHeight": 0.0019559835925504,
+        "maxHeight": 0.02546094321097307,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.0625,
+      "current": {
+        "startPhase": 0.0625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.013740223793799591,
+        "maxGroundX": 0.5500170584187529,
+        "minHeight": -0.0076017218831584766,
+        "maxHeight": 0.03451326618627868,
+        "stopFrames": 32
+      },
+      "freeze": {
+        "startPhase": 0.0625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.013740223793799591,
+        "maxGroundX": 0.16138885786744803,
+        "minHeight": -0.0014999414877289647,
+        "maxHeight": 0.013740231371198081,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.09375,
+      "current": {
+        "startPhase": 0.09375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.0043480598145039856,
+        "maxGroundX": 0.4880487343272898,
+        "minHeight": -0.0076017218831584766,
+        "maxHeight": 0.03451326618627868,
+        "stopFrames": 32
+      },
+      "freeze": {
+        "startPhase": 0.09375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.0043480598145039856,
+        "maxGroundX": 0.10317219850825995,
+        "minHeight": -0.0049005232426206375,
+        "maxHeight": 0.004348066879740305,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.125,
+      "current": {
+        "startPhase": 0.125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.00016298930828376987,
+        "maxGroundX": 0.43492455264154284,
+        "minHeight": -0.007606123367300253,
+        "maxHeight": 0.034513266220460616,
+        "stopFrames": 31
+      },
+      "freeze": {
+        "startPhase": 0.125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.00016298930828376987,
+        "maxGroundX": 0.05332444997988757,
+        "minHeight": -0.005957540973466914,
+        "maxHeight": 0.004267652127121242,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.15625,
+      "current": {
+        "startPhase": 0.15625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.00023191742532021874,
+        "maxGroundX": 0.3911745809028848,
+        "minHeight": -0.0076111105290510555,
+        "maxHeight": 0.03451326621647358,
+        "stopFrames": 30
+      },
+      "freeze": {
+        "startPhase": 0.15625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.00023191742532021874,
+        "maxGroundX": 0.012318653546347341,
+        "minHeight": -0.004085763001370212,
+        "maxHeight": 0.004705848904998969,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.1875,
+      "current": {
+        "startPhase": 0.1875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.0002634943796600977,
+        "maxGroundX": 0.3475682195869514,
+        "minHeight": -0.0076111105290510555,
+        "maxHeight": 0.03451326621647358,
+        "stopFrames": 30
+      },
+      "freeze": {
+        "startPhase": 0.1875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.0002634943796600977,
+        "maxGroundX": 0.028604044543470604,
+        "minHeight": -0.0021303933593237265,
+        "maxHeight": 0.0051604091426054296,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.21875,
+      "current": {
+        "startPhase": 0.21875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.0006359745229190966,
+        "maxGroundX": 0.30396183252068104,
+        "minHeight": -0.0076167750998728115,
+        "maxHeight": 0.0345132661981625,
+        "stopFrames": 29
+      },
+      "freeze": {
+        "startPhase": 0.21875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.0006359745229190966,
+        "maxGroundX": 0.06959439322296007,
+        "minHeight": -0.0005737188144979359,
+        "maxHeight": 0.005523115101470239,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.25,
+      "current": {
+        "startPhase": 0.25,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.002442441047810734,
+        "maxGroundX": 0.26009829238482707,
+        "minHeight": -0.0076167750998728115,
+        "maxHeight": 0.0345132661981625,
+        "stopFrames": 29
+      },
+      "freeze": {
+        "startPhase": 0.25,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.002442441047810734,
+        "maxGroundX": 0.11087255086207708,
+        "minHeight": 0.0009410219387073296,
+        "maxHeight": 0.005691007043091236,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.28125,
+      "current": {
+        "startPhase": 0.28125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.005772760822056396,
+        "maxGroundX": 0.21596549772222223,
+        "minHeight": -0.007623117205702373,
+        "maxHeight": 0.034513266136880584,
+        "stopFrames": 28
+      },
+      "freeze": {
+        "startPhase": 0.28125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.005772760822056396,
+        "maxGroundX": 0.15240314524410936,
+        "minHeight": 0.0016556376681195147,
+        "maxHeight": 0.005772764829662953,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.3125,
+      "current": {
+        "startPhase": 0.3125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.010232531149040783,
+        "maxGroundX": 0.183020498262758,
+        "minHeight": -0.007623117205702373,
+        "maxHeight": 0.034513266136880584,
+        "stopFrames": 28
+      },
+      "freeze": {
+        "startPhase": 0.3125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.010232531149040783,
+        "maxGroundX": 0.1939828547007757,
+        "minHeight": 0.0011507187476466564,
+        "maxHeight": 0.010232534715269692,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.34375,
+      "current": {
+        "startPhase": 0.34375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.016731221230675372,
+        "maxGroundX": 0.22686010787247332,
+        "minHeight": -0.007630024965029071,
+        "maxHeight": 0.03451326606608172,
+        "stopFrames": 27
+      },
+      "freeze": {
+        "startPhase": 0.34375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.016731221230675372,
+        "maxGroundX": 0.2351253094004732,
+        "minHeight": -0.00001309188121405987,
+        "maxHeight": 0.016731224386770247,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.375,
+      "current": {
+        "startPhase": 0.3750000000000002,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.023380888322796417,
+        "maxGroundX": 0.26996872896086976,
+        "minHeight": -0.007630024965029071,
+        "maxHeight": 0.03451326606608172,
+        "stopFrames": 27
+      },
+      "freeze": {
+        "startPhase": 0.3750000000000002,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.023380888322796417,
+        "maxGroundX": 0.27549916043525896,
+        "minHeight": -0.002140637671966867,
+        "maxHeight": 0.023380891098246745,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.40625,
+      "current": {
+        "startPhase": 0.4062499999999998,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.029484644983122872,
+        "maxGroundX": 0.3125453695790458,
+        "minHeight": -0.0076377266561317644,
+        "maxHeight": 0.03451326594770921,
+        "stopFrames": 26
+      },
+      "freeze": {
+        "startPhase": 0.4062499999999998,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.029484644983122872,
+        "maxGroundX": 0.31531296886773214,
+        "minHeight": -0.004773748109544348,
+        "maxHeight": 0.029484647397693207,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.4375,
+      "current": {
+        "startPhase": 0.4375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.03451326376451169,
+        "maxGroundX": 0.3547562556442664,
+        "minHeight": -0.007645874058501634,
+        "maxHeight": 0.034513265824546134,
+        "stopFrames": 25
+      },
+      "freeze": {
+        "startPhase": 0.4375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.03451326376451169,
+        "maxGroundX": 0.3547562556442664,
+        "minHeight": -0.007645874058501634,
+        "maxHeight": 0.034513265824546134,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.46875,
+      "current": {
+        "startPhase": 0.46875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.06529701871949463,
+        "maxGroundX": 0.6438967736714134,
+        "minHeight": -0.011927511995493426,
+        "maxHeight": 0.03988129962529641,
+        "stopFrames": 32
+      },
+      "freeze": {
+        "startPhase": 0.46875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.06529701871949463,
+        "maxGroundX": 0.28805658782119614,
+        "minHeight": 0.012243914843155596,
+        "maxHeight": 0.065297024681911,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.5,
+      "current": {
+        "startPhase": 0.5,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.07281939450307118,
+        "maxGroundX": 0.6557362196410269,
+        "minHeight": -0.011927511995493426,
+        "maxHeight": 0.018737290794638803,
+        "stopFrames": 32
+      },
+      "freeze": {
+        "startPhase": 0.5,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.07281939450307118,
+        "maxGroundX": 0.29921676038610123,
+        "minHeight": 0.012847602490579015,
+        "maxHeight": 0.0728194006204734,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.53125,
+      "current": {
+        "startPhase": 0.53125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.06051282914044116,
+        "maxGroundX": 0.6061162596128674,
+        "minHeight": -0.011927511995493426,
+        "maxHeight": 0.00783375578390757,
+        "stopFrames": 32
+      },
+      "freeze": {
+        "startPhase": 0.53125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.06051282914044116,
+        "maxGroundX": 0.2525240951064478,
+        "minHeight": 0.01204314318554606,
+        "maxHeight": 0.060512834920607925,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.5625,
+      "current": {
+        "startPhase": 0.5625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.03558131712015083,
+        "maxGroundX": 0.5483798531921573,
+        "minHeight": -0.011927511995493426,
+        "maxHeight": 0.00783375578390757,
+        "stopFrames": 32
+      },
+      "freeze": {
+        "startPhase": 0.5625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.03558131712015083,
+        "maxGroundX": 0.1983731753139462,
+        "minHeight": 0.007694865626510464,
+        "maxHeight": 0.035581322538383635,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.59375,
+      "current": {
+        "startPhase": 0.59375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.009423234934730794,
+        "maxGroundX": 0.4878396443789563,
+        "minHeight": -0.011927511995493426,
+        "maxHeight": 0.00783375578390757,
+        "stopFrames": 32
+      },
+      "freeze": {
+        "startPhase": 0.59375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.009423234934730794,
+        "maxGroundX": 0.14152725476080028,
+        "minHeight": -0.0019477190672103023,
+        "maxHeight": 0.009658618145825066,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.625,
+      "current": {
+        "startPhase": 0.625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0013826014684636125,
+        "maxGroundX": 0.43474145708671885,
+        "minHeight": -0.011924770551728208,
+        "maxHeight": 0.007845308114414255,
+        "stopFrames": 31
+      },
+      "freeze": {
+        "startPhase": 0.625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0013826014684636125,
+        "maxGroundX": 0.09167348018109546,
+        "minHeight": -0.005502328174732096,
+        "maxHeight": 0.009437229557078418,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.65625,
+      "current": {
+        "startPhase": 0.65625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0010390303317268387,
+        "maxGroundX": 0.390927407789688,
+        "minHeight": -0.011922432501914005,
+        "maxHeight": 0.007854780708281685,
+        "stopFrames": 30
+      },
+      "freeze": {
+        "startPhase": 0.65625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0010390303317268387,
+        "maxGroundX": 0.05061812406589142,
+        "minHeight": -0.004283817111022568,
+        "maxHeight": 0.009764057287222067,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.6875,
+      "current": {
+        "startPhase": 0.6875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0006521402472112433,
+        "maxGroundX": 0.3471765526108294,
+        "minHeight": -0.011922432501914005,
+        "maxHeight": 0.007854780708281685,
+        "stopFrames": 30
+      },
+      "freeze": {
+        "startPhase": 0.6875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0006521402472112433,
+        "maxGroundX": 0.009589673540588442,
+        "minHeight": -0.003143080145363965,
+        "maxHeight": 0.010084025584194493,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.71875,
+      "current": {
+        "startPhase": 0.71875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.00023495199252222777,
+        "maxGroundX": 0.30348943717439153,
+        "minHeight": -0.011920659939851917,
+        "maxHeight": 0.007864264166719944,
+        "stopFrames": 29
+      },
+      "freeze": {
+        "startPhase": 0.71875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.00023495199252222777,
+        "maxGroundX": 0.03142802265146702,
+        "minHeight": -0.0024169876919033235,
+        "maxHeight": 0.01034509520181031,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.75,
+      "current": {
+        "startPhase": 0.75,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.000285319911609756,
+        "maxGroundX": 0.25988676028317015,
+        "minHeight": -0.011920659939851917,
+        "maxHeight": 0.007864264166719944,
+        "stopFrames": 29
+      },
+      "freeze": {
+        "startPhase": 0.75,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.000285319911609756,
+        "maxGroundX": 0.07241622832958182,
+        "minHeight": -0.0017530896238677229,
+        "maxHeight": 0.010520357581437777,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.78125,
+      "current": {
+        "startPhase": 0.7812500000000002,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.00057544796643711,
+        "maxGroundX": 0.2164684897295107,
+        "minHeight": -0.011919211891280921,
+        "maxHeight": 0.007871849324005612,
+        "stopFrames": 28
+      },
+      "freeze": {
+        "startPhase": 0.7812500000000002,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.00057544796643711,
+        "maxGroundX": 0.11326469631145025,
+        "minHeight": -0.0015524380172426454,
+        "maxHeight": 0.01053360178092976,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.8125,
+      "current": {
+        "startPhase": 0.8124999999999998,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0008571700568352332,
+        "maxGroundX": 0.17308577238049916,
+        "minHeight": -0.011919211891280921,
+        "maxHeight": 0.007871849324005612,
+        "stopFrames": 28
+      },
+      "freeze": {
+        "startPhase": 0.8124999999999998,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0008571700568352332,
+        "maxGroundX": 0.15408257124621005,
+        "minHeight": -0.0021674270722900515,
+        "maxHeight": 0.010322835396909865,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.84375,
+      "current": {
+        "startPhase": 0.84375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0011228383786126455,
+        "maxGroundX": 0.1868858092241948,
+        "minHeight": -0.011918414548896273,
+        "maxHeight": 0.007879271741526892,
+        "stopFrames": 27
+      },
+      "freeze": {
+        "startPhase": 0.84375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0011228383786126455,
+        "maxGroundX": 0.1948304014629778,
+        "minHeight": -0.0037180822244047783,
+        "maxHeight": 0.00989113423523617,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.875,
+      "current": {
+        "startPhase": 0.875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0013640050848403808,
+        "maxGroundX": 0.23015611841767963,
+        "minHeight": -0.011918414548896273,
+        "maxHeight": 0.007879271741526892,
+        "stopFrames": 27
+      },
+      "freeze": {
+        "startPhase": 0.875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0013640050848403808,
+        "maxGroundX": 0.2354782064313004,
+        "minHeight": -0.006155938495791454,
+        "maxHeight": 0.00929306407429754,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.90625,
+      "current": {
+        "startPhase": 0.90625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0015654480795023486,
+        "maxGroundX": 0.2734375612746479,
+        "minHeight": -0.011917861118300932,
+        "maxHeight": 0.007884874969709021,
+        "stopFrames": 26
+      },
+      "freeze": {
+        "startPhase": 0.90625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0015654480795023486,
+        "maxGroundX": 0.2761011971814786,
+        "minHeight": -0.008982116970621463,
+        "maxHeight": 0.008603173632358371,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.9375,
+      "current": {
+        "startPhase": 0.9375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0017224983559962354,
+        "maxGroundX": 0.3166409565422623,
+        "minHeight": -0.01191804261849074,
+        "maxHeight": 0.007890122949416413,
+        "stopFrames": 25
+      },
+      "freeze": {
+        "startPhase": 0.9375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0017224983559962354,
+        "maxGroundX": 0.3166409565422623,
+        "minHeight": -0.01191804261849074,
+        "maxHeight": 0.007890122949416413,
+        "stopFrames": 25
+      }
+    },
+    {
+      "phase": 0.96875,
+      "current": {
+        "startPhase": 0.96875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.027940987073235026,
+        "maxGroundX": 0.6474319702221084,
+        "minHeight": -0.0076017218831584766,
+        "maxHeight": 0.03451326618627868,
+        "stopFrames": 32
+      },
+      "freeze": {
+        "startPhase": 0.96875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.027940987073235026,
+        "maxGroundX": 0.2529992360633023,
+        "minHeight": 0.0022976947675158945,
+        "maxHeight": 0.02794099566771486,
+        "stopFrames": 25
+      }
+    }
+  ]
+}

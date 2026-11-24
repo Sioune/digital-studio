@@ -1,0 +1,7 @@
+[WARN ] User home directory does not exist C:\Users\赵元章\Documents\ChatGPT\数智化工作室\digital-studio-prototype\design\fann-clean-base-research\blender-extensions\.user\fann_local\mpfb
+[INFO ] Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] Creating relevant directory: C:\Users\赵元章\Documents\ChatGPT\数智化工作室\digital-studio-prototype\design\fann-clean-base-research\blender-extensions\.user\fann_local\mpfb
+[INFO ] Creating relevant directory: C:\Users\赵元章\Documents\ChatGPT\数智化工作室\digital-studio-prototype\design\fann-clean-base-research\blender-extensions\.user\fann_local\mpfb\data
+[INFO ] Creating relevant directory: C:\Users\赵元章\Documents\ChatGPT\数智化工作室\digital-studio-prototype\design\fann-clean-base-research\blender-extensions\.user\fann_local\mpfb\config
+[INFO ] Creating relevant directory: C:\Users\赵元章\Documents\ChatGPT\数智化工作室\digital-studio-prototype\design\fann-clean-base-research\blender-extensions\.user\fann_local\mpfb\cache
+[INFO ] Creating relevant directory: C:\Users\赵元章\Documents\ChatGPT\数智化工作室\digital-studio-prototype\design\fann-clean-base-research\blender-extensions\.user\fann_local\mpfb\logs

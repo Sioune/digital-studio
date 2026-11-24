@@ -1,0 +1,77 @@
+{
+  "errors": [],
+  "events": [],
+  "old_read_cancelled": true,
+  "gets_during_question": 0,
+  "real_question_ms": 26782,
+  "response_status": 200,
+  "answer": {
+    "text": "发布环节当前共30条作品记录：4条进行中、1条待处理、12条站内发布完成、13条待核/历史；当前没有发布异常。已完成仅表示有执行器发布回执，不等同于平台公开已核验；本次来源中没有任何作品获得“全部目标平台已核验公开”的证据，且有10条作品的目标平台集合未知。\n\n需要关注：\n1. 正在发布的4条：\n- 《刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5》：哔哩哔哩处理中，其余3个平台已有执行器发布回执。\n- 《Claude 开始拒绝抄游戏，但可能已经太晚了》：哔哩哔哩处理中；抖音、微信视频号已有回执；快手待核对。\n- 《蔚来李斌：现在出货量最多的具身智能体就是智能电动汽车》：快手处理中；哔哩哔哩、抖音已有回执；微信视频号待核对。\n- 《AI 编程进入“通话时代”：Cursor 智能体可实时语音协作》：哔哩哔哩、抖音处理中；快手、微信视频号已有回执。\n2. 《一边赛博修仙，一边卖家电！AI短剧开始冲双11业绩了？》在4个平台均为等待中，是当前唯一标为待处理的发布作品。\n3. 另有4条当前发布状态未知，且没有平台记录或目标平台集合无法确认：Meta AI 助手 Muse、苹果人形机器人、Personal AI“陪伴”、OpenAI Images 2.6。它们需要后续核对发布信息。\n\n事实中未标出任何“本人待处理”或发布异常，也未给出上述事项的人工处理期限，因此无法判断更细的处理优先级。",
+    "feed_times": {
+      "pipeline": "2026-11-13T07:08:26.753Z",
+      "topics": "2026-11-13T07:08:27.644Z",
+      "production": "2026-11-13T07:08:27.850Z"
+    },
+    "refs": [
+      {
+        "key": "work:job_9cad6012-1d55-422d-8d16-f0749017d1a6",
+        "id": "job_9cad6012-1d55-422d-8d16-f0749017d1a6",
+        "title": "刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5",
+        "stage": "publish"
+      },
+      {
+        "key": "work:job_c695a1d0-2856-4074-a120-c7b6e3605257",
+        "id": "job_c695a1d0-2856-4074-a120-c7b6e3605257",
+        "title": "Claude 开始拒绝抄游戏，但可能已经太晚了",
+        "stage": "publish"
+      },
+      {
+        "key": "work:job_2ec1b3ed-dd78-424e-8e16-4e1893dcbeae",
+        "id": "job_2ec1b3ed-dd78-424e-8e16-4e1893dcbeae",
+        "title": "蔚来李斌：现在出货量最多的具身智能体就是智能电动汽车",
+        "stage": "publish"
+      },
+      {
+        "key": "work:job_1f7b43dc-ac21-47cc-9dc0-fa2a9332c64d",
+        "id": "job_1f7b43dc-ac21-47cc-9dc0-fa2a9332c64d",
+        "title": "AI 编程进入“通话时代”：Cursor 智能体可实时语音协作",
+        "stage": "publish"
+      },
+      {
+        "key": "work:job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+        "id": "job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+        "title": "一边赛博修仙，一边卖家电！AI短剧开始冲双11业绩了？",
+        "stage": "publish"
+      },
+      {
+        "key": "work:job_89f3884d-da83-4358-ae8a-df70a089412d",
+        "id": "job_89f3884d-da83-4358-ae8a-df70a089412d",
+        "title": "Meta 旗下 AI 助手 Muse 登陆苹果 Apple Watch",
+        "stage": "publish"
+      },
+      {
+        "key": "work:job_0329f3a1-ba5f-4e61-b7f5-2b1e0ee6cdb3",
+        "id": "job_0329f3a1-ba5f-4e61-b7f5-2b1e0ee6cdb3",
+        "title": "苹果罕见公布人形机器人进展，宇树 G1 背着一台跑千问的 Mac mini",
+        "stage": "publish"
+      },
+      {
+        "key": "work:job_8ea9fa71-99b5-4a36-ae1a-7268f5d39b6d",
+        "id": "job_8ea9fa71-99b5-4a36-ae1a-7268f5d39b6d",
+        "title": "为什么「陪伴」，注定是 Personal AI 的核心",
+        "stage": "publish"
+      },
+      {
+        "key": "work:job_81a3c53c-c247-482e-b829-41ae745c3764",
+        "id": "job_81a3c53c-c247-482e-b829-41ae745c3764",
+        "title": "OpenAI Images 2.6（GPT-Image-2.6 Flare/Sunburst）：最新生图模型要点",
+        "stage": "publish"
+      }
+    ]
+  },
+  "manual_visit_reads": 1,
+  "resumed_automatic_reads": 1,
+  "source_gets": 4,
+  "question_posts": 1,
+  "passed": true
+}

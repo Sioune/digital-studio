@@ -1,0 +1,74 @@
+{
+  "errors": [],
+  "test_mode": "controlled_history_real_sources_real_model",
+  "status": 200,
+  "elapsed_ms": 6630,
+  "request_id": "5d85ab3b-08e5-4744-9f6f-a4a485507f31",
+  "text": "《把一篇难懂的资料，变成60秒动画课？》当前选题状态为“待处理 · 未关联制作”。关联信息已知，尚未关联任何制作任务。原站入口已提供，可点击下方“打开选题原页”任务卡片进入；这里提供的是选题记录入口，不是新闻/资料原文链接。",
+  "refs": [
+    {
+      "key": "topic:t_eaec50c7d433beb892981718",
+      "id": "t_eaec50c7d433beb892981718",
+      "title": "把一篇难懂的资料，变成60秒动画课？",
+      "stage": "topics"
+    }
+  ],
+  "question": "请只查询《把一篇难懂的资料，变成60秒动画课？》：目前选题状态是什么，是否已关联制作？请提供该选题的原站入口。",
+  "target": {
+    "id": "t_eaec50c7d433beb892981718",
+    "title": "把一篇难懂的资料，变成60秒动画课？",
+    "url": "https://topicv.replit.app/?topic=t_eaec50c7d433beb892981718"
+  },
+  "prepared_history_references": 24,
+  "source_times": {
+    "pipeline": {
+      "available": true,
+      "observed_at": "2026-11-12T22:11:32.340Z"
+    },
+    "topics": {
+      "available": true,
+      "observed_at": "2026-11-12T22:11:32.156Z"
+    },
+    "production": {
+      "available": true,
+      "observed_at": "2026-11-12T22:11:32.072Z"
+    }
+  },
+  "view_context": {
+    "surface": "focus",
+    "stage": "topics",
+    "scope": "all",
+    "query": "把一篇难懂的资料，变成60秒动画课？",
+    "status_filter": "all",
+    "observed_at": "2026-11-12T22:11:27.037Z",
+    "displayed_keys": [
+      "topic:t_eaec50c7d433beb892981718"
+    ],
+    "selected_key": null,
+    "label": "选题工作屏 · 搜索「把一篇难懂的资料，变成60秒动画课？」",
+    "available": true,
+    "source_observed_at": "2026-11-12T22:11:32.156Z",
+    "matched_count": 1,
+    "matched_record_keys": [
+      "topic:t_eaec50c7d433beb892981718"
+    ],
+    "displayed_records": [
+      {
+        "position": 1,
+        "key": "topic:t_eaec50c7d433beb892981718",
+        "available": true,
+        "still_in_results": true,
+        "detail_included": true
+      }
+    ],
+    "guide": "这是用户提问时所看的范围，统计已用本次最新来源重新计算。status_filter是当前状态标记，matched_count为筛选后完整结果数；各标记可能重叠，数量不能相加。这里/这些作品默认指本范围；明确问全工作室或其它环节时服从问题。单条搜索结果可对应这条；多条且指代不明时先澄清。屏上第几条按displayed_records的身份顺序查询最新事实，移出范围要说明变化；普通连续追问第一条优先沿用上轮回答顺序。浏览器记录不代替来源事实；available=false或未提供明细时不得推断完成、正常或零任务。",
+    "matched_records_provided": 1
+  },
+  "same_read_target": {
+    "topic_status": "pending",
+    "production_jobs_status": "known",
+    "job_count": 0
+  },
+  "passed": true,
+  "completed_at": "2026-11-12T22:11:39.377Z"
+}

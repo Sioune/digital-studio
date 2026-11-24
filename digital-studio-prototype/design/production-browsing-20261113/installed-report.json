@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "observed_at": "2026-11-12T17:57:15.632Z",
+  "base": "http://127.0.0.1:18810/",
+  "counts": {
+    "current": 2,
+    "completed": 25,
+    "all": 27
+  },
+  "historyIds": [
+    "job_89f3884d-da83-4358-ae8a-df70a089412d",
+    "job_0329f3a1-ba5f-4e61-b7f5-2b1e0ee6cdb3",
+    "job_9cad6012-1d55-422d-8d16-f0749017d1a6",
+    "job_8ea9fa71-99b5-4a36-ae1a-7268f5d39b6d",
+    "job_713ec3c3-1120-4c52-99aa-adeb1ba0605e",
+    "job_1399ccc1-0ce5-4639-825b-05ce3359a97b",
+    "job_b9f127da-c16d-405f-a1ae-8998443fc8bb",
+    "job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+    "job_8fa595b7-4fb5-4b43-8df9-aa8003325175",
+    "job_9dfd1fa9-9b56-4d77-a75e-bdfb5f8dd312",
+    "job_1f7b43dc-ac21-47cc-9dc0-fa2a9332c64d",
+    "job_4c4e2d14-9bf6-4ee6-a0c3-f2b2120f7e2b",
+    "job_c156c931-7268-4e59-a60f-de24459378d8",
+    "job_b6b9f5e3-b3e6-4332-a000-0ff91d640cf2",
+    "job_81a3c53c-c247-482e-b829-41ae745c3764",
+    "job_e9cac256-266e-42e8-810b-85219f14cb05",
+    "job_2ec1b3ed-dd78-424e-8e16-4e1893dcbeae",
+    "job_ae5be145-b380-47f9-90b6-f169a55ecebf",
+    "job_b1843cb3-9482-467f-9122-03551bbc8f08",
+    "job_19fde507-cd6d-4595-ae2d-06eed15db915",
+    "job_3fbdbadc-3289-4d62-9e55-f1562023fcb6",
+    "job_c695a1d0-2856-4074-a120-c7b6e3605257",
+    "job_60940b9d-b3a2-4241-bd4f-8673397c9f6f",
+    "job_1d9f9325-982b-44f6-ad14-5a0c6203d57a",
+    "job_1c3e8bfd-848b-4462-8bc2-0430ed9c5b63"
+  ],
+  "roomIds": [
+    "job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+    "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9"
+  ],
+  "search": {
+    "title": "Meta 旗下 AI 助手 Muse 登陆苹果 Apple Watch",
+    "id": "job_89f3884d-da83-4358-ae8a-df70a089412d",
+    "url": "https://topicv.replit.app/production?job=job_89f3884d-da83-4358-ae8a-df70a089412d"
+  },
+  "mobile_overflow": false,
+  "errors": []
+}

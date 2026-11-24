@@ -1,0 +1,98 @@
+{
+  "retrieved_utc": "2026-11-11T01:31:33.443309+00:00",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "local_license_text": "This is the standard FREE version of the Universal Base Characters Kit, which only contains \na portion of the models . You can buy the SOURCE version which has all the models with rigged .blends,\nand Unity(URP), Unreal Engine and Godot projects\nwith custom shaders already set up.\n\nYou can get the other version from the website https://quaternius.com\n\n-------------------------------------------------------\nLicense:\nCC0 1.0 Universal (CC0 1.0) \nPublic Domain Dedication\nhttps://creativecommons.org/publicdomain/zero/1.0/\n\n------------------------------------------------------\nModels by @Quaternius\nConsider supporting me on Patreon!\n\nhttps://www.patreon.com/quaternius\n\n-------------------------------------------------------\nJoin the Discord Server:\nhttps://discord.gg/vJqnRUYRfT\n",
+  "original_archive": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters-standard.zip",
+  "original_archive_sha256": "fdbf1804c90dfc1ea03e992bff7da2dfd1a79318e13270a660180f9308455f40",
+  "local_file_verification": [
+    {
+      "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\License_Standard.txt",
+      "archive_entry": "Universal Base Characters[Standard]/License_Standard.txt",
+      "bytes": 806,
+      "sha256": "0f4beaf0fe360a7732e58bbe3dbf60a2422367fbea60cb9ea4add968f383268e",
+      "original_archive_byte_identical": true
+    },
+    {
+      "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Base Characters\\Godot - UE\\Superhero_Female_FullBody.gltf",
+      "archive_entry": "Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.gltf",
+      "bytes": 31656,
+      "sha256": "adedf28000a0716f689b009a70314506fc62f827498f77ba852acb5610f3f3f4",
+      "original_archive_byte_identical": true
+    },
+    {
+      "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Base Characters\\Godot - UE\\Superhero_Female_FullBody.bin",
+      "archive_entry": "Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.bin",
+      "bytes": 990808,
+      "sha256": "3a8220a485b33d05d879115a50697728b45a151781106033afb8b8c243fca208",
+      "original_archive_byte_identical": true
+    },
+    {
+      "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Hairstyles\\Origin at 0\\glTF (Godot)\\Hair_Long.gltf",
+      "archive_entry": "Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Long.gltf",
+      "bytes": 2056,
+      "sha256": "94500e2e37e09efc8b8b920b8c6437ef1c76ca35863992b82d0d5de6e77122e9",
+      "original_archive_byte_identical": true
+    },
+    {
+      "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Hairstyles\\Origin at 0\\glTF (Godot)\\Hair_Long.bin",
+      "archive_entry": "Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Long.bin",
+      "bytes": 115996,
+      "sha256": "13996da35c7afbf8cb5097da37207ee5b7c2e2904d4ab9e2ace9843030fff8d5",
+      "original_archive_byte_identical": true
+    },
+    {
+      "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Hairstyles\\Origin at 0\\glTF (Godot)\\Hair_Buns.gltf",
+      "archive_entry": "Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Buns.gltf",
+      "bytes": 2243,
+      "sha256": "2bb3593575e21c9af39a53e48c42c1314b0a894e9577f3f14abffcb145cd56c5",
+      "original_archive_byte_identical": true
+    },
+    {
+      "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Hairstyles\\Origin at 0\\glTF (Godot)\\Hair_Buns.bin",
+      "archive_entry": "Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Buns.bin",
+      "bytes": 131768,
+      "sha256": "4f6d4c010201278483da8d6d46ec40e3beb8d9e679ec2139bed216c561bccd38",
+      "original_archive_byte_identical": true
+    },
+    {
+      "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Hairstyles\\Origin at 0\\glTF (Godot)\\Eyebrows_Female.gltf",
+      "archive_entry": "Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Eyebrows_Female.gltf",
+      "bytes": 2855,
+      "sha256": "9d24b43ac63197c3c242349d54d599d7d8dd5bdee6e7ce37847224f3ff1fb14d",
+      "original_archive_byte_identical": true
+    },
+    {
+      "path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Hairstyles\\Origin at 0\\glTF (Godot)\\Eyebrows_Female.bin",
+      "archive_entry": "Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Eyebrows_Female.bin",
+      "bytes": 67248,
+      "sha256": "f2efdf2b9d44137630ff4df01cfd9068fe3c3f8c2896c009860404ea17989dbf",
+      "original_archive_byte_identical": true
+    }
+  ],
+  "official_pages": [
+    {
+      "url": "https://quaternius.com/packs/universalbasecharacters.html",
+      "http_status": 200,
+      "evidence": [
+        "s Models 26 Animated Textured Formats FBX OBJ Blend glTF License CC0 Consider supporting me ! These assets are possible thanks to lovely people like you that support me through Patreon. Help me continue making free stuff for eve",
+        ". Free to use in personal, educational and commercial projects. (CC0 License) .FBX and .glTF formats , compatible with all engines. \u2022 60-70% of my pack is completely free . \u2022 Available in OBJ, FBX and glTF formats . \u2022 Free to us",
+        "sal Animation Library . Free to use in personal, educational and commercial projects. (CC0 License) .FBX and .glTF formats , compatible with all engines. \u2022 60-70% of my pack is completely free . \u2022 Available in OBJ, FBX and glTF formats . \u2022 Free",
+        "BX and glTF formats . \u2022 Free to use in personal, educational and commercial projects. \u2022 All 100% of the models and implemented , including custom shaders, into Unreal Engine, Unity (URP) and Godot . \u2022 .BLEND source files with all the models. Ve",
+        " in any engine, Source version includes the rigged .blend files. Average 13k triangle count Compatible with the Universal Animation Library . Free to use in personal, educational and commercial projects. (CC0 License) .FBX and .glTF for",
+        "d skin colors allowing hundreds of unique combinations. Features 6 Base models. Game-ready topology optimized for animation. 20 Hairstyles to mix and match, along with customizable eye and skin color, allowing you to create a wide "
+      ]
+    },
+    {
+      "url": "https://quaternius.itch.io/universal-base-characters",
+      "http_status": 200,
+      "evidence": [
+        ". Free to use in personal, educational and commercial projects. (CC0 License) Never miss another free asset release! Support me and get the extra versions of the packs. Find all of my assets on the website Versions used for the ",
+        "rsal Animation Library. Free to use in personal, educational and commercial projects. (CC0 License) Never miss another free asset release! Support me and get the extra versions of the packs. Find all of my assets on the website Versions used fo",
+        "tion , base-characters , base-models , Godot , humans , Rigged , Stylized , Unity , Unreal Engine Asset license Creative Commons Zero v1.0 Universal Content No generative AI was used Download Download Now Name your own price Click do",
+        " in any engine, Source version includes the rigged .blend files. Average 13k tris. Compatible with the Universal Animation Library. Free to use in personal, educational and commercial projects. (CC0 License) Never miss another free asse",
+        " skin colors allowing hundreds of unique combinations. Features: 6 Base models. Game-ready topology optimized for animation. 20 Hairstyles to mix and match, along with customizable eye and skin color, allowing you to create a wide "
+      ]
+    }
+  ]
+}

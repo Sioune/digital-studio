@@ -1,0 +1,2410 @@
+{
+  "at": "2026-11-11T03:28:20.125Z",
+  "model_sha256": "7a90a9b26d72ddb6772b9f140bb954e4172a3332b0d6da826b2e0a66179f327e",
+  "scope": "persistent experimental CCD foot target through settle, plant and turn to idle; stationary actor, 20ms simulated frames; matched starting phase; no contact guarantee or naturalness claim",
+  "clearSupportPhases": 19,
+  "lowerGroundDrift": 13,
+  "lockLowerThanFreeze": 6,
+  "rows": [
+    {
+      "phase": 0,
+      "current": {
+        "startPhase": 0,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.03192627671293274,
+        "maxGroundX": 0.6638749671409878,
+        "max3d": 0.6673316352137769,
+        "minHeight": -0.0076017218831584766,
+        "maxHeight": 0.03451326618627868,
+        "stopFrames": 51,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.03192627671293274,
+        "maxGroundX": 0.4884271099797579,
+        "max3d": 0.5040148733773752,
+        "minHeight": 0.0037295038869984737,
+        "maxHeight": 0.03192628535063547,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.03192627671293274,
+        "maxGroundX": 0.4884271099797579,
+        "max3d": 0.5040148733773752,
+        "minHeight": 0.0037295038869984737,
+        "maxHeight": 0.04751423030258725,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.17679476603069297,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.03192627671293274,
+        "maxGroundX": 8.616022839635917e-9,
+        "max3d": 0.028196772825934534,
+        "minHeight": 0.0037295038869984737,
+        "maxHeight": 0.03192628535063547,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.5033826784993085,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.03125,
+      "current": {
+        "startPhase": 0.03125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.025460935115385313,
+        "maxGroundX": 0.6112162112259985,
+        "max3d": 0.6148696901797318,
+        "minHeight": -0.0076017218831584766,
+        "maxHeight": 0.03451326618627868,
+        "stopFrames": 51,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.03125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.025460935115385313,
+        "maxGroundX": 0.43576835406476855,
+        "max3d": 0.4524635312094473,
+        "minHeight": 0.0019559835925504,
+        "maxHeight": 0.02546094321097307,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.03125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.025460935115385313,
+        "maxGroundX": 0.43576835406476855,
+        "max3d": 0.4524635312094473,
+        "minHeight": 0.002644554420539235,
+        "maxHeight": 0.036354382174319806,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.17844684809321806,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.03125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.025460935115385313,
+        "maxGroundX": 7.687104175424508e-9,
+        "max3d": 0.02350495152283508,
+        "minHeight": 0.0019559835925504,
+        "maxHeight": 0.02546094321097307,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.45207399576688573,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.0625,
+      "current": {
+        "startPhase": 0.0625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.013740223793799591,
+        "maxGroundX": 0.5500170584187529,
+        "max3d": 0.5536752749337511,
+        "minHeight": -0.0076017218831584766,
+        "maxHeight": 0.03451326618627868,
+        "stopFrames": 51,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.0625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.013740223793799591,
+        "maxGroundX": 0.37456920125752313,
+        "max3d": 0.39161278087413803,
+        "minHeight": -0.0014999414877289647,
+        "maxHeight": 0.013740231371198081,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.0625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.013740223793799591,
+        "maxGroundX": 0.37456920125752313,
+        "max3d": 0.39161278087413803,
+        "minHeight": 0.006665362223251229,
+        "maxHeight": 0.026538655126028775,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.16563284331461328,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.0625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.013740223793799591,
+        "maxGroundX": 6.607530023128305e-9,
+        "max3d": 0.015240165281528648,
+        "minHeight": -0.0014999414877289647,
+        "maxHeight": 0.013740231371198081,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.3915493122900337,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.09375,
+      "current": {
+        "startPhase": 0.09375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.0043480598145039856,
+        "maxGroundX": 0.4880487343272898,
+        "max3d": 0.4914510357091919,
+        "minHeight": -0.0076017218831584766,
+        "maxHeight": 0.03451326618627868,
+        "stopFrames": 51,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.09375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.0043480598145039856,
+        "maxGroundX": 0.31260087716605994,
+        "max3d": 0.3292117496325104,
+        "minHeight": -0.0049005232426206375,
+        "maxHeight": 0.006721611976436838,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.09375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.0043480598145039856,
+        "maxGroundX": 0.31260087716605994,
+        "max3d": 0.3292117496325104,
+        "minHeight": -0.0031825396144386084,
+        "maxHeight": 0.024695472987541062,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.17461440098330747,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.09375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.0043480598145039856,
+        "maxGroundX": 5.514387335647797e-9,
+        "max3d": 0.009248583057124667,
+        "minHeight": -0.0049005232426206375,
+        "maxHeight": 0.006721611976436838,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.32920341977191986,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.125,
+      "current": {
+        "startPhase": 0.125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.00016298930828376987,
+        "maxGroundX": 0.43492455264154284,
+        "max3d": 0.4376828754546532,
+        "minHeight": -0.007606123367300253,
+        "maxHeight": 0.034513266220460616,
+        "stopFrames": 50,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.00016298930828376987,
+        "maxGroundX": 0.2594766955709744,
+        "max3d": 0.2744045512591826,
+        "minHeight": -0.005957540973466914,
+        "maxHeight": 0.006721611976436838,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.00016298930828376987,
+        "maxGroundX": 0.2594766955709744,
+        "max3d": 0.2744045512591826,
+        "minHeight": -0.006317928164548422,
+        "maxHeight": 0.020940024075539767,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.17567635162429593,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.00016298930828376987,
+        "maxGroundX": 4.577258488902558e-9,
+        "max3d": 0.0065586226681541866,
+        "minHeight": -0.005957540973466914,
+        "maxHeight": 0.006721611976436838,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.2743269151527302,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.15625,
+      "current": {
+        "startPhase": 0.15625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.00023191742532021874,
+        "maxGroundX": 0.3911745809028848,
+        "max3d": 0.3931144281011679,
+        "minHeight": -0.0076111105290510555,
+        "maxHeight": 0.03451326621647358,
+        "stopFrames": 49,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.15625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.00023191742532021874,
+        "maxGroundX": 0.2157267239211198,
+        "max3d": 0.22771084703962285,
+        "minHeight": -0.004085763001370212,
+        "maxHeight": 0.006721611976436838,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.15625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.00023191742532021874,
+        "maxGroundX": 0.2157267239211198,
+        "max3d": 0.22771084703962285,
+        "minHeight": -0.004462612067783099,
+        "maxHeight": 0.018500673596578004,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.17903510225282443,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.15625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.00023191742532021874,
+        "maxGroundX": 3.805493906106072e-9,
+        "max3d": 0.00648969455111733,
+        "minHeight": -0.004085763001370212,
+        "maxHeight": 0.006721611976436838,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.2276192512020317,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.1875,
+      "current": {
+        "startPhase": 0.1875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.0002634943796600977,
+        "maxGroundX": 0.3475682195869514,
+        "max3d": 0.34925664945068674,
+        "minHeight": -0.0076111105290510555,
+        "maxHeight": 0.03451326621647358,
+        "stopFrames": 49,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.1875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.0002634943796600977,
+        "maxGroundX": 0.1721203626051864,
+        "max3d": 0.18107653617958608,
+        "minHeight": -0.0021303933593237265,
+        "maxHeight": 0.006721611976436838,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.1875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.0002634943796600977,
+        "maxGroundX": 0.0018995615879883222,
+        "max3d": 0.01609323363729177,
+        "minHeight": -0.001595560835373292,
+        "maxHeight": 0.016172630343874762,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.17724304676334007,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.1875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.0002634943796600977,
+        "maxGroundX": 3.036262623268282e-9,
+        "max3d": 0.0064581175967771375,
+        "minHeight": -0.0021303933593237265,
+        "maxHeight": 0.006721611976436838,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.18096246148505796,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.21875,
+      "current": {
+        "startPhase": 0.21875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.0006359745229190966,
+        "maxGroundX": 0.30396183252068104,
+        "max3d": 0.30615808876768413,
+        "minHeight": -0.0076167750998728115,
+        "maxHeight": 0.0345132661981625,
+        "stopFrames": 48,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.21875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.0006359745229190966,
+        "maxGroundX": 0.12851397562721423,
+        "max3d": 0.1347723066585455,
+        "minHeight": -0.0005737188144979359,
+        "maxHeight": 0.006721611976436838,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.21875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.0006359745229190966,
+        "maxGroundX": 0.0007701780983464315,
+        "max3d": 0.011443639689817778,
+        "minHeight": 0.0006359751544992085,
+        "maxHeight": 0.0120387738420264,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.17134402940882873,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.21875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.0006359745229190966,
+        "maxGroundX": 2.2670308824634944e-9,
+        "max3d": 0.006085637453517936,
+        "minHeight": -0.0005737188144979359,
+        "maxHeight": 0.006721611976436838,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.13463626508417847,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.25,
+      "current": {
+        "startPhase": 0.25,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.002442441047810734,
+        "maxGroundX": 0.26009829238482707,
+        "max3d": 0.26348448103324934,
+        "minHeight": -0.0076167750998728115,
+        "maxHeight": 0.0345132661981625,
+        "stopFrames": 48,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.25,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.002442441047810734,
+        "maxGroundX": 0.11087255086207708,
+        "max3d": 0.12571255908618464,
+        "minHeight": 0.0009410219387073296,
+        "maxHeight": 0.006721611976436838,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.25,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.002442441047810734,
+        "maxGroundX": 0.0006095120057440159,
+        "max3d": 0.007868822833825574,
+        "minHeight": 0.0024424416404144273,
+        "maxHeight": 0.010287568277007195,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.17666628428700065,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.25,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.002442441047810734,
+        "maxGroundX": 1.955830032651651e-9,
+        "max3d": 0.0042791709286262095,
+        "minHeight": 0.0009410219387073296,
+        "maxHeight": 0.006721611976436838,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.12567057862113856,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.28125,
+      "current": {
+        "startPhase": 0.28125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.005772760822056396,
+        "maxGroundX": 0.21596549772222223,
+        "max3d": 0.22083756526093704,
+        "minHeight": -0.007623117205702373,
+        "maxHeight": 0.034513266136880584,
+        "stopFrames": 47,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.28125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.005772760822056396,
+        "maxGroundX": 0.15240314524410936,
+        "max3d": 0.16702991738073303,
+        "minHeight": 0.0016556376681195147,
+        "maxHeight": 0.006721611976436838,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.28125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.005772760822056396,
+        "maxGroundX": 0.0009504358684504915,
+        "max3d": 0.007855308393477718,
+        "minHeight": 0.00556802811983077,
+        "maxHeight": 0.013570357401605197,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.17002375932987107,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.28125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.005772760822056396,
+        "maxGroundX": 2.6884441339802834e-9,
+        "max3d": 0.004117123153937158,
+        "minHeight": 0.0016556376681195147,
+        "maxHeight": 0.006721611976436838,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.1670275323500682,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.3125,
+      "current": {
+        "startPhase": 0.3125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.010232531149040783,
+        "maxGroundX": 0.19291096117502343,
+        "max3d": 0.20854153549208637,
+        "minHeight": -0.007623117205702373,
+        "maxHeight": 0.034513266136880584,
+        "stopFrames": 47,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.3125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.010232531149040783,
+        "maxGroundX": 0.1939828547007757,
+        "max3d": 0.20853460281606792,
+        "minHeight": 0.0011507187476466564,
+        "maxHeight": 0.010232534715269692,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.3125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.010232531149040783,
+        "maxGroundX": 0.1939828547007757,
+        "max3d": 0.20853460281606792,
+        "minHeight": 0.0033393257651914534,
+        "maxHeight": 0.019752013657041552,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.1752906404775357,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.3125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.010232531149040783,
+        "maxGroundX": 3.421924521518349e-9,
+        "max3d": 0.009081812401394385,
+        "minHeight": 0.0011507187476466564,
+        "maxHeight": 0.010232534715269692,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.2085040907932266,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.34375,
+      "current": {
+        "startPhase": 0.34375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.016731221230675372,
+        "maxGroundX": 0.2367512892085858,
+        "max3d": 0.2487965585962113,
+        "minHeight": -0.007630024965029071,
+        "maxHeight": 0.03451326606608172,
+        "stopFrames": 46,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.34375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.016731221230675372,
+        "maxGroundX": 0.23675169984358113,
+        "max3d": 0.24879347522295384,
+        "minHeight": -0.00001309188121405987,
+        "maxHeight": 0.016731224386770247,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.34375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.016731221230675372,
+        "maxGroundX": 0.23675169984358113,
+        "max3d": 0.24879347522295384,
+        "minHeight": 0.0006221607391255854,
+        "maxHeight": 0.026924383620646884,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.17646705708040045,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.34375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.016731221230675372,
+        "maxGroundX": 4.1763816849282875e-9,
+        "max3d": 0.01674431311188968,
+        "minHeight": -0.00001309188121405987,
+        "maxHeight": 0.016731224386770247,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.2485897660724536,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.375,
+      "current": {
+        "startPhase": 0.3750000000000002,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.023380888322796417,
+        "maxGroundX": 0.2798599102969822,
+        "max3d": 0.28831562947218187,
+        "minHeight": -0.007630024965029071,
+        "maxHeight": 0.03451326606608172,
+        "stopFrames": 46,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.3750000000000002,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.023380888322796417,
+        "maxGroundX": 0.27986032093197755,
+        "max3d": 0.2883138972697892,
+        "minHeight": -0.002140637671966867,
+        "maxHeight": 0.023380891098246745,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.3750000000000002,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.023380888322796417,
+        "maxGroundX": 0.27986032093197755,
+        "max3d": 0.2883138972697892,
+        "minHeight": -0.002140637671966867,
+        "maxHeight": 0.032933385114385115,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.17888163534949228,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.3750000000000002,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.023380888322796417,
+        "maxGroundX": 4.936832692647997e-9,
+        "max3d": 0.025521525994763494,
+        "minHeight": -0.002140637671966867,
+        "maxHeight": 0.023380891098246745,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.2878289327814526,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.40625,
+      "current": {
+        "startPhase": 0.4062499999999998,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.029484644983122872,
+        "maxGroundX": 0.3224372778996359,
+        "max3d": 0.3278237846030208,
+        "minHeight": -0.0076377266561317644,
+        "maxHeight": 0.03451326594770921,
+        "stopFrames": 45,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.4062499999999998,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.029484644983122872,
+        "maxGroundX": 0.32243747216418994,
+        "max3d": 0.3278235663441457,
+        "minHeight": -0.004773748109544348,
+        "maxHeight": 0.029484647397693207,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.4062499999999998,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.029484644983122872,
+        "maxGroundX": 0.32243747216418994,
+        "max3d": 0.3278235663441457,
+        "minHeight": -0.004773748109544348,
+        "maxHeight": 0.04187122307689465,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.17854925598180146,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.4062499999999998,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.029484644983122872,
+        "maxGroundX": 5.687908199991654e-9,
+        "max3d": 0.03425839309266742,
+        "minHeight": -0.004773748109544348,
+        "maxHeight": 0.029484647397693207,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.32702839476858814,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.4375,
+      "current": {
+        "startPhase": 0.4375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.03451326376451169,
+        "maxGroundX": 0.36464887097511056,
+        "max3d": 0.367893520574408,
+        "minHeight": -0.007645874058501634,
+        "maxHeight": 0.034513265824546134,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.4375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.03451326376451169,
+        "maxGroundX": 0.36464887097511056,
+        "max3d": 0.367893520574408,
+        "minHeight": -0.007645874058501634,
+        "maxHeight": 0.034513265824546134,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.4375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.03451326376451169,
+        "maxGroundX": 0.36464887097511056,
+        "max3d": 0.367893520574408,
+        "minHeight": -0.007645874058501634,
+        "maxHeight": 0.05022422914497355,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.1539341822533913,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.4375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.03451326376451169,
+        "maxGroundX": 6.432531896027882e-9,
+        "max3d": 0.04215913782301352,
+        "minHeight": -0.007645874058501634,
+        "maxHeight": 0.034513265824546134,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.36683802537411614,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.46875,
+      "current": {
+        "startPhase": 0.46875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.06529701871949463,
+        "maxGroundX": 0.6438967736714134,
+        "max3d": 0.6485608885029585,
+        "minHeight": -0.011927511995493426,
+        "maxHeight": 0.03988129962529641,
+        "stopFrames": 51,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.46875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.06529701871949463,
+        "maxGroundX": 0.2900082132971705,
+        "max3d": 0.41746351342317417,
+        "minHeight": 0.012243914843155596,
+        "maxHeight": 0.065297024681911,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.46875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.06529701871949463,
+        "maxGroundX": 0.2900082132971705,
+        "max3d": 0.41746351342317417,
+        "minHeight": 0.012243914843155596,
+        "maxHeight": 0.07743907931038332,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.1758382169309133,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.46875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.06529701871949463,
+        "maxGroundX": 2.2957752365826423e-9,
+        "max3d": 0.05305310387633908,
+        "minHeight": 0.012243914843155596,
+        "maxHeight": 0.065297024681911,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.41411463234977275,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.5,
+      "current": {
+        "startPhase": 0.5,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.07281939450307118,
+        "maxGroundX": 0.6557362196410269,
+        "max3d": 0.6602917017170884,
+        "minHeight": -0.011927511995493426,
+        "maxHeight": 0.018737290794638803,
+        "stopFrames": 51,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.5,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.07281939450307118,
+        "maxGroundX": 0.301847659266784,
+        "max3d": 0.41301231228082985,
+        "minHeight": 0.012513837662639376,
+        "maxHeight": 0.0728194006204734,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.5,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.07281939450307118,
+        "maxGroundX": 0.301847659266784,
+        "max3d": 0.41301231228082985,
+        "minHeight": 0.012513837662639376,
+        "maxHeight": 0.08260126804136539,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.1569724647176635,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.5,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.07281939450307118,
+        "maxGroundX": 2.389499098587322e-9,
+        "max3d": 0.06030555684043189,
+        "minHeight": 0.012513837662639376,
+        "maxHeight": 0.0728194006204734,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.40858718081922246,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.53125,
+      "current": {
+        "startPhase": 0.53125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.06051282914044116,
+        "maxGroundX": 0.6061162596128674,
+        "max3d": 0.6092763995128527,
+        "minHeight": -0.011927511995493426,
+        "maxHeight": 0.012707976868070892,
+        "stopFrames": 51,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.53125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.06051282914044116,
+        "maxGroundX": 0.2525240951064478,
+        "max3d": 0.3769296841618207,
+        "minHeight": 0.01204314318554606,
+        "maxHeight": 0.060512834920607925,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.53125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.06051282914044116,
+        "maxGroundX": 0.2525240951064478,
+        "max3d": 0.3769296841618207,
+        "minHeight": 0.01204314318554606,
+        "maxHeight": 0.06542811847566123,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.17141633969976966,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.53125,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.06051282914044116,
+        "maxGroundX": 1.999041876477037e-9,
+        "max3d": 0.04846968595489514,
+        "minHeight": 0.01204314318554606,
+        "maxHeight": 0.060512834920607925,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.37386268216293167,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.5625,
+      "current": {
+        "startPhase": 0.5625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.03558131712015083,
+        "maxGroundX": 0.5483798531921573,
+        "max3d": 0.5495660307771143,
+        "minHeight": -0.011927511995493426,
+        "maxHeight": 0.012707976868070892,
+        "stopFrames": 51,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.5625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.03558131712015083,
+        "maxGroundX": 0.1983731753139462,
+        "max3d": 0.3447934670653814,
+        "minHeight": 0.007694865626510464,
+        "maxHeight": 0.035581322538383635,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.5625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.03558131712015083,
+        "maxGroundX": 0.1983731753139462,
+        "max3d": 0.3447934670653814,
+        "minHeight": 0.009184545392781065,
+        "maxHeight": 0.04965684818401864,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.17901426598433848,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.5625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.03558131712015083,
+        "maxGroundX": 1.5703700562141876e-9,
+        "max3d": 0.02788645149364039,
+        "minHeight": 0.007694865626510464,
+        "maxHeight": 0.035581322538383635,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.344022475306001,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.59375,
+      "current": {
+        "startPhase": 0.59375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.009423234934730794,
+        "maxGroundX": 0.4878396443789563,
+        "max3d": 0.4879963186611032,
+        "minHeight": -0.011927511995493426,
+        "maxHeight": 0.012707976868070892,
+        "stopFrames": 51,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.59375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.009423234934730794,
+        "maxGroundX": 0.14152725476080028,
+        "max3d": 0.32578226792103554,
+        "minHeight": -0.0019477190672103023,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.59375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.009423234934730794,
+        "maxGroundX": 0.05573331928740646,
+        "max3d": 0.32578226792103554,
+        "minHeight": 0.006682942681803649,
+        "maxHeight": 0.03618088983582744,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.17598999201121526,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.59375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.009423234934730794,
+        "maxGroundX": 1.1203639682655364e-9,
+        "max3d": 0.011370954001941108,
+        "minHeight": -0.0019477190672103023,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.3257673935935227,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.625,
+      "current": {
+        "startPhase": 0.625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0013826014684636125,
+        "maxGroundX": 0.43474145708671885,
+        "max3d": 0.4348657785284128,
+        "minHeight": -0.011924770551728208,
+        "maxHeight": 0.01271903893952046,
+        "stopFrames": 50,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0013826014684636125,
+        "maxGroundX": 0.09167348018109546,
+        "max3d": 0.3218869601502191,
+        "minHeight": -0.005502328174732096,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0013826014684636125,
+        "maxGroundX": 0.02123332123024213,
+        "max3d": 0.3218869601502191,
+        "minHeight": -0.0014886512359694446,
+        "maxHeight": 0.033348333489765535,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.1725558130076866,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0013826014684636125,
+        "maxGroundX": 7.257094092327776e-10,
+        "max3d": 0.011383555908307723,
+        "minHeight": -0.005502328174732096,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.32169365776591835,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.65625,
+      "current": {
+        "startPhase": 0.65625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0010390303317268387,
+        "maxGroundX": 0.390927407789688,
+        "max3d": 0.3911714282959278,
+        "minHeight": -0.011922432501914005,
+        "maxHeight": 0.01273011322604906,
+        "stopFrames": 49,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.65625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0010390303317268387,
+        "maxGroundX": 0.06504737033057778,
+        "max3d": 0.32788825712420516,
+        "minHeight": -0.004283817111022568,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.65625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0010390303317268387,
+        "maxGroundX": 0.06504737033057778,
+        "max3d": 0.32788825712420516,
+        "minHeight": -0.001787373735294727,
+        "maxHeight": 0.024546102952760496,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.16606815393341004,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.65625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0010390303317268387,
+        "maxGroundX": 5.149307646945545e-10,
+        "max3d": 0.011727127045044484,
+        "minHeight": -0.004283817111022568,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.32768662049627456,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.6875,
+      "current": {
+        "startPhase": 0.6875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0006521402472112433,
+        "maxGroundX": 0.3471765526108294,
+        "max3d": 0.347664989034687,
+        "minHeight": -0.011922432501914005,
+        "maxHeight": 0.01273011322604906,
+        "stopFrames": 49,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.6875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0006521402472112433,
+        "maxGroundX": 0.10879822550943634,
+        "max3d": 0.3406537246591014,
+        "minHeight": -0.003143080145363965,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.6875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0006521402472112433,
+        "maxGroundX": 0.10879822550943634,
+        "max3d": 0.3406537246591014,
+        "minHeight": -0.0012340192437379767,
+        "maxHeight": 0.018698280021815707,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.16963855052989482,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.6875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0006521402472112433,
+        "maxGroundX": 8.612730667545421e-10,
+        "max3d": 0.012114017129560076,
+        "minHeight": -0.003143080145363965,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.3404463631025473,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.71875,
+      "current": {
+        "startPhase": 0.71875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.00023495199252222777,
+        "maxGroundX": 0.30348943717439153,
+        "max3d": 0.35851337763070057,
+        "minHeight": -0.011920659939851917,
+        "maxHeight": 0.012738975963064924,
+        "stopFrames": 48,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.71875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.00023495199252222777,
+        "maxGroundX": 0.1524853407511439,
+        "max3d": 0.35853078447801134,
+        "minHeight": -0.0024169876919033235,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.71875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.00023495199252222777,
+        "maxGroundX": 0.1524853407511439,
+        "max3d": 0.35853078447801134,
+        "minHeight": -0.00043017173888649466,
+        "maxHeight": 0.01694180844980372,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.1624663110266388,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.71875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.00023495199252222777,
+        "maxGroundX": 1.2071108418387766e-9,
+        "max3d": 0.012531205384249096,
+        "minHeight": -0.0024169876919033235,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.35831968897753486,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.75,
+      "current": {
+        "startPhase": 0.75,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.000285319911609756,
+        "maxGroundX": 0.25988676028317015,
+        "max3d": 0.3798274381104329,
+        "minHeight": -0.011920659939851917,
+        "maxHeight": 0.012738975963064924,
+        "stopFrames": 48,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.75,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.000285319911609756,
+        "maxGroundX": 0.19608801764236528,
+        "max3d": 0.3798449201130749,
+        "minHeight": -0.0017530896238677229,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.75,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.000285319911609756,
+        "maxGroundX": 0.19608801764236528,
+        "max3d": 0.3798449201130749,
+        "minHeight": 0.00028532034673711925,
+        "maxHeight": 0.016368317271889272,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.16069748294175523,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.75,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.000285319911609756,
+        "maxGroundX": 1.5522801481704374e-9,
+        "max3d": 0.012480837465161586,
+        "minHeight": -0.0017530896238677229,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.3796473048488288,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.78125,
+      "current": {
+        "startPhase": 0.7812500000000002,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.00057544796643711,
+        "maxGroundX": 0.2394958389112948,
+        "max3d": 0.40255237626619206,
+        "minHeight": -0.011919211891280921,
+        "maxHeight": 0.012747850951995309,
+        "stopFrames": 47,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.7812500000000002,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.00057544796643711,
+        "maxGroundX": 0.2395062880071768,
+        "max3d": 0.40256538225106253,
+        "minHeight": -0.0015524380172426454,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.7812500000000002,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.00057544796643711,
+        "maxGroundX": 0.2395062880071768,
+        "max3d": 0.40256538225106253,
+        "minHeight": 0.0005754483631897154,
+        "maxHeight": 0.016606434153282307,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.1712638745441291,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.7812500000000002,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.00057544796643711,
+        "maxGroundX": 1.8959896951054045e-9,
+        "max3d": 0.01219070941033426,
+        "minHeight": -0.0015524380172426454,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.40238765423355466,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.8125,
+      "current": {
+        "startPhase": 0.8124999999999998,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0008571700568352332,
+        "maxGroundX": 0.28287855626030634,
+        "max3d": 0.42599345908177416,
+        "minHeight": -0.011919211891280921,
+        "maxHeight": 0.012747850951995309,
+        "stopFrames": 47,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.8124999999999998,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0008571700568352332,
+        "maxGroundX": 0.28288900535618833,
+        "max3d": 0.4260063031841083,
+        "minHeight": -0.0021674270722900515,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.8124999999999998,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0008571700568352332,
+        "maxGroundX": 0.28288900535618833,
+        "max3d": 0.4260063031841083,
+        "minHeight": 0.0008571704075829124,
+        "maxHeight": 0.015546466370375284,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.17461816828532004,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.8124999999999998,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0008571700568352332,
+        "maxGroundX": 2.2394177762175005e-9,
+        "max3d": 0.011908987319936172,
+        "minHeight": -0.0021674270722900515,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.4258461782938392,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.84375,
+      "current": {
+        "startPhase": 0.84375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0011228383786126455,
+        "maxGroundX": 0.32621733119181956,
+        "max3d": 0.45010055338075644,
+        "minHeight": -0.011918414548896273,
+        "maxHeight": 0.0127547106728194,
+        "stopFrames": 46,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.84375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0011228383786126455,
+        "maxGroundX": 0.32622433776466936,
+        "max3d": 0.450108974055625,
+        "minHeight": -0.0037180822244047783,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.84375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0011228383786126455,
+        "maxGroundX": 0.32622433776466936,
+        "max3d": 0.450108974055625,
+        "minHeight": 0.0011228386759969018,
+        "maxHeight": 0.01635196978875563,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.1763934002871029,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.84375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0011228383786126455,
+        "maxGroundX": 2.5824707372557043e-9,
+        "max3d": 0.01164331899815881,
+        "minHeight": -0.0037180822244047783,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.44996424383105926,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.875,
+      "current": {
+        "startPhase": 0.875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0013640050848403808,
+        "maxGroundX": 0.3694876403853044,
+        "max3d": 0.4755455114537953,
+        "minHeight": -0.011918414548896273,
+        "maxHeight": 0.0127547106728194,
+        "stopFrames": 46,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0013640050848403808,
+        "maxGroundX": 0.3694946469581542,
+        "max3d": 0.475553757229838,
+        "minHeight": -0.006155938495791454,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0013640050848403808,
+        "maxGroundX": 0.3694946469581542,
+        "max3d": 0.475553757229838,
+        "minHeight": -0.00005200856925779557,
+        "maxHeight": 0.014589615715863988,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.16876107891965042,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0013640050848403808,
+        "maxGroundX": 2.9250090127774797e-9,
+        "max3d": 0.011402152291931133,
+        "minHeight": -0.006155938495791454,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.4754225017430444,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.90625,
+      "current": {
+        "startPhase": 0.90625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0015654480795023486,
+        "maxGroundX": 0.4127702139683719,
+        "max3d": 0.5028970451704267,
+        "minHeight": -0.011917861118300932,
+        "maxHeight": 0.012761398276748936,
+        "stopFrames": 45,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.90625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0015654480795023486,
+        "maxGroundX": 0.41277372656978295,
+        "max3d": 0.5029010779151022,
+        "minHeight": -0.008982116970621463,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.90625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0015654480795023486,
+        "maxGroundX": 0.41277372656978295,
+        "max3d": 0.5029010779151022,
+        "minHeight": -0.0060082593581799685,
+        "maxHeight": 0.01479185178817263,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.16154330235283054,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.90625,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0015654480795023486,
+        "maxGroundX": 3.2676166494827186e-9,
+        "max3d": 0.01120070929726924,
+        "minHeight": -0.008982116970621463,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.5027813977370363,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.9375,
+      "current": {
+        "startPhase": 0.9375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0017224983559962354,
+        "maxGroundX": 0.45597477591565283,
+        "max3d": 0.5326693452670984,
+        "minHeight": -0.01191804261849074,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.9375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0017224983559962354,
+        "maxGroundX": 0.45597477591565283,
+        "max3d": 0.5326693452670984,
+        "minHeight": -0.01191804261849074,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.9375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0017224983559962354,
+        "maxGroundX": 0.45597477591565283,
+        "max3d": 0.5326693452670984,
+        "minHeight": -0.010649255050096815,
+        "maxHeight": 0.016697274591287066,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.15836551880361102,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.9375,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Right",
+        "initialHeight": 0.0017224983559962354,
+        "maxGroundX": 3.6096065303414804e-9,
+        "max3d": 0.013640540974487015,
+        "minHeight": -0.01191804261849074,
+        "maxHeight": 0.012766157376771314,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.5325595670203603,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    },
+    {
+      "phase": 0.96875,
+      "current": {
+        "startPhase": 0.96875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.027940987073235026,
+        "maxGroundX": 0.6474319702221084,
+        "max3d": 0.6506768304452669,
+        "minHeight": -0.0076017218831584766,
+        "maxHeight": 0.03451326618627868,
+        "stopFrames": 51,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "freeze": {
+        "startPhase": 0.96875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.027940987073235026,
+        "maxGroundX": 0.4719841130608785,
+        "max3d": 0.48711424634146333,
+        "minHeight": 0.0022976947675158945,
+        "maxHeight": 0.02794099566771486,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "lock": {
+        "startPhase": 0.96875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.027940987073235026,
+        "maxGroundX": 0.4719841130608785,
+        "max3d": 0.48711424634146333,
+        "minHeight": 0.0022976947675158945,
+        "maxHeight": 0.041243914866032634,
+        "stopFrames": 44,
+        "maxJointStep": 0.18,
+        "maxJointDeviation": 0.17916501859779627,
+        "maxBodyOffset": 0,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      },
+      "root": {
+        "startPhase": 0.96875,
+        "startWalkWeight": 0.9999766908988571,
+        "ground": "Left",
+        "initialHeight": 0.027940987073235026,
+        "maxGroundX": 8.325962752575577e-9,
+        "max3d": 0.025643292305719337,
+        "minHeight": 0.0022976947675158945,
+        "maxHeight": 0.02794099566771486,
+        "stopFrames": 44,
+        "maxJointStep": 0,
+        "maxJointDeviation": 0,
+        "maxBodyOffset": 0.4866504730591875,
+        "end": {
+          "mode": "idle",
+          "yaw": 3.141592653589793
+        }
+      }
+    }
+  ]
+}

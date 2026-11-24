@@ -1,0 +1,571 @@
+{
+  "state_sha256": "e5cecbbf497dbf2e4094d6ebe51b252475af2330b261a34b622a2c0b4416e334",
+  "shape_sha256": "7c8a0cfc17dfa5ba755c1739e213417d7ceb7ed11a20e0e64cb675a1c83b2419",
+  "weights_sha256": "97ea69addea2ecd9312910f5f548234665eef51c088386180b7cd5b258645e3c",
+  "texture_resolution": 2048,
+  "torch": "2.4.1+cpu",
+  "threads": 6,
+  "temporary_mib": 64,
+  "input_latents_denormalized_again": false,
+  "subdivision_predicted": false,
+  "guide_contract": "shape bool masks and exact parent-major coordinate order",
+  "precision": "FP32 entry/output/LayerNorm affine, FP16 torso boundaries, FP32 sparse-conv accumulation",
+  "output_transform": "decoded * 0.5 + 0.5, unclamped until material image baking",
+  "cuda_bitwise_equivalence": "unverified",
+  "state_resolution": 1536,
+  "input_voxels": 6365,
+  "output_voxels": 2976007,
+  "checkpoint": {
+    "parameters": 284,
+    "storage_dtype": "F16",
+    "entry_output_norm_execution": "FP32",
+    "torso_execution": "FP16 boundaries"
+  },
+  "available_physical_gib_at_start": 9.290302276611328,
+  "events": [
+    {
+      "phase": "texture_contract_verified",
+      "parameters": 284,
+      "shape_parent_counts": [
+        6365,
+        28663,
+        132186,
+        626040
+      ],
+      "memory": {
+        "working_set_gib": 0.2692909240722656,
+        "peak_working_set_gib": 0.4686393737792969,
+        "pagefile_gib": 1.5706253051757812,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "neighbors",
+      "level": 0,
+      "voxels": 6365,
+      "available_gib": 9.232181549072266,
+      "memory": {
+        "working_set_gib": 0.3337974548339844,
+        "peak_working_set_gib": 0.472503662109375,
+        "pagefile_gib": 1.6576499938964844,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 0,
+      "block": 0,
+      "voxels": 6365,
+      "elapsed_seconds": 1.265999999945052,
+      "memory": {
+        "working_set_gib": 0.5916671752929688,
+        "peak_working_set_gib": 0.5916671752929688,
+        "pagefile_gib": 1.8916664123535156,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 0,
+      "block": 1,
+      "voxels": 6365,
+      "elapsed_seconds": 2.593999999924563,
+      "memory": {
+        "working_set_gib": 0.6613235473632812,
+        "peak_working_set_gib": 0.6613235473632812,
+        "pagefile_gib": 1.8916664123535156,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 0,
+      "block": 2,
+      "voxels": 6365,
+      "elapsed_seconds": 3.9369999999180436,
+      "memory": {
+        "working_set_gib": 0.7320213317871094,
+        "peak_working_set_gib": 0.7320213317871094,
+        "pagefile_gib": 1.8916664123535156,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 0,
+      "block": 3,
+      "voxels": 6365,
+      "elapsed_seconds": 5.218999999924563,
+      "memory": {
+        "working_set_gib": 0.8003997802734375,
+        "peak_working_set_gib": 0.8003997802734375,
+        "pagefile_gib": 1.8916664123535156,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "upsampled",
+      "level": 0,
+      "voxels": 28663,
+      "channels": 512,
+      "elapsed_seconds": 9.733999999938533,
+      "memory": {
+        "working_set_gib": 1.1197700500488281,
+        "peak_working_set_gib": 1.1197700500488281,
+        "pagefile_gib": 1.9918708801269531,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "neighbors",
+      "level": 1,
+      "voxels": 28663,
+      "available_gib": 8.507217407226562,
+      "memory": {
+        "working_set_gib": 1.1197700500488281,
+        "peak_working_set_gib": 1.1197700500488281,
+        "pagefile_gib": 1.9918708801269531,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 1,
+      "block": 0,
+      "voxels": 28663,
+      "elapsed_seconds": 11.625,
+      "memory": {
+        "working_set_gib": 1.1396713256835938,
+        "peak_working_set_gib": 1.1396713256835938,
+        "pagefile_gib": 1.9908256530761719,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 1,
+      "block": 1,
+      "voxels": 28663,
+      "elapsed_seconds": 13.625,
+      "memory": {
+        "working_set_gib": 1.156768798828125,
+        "peak_working_set_gib": 1.156768798828125,
+        "pagefile_gib": 1.9908256530761719,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 1,
+      "block": 2,
+      "voxels": 28663,
+      "elapsed_seconds": 15.546999999904074,
+      "memory": {
+        "working_set_gib": 1.1738700866699219,
+        "peak_working_set_gib": 1.1738700866699219,
+        "pagefile_gib": 1.9908256530761719,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 1,
+      "block": 3,
+      "voxels": 28663,
+      "elapsed_seconds": 17.296999999904074,
+      "memory": {
+        "working_set_gib": 1.1909713745117188,
+        "peak_working_set_gib": 1.1909713745117188,
+        "pagefile_gib": 1.9908256530761719,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 1,
+      "block": 4,
+      "voxels": 28663,
+      "elapsed_seconds": 19.046999999904074,
+      "memory": {
+        "working_set_gib": 1.20806884765625,
+        "peak_working_set_gib": 1.20806884765625,
+        "pagefile_gib": 1.9908256530761719,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 1,
+      "block": 5,
+      "voxels": 28663,
+      "elapsed_seconds": 20.75,
+      "memory": {
+        "working_set_gib": 1.2251701354980469,
+        "peak_working_set_gib": 1.2251701354980469,
+        "pagefile_gib": 1.9908256530761719,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 1,
+      "block": 6,
+      "voxels": 28663,
+      "elapsed_seconds": 22.483999999938533,
+      "memory": {
+        "working_set_gib": 1.2422676086425781,
+        "peak_working_set_gib": 1.2422676086425781,
+        "pagefile_gib": 1.9908256530761719,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 1,
+      "block": 7,
+      "voxels": 28663,
+      "elapsed_seconds": 24.186999999918044,
+      "memory": {
+        "working_set_gib": 1.259368896484375,
+        "peak_working_set_gib": 1.259368896484375,
+        "pagefile_gib": 1.9908256530761719,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 1,
+      "block": 8,
+      "voxels": 28663,
+      "elapsed_seconds": 26.0,
+      "memory": {
+        "working_set_gib": 1.2764701843261719,
+        "peak_working_set_gib": 1.2764701843261719,
+        "pagefile_gib": 1.9908256530761719,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 1,
+      "block": 9,
+      "voxels": 28663,
+      "elapsed_seconds": 28.07799999997951,
+      "memory": {
+        "working_set_gib": 1.2935791015625,
+        "peak_working_set_gib": 1.2935791015625,
+        "pagefile_gib": 1.9908256530761719,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 1,
+      "block": 10,
+      "voxels": 28663,
+      "elapsed_seconds": 30.093999999924563,
+      "memory": {
+        "working_set_gib": 1.3106918334960938,
+        "peak_working_set_gib": 1.3106918334960938,
+        "pagefile_gib": 1.9908256530761719,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 1,
+      "block": 11,
+      "voxels": 28663,
+      "elapsed_seconds": 32.26599999994505,
+      "memory": {
+        "working_set_gib": 1.3278236389160156,
+        "peak_working_set_gib": 1.3278236389160156,
+        "pagefile_gib": 1.9908256530761719,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 1,
+      "block": 12,
+      "voxels": 28663,
+      "elapsed_seconds": 34.061999999918044,
+      "memory": {
+        "working_set_gib": 1.3449249267578125,
+        "peak_working_set_gib": 1.3449249267578125,
+        "pagefile_gib": 1.9908256530761719,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 1,
+      "block": 13,
+      "voxels": 28663,
+      "elapsed_seconds": 35.811999999918044,
+      "memory": {
+        "working_set_gib": 1.3620223999023438,
+        "peak_working_set_gib": 1.3620223999023438,
+        "pagefile_gib": 1.9908256530761719,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 1,
+      "block": 14,
+      "voxels": 28663,
+      "elapsed_seconds": 37.686999999918044,
+      "memory": {
+        "working_set_gib": 1.3791236877441406,
+        "peak_working_set_gib": 1.3791236877441406,
+        "pagefile_gib": 1.9908256530761719,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 1,
+      "block": 15,
+      "voxels": 28663,
+      "elapsed_seconds": 39.811999999918044,
+      "memory": {
+        "working_set_gib": 1.3962326049804688,
+        "peak_working_set_gib": 1.3962326049804688,
+        "pagefile_gib": 1.9908256530761719,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "upsampled",
+      "level": 1,
+      "voxels": 132186,
+      "channels": 256,
+      "elapsed_seconds": 46.90599999995902,
+      "memory": {
+        "working_set_gib": 1.658935546875,
+        "peak_working_set_gib": 1.6830787658691406,
+        "pagefile_gib": 2.1966323852539062,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "neighbors",
+      "level": 2,
+      "voxels": 132186,
+      "available_gib": 7.796184539794922,
+      "memory": {
+        "working_set_gib": 1.6589546203613281,
+        "peak_working_set_gib": 1.6830787658691406,
+        "pagefile_gib": 2.1966514587402344,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 2,
+      "block": 0,
+      "voxels": 132186,
+      "elapsed_seconds": 50.125,
+      "memory": {
+        "working_set_gib": 1.6828727722167969,
+        "peak_working_set_gib": 1.6836776733398438,
+        "pagefile_gib": 2.21441650390625,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 2,
+      "block": 1,
+      "voxels": 132186,
+      "elapsed_seconds": 53.061999999918044,
+      "memory": {
+        "working_set_gib": 1.6871566772460938,
+        "peak_working_set_gib": 1.6871566772460938,
+        "pagefile_gib": 2.21441650390625,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 2,
+      "block": 2,
+      "voxels": 132186,
+      "elapsed_seconds": 56.046999999904074,
+      "memory": {
+        "working_set_gib": 1.6913795471191406,
+        "peak_working_set_gib": 1.6913795471191406,
+        "pagefile_gib": 2.2143173217773438,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 2,
+      "block": 3,
+      "voxels": 132186,
+      "elapsed_seconds": 58.96899999992456,
+      "memory": {
+        "working_set_gib": 1.6956672668457031,
+        "peak_working_set_gib": 1.6956672668457031,
+        "pagefile_gib": 2.2143173217773438,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 2,
+      "block": 4,
+      "voxels": 132186,
+      "elapsed_seconds": 61.76599999994505,
+      "memory": {
+        "working_set_gib": 1.6999549865722656,
+        "peak_working_set_gib": 1.6999549865722656,
+        "pagefile_gib": 2.2143173217773438,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 2,
+      "block": 5,
+      "voxels": 132186,
+      "elapsed_seconds": 64.53099999995902,
+      "memory": {
+        "working_set_gib": 1.7042350769042969,
+        "peak_working_set_gib": 1.7042350769042969,
+        "pagefile_gib": 2.2143173217773438,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 2,
+      "block": 6,
+      "voxels": 132186,
+      "elapsed_seconds": 67.375,
+      "memory": {
+        "working_set_gib": 1.7085113525390625,
+        "peak_working_set_gib": 1.7085113525390625,
+        "pagefile_gib": 2.2143173217773438,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "block",
+      "level": 2,
+      "block": 7,
+      "voxels": 132186,
+      "elapsed_seconds": 70.46899999992456,
+      "memory": {
+        "working_set_gib": 1.7129058837890625,
+        "peak_working_set_gib": 1.7129058837890625,
+        "pagefile_gib": 2.2145652770996094,
+        "peak_pagefile_gib": 2.455677032470703
+      }
+    },
+    {
+      "phase": "upsampled",
+      "level": 2,
+      "voxels": 626040,
+      "channels": 128,
+      "elapsed_seconds": 83.5,
+      "memory": {
+        "working_set_gib": 2.3585128784179688,
+        "peak_working_set_gib": 2.473155975341797,
+        "pagefile_gib": 2.854633331298828,
+        "peak_pagefile_gib": 2.972209930419922
+      }
+    },
+    {
+      "phase": "neighbors",
+      "level": 3,
+      "voxels": 626040,
+      "available_gib": 7.197422027587891,
+      "memory": {
+        "working_set_gib": 2.358551025390625,
+        "peak_working_set_gib": 2.473155975341797,
+        "pagefile_gib": 2.8547096252441406,
+        "peak_pagefile_gib": 2.972209930419922
+      }
+    },
+    {
+      "phase": "block",
+      "level": 3,
+      "block": 0,
+      "voxels": 626040,
+      "elapsed_seconds": 92.25,
+      "memory": {
+        "working_set_gib": 2.149707794189453,
+        "peak_working_set_gib": 2.478424072265625,
+        "pagefile_gib": 2.635211944580078,
+        "peak_pagefile_gib": 2.974864959716797
+      }
+    },
+    {
+      "phase": "block",
+      "level": 3,
+      "block": 1,
+      "voxels": 626040,
+      "elapsed_seconds": 98.10899999993853,
+      "memory": {
+        "working_set_gib": 2.1504745483398438,
+        "peak_working_set_gib": 2.478424072265625,
+        "pagefile_gib": 2.635211944580078,
+        "peak_pagefile_gib": 2.974864959716797
+      }
+    },
+    {
+      "phase": "block",
+      "level": 3,
+      "block": 2,
+      "voxels": 626040,
+      "elapsed_seconds": 103.35899999993853,
+      "memory": {
+        "working_set_gib": 2.1515464782714844,
+        "peak_working_set_gib": 2.478424072265625,
+        "pagefile_gib": 2.635211944580078,
+        "peak_pagefile_gib": 2.974864959716797
+      }
+    },
+    {
+      "phase": "block",
+      "level": 3,
+      "block": 3,
+      "voxels": 626040,
+      "elapsed_seconds": 108.04699999990407,
+      "memory": {
+        "working_set_gib": 2.1526260375976562,
+        "peak_working_set_gib": 2.478424072265625,
+        "pagefile_gib": 2.635211944580078,
+        "peak_pagefile_gib": 2.974864959716797
+      }
+    },
+    {
+      "phase": "upsampled",
+      "level": 3,
+      "voxels": 2976007,
+      "channels": 64,
+      "elapsed_seconds": 149.79699999990407,
+      "memory": {
+        "working_set_gib": 3.5271530151367188,
+        "peak_working_set_gib": 4.424774169921875,
+        "pagefile_gib": 4.022197723388672,
+        "peak_pagefile_gib": 4.926231384277344
+      }
+    },
+    {
+      "phase": "texture_decoded",
+      "voxels": 2976007,
+      "channels": 6,
+      "elapsed_seconds": 159.125,
+      "memory": {
+        "working_set_gib": 2.0969696044921875,
+        "peak_working_set_gib": 4.424774169921875,
+        "pagefile_gib": 2.57489013671875,
+        "peak_pagefile_gib": 4.926231384277344
+      }
+    }
+  ]
+}

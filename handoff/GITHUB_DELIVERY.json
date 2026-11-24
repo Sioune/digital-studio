@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-24",
+  "repository": "https://github.com/Sioune/digital-studio",
+  "visibility": "private",
+  "branch": "codex/grok-handoff-20261124",
+  "intent": "Grok bot development handoff; new 3D supplied separately by user",
+  "source_commit": null,
+  "tests": {
+    "core": {
+      "pass": 57,
+      "fail": 0
+    },
+    "ui": {
+      "pass": 19,
+      "fail": 0
+    }
+  },
+  "production_3d_replaced": false,
+  "credentials_published": false,
+  "grok_receipt_verified": false
+}

@@ -1,0 +1,80 @@
+{
+  "source_sha256": "7589b1961f306aed69ca3d974b6aebeec95fd6ebbc98a278a9241296c2bd1404",
+  "candidate_sha256": "20a5a637abbf29b5c248e024df70e21507df8a22d4c928198c0ec32eb0c68ce0",
+  "all_non_image_top_level_fields_equal": true,
+  "checked_top_level_fields": [
+    "asset",
+    "scene",
+    "scenes",
+    "nodes",
+    "animations",
+    "materials",
+    "meshes",
+    "textures",
+    "skins",
+    "accessors",
+    "samplers"
+  ],
+  "image_changes": [
+    {
+      "image_index": 0,
+      "size": [
+        256,
+        256
+      ],
+      "changed_RGB_pixels": 23538,
+      "RGB_changed_outside_face_mask": 0,
+      "alpha_unchanged": true
+    },
+    {
+      "image_index": 1,
+      "size": [
+        256,
+        256
+      ],
+      "changed_RGB_pixels": 6337,
+      "RGB_changed_outside_face_mask": 0,
+      "alpha_unchanged": true
+    },
+    {
+      "image_index": 2,
+      "size": [
+        2048,
+        2048
+      ],
+      "changed_RGB_pixels": 13597,
+      "RGB_changed_outside_face_mask": 0,
+      "alpha_unchanged": true
+    },
+    {
+      "image_index": 3,
+      "size": [
+        2048,
+        2048
+      ],
+      "changed_RGB_pixels": 2347,
+      "RGB_changed_outside_face_mask": 0,
+      "alpha_unchanged": true
+    },
+    {
+      "image_index": 4,
+      "size": [
+        512,
+        512
+      ],
+      "changed_RGB_pixels": 37503,
+      "RGB_changed_outside_face_mask": 0,
+      "alpha_unchanged": true
+    },
+    {
+      "image_index": 5,
+      "size": [
+        512,
+        512
+      ],
+      "changed_RGB_pixels": 13579,
+      "RGB_changed_outside_face_mask": 0,
+      "alpha_unchanged": true
+    }
+  ]
+}

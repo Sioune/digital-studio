@@ -1,0 +1,176 @@
+{
+  "source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-character\\candidate-v3\\Fann-clean-character.glb",
+  "source_sha256": "542dda0b5e4e81b8cc94614b32fa6b8a40aebd705f1ea8fa024b906462419d04",
+  "input": "GLB reimport",
+  "rig": "Fann_Clean_Mixamo_Rig",
+  "bones": 52,
+  "fps": 24,
+  "engine": "CYCLES",
+  "device": "CPU",
+  "samples": 12,
+  "threads": 4,
+  "transparent_background": true,
+  "initial_pose": {
+    "requested_action": "Fann_Tech_Idle",
+    "actual_pose": "Fann_Tech_Idle",
+    "frame": 0.0,
+    "frame_range": [
+      0.0,
+      120.0
+    ],
+    "duration_seconds": 5.0
+  },
+  "initial_evaluated_bounds": [
+    [
+      -0.26680290699005127,
+      -0.30686771869659424,
+      8.918344974517822e-06
+    ],
+    [
+      0.26808851957321167,
+      0.11519885063171387,
+      1.5251405239105225
+    ]
+  ],
+  "character_meshes": [
+    "Fann_Clean_Body",
+    "Fann_Clean_Eyebrows",
+    "Fann_Clean_Eyelashes",
+    "Fann_Clean_Eyes",
+    "Fann_Clean_Hair",
+    "Fann_Hair_Cyan_Clip",
+    "Fann_Hair_Fringe_Fine",
+    "Fann_Hair_Side_Part_Fringe",
+    "Fann_Uniform_Belt",
+    "Fann_Uniform_Belt_Trim",
+    "Fann_Uniform_Buckle",
+    "Fann_Uniform_Buckle_Cyan",
+    "Fann_Uniform_Collar_Trim",
+    "Fann_Uniform_Jacket",
+    "Fann_Uniform_Left_Cuff_Trim",
+    "Fann_Uniform_Left_Hem",
+    "Fann_Uniform_Left_Rolled_Cuff",
+    "Fann_Uniform_Official_Sneakers",
+    "Fann_Uniform_Right_Cuff_Trim",
+    "Fann_Uniform_Right_Hem",
+    "Fann_Uniform_Right_Rolled_Cuff",
+    "Fann_Uniform_Stand_Collar",
+    "Fann_Uniform_Trousers"
+  ],
+  "views": [
+    {
+      "view": "face",
+      "file": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-appearance-comparison-20261112\\clean-v3\\face.png",
+      "pose": {
+        "requested_action": "Fann_Tech_Idle",
+        "actual_pose": "Fann_Tech_Idle",
+        "frame": 0.0,
+        "frame_range": [
+          0.0,
+          120.0
+        ],
+        "duration_seconds": 5.0
+      },
+      "focus_bone": "mixamorig:Head",
+      "target_world": [
+        -2.333734664716758e-05,
+        -0.023865848779678345,
+        1.3680996894836426
+      ],
+      "camera_world": [
+        -2.333734664716758e-05,
+        -4.599260330200195,
+        1.3909766674041748
+      ],
+      "ortho_scale": 0.289775013923645,
+      "evaluated_bounds": [
+        [
+          -0.26680290699005127,
+          -0.30686771869659424,
+          8.918344974517822e-06
+        ],
+        [
+          0.26808851957321167,
+          0.11519885063171387,
+          1.5251405239105225
+        ]
+      ]
+    },
+    {
+      "view": "idle-front",
+      "file": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-appearance-comparison-20261112\\clean-v3\\idle-front.png",
+      "pose": {
+        "requested_action": "Fann_Tech_Idle",
+        "actual_pose": "Fann_Tech_Idle",
+        "frame": 0.0,
+        "frame_range": [
+          0.0,
+          120.0
+        ],
+        "duration_seconds": 5.0
+      },
+      "focus_bone": null,
+      "target_world": [
+        0.0006428062915802002,
+        -0.09587664902210236,
+        0.7613435387611389
+      ],
+      "camera_world": [
+        0.0006428062915802002,
+        -5.433837413787842,
+        0.944359302520752
+      ],
+      "ortho_scale": 1.7140923738479614,
+      "evaluated_bounds": [
+        [
+          -0.26680290699005127,
+          -0.30686771869659424,
+          8.918344974517822e-06
+        ],
+        [
+          0.26808851957321167,
+          0.11519885063171387,
+          1.5251405239105225
+        ]
+      ]
+    },
+    {
+      "view": "idle-threequarter",
+      "file": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-appearance-comparison-20261112\\clean-v3\\idle-threequarter.png",
+      "pose": {
+        "requested_action": "Fann_Tech_Idle",
+        "actual_pose": "Fann_Tech_Idle",
+        "frame": 0.0,
+        "frame_range": [
+          0.0,
+          120.0
+        ],
+        "duration_seconds": 5.0
+      },
+      "focus_bone": null,
+      "target_world": [
+        -0.011638275347650051,
+        -0.1014571338891983,
+        0.7623889446258545
+      ],
+      "camera_world": [
+        2.428572177886963,
+        -5.439417839050293,
+        1.006410002708435
+      ],
+      "ortho_scale": 1.7116632461547852,
+      "evaluated_bounds": [
+        [
+          -0.26680290699005127,
+          -0.30686771869659424,
+          8.918344974517822e-06
+        ],
+        [
+          0.26808851957321167,
+          0.11519885063171387,
+          1.5251405239105225
+        ]
+      ]
+    }
+  ]
+}

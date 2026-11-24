@@ -1,0 +1,134 @@
+{
+  "format": 1,
+  "date": "2026-11-14",
+  "note": "One-time transfer inventory; excludes this manifest itself. No credentials or runtime environment included.",
+  "file_count_excluding_manifest": 25,
+  "total_bytes_excluding_manifest": 46923199,
+  "files": [
+    {
+      "path": "01-M4执行方案.md",
+      "bytes": 15716,
+      "sha256": "974fedc96357864aeea6851d4e41bc65febb6a455939a679f4bf2215db6a1273"
+    },
+    {
+      "path": "02-发给Mac端Codex.md",
+      "bytes": 2187,
+      "sha256": "fb92fb5b33b90111e411ad981c90cd207d13bd1a0a790649371a1cbe60f55fa3"
+    },
+    {
+      "path": "03-验收与回传.md",
+      "bytes": 5669,
+      "sha256": "9f7c54d8fcfa31e88e4a71bcae623996bd68ca40849732d4d22522fc85349c37"
+    },
+    {
+      "path": "04-来源与现有素材说明.md",
+      "bytes": 3627,
+      "sha256": "b1cde0261e77db8a064806dc435fb99aae8f05004184d64b20e32a3acd138445"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 1950,
+      "sha256": "457d896980108d9cea5ce8a5e8eb4edfc19760de198e9fa30bb588b2461bde8e"
+    },
+    {
+      "path": "baseline/结构与打包检查.json",
+      "bytes": 1082,
+      "sha256": "b2ea580053590b809ade8fa7078890727c40e44beaf53ceb6779d247cf3bd184"
+    },
+    {
+      "path": "baseline/fann-3d.glb",
+      "bytes": 15425912,
+      "sha256": "0d3c516e1656973827d63f6101acc345e486d06d09d371562c1b57d8cc4a1063"
+    },
+    {
+      "path": "baseline/fann-3d.js",
+      "bytes": 9828,
+      "sha256": "d4b8ab3e30c4dac892c271c65e958f96eb12eb65b06f9bc6de3e9f683ff3a869"
+    },
+    {
+      "path": "baseline/fann-motion-controller.js",
+      "bytes": 6460,
+      "sha256": "7714e760e91ac97680feb85a27ff5c2346708ef0899f4bb655fd39c56237094a"
+    },
+    {
+      "path": "baseline/fann-travel-timing.js",
+      "bytes": 3878,
+      "sha256": "90381a819526642eb54c530a561362fe06147d3110f228053962b667e9608db9"
+    },
+    {
+      "path": "contracts/交付规范.json",
+      "bytes": 1652,
+      "sha256": "e2afe2442a8a077c0b1d16a98236913ad1b991e74b4ed38335158db98c555dd4"
+    },
+    {
+      "path": "contracts/执行状态.json",
+      "bytes": 462,
+      "sha256": "d814fa1507e6b4c3c6a2e607db5202eb175953bb7b26e047eadd01340b1d0bc8"
+    },
+    {
+      "path": "editable-source/Fann-clean-assembled.blend",
+      "bytes": 16687721,
+      "sha256": "e4e34b4123c3db5842cc850c116a9a2d6b82086fc9a26268586640d58a227da2"
+    },
+    {
+      "path": "editable-source/Fann-clean-pbr-v2.blend",
+      "bytes": 10902588,
+      "sha256": "98b1889f5c0401e6a19aa6de38f3893bcc766e02491996d9ac48e732612c308f"
+    },
+    {
+      "path": "provenance/existing-body-source.md",
+      "bytes": 5370,
+      "sha256": "54380a0aaf451bc5c01ed7523041e21aaf76623d3c78f41cf6452695170c67f9"
+    },
+    {
+      "path": "provenance/existing-candidate-asset-contract.json",
+      "bytes": 5720,
+      "sha256": "a0432e5481d00bb557d4f62d517435bc7c96a0e7d63c93a766d7710a23eb5b1e"
+    },
+    {
+      "path": "provenance/existing-garment-plan.md",
+      "bytes": 7201,
+      "sha256": "89cec1ab0168617937defdc2dab020031bc6040e610cbaf440b39e14c14d3eda"
+    },
+    {
+      "path": "provenance/existing-selected-assets.json",
+      "bytes": 19763,
+      "sha256": "41b26e7ff4a7c02609b9f007cfaa8c91183663a02213ecb2dd8e9be01776623c"
+    },
+    {
+      "path": "provenance/MPFB-LICENSE.ASSETS.md",
+      "bytes": 6962,
+      "sha256": "f6089cba01cb570a24712b41ab8a586ccd3cc5ef53dc266ca50b95c288956d2c"
+    },
+    {
+      "path": "provenance/MPFB-LICENSE.CODE.md",
+      "bytes": 34940,
+      "sha256": "26c03bc049c15fc5b9e52d791a06f1a6bc32f89edc8f8c701ab0aadf66e85b82"
+    },
+    {
+      "path": "provenance/MPFB-LICENSE.md",
+      "bytes": 3188,
+      "sha256": "5cefb60680cb9efd4550a2e65d719021cfbec9dad3658481d11d48ae863ce04d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2782,
+      "sha256": "dbfdb1048dbea42c1e190f3bb2f678916716b024db7031572edaa79df143c116"
+    },
+    {
+      "path": "references/工作室场景上下文-历史截图.jpg",
+      "bytes": 214493,
+      "sha256": "63a0dd58dfffc9e483ff193dc23f270cabc8967a87be39f9258df85ff9542495"
+    },
+    {
+      "path": "references/Fann-人物设计概念-v1.png",
+      "bytes": 2057864,
+      "sha256": "2609aafeb2fb0b1563aba481a78305b972b17ca6b4e85857d44ecb66496d7953"
+    },
+    {
+      "path": "references/Fann-三维建模参考-A姿-v1.png",
+      "bytes": 1496184,
+      "sha256": "18fee4280e34fec7fac1cef286dbf2f25544e219820afeadb17e68923650138a"
+    }
+  ]
+}

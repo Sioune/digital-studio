@@ -1,0 +1,424 @@
+{
+  "errors": [],
+  "observed_at": "2026-11-12T22:42:31.208Z",
+  "counts": {
+    "all": 365,
+    "unlinked": 338,
+    "in_production": 0,
+    "linked": 27,
+    "rejected": 0,
+    "unknown": 0
+  },
+  "source_topic_images": 2,
+  "covers": [
+    {
+      "topic_id": "t_645655827833cc3205ca9e36",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_937888e2-8a6c-4e2e-b928-d71d28f76ab9/cover_4x3/e56919bcc38ed315de4cacd8e497364c67deda45c0d6f6c888233234d4afbfd0"
+    },
+    {
+      "topic_id": "t_ef29c9d7b0902edaea507151",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_e0556fb0-deda-4a06-b31b-a29d4945fc1e/cover_4x3/2f458898c7a0dd54c203176ff74d1f1f998d1995738147f9ad6d815c117fa0cb"
+    },
+    {
+      "topic_id": "t_e47963e18341dbc345374e86",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_8fa595b7-4fb5-4b43-8df9-aa8003325175/cover_4x3/a8c6ff2bc3b5df20198f30984e24a916c8f48fc5e8615f667460ce7df58b31c0"
+    },
+    {
+      "topic_id": "t_2bd506b66108ea88309d6386",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_b9f127da-c16d-405f-a1ae-8998443fc8bb/cover_4x3/e2c89bc3274e5d23707219a4f57ed68e2e27af19ddac07de7b4920e80fef2b16"
+    },
+    {
+      "topic_id": "t_362a641fdcf918912a0aa612",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_713ec3c3-1120-4c52-99aa-adeb1ba0605e/cover_4x3/e7ac006ae842f631c92eb27076eec6e0a90c10bb635b7111de841da0bef545a0"
+    },
+    {
+      "topic_id": "t_dc43acf4034cba333684f092",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_89f3884d-da83-4358-ae8a-df70a089412d/cover_4x3/87aed255106e6624fe64ae75ae5f9fb1d24c32d5b3d466ecadb48722af148dda"
+    },
+    {
+      "topic_id": "t_63ca347227db07726f6488d5",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_0329f3a1-ba5f-4e61-b7f5-2b1e0ee6cdb3/cover_4x3/b3a64946eacb4b00b38cebefa9c4275a538c17e72068a28c4c30b15a78a61b4a"
+    },
+    {
+      "topic_id": "t_a06b867c224549438555cdc2",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_8ea9fa71-99b5-4a36-ae1a-7268f5d39b6d/cover_4x3/9e8cb5c1c298f4d58e0c605b1103afa80dc78ab7949988792eb1cb352d58ae41"
+    },
+    {
+      "topic_id": "t_82111b0f3d1ca31727cb89ad",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_1399ccc1-0ce5-4639-825b-05ce3359a97b/cover_4x3/0e96ac5b5cd65a4f560643b56bed08f4603a28c215926f6438106e9d88260931"
+    },
+    {
+      "topic_id": "t_e50dc2500b87b9e4900f2181",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_1f7b43dc-ac21-47cc-9dc0-fa2a9332c64d/cover_4x3/c20538078cc55a5498713b86ff2ed4c7e8320f15bedacf981650988e50487d2d"
+    },
+    {
+      "topic_id": "t_c675299fdf38cda0fca990e4",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_1cbdc457-225d-45aa-a68b-83a35e1c2b77/cover_4x3/a98cdc50767a8d0808bacd4dcfaf54d6056e26f82be41de2a808ece09dd6644e"
+    },
+    {
+      "topic_id": "t_acef340f90e4e6c05f72b9b9",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_9dfd1fa9-9b56-4d77-a75e-bdfb5f8dd312/cover_4x3/628d6099610e13f00c108e8772df8b22b809714e186fb9972dfa752db0d83028"
+    },
+    {
+      "topic_id": "t_7af9752b435adc83c3d937cb",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_c156c931-7268-4e59-a60f-de24459378d8/cover_4x3/0a3f7a5503e851e12ff1e66faf881e506962a7969ad6a795aad27fb2cb79b56b"
+    },
+    {
+      "topic_id": "t_58a66a8b9ebc78d1a5b65781",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_9cad6012-1d55-422d-8d16-f0749017d1a6/cover_4x3/e596a364a905e90d80ca74da07405716f3ff7114d116122c0e31323d57b9adfd"
+    },
+    {
+      "topic_id": "t_9ca75a34b496a547ca106f11",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_4c4e2d14-9bf6-4ee6-a0c3-f2b2120f7e2b/cover_4x3/f28d73d8c39ade527cd2dd83db5c3a942e526c55356ebb9be171a89e6b14e328"
+    },
+    {
+      "topic_id": "t_f199b21c292fcd12949e63c0",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_b6b9f5e3-b3e6-4332-a000-0ff91d640cf2/cover_4x3/b50cebcda5c8a64227afafd48410848fa2595803e9644de4f5e9005520351876"
+    },
+    {
+      "topic_id": "t_8874f4a3e3af2027055fd423",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_81a3c53c-c247-482e-b829-41ae745c3764/cover_4x3/24214ab5e4dca7c62d48522cc7fa03b871185b8c13488990b88bd3629a4fed98"
+    },
+    {
+      "topic_id": "t_502b364dba3ea650d88df171",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_e9cac256-266e-42e8-810b-85219f14cb05/cover_4x3/ba846e3a636cab7e16c1e6a80d6511552c743b720bf455656bf4af30ee11af6f"
+    },
+    {
+      "topic_id": "t_7c589483c26cddc5abe5fbf9",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_2ec1b3ed-dd78-424e-8e16-4e1893dcbeae/cover_4x3/cb84b7395f181a72a9ff984220f815e5e1a81fcac53c20d2aac5296d7963cd92"
+    },
+    {
+      "topic_id": "t_efafbb7a6d335012cac70b3f",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_ae5be145-b380-47f9-90b6-f169a55ecebf/cover_4x3/c7d738d4744fea6cf17c1c9b1e26a1d9a0cc130e8b88a5820f6e98bdbb260faa"
+    },
+    {
+      "topic_id": "t_4930107de9b722ac929d3cb0",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_b1843cb3-9482-467f-9122-03551bbc8f08/cover_4x3/72ab48667b0941198d483afafb98ae9fcef23970d4bc876b9833a8481ab484e7"
+    },
+    {
+      "topic_id": "t_e9bbd72633d423649aa8e0e1",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_19fde507-cd6d-4595-ae2d-06eed15db915/cover_4x3/8707e3cb2293866ddf27216c846068c0d985ba486b29ae9ae13df508f6b267d7"
+    },
+    {
+      "topic_id": "t_fd5d0690f18ae05567bc2405",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_3fbdbadc-3289-4d62-9e55-f1562023fcb6/cover_4x3/d5ddbce6f392bdec624284b05745c89a482e46445c9fcc3ea577da0f361e41e4"
+    },
+    {
+      "topic_id": "t_d5197da7f489a08bf04a3745",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_c695a1d0-2856-4074-a120-c7b6e3605257/cover_4x3/01c46a7bd8435c8aa041862e583870d70464279c64b91a9024c42d3308e4183c"
+    },
+    {
+      "topic_id": "t_31346adcac7629fb844aeba1",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_60940b9d-b3a2-4241-bd4f-8673397c9f6f/cover_4x3/020f2f747401ae7b778dcde556e820ecd0bf4861274cecfe73bf5dceb9176093"
+    },
+    {
+      "topic_id": "t_c66e9c0e3c966e20f6d86924",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_1d9f9325-982b-44f6-ad14-5a0c6203d57a/cover_4x3/fe58c1992b3d309f08226dd2cea4cf830ea24da4baf84c4f405342c14350dab4"
+    },
+    {
+      "topic_id": "t_675e9e053c693878f055b480",
+      "origin": "linked_video",
+      "src": "/api/studio/cover/job_1c3e8bfd-848b-4462-8bc2-0430ed9c5b63/cover_4x3/3086b30b6862af77ac6bfddafea80ff2807eecd6e8a32e0704b723193e5ef59a"
+    }
+  ],
+  "linked_video_covers": 27,
+  "answer": {
+    "status": 200,
+    "request_id": "bb09c907-23f8-42eb-819f-6f4a52d54efc",
+    "elapsed_ms": 8438,
+    "text": "当前“有制作关联”筛选共有27条选题。它们都不是“还没开始制作的新选题”：该筛选的含义就是每条选题均已关联至少一条制作任务。当前制作任务数为0，因此这27条关联的制作任务中没有正在制作的任务；其中的制作记录属于已完成/历史记录，后续可能仍处在发布、待核对或历史取消等不同环节，不能仅凭选题仍显示“待处理”就视为新选题。",
+    "view_context": {
+      "surface": "focus",
+      "stage": "topics",
+      "scope": "all",
+      "query": "",
+      "status_filter": "linked",
+      "observed_at": "2026-11-12T22:42:31.208Z",
+      "displayed_keys": [
+        "topic:t_645655827833cc3205ca9e36",
+        "topic:t_ef29c9d7b0902edaea507151",
+        "topic:t_e47963e18341dbc345374e86",
+        "topic:t_2bd506b66108ea88309d6386",
+        "topic:t_362a641fdcf918912a0aa612",
+        "topic:t_dc43acf4034cba333684f092",
+        "topic:t_63ca347227db07726f6488d5",
+        "topic:t_a06b867c224549438555cdc2",
+        "topic:t_82111b0f3d1ca31727cb89ad",
+        "topic:t_e50dc2500b87b9e4900f2181",
+        "topic:t_c675299fdf38cda0fca990e4",
+        "topic:t_acef340f90e4e6c05f72b9b9",
+        "topic:t_7af9752b435adc83c3d937cb",
+        "topic:t_58a66a8b9ebc78d1a5b65781",
+        "topic:t_9ca75a34b496a547ca106f11",
+        "topic:t_f199b21c292fcd12949e63c0",
+        "topic:t_8874f4a3e3af2027055fd423",
+        "topic:t_502b364dba3ea650d88df171",
+        "topic:t_7c589483c26cddc5abe5fbf9",
+        "topic:t_efafbb7a6d335012cac70b3f",
+        "topic:t_4930107de9b722ac929d3cb0",
+        "topic:t_e9bbd72633d423649aa8e0e1",
+        "topic:t_fd5d0690f18ae05567bc2405",
+        "topic:t_d5197da7f489a08bf04a3745",
+        "topic:t_31346adcac7629fb844aeba1",
+        "topic:t_c66e9c0e3c966e20f6d86924",
+        "topic:t_675e9e053c693878f055b480"
+      ],
+      "selected_key": null,
+      "label": "选题工作屏 · 有制作关联",
+      "available": true,
+      "source_observed_at": "2026-11-12T22:42:38.432Z",
+      "matched_count": 27,
+      "matched_record_keys": [
+        "topic:t_645655827833cc3205ca9e36",
+        "topic:t_7af9752b435adc83c3d937cb",
+        "topic:t_ef29c9d7b0902edaea507151",
+        "topic:t_58a66a8b9ebc78d1a5b65781",
+        "topic:t_63ca347227db07726f6488d5",
+        "topic:t_dc43acf4034cba333684f092",
+        "topic:t_efafbb7a6d335012cac70b3f",
+        "topic:t_2bd506b66108ea88309d6386",
+        "topic:t_362a641fdcf918912a0aa612",
+        "topic:t_a06b867c224549438555cdc2",
+        "topic:t_e47963e18341dbc345374e86",
+        "topic:t_82111b0f3d1ca31727cb89ad",
+        "topic:t_9ca75a34b496a547ca106f11",
+        "topic:t_acef340f90e4e6c05f72b9b9",
+        "topic:t_c675299fdf38cda0fca990e4",
+        "topic:t_e50dc2500b87b9e4900f2181",
+        "topic:t_8874f4a3e3af2027055fd423",
+        "topic:t_f199b21c292fcd12949e63c0",
+        "topic:t_e9bbd72633d423649aa8e0e1",
+        "topic:t_31346adcac7629fb844aeba1",
+        "topic:t_4930107de9b722ac929d3cb0",
+        "topic:t_502b364dba3ea650d88df171",
+        "topic:t_7c589483c26cddc5abe5fbf9",
+        "topic:t_c66e9c0e3c966e20f6d86924",
+        "topic:t_d5197da7f489a08bf04a3745",
+        "topic:t_fd5d0690f18ae05567bc2405",
+        "topic:t_675e9e053c693878f055b480"
+      ],
+      "displayed_records": [
+        {
+          "position": 1,
+          "key": "topic:t_645655827833cc3205ca9e36",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        },
+        {
+          "position": 2,
+          "key": "topic:t_ef29c9d7b0902edaea507151",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        },
+        {
+          "position": 3,
+          "key": "topic:t_e47963e18341dbc345374e86",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        },
+        {
+          "position": 4,
+          "key": "topic:t_2bd506b66108ea88309d6386",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        },
+        {
+          "position": 5,
+          "key": "topic:t_362a641fdcf918912a0aa612",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        },
+        {
+          "position": 6,
+          "key": "topic:t_dc43acf4034cba333684f092",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        },
+        {
+          "position": 7,
+          "key": "topic:t_63ca347227db07726f6488d5",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        },
+        {
+          "position": 8,
+          "key": "topic:t_a06b867c224549438555cdc2",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        },
+        {
+          "position": 9,
+          "key": "topic:t_82111b0f3d1ca31727cb89ad",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        },
+        {
+          "position": 10,
+          "key": "topic:t_e50dc2500b87b9e4900f2181",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        },
+        {
+          "position": 11,
+          "key": "topic:t_c675299fdf38cda0fca990e4",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        },
+        {
+          "position": 12,
+          "key": "topic:t_acef340f90e4e6c05f72b9b9",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        },
+        {
+          "position": 13,
+          "key": "topic:t_7af9752b435adc83c3d937cb",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        },
+        {
+          "position": 14,
+          "key": "topic:t_58a66a8b9ebc78d1a5b65781",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        },
+        {
+          "position": 15,
+          "key": "topic:t_9ca75a34b496a547ca106f11",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        },
+        {
+          "position": 16,
+          "key": "topic:t_f199b21c292fcd12949e63c0",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        },
+        {
+          "position": 17,
+          "key": "topic:t_8874f4a3e3af2027055fd423",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        },
+        {
+          "position": 18,
+          "key": "topic:t_502b364dba3ea650d88df171",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        },
+        {
+          "position": 19,
+          "key": "topic:t_7c589483c26cddc5abe5fbf9",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        },
+        {
+          "position": 20,
+          "key": "topic:t_efafbb7a6d335012cac70b3f",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        },
+        {
+          "position": 21,
+          "key": "topic:t_4930107de9b722ac929d3cb0",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": false
+        },
+        {
+          "position": 22,
+          "key": "topic:t_e9bbd72633d423649aa8e0e1",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": false
+        },
+        {
+          "position": 23,
+          "key": "topic:t_fd5d0690f18ae05567bc2405",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": false
+        },
+        {
+          "position": 24,
+          "key": "topic:t_d5197da7f489a08bf04a3745",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        },
+        {
+          "position": 25,
+          "key": "topic:t_31346adcac7629fb844aeba1",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": false
+        },
+        {
+          "position": 26,
+          "key": "topic:t_c66e9c0e3c966e20f6d86924",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": false
+        },
+        {
+          "position": 27,
+          "key": "topic:t_675e9e053c693878f055b480",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": false
+        }
+      ],
+      "guide": "这是用户提问时所看的范围，统计已用本次最新来源重新计算。status_filter是当前状态标记，matched_count为筛选后完整结果数；各标记可能重叠，数量不能相加。这里/这些作品默认指本范围；明确问全工作室或其它环节时服从问题。单条搜索结果可对应这条；多条且指代不明时先澄清。屏上第几条按displayed_records的身份顺序查询最新事实，移出范围要说明变化；普通连续追问第一条优先沿用上轮回答顺序。浏览器记录不代替来源事实；available=false或未提供明细时不得推断完成、正常或零任务。",
+      "matched_records_provided": 21
+    },
+    "refs": []
+  },
+  "passed": true,
+  "completed_at": "2026-11-12T22:42:48.662Z"
+}

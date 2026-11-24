@@ -1,0 +1,75 @@
+{
+  "checked_at": "2026-11-12T17:16:47.615Z",
+  "status": 200,
+  "ms": 6010,
+  "version": 1,
+  "kind": "conversation",
+  "text": "制作屏显示“完成”的通常是已完成制作记录，用于回看，并不代表仍在制作。当前快照显示制作屏应只列出2条当前任务，且两条均为“成片包装待本人审核”，并非完成：MiniMax H3 Image 与 OpenAI 商业功能选题。若你看到的仍全是完成记录，则与这份最新制作屏数据不符；事实未提供旧画面出现该情况的具体原因。",
+  "cards": [
+    {
+      "key": "work:job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+      "id": "job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+      "title": "实测 MiniMax H3 Image：GPT 的效果加上 MJ 的审美，居然被它开源了",
+      "cover_url": "/api/studio/cover/job_e0556fb0-deda-4a06-b31b-a29d4945fc1e/cover_4x3/2f458898c7a0dd54c203176ff74d1f1f998d1995738147f9ad6d815c117fa0cb",
+      "detail": "制作：成片包装待本人审核"
+    },
+    {
+      "key": "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+      "id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+      "title": "OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告",
+      "cover_url": "/api/studio/cover/job_937888e2-8a6c-4e2e-b928-d71d28f76ab9/cover_4x3/e56919bcc38ed315de4cacd8e497364c67deda45c0d6f6c888233234d4afbfd0",
+      "detail": "制作：成片包装待本人审核"
+    }
+  ],
+  "links": [
+    {
+      "stage": "production",
+      "work_id": "job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+      "label": "打开制作任务",
+      "url": "https://topicv.replit.app/production?job=job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+      "row_key": "work:job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+      "title": "实测 MiniMax H3 Image：GPT 的效果加上 MJ 的审美，居然被它开源了"
+    },
+    {
+      "stage": "production",
+      "work_id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+      "label": "打开制作任务",
+      "url": "https://topicv.replit.app/production?job=job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+      "row_key": "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+      "title": "OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告"
+    }
+  ],
+  "refs": [
+    {
+      "key": "work:job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+      "id": "job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+      "title": "实测 MiniMax H3 Image：GPT 的效果加上 MJ 的审美，居然被它开源了",
+      "stage": "production"
+    },
+    {
+      "key": "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+      "id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+      "title": "OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告",
+      "stage": "production"
+    }
+  ],
+  "feed_times": {
+    "pipeline": "2026-11-12T17:16:43.333Z",
+    "topics": "2026-11-12T17:16:43.333Z",
+    "production": "2026-11-12T17:16:43.424Z"
+  },
+  "source_times": {
+    "pipeline": {
+      "available": true,
+      "observed_at": "2026-11-12T17:16:43.333Z"
+    },
+    "topics": {
+      "available": true,
+      "observed_at": "2026-11-12T17:16:43.333Z"
+    },
+    "production": {
+      "available": true,
+      "observed_at": "2026-11-12T17:16:43.424Z"
+    }
+  }
+}

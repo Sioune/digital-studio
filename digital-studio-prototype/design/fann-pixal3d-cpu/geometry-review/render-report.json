@@ -1,0 +1,64 @@
+{
+  "existing": {
+    "source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\dist\\fann-3d.glb",
+    "source_sha256": "7a90a9b26d72ddb6772b9f140bb954e4172a3332b0d6da826b2e0a66179f327e",
+    "meshes": 1,
+    "vertices": 24332,
+    "polygons": 19104,
+    "source_blender_bounds": [
+      [
+        -0.3154297173023224,
+        -0.09863149374723434,
+        0.0006456993287429214
+      ],
+      [
+        0.3154297471046448,
+        0.0986328050494194,
+        0.9986931085586548
+      ]
+    ],
+    "normalized_height": 1,
+    "display_alignment_yaw_radians": 0,
+    "shading": "Same neutral clay, Workbench studio light, rest pose",
+    "textures_applied": false,
+    "rendered_files": [
+      "existing-front.png",
+      "existing-threequarter.png",
+      "existing-side.png",
+      "existing-back.png",
+      "existing-face.png",
+      "existing-face-threequarter.png"
+    ]
+  },
+  "decoded": {
+    "source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-cpu\\output\\Fann-Pixal3D-CPU-geometry.glb",
+    "source_sha256": "10029b0a18fb98f2212485a53154aae94bb6b96350530269ca89ff72b3596e1a",
+    "meshes": 1,
+    "vertices": 2968158,
+    "polygons": 7017936,
+    "source_blender_bounds": [
+      [
+        -0.2656087279319763,
+        -0.07816487550735474,
+        -0.4380917549133301
+      ],
+      [
+        0.2652549743652344,
+        0.09337854385375977,
+        0.4559258222579956
+      ]
+    ],
+    "normalized_height": 1,
+    "display_alignment_yaw_radians": 3.141592653589793,
+    "shading": "Same neutral clay, Workbench studio light, rest pose",
+    "textures_applied": false,
+    "rendered_files": [
+      "decoded-front.png",
+      "decoded-threequarter.png",
+      "decoded-side.png",
+      "decoded-back.png",
+      "decoded-face.png",
+      "decoded-face-threequarter.png"
+    ]
+  }
+}

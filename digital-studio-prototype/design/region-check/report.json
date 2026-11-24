@@ -1,0 +1,32 @@
+{
+  "checked_at": "2026-11-17T20:44:38.669Z",
+  "style": "style-v1",
+  "regions": [
+    {
+      "id": "ai-workspace",
+      "stationId": null,
+      "ok": true
+    },
+    {
+      "id": "central-dispatch",
+      "stationId": "dispatch",
+      "ok": true
+    },
+    {
+      "id": "input",
+      "stationId": "input",
+      "ok": true
+    },
+    {
+      "id": "create",
+      "stationId": "create",
+      "ok": true
+    },
+    {
+      "id": "review",
+      "stationId": "review",
+      "ok": true
+    }
+  ],
+  "problems": []
+}

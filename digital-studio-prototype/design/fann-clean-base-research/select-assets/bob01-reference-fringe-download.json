@@ -1,0 +1,86 @@
+{
+  "source_url": "https://files2.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+  "source_page": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+  "etag": "\"10bbb7ea-6160e7c0d7996\"",
+  "requested_prefixes": [
+    "hair/bob01"
+  ],
+  "license": "CC0 1.0 Universal, official system asset pack declaration",
+  "started_utc": "2026-11-11T01:55:48.442347+00:00",
+  "total_selected_compressed_bytes": 4548175,
+  "entries": [
+    {
+      "name": "hair/bob01/bob01.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1315034785,
+      "compressed_bytes": 52918,
+      "bytes": 53628,
+      "local_header_offset": 246015688,
+      "local_path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\hair\\bob01\\bob01.thumb",
+      "sha256": "f354364f4fbd0d83982ba77d1e8e63e15a3f73a04bd43538d076237602965336",
+      "crc32_verified": true,
+      "reused_existing_file": true,
+      "download_method": "official ZIP HTTP 206 byte ranges"
+    },
+    {
+      "name": "hair/bob01/bob01.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1498726963,
+      "compressed_bytes": 640,
+      "bytes": 1312,
+      "local_header_offset": 246185758,
+      "local_path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\hair\\bob01\\bob01.mhmat",
+      "sha256": "9c3015044a832fb9a72a5d2f28218914ebfbdf6725cfd237cc53a3d95f054e3b",
+      "crc32_verified": true,
+      "reused_existing_file": false,
+      "download_method": "official ZIP HTTP 206 byte ranges"
+    },
+    {
+      "name": "hair/bob01/bob01.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3818770036,
+      "compressed_bytes": 116992,
+      "bytes": 352019,
+      "local_header_offset": 246068686,
+      "local_path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\hair\\bob01\\bob01.mhclo",
+      "sha256": "a295b11ab6c7808afa1e01d0c79fb595bbbd7885f65252766486c9fcf6d158c5",
+      "crc32_verified": true,
+      "reused_existing_file": false,
+      "download_method": "official ZIP HTTP 206 byte ranges"
+    },
+    {
+      "name": "hair/bob01/bob01.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2655678121,
+      "compressed_bytes": 136544,
+      "bytes": 396190,
+      "local_header_offset": 250427645,
+      "local_path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\hair\\bob01\\bob01.obj",
+      "sha256": "d7fb73806f47ee37ba3c37bcfadff40a91ba99635d08c3e02d94b4acbf97c231",
+      "crc32_verified": true,
+      "reused_existing_file": false,
+      "download_method": "official ZIP HTTP 206 byte ranges"
+    },
+    {
+      "name": "hair/bob01/bob01_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1656468869,
+      "compressed_bytes": 4241081,
+      "bytes": 4243598,
+      "local_header_offset": 246186478,
+      "local_path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\select-assets\\hair\\bob01\\bob01_diffuse.png",
+      "sha256": "2b38bc7a028e06e8e633accb7fe2dd1b2bacbb9d32463df73f39f82e63ef9009",
+      "crc32_verified": true,
+      "reused_existing_file": false,
+      "download_method": "official ZIP HTTP 206 byte ranges"
+    }
+  ],
+  "status": "complete",
+  "failures": [],
+  "completed_utc": "2026-11-11T01:57:11.763644+00:00"
+}

@@ -1,0 +1,80 @@
+{
+  "history": [
+    {
+      "phase": "idle",
+      "position": 0.5,
+      "yaw": 3.141592653589793,
+      "time": 303.4
+    },
+    {
+      "phase": "turn",
+      "position": 0.5,
+      "yaw": 3.1311506949796257,
+      "time": 1236.7
+    },
+    {
+      "phase": "walk",
+      "position": 0.5001307270424533,
+      "yaw": 1.5707963267948966,
+      "time": 2003.3
+    },
+    {
+      "phase": "arrive",
+      "position": 0.64,
+      "yaw": 1.5707963267948966,
+      "time": 3353.2
+    },
+    {
+      "phase": "idle",
+      "position": 0.64,
+      "yaw": 3.141592653589793,
+      "time": 3719.9
+    }
+  ],
+  "state": {
+    "candidate": {
+      "position": 0.64,
+      "target": 0.64,
+      "stage": "publish",
+      "manual": "publish",
+      "automatic": null,
+      "refreshing": false,
+      "phase": "idle",
+      "paused": false,
+      "pauseReasons": [],
+      "yaw": 3.141592653589793,
+      "desiredYaw": 3.141592653589793,
+      "direction": "right",
+      "remainingMs": 0,
+      "walkRequested": false,
+      "speedBodyHeightsPerSecond": 0,
+      "gaitDistanceBodyHeights": 0.4906887024073057,
+      "gaitCycles": 0.603179632778688,
+      "bounds": {
+        "min": 0.1951902932960894,
+        "max": 0.8048097067039106
+      },
+      "clamped": false,
+      "ready": true,
+      "profile": null
+    },
+    "baseline": {
+      "x": 0.6397011080821866,
+      "from": 0.5,
+      "target": 0.64,
+      "elapsed": 2.1266,
+      "moving": true,
+      "gait": 0.6889606153357345,
+      "yaw": 1.5707963267948966,
+      "speed": 0,
+      "walkWeight": 0,
+      "idle": 0
+    },
+    "geometry": {
+      "widthPx": 716,
+      "bodyHeightPx": 204.28430389414967,
+      "bodyWidthPx": 136.3125,
+      "strideBodyHeights": 0.8135034337065287
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "checked_at": "2026-11-10T19:52:52.809Z",
+  "elapsed_ms": 4172,
+  "observed_at": "2026-11-10T19:52:49.411Z",
+  "topics_status": "ok",
+  "topics_total": 301,
+  "topics_observed_at": "2026-11-10T19:52:50.721Z",
+  "production_status": "ok",
+  "production_total": 25,
+  "production_observed_at": "2026-11-10T19:52:50.813Z",
+  "sections": {
+    "in_progress": 2,
+    "completed": 23,
+    "published": 7,
+    "cancelled": 0
+  },
+  "current": [
+    {
+      "id": "job_0329f3a1-ba5f-4e61-b7f5-2b1e0ee6cdb3",
+      "title": "苹果罕见公布人形机器人进展，宇树 G1 背着一台跑千问的 Mac mini",
+      "label": "口播稿已批准",
+      "status": "approved",
+      "updated_at": "2026-11-10T08:05:07.452Z"
+    },
+    {
+      "id": "job_89f3884d-da83-4358-ae8a-df70a089412d",
+      "title": "Meta 旗下 AI 助手 Muse 登陆苹果 Apple Watch",
+      "label": "口播稿已批准",
+      "status": "approved",
+      "updated_at": "2026-11-10T08:04:24.366Z"
+    }
+  ],
+  "fable": [
+    {
+      "id": "job_9cad6012-1d55-422d-8d16-f0749017d1a6",
+      "title": "刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5",
+      "label": "交付完成，待发布",
+      "section": "completed",
+      "sections": [
+        "completed"
+      ],
+      "status": "approved",
+      "updated_at": "2026-11-10T19:41:41.406Z"
+    },
+    {
+      "id": "job_19fde507-cd6d-4595-ae2d-06eed15db915",
+      "title": "连续 2 小时 40 分钟纯代码生成 66 秒动画，Anthropic 新旗舰 Fable 5.5 实测曝光",
+      "label": "交付完成，待发布",
+      "section": "completed",
+      "sections": [
+        "completed",
+        "published"
+      ],
+      "status": "approved",
+      "updated_at": "2026-11-06T04:23:37.785Z"
+    }
+  ]
+}

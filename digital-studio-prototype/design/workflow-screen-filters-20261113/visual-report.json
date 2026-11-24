@@ -1,0 +1,30 @@
+{
+  "errors": [],
+  "screens": [
+    {
+      "stage": "analysis",
+      "key": "historical",
+      "matched": 2,
+      "total": 30,
+      "observed_at": "2026-11-12T22:26:11.240Z",
+      "ids": [
+        "job_1d9f9325-982b-44f6-ad14-5a0c6203d57a",
+        "job_b1843cb3-9482-467f-9122-03551bbc8f08"
+      ]
+    },
+    {
+      "stage": "publish",
+      "key": "review",
+      "matched": 2,
+      "total": 30,
+      "observed_at": "2026-11-12T22:26:18.897Z",
+      "ids": [
+        "job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+        "job_1f7b43dc-ac21-47cc-9dc0-fa2a9332c64d"
+      ]
+    }
+  ],
+  "visual_only": true,
+  "passed": true,
+  "completed_at": "2026-11-12T22:26:22.799Z"
+}

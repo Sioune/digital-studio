@@ -1,0 +1,48 @@
+{
+  "channels": 159,
+  "max_rotation_difference_degrees": 24.283788002581222,
+  "max_translation_difference": 2.384185791015625e-07,
+  "max_scale_difference": 2.6226043701171875e-06,
+  "largest_differences": [
+    {
+      "node": "mixamorig:RightToeBase",
+      "field": "rotation",
+      "difference": 24.283788002581222
+    },
+    {
+      "node": "mixamorig:LeftToeBase",
+      "field": "rotation",
+      "difference": 24.27642985519109
+    },
+    {
+      "node": "mixamorig:LeftArm",
+      "field": "rotation",
+      "difference": 23.106923137399985
+    },
+    {
+      "node": "mixamorig:RightArm",
+      "field": "rotation",
+      "difference": 23.106918805693777
+    },
+    {
+      "node": "mixamorig:RightForeArm",
+      "field": "rotation",
+      "difference": 15.810433457391609
+    },
+    {
+      "node": "mixamorig:LeftForeArm",
+      "field": "rotation",
+      "difference": 15.495630020836412
+    },
+    {
+      "node": "mixamorig:LeftUpLeg",
+      "field": "rotation",
+      "difference": 8.410018655009653
+    },
+    {
+      "node": "mixamorig:LeftLeg",
+      "field": "rotation",
+      "difference": 6.562380946127747
+    }
+  ]
+}

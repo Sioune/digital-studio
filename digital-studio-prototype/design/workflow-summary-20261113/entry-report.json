@@ -1,0 +1,18 @@
+{
+  "errors": [],
+  "answer": {
+    "text": "发布环节当前“待处理”的作品只有 1 条：\n《一边赛博修仙，一边卖家电！AI短剧开始冲双11业绩了？》\n\n该作品在哔哩哔哩、抖音、快手和微信视频号均显示“等待中”。请点击下方“发布”任务卡片进入原站工作入口。",
+    "request_id": "6e1532a7-9efc-483e-8466-dad3b1c62670",
+    "observed_at": "2026-11-13T02:42:57.601Z"
+  },
+  "verified_source_entry": {
+    "key": "work:job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+    "url": "https://topicv.replit.app/publishing?job_id=job_1cbdc457-225d-45aa-a68b-83a35e1c2b77"
+  },
+  "located": {
+    "stage": "publish",
+    "id": "job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+    "observed_at": "2026-11-13T02:43:03.889Z"
+  },
+  "passed": true
+}

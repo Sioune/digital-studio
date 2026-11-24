@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-11-13T09:52:27.870Z",
+  "method": "GET",
+  "url": "https://topicv.replit.app/api/v1/studio-read/status",
+  "model_endpoint_called": false,
+  "status": {
+    "schema": "topic-video-ai-runtime-status-v1",
+    "runtime": {
+      "environment": "published",
+      "app_id": "becc8903-740d-482a-91c1-14266decfae2",
+      "entrypoint": "index.mjs",
+      "version_id": "sha256:3676fab2240782bf57bdb4018e1b92e686120f1bab468282bf8e4a4ead5accc8"
+    },
+    "replit_ai_integration": {
+      "enabled": false,
+      "studio_ask_forwarding_enabled": false,
+      "manual_advice_enabled": false,
+      "automatic_advice_enabled": false,
+      "default_adapter_network_enabled": false,
+      "fallback_enabled": false
+    }
+  },
+  "verified_replit_ai_disabled": true
+}

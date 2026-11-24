@@ -1,0 +1,14 @@
+{
+  "handoff_date": "2026-11-14",
+  "phase": "handoff_prepared_mac_not_started",
+  "actual_mac_device": null,
+  "actual_tool_versions": {},
+  "mcp_connections_verified": [],
+  "selected_candidate": null,
+  "appearance_user_approval": null,
+  "animation_user_approval": null,
+  "web_preview_result": null,
+  "production_replaced": false,
+  "blockers": [],
+  "next_action": "Read handoff, inspect actual Mac, connect free tools, create first appearance review."
+}

@@ -1,0 +1,20 @@
+{
+  "base": "http://127.0.0.1:18810/",
+  "errors": [],
+  "first": [
+    "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+    "job_e0556fb0-deda-4a06-b31b-a29d4945fc1e"
+  ],
+  "browsed": [
+    "job_8fa595b7-4fb5-4b43-8df9-aa8003325175",
+    "job_b9f127da-c16d-405f-a1ae-8998443fc8bb"
+  ],
+  "refreshed": [
+    "job_8fa595b7-4fb5-4b43-8df9-aa8003325175",
+    "job_b9f127da-c16d-405f-a1ae-8998443fc8bb"
+  ],
+  "observed_at": "2026-11-13T00:17:40.456Z",
+  "focused": "job_8fa595b7-4fb5-4b43-8df9-aa8003325175",
+  "passed": true,
+  "completed_at": "2026-11-13T00:17:46.323Z"
+}

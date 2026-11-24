@@ -1,0 +1,124 @@
+{
+  "generated_at": "2026-11-04T23:22:21+08:00",
+  "source_note": "人工采集的只读快照，非实时连接；来源时间不同，状态可能变化。",
+  "stages": [
+    {
+      "id": "topics",
+      "label": "选题抓取",
+      "status": "暂不可用",
+      "summary": "本次未取得选题采集只读数据，不能推断当前队列。",
+      "source": "选题工作台：只读接口未接入",
+      "updated_at": null,
+      "records": [],
+      "actions": [
+        {
+          "reason": "尚未接入执行接口与操作回执",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "production",
+      "label": "选题制作",
+      "status": "暂不可用",
+      "summary": "未取得制作运行的只读快照，不能推断实际进度。",
+      "source": "制作执行器：只读接口未接入",
+      "updated_at": null,
+      "records": [],
+      "actions": [
+        {
+          "reason": "尚未接入执行接口与操作回执",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "archive",
+      "label": "视频归仓",
+      "status": "历史回读",
+      "summary": "11月4日交付记录显示三条 revision 2 归仓接口回读成功；审核未知，发布未获授权。本次未重新连接仓库。",
+      "source": "本机正式站 v1.1 同步交付记录",
+      "updated_at": "2026-11-04（记录日期）",
+      "records": [
+        {
+          "title": "Siri 记住上次对话后，哪些应用应该明确排除？",
+          "detail": "revision 2：ready_for_warehouse；审核未知；不代表已发布",
+          "source": "11月4日仓库回读记录"
+        },
+        {
+          "title": "OpenAI 发现 PHP「世纪漏洞」，全球 70% 网站都危险了",
+          "detail": "revision 2：ready_for_warehouse；审核未知；不代表已发布",
+          "source": "11月4日仓库回读记录"
+        }
+      ],
+      "actions": [
+        {
+          "reason": "本页面未接入仓库操作与回执",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "publish",
+      "label": "平台发布",
+      "status": "待核对",
+      "summary": "平台准备、受理、公开是不同状态；站内字段存在冲突时按待核对显示。历史账号状态不代表当前登录状态。",
+      "source": "怎么用好AI · 选题库：发布看板，只读采样",
+      "updated_at": "2026-11-04 23:22（采样）",
+      "records": [
+        {
+          "title": "Lovart 2.0 的 Arti：快手",
+          "detail": "站内记录状态为 submitted，但原因文字为尚未投稿；状态冲突，需核对",
+          "source": "发布看板",
+          "time": "记录更新 2026-10-31 22:58 北京时间"
+        },
+        {
+          "title": "Lovart 2.0 的 Arti：B站",
+          "detail": "站内显示 blocked，原因是原草稿尚未准备完成；属历史记录",
+          "source": "发布看板",
+          "time": "记录更新 2026-10-31 22:56 北京时间"
+        },
+        {
+          "title": "微信视频号",
+          "detail": "连接记录为安全策略阻断；本次未访问平台，无法判断当前公开状态",
+          "source": "发布看板",
+          "time": "连接记录观察于 2026-10-20 北京时间"
+        }
+      ],
+      "actions": [
+        {
+          "reason": "未连接真实平台操作；须保留平台权限与回执",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "analysis",
+      "label": "数据分析",
+      "status": "历史采样",
+      "summary": "站内可读取按作品与平台区分的采集记录；采样时间、迟到与可比性必须分别展示，当前不视作实时指标。",
+      "source": "怎么用好AI · 选题库：既有作品采集记录，只读采样",
+      "updated_at": "2026-11-04 23:22（采样）",
+      "records": [
+        {
+          "title": "特斯拉 Roadster · B站",
+          "detail": "历史 T+24 采样：播放 134；记录标记迟到且不适合严格时间点比较",
+          "source": "既有作品采集记录",
+          "time": "观察于 2026-10-21 22:59 北京时间"
+        },
+        {
+          "title": "数据采集提醒",
+          "detail": "本次读取到期且未处理的提醒为空；不表示全部作品数据已采齐",
+          "source": "到期采集提醒接口",
+          "time": "2026-11-04 23:22 采样"
+        }
+      ],
+      "actions": [
+        {
+          "reason": "本页面未接入采集执行器与回执",
+          "enabled": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-11-13T10:28:28.222Z",
+  "local_url": "http://127.0.0.1:18810/",
+  "panorama_wheel": {
+    "before": [
+      "t_07169d6df82c0a87c9be3951",
+      "t_3ed8f8cd29d8bc1742be7d95"
+    ],
+    "after": [
+      "t_a491aa90d650ab2bf91e0a7d",
+      "t_b8142a42ae71ac2069bdf742"
+    ],
+    "changed": true
+  },
+  "room_ctrl_wheel": {
+    "default_prevented": false
+  },
+  "model_calls": 0
+}

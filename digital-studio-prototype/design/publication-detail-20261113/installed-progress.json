@@ -1,0 +1,293 @@
+{
+  "base": "http://127.0.0.1:18810/",
+  "errors": [],
+  "initial": {
+    "observed_at": "2026-11-12T20:03:15.621Z",
+    "id": "job_81a3c53c-c247-482e-b829-41ae745c3764",
+    "title": "OpenAI Images 2.6（GPT-Image-2.6 Flare/Sunburst）：最新生图模型要点",
+    "publication": {
+      "records_known": true,
+      "records": [
+        {
+          "platform": "bilibili",
+          "platform_label": "哔哩哔哩",
+          "state": "published",
+          "visual": "done",
+          "label": "已发布（执行器回执）",
+          "reported_status": "published",
+          "evidence_level": "executor_reported",
+          "official_evidence_verified": false,
+          "updated_at": "2026-11-09T10:11:23.062Z",
+          "published_at": null
+        },
+        {
+          "platform": "douyin",
+          "platform_label": "抖音",
+          "state": "published",
+          "visual": "done",
+          "label": "已发布（执行器回执）",
+          "reported_status": "published",
+          "evidence_level": "executor_reported",
+          "official_evidence_verified": false,
+          "updated_at": "2026-11-09T11:35:09.767Z",
+          "published_at": null
+        },
+        {
+          "platform": "kuaishou",
+          "platform_label": "快手",
+          "state": "published",
+          "visual": "done",
+          "label": "已发布（执行器回执）",
+          "reported_status": "published",
+          "evidence_level": "executor_reported",
+          "official_evidence_verified": false,
+          "updated_at": "2026-11-09T10:40:20.101Z",
+          "published_at": null
+        },
+        {
+          "platform": "wechat_channels",
+          "platform_label": "微信视频号",
+          "state": "unknown",
+          "visual": "unknown",
+          "label": "待核对",
+          "reported_status": "unknown",
+          "evidence_level": "none",
+          "official_evidence_verified": false,
+          "updated_at": "2026-11-07T11:09:41.918Z",
+          "published_at": null
+        }
+      ],
+      "target_platforms_known": true,
+      "target_platforms": [
+        "bilibili",
+        "douyin",
+        "kuaishou",
+        "wechat_channels"
+      ],
+      "groups": [
+        {
+          "platform": "bilibili",
+          "label": "已发布（执行器回执）",
+          "visual": "done",
+          "labels": [
+            "已发布（执行器回执）"
+          ],
+          "count": 1,
+          "verified": 0
+        },
+        {
+          "platform": "douyin",
+          "label": "已发布（执行器回执）",
+          "visual": "done",
+          "labels": [
+            "已发布（执行器回执）"
+          ],
+          "count": 1,
+          "verified": 0
+        },
+        {
+          "platform": "kuaishou",
+          "label": "已发布（执行器回执）",
+          "visual": "done",
+          "labels": [
+            "已发布（执行器回执）"
+          ],
+          "count": 1,
+          "verified": 0
+        },
+        {
+          "platform": "wechat_channels",
+          "label": "待核对",
+          "visual": "unknown",
+          "labels": [
+            "待核对"
+          ],
+          "count": 1,
+          "verified": 0
+        }
+      ],
+      "summary": {
+        "record_count": 4,
+        "platform_count": 4,
+        "target_count": 4,
+        "missing_targets": [],
+        "ambiguous_targets": [],
+        "reported_published": 3,
+        "verified_public": 0,
+        "failed_or_blocked": 0,
+        "processing": 0,
+        "waiting_or_review": 0,
+        "unknown": 1,
+        "all_targets_reported_published": false,
+        "all_targets_verified_public": false
+      }
+    }
+  },
+  "initial_images": {
+    "total": 24,
+    "loaded": 5
+  },
+  "answer": {
+    "status": 200,
+    "text": "这条《OpenAI Images 2.6（GPT-Image-2.6 Flare/Sunburst）：最新生图模型要点》目标平台为四个：\n- 哔哩哔哩：执行器回执为“已发布”；尚无平台公开核验。\n- 抖音：执行器回执为“已发布”；尚无平台公开核验。\n- 快手：执行器回执为“已发布”；尚无平台公开核验。\n- 微信视频号：执行器无发布回执，状态为“待核对”；也无平台公开核验。\n\n因此，平台公开核验目前四个平台均未完成；其中微信视频号还缺执行器发布状态核对。不能将前三个平台的执行器回执视为平台已公开的独立核验。",
+    "request_id": "d55dab30-380d-4ee5-84c5-f0efb0870ae8",
+    "view_context": {
+      "surface": "focus",
+      "stage": "publish",
+      "scope": "all",
+      "query": "OpenAI Images 2.6",
+      "status_filter": "all",
+      "observed_at": "2026-11-12T20:03:15.621Z",
+      "displayed_keys": [
+        "work:job_81a3c53c-c247-482e-b829-41ae745c3764"
+      ],
+      "selected_key": null,
+      "label": "发布工作屏 · 搜索「OpenAI Images 2.6」",
+      "available": true,
+      "source_observed_at": "2026-11-12T20:04:11.133Z",
+      "matched_count": 1,
+      "matched_record_keys": [
+        "work:job_81a3c53c-c247-482e-b829-41ae745c3764"
+      ],
+      "displayed_records": [
+        {
+          "position": 1,
+          "key": "work:job_81a3c53c-c247-482e-b829-41ae745c3764",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        }
+      ],
+      "guide": "这是用户提问时所看的范围，统计已用本次最新来源重新计算。status_filter是当前状态标记，matched_count为筛选后完整结果数；各标记可能重叠，数量不能相加。这里/这些作品默认指本范围；明确问全工作室或其它环节时服从问题。单条搜索结果可对应这条；多条且指代不明时先澄清。屏上第几条按displayed_records的身份顺序查询最新事实，移出范围要说明变化；普通连续追问第一条优先沿用上轮回答顺序。浏览器记录不代替来源事实；available=false或未提供明细时不得推断完成、正常或零任务。",
+      "matched_records_provided": 1
+    },
+    "publication": {
+      "records_known": true,
+      "records": [
+        {
+          "platform": "bilibili",
+          "platform_label": "哔哩哔哩",
+          "state": "published",
+          "visual": "done",
+          "label": "已发布（执行器回执）",
+          "reported_status": "published",
+          "evidence_level": "executor_reported",
+          "official_evidence_verified": false,
+          "updated_at": "2026-11-09T10:11:23.062Z",
+          "published_at": null
+        },
+        {
+          "platform": "douyin",
+          "platform_label": "抖音",
+          "state": "published",
+          "visual": "done",
+          "label": "已发布（执行器回执）",
+          "reported_status": "published",
+          "evidence_level": "executor_reported",
+          "official_evidence_verified": false,
+          "updated_at": "2026-11-09T11:35:09.767Z",
+          "published_at": null
+        },
+        {
+          "platform": "kuaishou",
+          "platform_label": "快手",
+          "state": "published",
+          "visual": "done",
+          "label": "已发布（执行器回执）",
+          "reported_status": "published",
+          "evidence_level": "executor_reported",
+          "official_evidence_verified": false,
+          "updated_at": "2026-11-09T10:40:20.101Z",
+          "published_at": null
+        },
+        {
+          "platform": "wechat_channels",
+          "platform_label": "微信视频号",
+          "state": "unknown",
+          "visual": "unknown",
+          "label": "待核对",
+          "reported_status": "unknown",
+          "evidence_level": "none",
+          "official_evidence_verified": false,
+          "updated_at": "2026-11-07T11:09:41.918Z",
+          "published_at": null
+        }
+      ],
+      "target_platforms_known": true,
+      "target_platforms": [
+        "bilibili",
+        "douyin",
+        "kuaishou",
+        "wechat_channels"
+      ],
+      "groups": [
+        {
+          "platform": "bilibili",
+          "label": "已发布（执行器回执）",
+          "visual": "done",
+          "labels": [
+            "已发布（执行器回执）"
+          ],
+          "count": 1,
+          "verified": 0
+        },
+        {
+          "platform": "douyin",
+          "label": "已发布（执行器回执）",
+          "visual": "done",
+          "labels": [
+            "已发布（执行器回执）"
+          ],
+          "count": 1,
+          "verified": 0
+        },
+        {
+          "platform": "kuaishou",
+          "label": "已发布（执行器回执）",
+          "visual": "done",
+          "labels": [
+            "已发布（执行器回执）"
+          ],
+          "count": 1,
+          "verified": 0
+        },
+        {
+          "platform": "wechat_channels",
+          "label": "待核对",
+          "visual": "unknown",
+          "labels": [
+            "待核对"
+          ],
+          "count": 1,
+          "verified": 0
+        }
+      ],
+      "summary": {
+        "record_count": 4,
+        "platform_count": 4,
+        "target_count": 4,
+        "missing_targets": [],
+        "ambiguous_targets": [],
+        "reported_published": 3,
+        "verified_public": 0,
+        "failed_or_blocked": 0,
+        "processing": 0,
+        "waiting_or_review": 0,
+        "unknown": 1,
+        "all_targets_reported_published": false,
+        "all_targets_verified_public": false
+      }
+    },
+    "source_url": "https://topicv.replit.app/publishing?job_id=job_81a3c53c-c247-482e-b829-41ae745c3764"
+  },
+  "passed": true,
+  "generated_at": "2026-11-12T20:04:18.623Z",
+  "images": [
+    {
+      "loaded": false,
+      "width": 0,
+      "src": "/api/studio/cover/job_81a3c53c-c247-482e-b829-41ae745c3764/cover_4x3/24214ab5e4dca7c62d48522cc7fa03b871185b8c13488990b88bd3629a4fed98",
+      "visible": true
+    }
+  ]
+}

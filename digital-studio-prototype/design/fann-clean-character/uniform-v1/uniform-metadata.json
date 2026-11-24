@@ -1,0 +1,135 @@
+{
+  "source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-clean-base-research\\clean-base-v1\\Fann-clean-base.blend",
+  "source_sha256": "f2c1bbf52dbe9769ddd4208531ff33e07f9633a197666e8acdf88f5a913e295d",
+  "cage_group": "helper-tights",
+  "source_macro_body_height": 1.5133076906204224,
+  "waist_z": 0.9245923066139221,
+  "native_rig": "Fann_Clean_Mixamo_Rig",
+  "native_bones": 52,
+  "objects": [
+    {
+      "name": "Fann_Uniform_Belt",
+      "vertices": 84,
+      "faces": 42,
+      "materials": [
+        "Fann uniform navy"
+      ]
+    },
+    {
+      "name": "Fann_Uniform_Belt_Trim",
+      "vertices": 1008,
+      "faces": 504,
+      "materials": [
+        "Fann uniform champagne trim"
+      ]
+    },
+    {
+      "name": "Fann_Uniform_Buckle",
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "Fann uniform champagne trim"
+      ]
+    },
+    {
+      "name": "Fann_Uniform_Buckle_Cyan",
+      "vertices": 4,
+      "faces": 1,
+      "materials": [
+        "Fann uniform cyan"
+      ]
+    },
+    {
+      "name": "Fann_Uniform_Jacket",
+      "vertices": 1246,
+      "faces": 1202,
+      "materials": [
+        "Fann uniform navy",
+        "Fann uniform ivory"
+      ]
+    },
+    {
+      "name": "Fann_Uniform_Jacket_Panel_Trim",
+      "vertices": 1296,
+      "faces": 648,
+      "materials": [
+        "Fann uniform champagne trim"
+      ]
+    },
+    {
+      "name": "Fann_Uniform_Left_Cuff_Trim",
+      "vertices": 288,
+      "faces": 144,
+      "materials": [
+        "Fann uniform champagne trim"
+      ]
+    },
+    {
+      "name": "Fann_Uniform_Left_Hem",
+      "vertices": 40,
+      "faces": 20,
+      "materials": [
+        "Fann uniform navy"
+      ]
+    },
+    {
+      "name": "Fann_Uniform_Left_Rolled_Cuff",
+      "vertices": 24,
+      "faces": 12,
+      "materials": [
+        "Fann uniform ivory"
+      ]
+    },
+    {
+      "name": "Fann_Uniform_Right_Cuff_Trim",
+      "vertices": 288,
+      "faces": 144,
+      "materials": [
+        "Fann uniform champagne trim"
+      ]
+    },
+    {
+      "name": "Fann_Uniform_Right_Hem",
+      "vertices": 40,
+      "faces": 20,
+      "materials": [
+        "Fann uniform navy"
+      ]
+    },
+    {
+      "name": "Fann_Uniform_Right_Rolled_Cuff",
+      "vertices": 24,
+      "faces": 12,
+      "materials": [
+        "Fann uniform ivory"
+      ]
+    },
+    {
+      "name": "Fann_Uniform_Stand_Collar",
+      "vertices": 50,
+      "faces": 24,
+      "materials": [
+        "Fann uniform navy"
+      ]
+    },
+    {
+      "name": "Fann_Uniform_Trousers",
+      "vertices": 1199,
+      "faces": 1132,
+      "materials": [
+        "Fann uniform navy",
+        "Fann uniform ivory"
+      ]
+    },
+    {
+      "name": "Fann_Uniform_Trousers_Panel_Trim",
+      "vertices": 2928,
+      "faces": 1464,
+      "materials": [
+        "Fann uniform champagne trim"
+      ]
+    }
+  ],
+  "merge_instruction": "Append only Fann_Uniform_* objects. Link their Armature modifiers and parent to the final native rig.",
+  "review": "independent uniform clay and material blocks. Skin, hair, shoe integration and motion review remain pending."
+}

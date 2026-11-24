@@ -1,0 +1,22 @@
+{
+  "camera_vertical_span": 1.72,
+  "recommended_stride_body_front": 0.5728981793500976,
+  "actor_scale": 1.7033253149437484,
+  "body_to_host": {
+    "front": 0.9990215824272621,
+    "side": 0.9736626010033924,
+    "back": 0.9499757774676996
+  },
+  "walk_duration": 1.3333333730697632,
+  "measured_model_forward_stride": 0.5779405390000001,
+  "recommended_stride_host": 0.5723376457040319,
+  "source_model_sha256": "0d3c516e1656973827d63f6101acc345e486d06d09d371562c1b57d8cc4a1063",
+  "model_height": 0.9980477511168451,
+  "stopping": {
+    "stop_phases": [
+      0.4374125568228867,
+      0.9448981044131071
+    ],
+    "method": "v6 low-foot crossing nearest existing stop phases; experimental"
+  }
+}

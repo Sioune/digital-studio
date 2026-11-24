@@ -1,0 +1,142 @@
+{
+  "compressed": true,
+  "node": "v24.14.0",
+  "env_proxy_enabled": false,
+  "requests": [
+    {
+      "id": 1,
+      "kind": "pipeline",
+      "cursor": false,
+      "bytes": 83919,
+      "reused": false,
+      "dns_ms": 30,
+      "tcp_ms": 370,
+      "tls_ms": 737,
+      "headers_ms": 1361,
+      "status": 200,
+      "encoding": "br",
+      "content_length": null,
+      "decoded_bytes": 802514,
+      "items": 25,
+      "total_ms": 2645,
+      "outcome": "ok"
+    },
+    {
+      "id": 2,
+      "kind": "topics",
+      "cursor": false,
+      "bytes": 32631,
+      "reused": false,
+      "dns_ms": 5,
+      "tcp_ms": 342,
+      "tls_ms": 725,
+      "headers_ms": 1465,
+      "status": 200,
+      "encoding": "br",
+      "content_length": null,
+      "decoded_bytes": 128481,
+      "items": 100,
+      "total_ms": 2325,
+      "outcome": "ok"
+    },
+    {
+      "id": 3,
+      "kind": "production",
+      "cursor": false,
+      "bytes": 8475,
+      "reused": false,
+      "dns_ms": 5,
+      "tcp_ms": 362,
+      "tls_ms": 736,
+      "headers_ms": 1601,
+      "status": 200,
+      "encoding": "br",
+      "content_length": null,
+      "decoded_bytes": 77712,
+      "items": 27,
+      "total_ms": 2860,
+      "outcome": "ok"
+    },
+    {
+      "id": 4,
+      "kind": "topics",
+      "cursor": true,
+      "bytes": 27586,
+      "reused": true,
+      "headers_ms": 518,
+      "status": 200,
+      "encoding": "br",
+      "content_length": null,
+      "decoded_bytes": 131746,
+      "items": 100,
+      "total_ms": 1407,
+      "outcome": "ok"
+    },
+    {
+      "id": 5,
+      "kind": "pipeline",
+      "cursor": true,
+      "bytes": 23032,
+      "reused": true,
+      "headers_ms": 565,
+      "status": 200,
+      "encoding": "br",
+      "content_length": null,
+      "decoded_bytes": 183297,
+      "items": 5,
+      "total_ms": 973,
+      "outcome": "ok"
+    },
+    {
+      "id": 6,
+      "kind": "topics",
+      "cursor": true,
+      "bytes": 32841,
+      "reused": true,
+      "headers_ms": 567,
+      "status": 200,
+      "encoding": "br",
+      "content_length": null,
+      "decoded_bytes": 144698,
+      "items": 100,
+      "total_ms": 769,
+      "outcome": "ok"
+    },
+    {
+      "id": 7,
+      "kind": "topics",
+      "cursor": true,
+      "bytes": 30971,
+      "reused": true,
+      "headers_ms": 521,
+      "status": 200,
+      "encoding": "br",
+      "content_length": null,
+      "decoded_bytes": 134689,
+      "items": 93,
+      "total_ms": 1087,
+      "outcome": "ok"
+    }
+  ],
+  "ms": 5640,
+  "feeds": {
+    "pipeline": {
+      "status": "ok",
+      "observed_at": "2026-11-13T06:40:03.760Z",
+      "count": 30,
+      "error": null
+    },
+    "topics": {
+      "status": "ok",
+      "observed_at": "2026-11-13T06:40:03.783Z",
+      "count": 393,
+      "error": null
+    },
+    "production": {
+      "status": "ok",
+      "observed_at": "2026-11-13T06:40:03.896Z",
+      "count": 27,
+      "error": null
+    }
+  }
+}

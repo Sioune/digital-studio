@@ -1,0 +1,56 @@
+{
+  "source": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-sf3d-output\\0\\mesh.glb",
+  "mesh_count": 1,
+  "render_omitted_low_vertex_meshes": [],
+  "vertices": 7375,
+  "polygons": 9552,
+  "triangles": 9552,
+  "mesh_objects": [
+    {
+      "name": "geometry_0",
+      "vertices": 7375,
+      "polygons": 9552,
+      "uv_layers": 1,
+      "materials": [
+        "Material_0"
+      ]
+    }
+  ],
+  "armatures": [],
+  "animations": [],
+  "images": [
+    {
+      "name": "Image_0",
+      "size": [
+        1024,
+        1024
+      ],
+      "source": "FILE",
+      "packed": true
+    },
+    {
+      "name": "Image_1",
+      "size": [
+        1024,
+        1024
+      ],
+      "source": "FILE",
+      "packed": true
+    }
+  ],
+  "bounds_min": [
+    -0.28285205364227295,
+    -0.06341159343719482,
+    -0.47718194127082825
+  ],
+  "bounds_max": [
+    0.28097569942474365,
+    0.09798967838287354,
+    0.48783159255981445
+  ],
+  "span": [
+    0.5638277530670166,
+    0.16140127182006836,
+    0.9650135040283203
+  ]
+}

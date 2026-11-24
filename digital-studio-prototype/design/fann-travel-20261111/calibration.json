@@ -1,0 +1,17 @@
+{
+  "source": "Read-only copy of Three projection and fixed sole-vertex calibration from fann-footplant-20261111",
+  "source_model_sha256": "e6fb0a5e23cc359f9a66eeb8d7632f7c8886ca3b2af84622521e3bbfb3690101",
+  "measured_at": "2026-11-10T22:12:01.721Z",
+  "model_height": 0.9980477511168451,
+  "actor_scale": 1.7033253149437484,
+  "camera_vertical_span": 1.72,
+  "body_to_host": {
+    "front": 0.9990215824272621,
+    "side": 0.9736626010033924,
+    "back": 0.9499757774676996
+  },
+  "walk_duration": 1.3333333730697632,
+  "measured_model_forward_stride": 0.8206634789589542,
+  "recommended_stride_host": 0.8127074876515076,
+  "recommended_stride_body_front": 0.8135034337065287
+}

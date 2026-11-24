@@ -1,0 +1,7 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict'),{buildContext}=require('../studio-assistant-service.cjs');
+test('completed work with missing milestones remains completed and model facts distinguish missing records from work not started',()=>{
+ const stamp=new Date().toISOString(),work={id:'done',title:'已交付但里程碑未补齐',production_workspace:{section:'completed',sections:['completed'],label:'交付完成，待发布',updated_at:stamp},production_detail:{kind:'production_facts',work_id:'done',observed_at:stamp,revision:1,nodes_status:'known',nodes:[{node:'video',state:'not_started'},{node:'delivery',state:'not_started'}],deliverables:{status:'known',items:[{kind:'video_final',state:'verified',bound_revision:1}]},packaging:{status:'known',state:'approved',owner_decision:'approve',version_relation:'current_package',missing_kinds_status:'known',missing_kinds:[]}}};
+ const snapshot={version:1,status:'ok',observed_at:stamp,works:[],production_status:'ok',production_observed_at:stamp,production:[work]},c=buildContext(snapshot).context,fact=c.records[0].facts.production;
+ assert.equal(fact.state,'done');assert.equal(fact.nodes[0].state,'not_recorded');assert.equal(fact.nodes[0].source_state,'not_started');assert.equal(fact.nodes[0].status_label,'未记录');assert.match(c.display_rules.node_records,/不证明实际工作未开始/);assert.ok(fact.details.some(d=>d.key==='formal'&&d.visual==='done'));
+});

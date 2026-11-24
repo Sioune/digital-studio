@@ -1,0 +1,38 @@
+{
+  "base": "http://127.0.0.1:18810/",
+  "errors": [],
+  "selected": {
+    "id": "job_1d9f9325-982b-44f6-ad14-5a0c6203d57a",
+    "title": "Anthropic微微发力，AI中转站的天就要塌了？ · 历史采样部分缺失 · 选择平台数据页"
+  },
+  "before": {
+    "scroll": 499,
+    "loaded": 30
+  },
+  "observed_at": "2026-11-13T00:25:04.983Z",
+  "destinations": [
+    {
+      "platform": "ptk_1d8af43b3101cc563cd81efdedc2d6db",
+      "url": "https://topicv.replit.app/data/legacy?video_id=dv_0d3d68e665db9ef91520c58207f2f214"
+    },
+    {
+      "platform": "ptk_50adfe3990bc8e4590ea1596d15b5abc",
+      "url": "https://topicv.replit.app/data/legacy?video_id=dv_0c88365633847c3c3b46992eac1d36b8"
+    },
+    {
+      "platform": "ptk_75df8701f9a644d7e02b64c1af8eefb4",
+      "url": "https://topicv.replit.app/data/legacy?video_id=dv_16e78e4ef6d0b52d11c8f435672847fd"
+    },
+    {
+      "platform": "ptk_f6e63a4a0e8b4b1ba159cd0bfa0c893f",
+      "url": "https://topicv.replit.app/data/legacy?video_id=dv_7638b58cb2d0b2d858659f3ee5ce087c"
+    }
+  ],
+  "after": {
+    "scroll": 499,
+    "loaded": 30,
+    "focused": "job_1d9f9325-982b-44f6-ad14-5a0c6203d57a"
+  },
+  "passed": true,
+  "completed_at": "2026-11-13T00:25:10.231Z"
+}

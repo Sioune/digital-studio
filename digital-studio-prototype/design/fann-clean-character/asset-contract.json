@@ -1,0 +1,119 @@
+{
+  "workflow": "3d-library-matching",
+  "sceneId": "fann-ai-workspace-character",
+  "description": "成年女性赛博工作室员工，深棕半束马尾、深蓝白金制服、青色灯带、微喇长裤及白色运动鞋。人物在怎么用好AI工作区随任务重点走动，点击后转身交流。",
+  "referenceImage": "../Fann-三维建模参考-A姿-v1.png",
+  "styleFamily": "柔和半写实人形，与已批准Fann参考及暖金青色工作区一致",
+  "detailBudget": {
+    "space": "怎么用好AI工作区",
+    "targetTriangles": 100000,
+    "budgetKind": "design target subject to actual appearance and runtime measurements",
+    "roomCssScale": "existing user-approved 1.5x"
+  },
+  "objects": [
+    {
+      "id": "fann_body_face_hands",
+      "role": "core",
+      "decision": "local-asset",
+      "source": {
+        "library": "MakeHuman Community MPFB",
+        "name": "MPFB 2.0.18 bundled base and macro targets",
+        "url": "https://github.com/makehumancommunity/mpfb2/releases/tag/v2.0.18",
+        "license": "CC0-1.0",
+        "licenseEvidence": "../fann-clean-base-research/LICENSE.md"
+      },
+      "localPath": "../fann-clean-base-research/clean-pbr-v2/Fann-clean-pbr-v2.blend",
+      "objectName": "Fann_Clean_Body",
+      "qualityNotes": "成年女性连续身体、眼球与五指，采用官方肤质和温和头部形态细化。最终GLB重新导入已确认原生身体helper为0、全部权重有效、275帧几何有限。脸型与神态仍与批准参考有差距。"
+    },
+    {
+      "id": "fann_eyes",
+      "role": "core",
+      "decision": "local-asset",
+      "source": {
+        "library": "MakeHuman Community",
+        "name": "Official high-poly eyes with brown iris material",
+        "license": "CC0-1.0",
+        "licenseEvidence": "../fann-clean-base-research/select-assets/eyes/high-poly/high-poly.mhclo"
+      },
+      "localPath": "../fann-clean-base-research/clean-base-v1/Fann-clean-base.blend",
+      "objectName": "Fann_Clean_Eyes",
+      "qualityNotes": "已实际按MHCLO拟合眼球，1064顶点、1020多边形，眼部近景待审阅。"
+    },
+    {
+      "id": "fann_uniform",
+      "role": "core",
+      "decision": "handcrafted-mesh",
+      "source": {
+        "library": "User-approved Fann reference and MPFB clean topology",
+        "name": "Navy ivory gold cyber uniform",
+        "reference": "../Fann-三维建模参考-A姿-v1.png",
+        "baseLicense": "CC0-1.0"
+      },
+      "localPath": "uniform-v2-final/wearable-combined.blend",
+      "qualityNotes": "已从连续服装helper制作深蓝白金上衣、立领、卷袖、腰带和微喇裤，使用独立base/MR/emission UV atlas。已实渲染与动作验证，袖口及贴图边界仍有细小波浪或像素感。"
+    },
+    {
+      "id": "fann_hair",
+      "role": "core",
+      "decision": "external-asset",
+      "source": {
+        "library": "MakeHuman official system assets",
+        "name": "ponytail01 candidate",
+        "license": "CC0-1.0"
+      },
+      "localPath": "hair-v2/hair-only.blend",
+      "qualityNotes": "官方ponytail01加温和35mm抬根、少量侧分额发与青色发夹，四个网格均为Head=1。高束发、侧分轮廓和额角接缝仍需继续打磨。"
+    },
+    {
+      "id": "fann_shoes",
+      "role": "core",
+      "decision": "external-asset",
+      "source": {
+        "library": "MakeHuman official system assets",
+        "name": "white athletic shoe candidate",
+        "license": "CC0-1.0"
+      },
+      "localPath": "../fann-clean-base-research/select-assets/clothes/shoes05/shoes05.mhclo",
+      "qualityNotes": "官方CC0 shoes05已用MHCLO对当前身体实际拟合并绑定native52。动作库按实际鞋底校准髋部垂直位置。"
+    },
+    {
+      "id": "fann_trim_and_lights",
+      "role": "detail",
+      "decision": "procedural-detail",
+      "source": {"library": "User-approved Fann reference"},
+      "qualityNotes": "沿已建模衣片边界生成细金边与青色发光条，发饰与腰带扣按参考制作。"
+    }
+  ],
+  "reviewedAlternatives": [
+    {
+      "name": "Quaternius Universal Base Characters",
+      "license": "CC0-1.0",
+      "inventory": "../fann-clean-base-research/local-library-review/asset-inventory.json",
+      "decision": "备用头眼手拓扑",
+      "reason": "实际脸型偏硬朗英雄风，齐肩发和双丸子头与参考轮廓差异较大。"
+    },
+    {
+      "name": "Pixal3D decoded Fann",
+      "decision": "服装配色和轮廓参考",
+      "reason": "实际近景仍有碎面、眼窝与细裂纹，2M面候选约168.5MB。"
+    }
+  ],
+  "result": {
+    "editableBlend": "candidate-v2/Fann-clean-assembled.blend",
+    "model": "candidate-v2/Fann-clean-character.glb",
+    "sha256": "7a467607c891576933eac0a3ded8c3c5a8912b6d6540dca2bd702668944a5b47",
+    "bytes": 13247032,
+    "triangles": 77402,
+    "bones": 52,
+    "preview": "http://127.0.0.1:18770/",
+    "sourceAssetManifest": "../fann-clean-base-research/select-assets/selected-assets-contract.json"
+  },
+  "validation": {
+    "completeCharacterExport": "23个mesh、14材质、12图片与三runtime clips已导出并重新导入",
+    "faceAndHandReview": "candidate-v2/review的真实脸部与双手近图已生成；连续网格保持，脸型神态及掌指姿态仍需改进",
+    "costumeAndHairReview": "正面、三分之四、背面与动作图已生成并检查，待用户外观评审",
+    "animationRetargetAndGait": "275帧重新导入有限几何验证通过；GLB独立实测步幅1.1898826656，完整水平脚锁尚未验证",
+    "workspaceRuntime": "18770实际3D renderer、点击转身、gesture和实时问答已核验；人物位置在本工作区内变化"
+  }
+}

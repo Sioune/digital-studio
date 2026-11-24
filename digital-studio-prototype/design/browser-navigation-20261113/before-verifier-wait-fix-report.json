@@ -1,0 +1,51 @@
+{
+  "base": "http://127.0.0.1:18810/",
+  "errors": [],
+  "reads": [
+    {
+      "observed_at": "2026-11-13T01:28:15.099Z",
+      "production_observed_at": "2026-11-13T01:28:15.099Z",
+      "request_id": "63398d98-ec13-4e9b-bac5-0c6159e2e556"
+    },
+    {
+      "observed_at": "2026-11-13T01:28:18.738Z",
+      "production_observed_at": "2026-11-13T01:28:18.748Z",
+      "request_id": "f743e466-1d17-4727-be2b-c97ccd1ca518"
+    },
+    {
+      "observed_at": "2026-11-13T01:28:20.994Z",
+      "production_observed_at": "2026-11-13T01:28:20.994Z",
+      "request_id": "20c474e0-c808-4b17-afe9-3d89327c3ad3"
+    },
+    {
+      "observed_at": "2026-11-13T01:28:24.787Z",
+      "production_observed_at": "2026-11-13T01:28:24.889Z",
+      "request_id": "3d9deffa-8f0a-4835-bc80-41ce70d1d373"
+    },
+    {
+      "observed_at": "2026-11-13T01:28:27.107Z",
+      "production_observed_at": "2026-11-13T01:28:28.082Z",
+      "request_id": "c2e42ee7-1e91-444c-ae0d-a96347cbc876"
+    },
+    {
+      "observed_at": "2026-11-13T01:28:29.596Z",
+      "production_observed_at": "2026-11-13T01:28:29.678Z",
+      "request_id": "154e76b4-9492-42f4-b01b-615d3b622ff4"
+    },
+    {
+      "observed_at": "2026-11-13T01:28:31.871Z",
+      "production_observed_at": "2026-11-13T01:28:31.972Z",
+      "request_id": "1500fa43-5a54-4b4b-a1c8-8b8cede261bc"
+    }
+  ],
+  "selected": {
+    "id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+    "title": "OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告"
+  },
+  "history_length": 4,
+  "back_room": true,
+  "back_panorama": true,
+  "forward_room": true,
+  "forward_screen": true,
+  "completed_at": "2026-11-13T01:28:35.967Z"
+}

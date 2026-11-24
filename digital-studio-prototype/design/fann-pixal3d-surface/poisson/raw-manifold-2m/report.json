@@ -1,0 +1,228 @@
+{
+  "source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\raw-preserve-2m\\raw-clean\\surface.npz",
+  "source_sha256": "dc1cb3865348854016523cb9c41a92d523ac536ebc53865f7bcc1ae62facc18d",
+  "source_references": {
+    "repair_and_orientation": "https://github.com/JeffreyXiang/CuMesh/blob/main/src/clean_up.cu",
+    "manifold_face_adjacency": "https://github.com/JeffreyXiang/CuMesh/blob/main/src/connectivity.cu",
+    "reference_export_pipeline": "https://github.com/microsoft/TRELLIS.2/blob/main/o-voxel/o_voxel/postprocess.py"
+  },
+  "repair_semantics": "face-corner components connected only across exact-two-face edges",
+  "target_faces": 2000000,
+  "agg": 3.0,
+  "preserve_border": true,
+  "holes_filled": false,
+  "texture_or_uv_generation": false,
+  "events": [
+    {
+      "phase": "source_loaded",
+      "elapsed_seconds": 0.6869999999180436,
+      "vertices": 2968158,
+      "faces": 7017936
+    },
+    {
+      "phase": "exact_two_edges_found",
+      "elapsed_seconds": 3.093999999924563,
+      "boundary_edges": 393392,
+      "exact_two_face_edges": 8582549,
+      "nonmanifold_edges": 1007564
+    },
+    {
+      "phase": "split_repair_saved",
+      "elapsed_seconds": 15.561999999918044,
+      "vertices_before": 2968158,
+      "vertices_after": 5832864,
+      "faces_before": 7017936,
+      "faces_after": 7017936,
+      "faces_removed": 0,
+      "positions_moved": false,
+      "coincident_vertices_merged": false,
+      "npz": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\raw-manifold-2m\\split-only\\surface.npz",
+      "glb": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\raw-manifold-2m\\split-only\\Fann-raw-preserved.glb",
+      "npz_sha256": "ed73bd1e18a39b0480bc24a0eddf545293717b05f2c13a629b42777ef717280d",
+      "glb_sha256": "6821bea62d0b3e71dee5bfd0fb4a3104425cde61ae8f05d0fd10f16ace7b14c7",
+      "glb_bytes": 154210412
+    },
+    {
+      "phase": "before_qem_cache_recovered",
+      "elapsed_seconds": 0.5779999999795109,
+      "vertices": 3437776,
+      "faces": 5421562
+    },
+    {
+      "phase": "small_components_removed",
+      "elapsed_seconds": 10.061999999918044,
+      "faces_before": 7017936,
+      "faces_retained": 5421562,
+      "faces_removed": 1596374,
+      "minimum_component_area": 1e-05,
+      "component_area_details": "not retained before the GLB export failure",
+      "vertices": 3437776,
+      "faces": 5421562,
+      "boundary_edges": 1523448,
+      "nonmanifold_edges": 0,
+      "two_face_winding_conflicts": 1066057,
+      "bounds": [
+        [
+          -0.2652549743652344,
+          -0.4380917549133301,
+          -0.07816487550735474
+        ],
+        [
+          0.2656087279319763,
+          0.4559258222579956,
+          0.09337854385375977
+        ]
+      ]
+    },
+    {
+      "phase": "qem_returned",
+      "elapsed_seconds": 16.765999999945052,
+      "vertices": 1726995,
+      "faces": 2000000
+    },
+    {
+      "phase": "candidate_saved",
+      "elapsed_seconds": 37.34399999992456,
+      "vertices": 1726788,
+      "faces": 1999768,
+      "boundary_edges": 1523268,
+      "nonmanifold_edges": 0,
+      "two_face_winding_conflicts": 9864,
+      "bounds": [
+        [
+          -0.2653228508694101,
+          -0.43808022867431157,
+          -0.07816487550735474
+        ],
+        [
+          0.2655542123326667,
+          0.45592865519207965,
+          0.0933578333951158
+        ]
+      ],
+      "npz": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\raw-manifold-2m\\surface.npz",
+      "glb": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\raw-manifold-2m\\Fann-raw-preserved.glb",
+      "npz_sha256": "e9e026877b11026dd68b7cef071038b2410ab7f5fc75f482c8c4a96d89f63a88",
+      "glb_sha256": "980c47effae8fd16551a51d7474e3c185e8a0556ae9aab425fa54fa49176ba5f",
+      "glb_bytes": 44719488
+    }
+  ],
+  "split_repair": {
+    "vertices_before": 2968158,
+    "vertices_after": 5832864,
+    "faces_before": 7017936,
+    "faces_after": 7017936,
+    "faces_removed": 0,
+    "positions_moved": false,
+    "coincident_vertices_merged": false
+  },
+  "split_only_files": {
+    "npz": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\raw-manifold-2m\\split-only\\surface.npz",
+    "glb": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\raw-manifold-2m\\split-only\\Fann-raw-preserved.glb",
+    "npz_sha256": "ed73bd1e18a39b0480bc24a0eddf545293717b05f2c13a629b42777ef717280d",
+    "glb_sha256": "6821bea62d0b3e71dee5bfd0fb4a3104425cde61ae8f05d0fd10f16ace7b14c7",
+    "glb_bytes": 154210412
+  },
+  "recovery": {
+    "reused": "saved before-qem/surface.npz",
+    "prior_failure": "Trimesh copied stale default face-color cache during GLB export",
+    "raw_split_recomputed": false,
+    "prior_qem_calls": 0,
+    "elapsed_times_after_recovery": "relative to this recovery process start"
+  },
+  "component_cleanup": {
+    "faces_before": 7017936,
+    "faces_retained": 5421562,
+    "faces_removed": 1596374,
+    "minimum_component_area": 1e-05,
+    "component_area_details": "not retained before the GLB export failure"
+  },
+  "before_qem_topology": {
+    "vertices": 3437776,
+    "faces": 5421562,
+    "boundary_edges": 1523448,
+    "nonmanifold_edges": 0,
+    "two_face_winding_conflicts": 1066057,
+    "bounds": [
+      [
+        -0.2652549743652344,
+        -0.4380917549133301,
+        -0.07816487550735474
+      ],
+      [
+        0.2656087279319763,
+        0.4559258222579956,
+        0.09337854385375977
+      ]
+    ]
+  },
+  "before_qem_files": {
+    "npz": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\raw-manifold-2m\\before-qem\\surface.npz",
+    "glb": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\raw-manifold-2m\\before-qem\\Fann-raw-preserved.glb",
+    "npz_sha256": "e8e5ca28f8177905bbcba8d789038d2c815e2852c2e122756d6f3bcd971e62f1",
+    "glb_sha256": "7f5cca88a846ec6285751bd37577847ccddc39972ae2e82beed4a0afc05c5e61",
+    "glb_bytes": 106312868
+  },
+  "qem_calls": 1,
+  "post_qem_cleanup": {
+    "canonical_duplicates_removed": 13,
+    "degenerate_faces_removed": 0,
+    "degenerate_squared_double_area_threshold": 1e-32,
+    "vertex_positions_moved": false
+  },
+  "post_qem_split": {
+    "vertices_before": 1726995,
+    "vertices_after": 1727033,
+    "faces_before": 1999987,
+    "faces_after": 1999987,
+    "faces_removed": 0,
+    "positions_moved": false,
+    "coincident_vertices_merged": false
+  },
+  "post_qem_component_cleanup": {
+    "components_before": 3424,
+    "components_retained": 3402,
+    "faces_removed": 219,
+    "surface_area_removed": 5.5860392002115864e-05,
+    "surface_area_retained": 0.8953182124140598,
+    "minimum_component_area": 1e-05,
+    "largest_component_area": 0.7373990403967389
+  },
+  "orientation": {
+    "components": 3402,
+    "faces_flipped": 966276,
+    "remaining_shared_edge_orientation_conflicts": 9864,
+    "outward_volume_orientation_forced": false,
+    "boundary_edges": 1523268,
+    "exact_two_face_edges": 2238018,
+    "nonmanifold_edges": 0
+  },
+  "candidate_topology": {
+    "vertices": 1726788,
+    "faces": 1999768,
+    "boundary_edges": 1523268,
+    "nonmanifold_edges": 0,
+    "two_face_winding_conflicts": 9864,
+    "bounds": [
+      [
+        -0.2653228508694101,
+        -0.43808022867431157,
+        -0.07816487550735474
+      ],
+      [
+        0.2655542123326667,
+        0.45592865519207965,
+        0.0933578333951158
+      ]
+    ]
+  },
+  "candidate_files": {
+    "npz": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\raw-manifold-2m\\surface.npz",
+    "glb": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\raw-manifold-2m\\Fann-raw-preserved.glb",
+    "npz_sha256": "e9e026877b11026dd68b7cef071038b2410ab7f5fc75f482c8c4a96d89f63a88",
+    "glb_sha256": "980c47effae8fd16551a51d7474e3c185e8a0556ae9aab425fa54fa49176ba5f",
+    "glb_bytes": 44719488
+  },
+  "source_sha256_after": "dc1cb3865348854016523cb9c41a92d523ac536ebc53865f7bcc1ae62facc18d",
+  "source_unchanged": true
+}

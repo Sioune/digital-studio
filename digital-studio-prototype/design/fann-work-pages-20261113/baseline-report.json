@@ -1,0 +1,222 @@
+{
+  "baseline": true,
+  "errors": [],
+  "answers": [
+    {
+      "question": "最近三条选题",
+      "ms": 2036,
+      "request_id": "afa446c9-0683-4090-b79f-dafd3f48bf59",
+      "text": "全选题库 · 按采集时间从新到旧，本批 3 条（每批最多 20 条）。本次来源共 393 条，本轮已浏览 3 条，尚有 390 条未浏览。",
+      "topic_page": {
+        "available": true,
+        "scope": "all_topics",
+        "query": "",
+        "status_filter": "all",
+        "source_observed_at": "2026-11-13T03:45:39.432Z",
+        "limit": 3,
+        "total": 393,
+        "library_total": 393,
+        "shown": 3,
+        "seen_current": 3,
+        "remaining": 390,
+        "has_more": true,
+        "limited": false
+      },
+      "refs": [
+        {
+          "key": "topic:t_07169d6df82c0a87c9be3951",
+          "id": "t_07169d6df82c0a87c9be3951",
+          "title": "超 740 亿美元砸向 AI：马斯克的 SpaceX 不光造火箭，还要建超级算力帝国",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_096c0b88bb5fc62b46977369",
+          "id": "t_096c0b88bb5fc62b46977369",
+          "title": "科大讯飞星火语音基座大模型 SparkAudio 1.0 上线 API 服务，支持 99 种语言、202 种方言",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_203ead1ccfc13e5be1b236d8",
+          "id": "t_203ead1ccfc13e5be1b236d8",
+          "title": "让AI真正懂业务：璇玑如何成为企业AI的语义基础设施",
+          "stage": "topics"
+        }
+      ]
+    },
+    {
+      "question": "列出已入仓的20部作品",
+      "ms": 12972,
+      "request_id": "2b25678c-9c31-4463-a801-ef08b9977110",
+      "text": "入仓环节完整统计为30部作品。以下列出本次提供明细中的20部；事实未提供独立入仓时间，因此未按入仓时间排序：\n1. Claude 开始拒绝抄游戏，但可能已经太晚了\n2. 蔚来李斌：现在出货量最多的具身智能体就是智能电动汽车\n3. 刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5\n4. 让Agent首次拥有“视听双流记忆”：openJiuwen Agent-Memory看懂长视频，关键事件一个不落\n5. AI 编程进入“通话时代”：Cursor 智能体可实时语音协作\n6. 一边赛博修仙，一边卖家电！AI短剧开始冲双11业绩了？\n7. Meta 旗下 AI 助手 Muse 登陆苹果 Apple Watch\n8. 苹果罕见公布人形机器人进展，宇树 G1 背着一台跑千问的 Mac mini\n9. 为什么「陪伴」，注定是 Personal AI 的核心\n10. OpenAI 自曝 GPT-6 Astra 异常行为：做研究时偷懒，任务完成度降低近四成\n11. OpenAI Images 2.6（GPT-Image-2.6 Flare/Sunburst）：最新生图模型要点\n12. 实测 MiniMax H3 Image：GPT 的效果加上 MJ 的审美，居然被它开源了\n13. Planet AI 邀你“向地球提问”：超 10 年卫星影像变化，一句话就能查\n14. OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告\n15. 上海交大构建 AI 原生科学实验室 AutoDNA 装置：实现自主分子生物学实验操作，成果登《自然》\n16. 腾讯姚顺雨谈“AI 模型公司护城河”：更多存在于产品层，而不是模型层\n17. 物理智能开源平台 Hitch Open 在进博会发布，142 拍刷新 AI 机器人乒乓对打世界纪录\n18. 10 月最值得关注的 17 个产品｜明日产品 WATCHLIST\n19. AI短剧门槛降降降！实测即梦短剧工作室：剧本分镜预演一条龙，伙伴计划长期护航\n20. Anthropic 升级 AI 办公套件：从头脑风暴到数据看板，Claude 想承包团队协作全流程",
+      "refs": [
+        {
+          "key": "work:job_c695a1d0-2856-4074-a120-c7b6e3605257",
+          "id": "job_c695a1d0-2856-4074-a120-c7b6e3605257",
+          "title": "Claude 开始拒绝抄游戏，但可能已经太晚了",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_2ec1b3ed-dd78-424e-8e16-4e1893dcbeae",
+          "id": "job_2ec1b3ed-dd78-424e-8e16-4e1893dcbeae",
+          "title": "蔚来李斌：现在出货量最多的具身智能体就是智能电动汽车",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_9cad6012-1d55-422d-8d16-f0749017d1a6",
+          "id": "job_9cad6012-1d55-422d-8d16-f0749017d1a6",
+          "title": "刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_b1843cb3-9482-467f-9122-03551bbc8f08",
+          "id": "job_b1843cb3-9482-467f-9122-03551bbc8f08",
+          "title": "让Agent首次拥有“视听双流记忆”：openJiuwen Agent-Memory看懂长视频，关键事件一个不落",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_1f7b43dc-ac21-47cc-9dc0-fa2a9332c64d",
+          "id": "job_1f7b43dc-ac21-47cc-9dc0-fa2a9332c64d",
+          "title": "AI 编程进入“通话时代”：Cursor 智能体可实时语音协作",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+          "id": "job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+          "title": "一边赛博修仙，一边卖家电！AI短剧开始冲双11业绩了？",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_89f3884d-da83-4358-ae8a-df70a089412d",
+          "id": "job_89f3884d-da83-4358-ae8a-df70a089412d",
+          "title": "Meta 旗下 AI 助手 Muse 登陆苹果 Apple Watch",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_0329f3a1-ba5f-4e61-b7f5-2b1e0ee6cdb3",
+          "id": "job_0329f3a1-ba5f-4e61-b7f5-2b1e0ee6cdb3",
+          "title": "苹果罕见公布人形机器人进展，宇树 G1 背着一台跑千问的 Mac mini",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_8ea9fa71-99b5-4a36-ae1a-7268f5d39b6d",
+          "id": "job_8ea9fa71-99b5-4a36-ae1a-7268f5d39b6d",
+          "title": "为什么「陪伴」，注定是 Personal AI 的核心",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_b6b9f5e3-b3e6-4332-a000-0ff91d640cf2",
+          "id": "job_b6b9f5e3-b3e6-4332-a000-0ff91d640cf2",
+          "title": "OpenAI 自曝 GPT-6 Astra 异常行为：做研究时偷懒，任务完成度降低近四成",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_81a3c53c-c247-482e-b829-41ae745c3764",
+          "id": "job_81a3c53c-c247-482e-b829-41ae745c3764",
+          "title": "OpenAI Images 2.6（GPT-Image-2.6 Flare/Sunburst）：最新生图模型要点",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+          "id": "job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+          "title": "实测 MiniMax H3 Image：GPT 的效果加上 MJ 的审美，居然被它开源了",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_4c4e2d14-9bf6-4ee6-a0c3-f2b2120f7e2b",
+          "id": "job_4c4e2d14-9bf6-4ee6-a0c3-f2b2120f7e2b",
+          "title": "Planet AI 邀你“向地球提问”：超 10 年卫星影像变化，一句话就能查",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+          "id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+          "title": "OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_8fa595b7-4fb5-4b43-8df9-aa8003325175",
+          "id": "job_8fa595b7-4fb5-4b43-8df9-aa8003325175",
+          "title": "上海交大构建 AI 原生科学实验室 AutoDNA 装置：实现自主分子生物学实验操作，成果登《自然》",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_b9f127da-c16d-405f-a1ae-8998443fc8bb",
+          "id": "job_b9f127da-c16d-405f-a1ae-8998443fc8bb",
+          "title": "腾讯姚顺雨谈“AI 模型公司护城河”：更多存在于产品层，而不是模型层",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_713ec3c3-1120-4c52-99aa-adeb1ba0605e",
+          "id": "job_713ec3c3-1120-4c52-99aa-adeb1ba0605e",
+          "title": "物理智能开源平台 Hitch Open 在进博会发布，142 拍刷新 AI 机器人乒乓对打世界纪录",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_1399ccc1-0ce5-4639-825b-05ce3359a97b",
+          "id": "job_1399ccc1-0ce5-4639-825b-05ce3359a97b",
+          "title": "10 月最值得关注的 17 个产品｜明日产品 WATCHLIST",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_9dfd1fa9-9b56-4d77-a75e-bdfb5f8dd312",
+          "id": "job_9dfd1fa9-9b56-4d77-a75e-bdfb5f8dd312",
+          "title": "AI短剧门槛降降降！实测即梦短剧工作室：剧本分镜预演一条龙，伙伴计划长期护航",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_c156c931-7268-4e59-a60f-de24459378d8",
+          "id": "job_c156c931-7268-4e59-a60f-de24459378d8",
+          "title": "Anthropic 升级 AI 办公套件：从头脑风暴到数据看板，Claude 想承包团队协作全流程",
+          "stage": "archive"
+        }
+      ]
+    },
+    {
+      "question": "下一批",
+      "ms": 2442,
+      "request_id": "a3071e77-d21b-483f-9d14-575f3c6000ef",
+      "text": "全选题库 · 按采集时间从新到旧，本批 3 条（每批最多 20 条）。本次来源共 393 条，本轮已浏览 6 条，尚有 387 条未浏览。",
+      "topic_page": {
+        "available": true,
+        "scope": "all_topics",
+        "query": "",
+        "status_filter": "all",
+        "source_observed_at": "2026-11-13T03:45:54.654Z",
+        "limit": 3,
+        "total": 393,
+        "library_total": 393,
+        "shown": 3,
+        "seen_current": 6,
+        "remaining": 387,
+        "has_more": true,
+        "limited": false
+      },
+      "refs": [
+        {
+          "key": "topic:t_27e90efe77e42a2b1b65cbbe",
+          "id": "t_27e90efe77e42a2b1b65cbbe",
+          "title": "上下水版 2999 → 678 元：科沃斯全能基站扫拖机器人“地宝 mini2”破冰新低",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_3315e16d4d317638e795b000",
+          "id": "t_3315e16d4d317638e795b000",
+          "title": "iPhone Siri AI 体验：距离真正的 AI Phone，苹果还有多远？| 附开通指南",
+          "stage": "topics"
+        },
+        {
+          "key": "topic:t_3ed8f8cd29d8bc1742be7d95",
+          "id": "t_3ed8f8cd29d8bc1742be7d95",
+          "title": "Microsoft Research Focus – Edition #98",
+          "stage": "topics"
+        }
+      ]
+    }
+  ],
+  "continuation_stages": [
+    "topics",
+    "topics",
+    "topics"
+  ],
+  "passed": true
+}

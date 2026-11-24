@@ -1,0 +1,258 @@
+{
+  "errors": [],
+  "reads": [
+    {
+      "kind": "controlled-restore",
+      "pipeline": "2026-11-13T06:29:28.802Z",
+      "works": 30
+    }
+  ],
+  "page_events": [],
+  "first_answer": {
+    "text": "入仓 · 完成记录：完整匹配 30 条，本批 20 条（每批最多20条），本轮已浏览 20 条，尚有 10 条未浏览。当前问题优先，按本环节记录更新时间排序。",
+    "work_page": {
+      "available": true,
+      "stage": "archive",
+      "scope": "all",
+      "query": "",
+      "status_filter": "done",
+      "unit": "work",
+      "source_observed_at": "2026-11-13T06:29:09.733Z",
+      "total": 30,
+      "source_total": 30,
+      "limit": 20,
+      "shown": 20,
+      "seen_current": 20,
+      "remaining": 10,
+      "has_more": true,
+      "limited": false
+    },
+    "feeds": {
+      "pipeline": "2026-11-13T06:29:09.733Z",
+      "topics": "2026-11-13T06:29:09.745Z",
+      "production": "2026-11-13T06:29:09.930Z"
+    },
+    "pipeline_status": "ok",
+    "pipeline_works": 30
+  },
+  "controlled_restore_requests": 1,
+  "followup": {
+    "text": "这批20部作品的发布状态目前无法确认：发布环节的数据源未提供，因而没有站内发布完成、进行中、待处理或平台公开核验的记录可统计。已知的是，这20部在制作环节均为历史完成记录，标注为“交付完成，待发布”；这不等同于已发布或已在平台公开。",
+    "query_context": {
+      "kind": "batch",
+      "stage": "archive",
+      "identity_known": true,
+      "selected_count": 20,
+      "label": "上一批入仓记录 · 20 条",
+      "original_scope": {
+        "scope": "all",
+        "query": "",
+        "status_filter": "done",
+        "available": false,
+        "matched_count": null,
+        "source_observed_at": null
+      },
+      "in_original_filter_count": null,
+      "outside_original_filter_count": null,
+      "stages": {
+        "production": {
+          "available": true,
+          "source_available": true,
+          "observed_at": "2026-11-13T06:29:57.464Z",
+          "unit": "work",
+          "found_count": 20,
+          "missing_count": 0,
+          "complete": true,
+          "status_counts": {
+            "all": 20,
+            "owner": 0,
+            "rework": 0,
+            "blocked": 0,
+            "running": 0,
+            "waiting": 0,
+            "done": 20,
+            "unknown": 0
+          },
+          "current_records": 0,
+          "completed_records": 20
+        },
+        "archive": {
+          "available": false,
+          "source_available": false,
+          "observed_at": null,
+          "unit": "work",
+          "found_count": null,
+          "missing_count": null,
+          "complete": null,
+          "status_counts": null
+        },
+        "publish": {
+          "available": false,
+          "source_available": false,
+          "observed_at": null,
+          "unit": "work",
+          "found_count": null,
+          "missing_count": null,
+          "complete": null,
+          "status_counts": null
+        },
+        "analysis": {
+          "available": false,
+          "source_available": false,
+          "observed_at": null,
+          "unit": "work",
+          "found_count": null,
+          "missing_count": null,
+          "complete": null,
+          "status_counts": null
+        }
+      },
+      "ordered_records": [
+        {
+          "position": 1,
+          "key": "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+          "present_at_origin": null,
+          "matches_original_filter": null,
+          "detail_included": true
+        },
+        {
+          "position": 2,
+          "key": "work:job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+          "present_at_origin": null,
+          "matches_original_filter": null,
+          "detail_included": true
+        },
+        {
+          "position": 3,
+          "key": "work:job_8fa595b7-4fb5-4b43-8df9-aa8003325175",
+          "present_at_origin": null,
+          "matches_original_filter": null,
+          "detail_included": true
+        },
+        {
+          "position": 4,
+          "key": "work:job_b9f127da-c16d-405f-a1ae-8998443fc8bb",
+          "present_at_origin": null,
+          "matches_original_filter": null,
+          "detail_included": true
+        },
+        {
+          "position": 5,
+          "key": "work:job_713ec3c3-1120-4c52-99aa-adeb1ba0605e",
+          "present_at_origin": null,
+          "matches_original_filter": null,
+          "detail_included": true
+        },
+        {
+          "position": 6,
+          "key": "work:job_89f3884d-da83-4358-ae8a-df70a089412d",
+          "present_at_origin": null,
+          "matches_original_filter": null,
+          "detail_included": true
+        },
+        {
+          "position": 7,
+          "key": "work:job_0329f3a1-ba5f-4e61-b7f5-2b1e0ee6cdb3",
+          "present_at_origin": null,
+          "matches_original_filter": null,
+          "detail_included": true
+        },
+        {
+          "position": 8,
+          "key": "work:job_8ea9fa71-99b5-4a36-ae1a-7268f5d39b6d",
+          "present_at_origin": null,
+          "matches_original_filter": null,
+          "detail_included": true
+        },
+        {
+          "position": 9,
+          "key": "work:job_1399ccc1-0ce5-4639-825b-05ce3359a97b",
+          "present_at_origin": null,
+          "matches_original_filter": null,
+          "detail_included": true
+        },
+        {
+          "position": 10,
+          "key": "work:job_1f7b43dc-ac21-47cc-9dc0-fa2a9332c64d",
+          "present_at_origin": null,
+          "matches_original_filter": null,
+          "detail_included": true
+        },
+        {
+          "position": 11,
+          "key": "work:job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+          "present_at_origin": null,
+          "matches_original_filter": null,
+          "detail_included": true
+        },
+        {
+          "position": 12,
+          "key": "work:job_9dfd1fa9-9b56-4d77-a75e-bdfb5f8dd312",
+          "present_at_origin": null,
+          "matches_original_filter": null,
+          "detail_included": true
+        },
+        {
+          "position": 13,
+          "key": "work:job_c156c931-7268-4e59-a60f-de24459378d8",
+          "present_at_origin": null,
+          "matches_original_filter": null,
+          "detail_included": true
+        },
+        {
+          "position": 14,
+          "key": "work:job_9cad6012-1d55-422d-8d16-f0749017d1a6",
+          "present_at_origin": null,
+          "matches_original_filter": null,
+          "detail_included": true
+        },
+        {
+          "position": 15,
+          "key": "work:job_4c4e2d14-9bf6-4ee6-a0c3-f2b2120f7e2b",
+          "present_at_origin": null,
+          "matches_original_filter": null,
+          "detail_included": true
+        },
+        {
+          "position": 16,
+          "key": "work:job_b6b9f5e3-b3e6-4332-a000-0ff91d640cf2",
+          "present_at_origin": null,
+          "matches_original_filter": null,
+          "detail_included": true
+        },
+        {
+          "position": 17,
+          "key": "work:job_81a3c53c-c247-482e-b829-41ae745c3764",
+          "present_at_origin": null,
+          "matches_original_filter": null,
+          "detail_included": true
+        },
+        {
+          "position": 18,
+          "key": "work:job_e9cac256-266e-42e8-810b-85219f14cb05",
+          "present_at_origin": null,
+          "matches_original_filter": null,
+          "detail_included": true
+        },
+        {
+          "position": 19,
+          "key": "work:job_2ec1b3ed-dd78-424e-8e16-4e1893dcbeae",
+          "present_at_origin": null,
+          "matches_original_filter": null,
+          "detail_included": true
+        },
+        {
+          "position": 20,
+          "key": "work:job_ae5be145-b380-47f9-90b6-f169a55ecebf",
+          "present_at_origin": null,
+          "matches_original_filter": null,
+          "detail_included": true
+        }
+      ],
+      "identities_truncated": false,
+      "guide": "这是用户明确说这一批/这组或全部匹配时的提问对象，优先于背景screen与全工作区counts。batch按上一批实际展示的身份固定成员，单条追问不改变这组；listing按本次来源重新计算原筛选的完整匹配。stages中统计覆盖这组完整成员，数字在明细裁剪前计算，不能用records候选条数替代。每个环节按自己的available判断：身份已知时一个来源失效，不影响其它有效来源查询这组。missing_count表示该独立来源本次未返回相应成员记录，不能说成员已删除、未开始或计为失败；状态只覆盖found_count条，complete=false时说明缺项。in_original_filter_count与outside_original_filter_count只表示当前是否仍符合原筛选，已移出者仍属于这批身份并按最新事实统计。identity_known=false时不能从上次单条回复、累计seen数量、候选或全工作区数量补成这一批，需明确范围待确认。状态标签可能重叠，不相加；发布done是站内状态，采样状态按作品计，不当作任务数或分析结论。production.current_records是这组当前制作，completed_records是这组完成记录分组，不能用全工作区总量替换。ordered_records只供身份与序号定位，不提供旧状态；detail_included=false时不能引用未提供明细的记录。 complete=false时统计只覆盖已返回的成员，未返回成员的状态不能按零补齐。",
+      "details_provided": 20
+    }
+  },
+  "passed": true
+}

@@ -1,0 +1,82 @@
+{
+  "source": "C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\design\\fann-natural-idle\\previous.glb",
+  "mesh_count": 2,
+  "render_omitted_low_vertex_meshes": [
+    "Icosphere"
+  ],
+  "vertices": 24363,
+  "polygons": 19184,
+  "triangles": 19184,
+  "mesh_objects": [
+    {
+      "name": "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5",
+      "vertices": 24321,
+      "polygons": 19104,
+      "uv_layers": 1,
+      "materials": [
+        "tripo_node_c96a2374-aed8-4e05-baa2-55b238c22fd5_material"
+      ]
+    },
+    {
+      "name": "Icosphere",
+      "vertices": 42,
+      "polygons": 80,
+      "uv_layers": 1,
+      "materials": []
+    }
+  ],
+  "armatures": [
+    {
+      "name": "Fann_Rig",
+      "bones": 53
+    }
+  ],
+  "animations": [
+    "Fann_Tech_Idle",
+    "Fann_Tech_Walk_InPlace"
+  ],
+  "images": [
+    {
+      "name": "futuristic_female_3d_model_basecolor",
+      "size": [
+        4096,
+        4096
+      ],
+      "source": "FILE",
+      "packed": true
+    },
+    {
+      "name": "futuristic_female_3d_model_normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "source": "FILE",
+      "packed": true
+    },
+    {
+      "name": "futuristic_female_3d_model_rm",
+      "size": [
+        2048,
+        2048
+      ],
+      "source": "FILE",
+      "packed": true
+    }
+  ],
+  "bounds_min": [
+    -0.30287256836891174,
+    -0.2739323377609253,
+    -2.8393878892529756e-07
+  ],
+  "bounds_max": [
+    0.32722991704940796,
+    0.29325413703918457,
+    0.983731210231781
+  ],
+  "span": [
+    0.6301025152206421,
+    0.5671864748001099,
+    0.9837315082550049
+  ]
+}

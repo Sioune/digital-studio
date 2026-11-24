@@ -1,0 +1,109 @@
+{
+  "base": "http://127.0.0.1:18810/",
+  "errors": [],
+  "reads": [
+    {
+      "observed_at": "2026-11-13T01:31:56.584Z",
+      "production_observed_at": "2026-11-13T01:31:56.594Z",
+      "request_id": "f6298964-59d6-4916-8a8e-4fdaa60bef8c"
+    },
+    {
+      "observed_at": "2026-11-13T01:31:59.046Z",
+      "production_observed_at": "2026-11-13T01:31:59.057Z",
+      "request_id": "24b6da52-289e-4ef4-899f-23bce1ff9c04"
+    },
+    {
+      "observed_at": "2026-11-13T01:32:01.380Z",
+      "production_observed_at": "2026-11-13T01:32:01.498Z",
+      "request_id": "39d7f7fa-2ded-42f3-a0e1-f8d9df97c7b2"
+    },
+    {
+      "observed_at": "2026-11-13T01:32:04.227Z",
+      "production_observed_at": "2026-11-13T01:32:05.285Z",
+      "request_id": "7bdab65c-ba1e-4ddc-9254-6860c44b86e9"
+    },
+    {
+      "observed_at": "2026-11-13T01:32:07.039Z",
+      "production_observed_at": "2026-11-13T01:32:07.138Z",
+      "request_id": "149f0642-d02d-46ab-8b8b-4e6c06a2270f"
+    },
+    {
+      "observed_at": "2026-11-13T01:32:08.951Z",
+      "production_observed_at": "2026-11-13T01:32:09.162Z",
+      "request_id": "8ae3c91a-0e4e-4ebf-9419-e50083d9e491"
+    },
+    {
+      "observed_at": "2026-11-13T01:32:11.839Z",
+      "production_observed_at": "2026-11-13T01:32:12.065Z",
+      "request_id": "17da7e26-2f17-401a-ade9-1c7c6c794331"
+    },
+    {
+      "observed_at": "2026-11-13T01:32:14.542Z",
+      "production_observed_at": "2026-11-13T01:32:14.629Z",
+      "request_id": "2b0f01a8-7bde-4ec0-ac14-f4637d6e56c4"
+    }
+  ],
+  "selected": {
+    "id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+    "title": "OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告"
+  },
+  "history_length": 4,
+  "back_room": true,
+  "back_panorama": true,
+  "forward_room": true,
+  "forward_screen": true,
+  "reload_read": {
+    "request_id": "2b0f01a8-7bde-4ec0-ac14-f4637d6e56c4",
+    "observed_at": "2026-11-13T01:32:14.542Z"
+  },
+  "reload_restored": true,
+  "answer": {
+    "status": 200,
+    "ms": 7478,
+    "text": "你当前查看的这条《OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告》已完成制作交付，且已入仓；制作环节不是当前任务。来源核验、口播稿均已批准，并有成片记录、本人通过包装。封面、视频、宣发和交付节点显示为“未记录”，这是节点里程碑未补齐，不否定已完成交付。后续发布记录为历史已取消，各平台目前均待核对。",
+    "view_context": {
+      "surface": "focus",
+      "stage": "production",
+      "scope": "completed",
+      "query": "OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告",
+      "status_filter": "all",
+      "observed_at": "2026-11-13T01:32:14.629Z",
+      "displayed_keys": [
+        "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9"
+      ],
+      "selected_key": null,
+      "label": "制作工作屏 · 完成记录 · 搜索「OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告」",
+      "available": true,
+      "source_observed_at": "2026-11-13T01:32:18.078Z",
+      "matched_count": 1,
+      "status_counts": {
+        "all": 1,
+        "owner": 0,
+        "rework": 0,
+        "blocked": 0,
+        "running": 0,
+        "waiting": 0,
+        "done": 1,
+        "unknown": 0
+      },
+      "matched_record_keys": [
+        "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9"
+      ],
+      "displayed_records": [
+        {
+          "position": 1,
+          "key": "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        }
+      ],
+      "guide": "这是用户提问时所看的范围，统计已用本次最新来源重新计算。status_filter是当前状态标记，matched_count为筛选后完整结果数，status_counts覆盖同一完整匹配集，不能用有限候选明细替代它；各标记可能重叠，数量不能相加。这里/这些作品默认指本范围；明确问全工作室或其它环节时服从问题。单条搜索结果可对应这条；多条且指代不明时先澄清。屏上第几条按displayed_records的身份顺序查询最新事实，移出范围要说明变化；普通连续追问第一条优先沿用上轮回答顺序。浏览器记录不代替来源事实；available=false或未提供明细时不得推断完成、正常或零任务。",
+      "matched_records_provided": 1
+    },
+    "request_id": "fe36e8aa-0815-4584-a9c8-51458626e763"
+  },
+  "stored_surface": "screen",
+  "passed": true,
+  "completed_at": "2026-11-13T01:32:24.422Z"
+}

@@ -1,0 +1,200 @@
+{
+  "captured_at": "2026-11-16T17:13:32.031Z",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 598,
+      "sha256": "80fb36c43eae933ab1e8a91c402abe50a8d511f7db86b72c5ac3280287891999"
+    },
+    {
+      "path": "assistant-byok-config.cjs",
+      "bytes": 3427,
+      "sha256": "fbaa605d6723f70ce3aa81ff2bb880a5b8e2deb1082982840dd39bb5a83d0c5b"
+    },
+    {
+      "path": "assistant-list-context.cjs",
+      "bytes": 5799,
+      "sha256": "1da810013dfba159596e0d8473044938dafadf4729f78b0fc6c48dfdee5ce293"
+    },
+    {
+      "path": "assistant-request-lifecycle.cjs",
+      "bytes": 1990,
+      "sha256": "b3bad5d2bce31ab143540be8fd93aab1d9e1e93a9f24bb33907772ea30ffe47f"
+    },
+    {
+      "path": "assistant-source-statistics.cjs",
+      "bytes": 9052,
+      "sha256": "f520342f2dbddb38fd91b72c6543cb4bb71e48d60440b02e105c90055640f918"
+    },
+    {
+      "path": "assistant-topic-pages.cjs",
+      "bytes": 6748,
+      "sha256": "fdc86600d1684007f0bba12bdcabc8b042d950022fb3bf7bb50aebb16378a864"
+    },
+    {
+      "path": "assistant-work-pages.cjs",
+      "bytes": 8330,
+      "sha256": "65cd6c1135cba0c096af4fbc081b5df5fd0ffbcec4bf5bd196b8b27fcc966e8c"
+    },
+    {
+      "path": "cover-cache.cjs",
+      "bytes": 3210,
+      "sha256": "c595f06ccd66d1845002aa8cc904586bf481030269276fe9b0d84222a28fcb03"
+    },
+    {
+      "path": "cover-disk-cache.cjs",
+      "bytes": 2897,
+      "sha256": "e040f70bfe67f5e21050bdc3affc9f017e0d2899a4eb9e264e2e82f9265449f4"
+    },
+    {
+      "path": "design-qa.md",
+      "bytes": 37561,
+      "sha256": "57ad84e4d2dbec21ac76092c55983b1cd61052ed52f10d0666d4e3d0a7edf08b"
+    },
+    {
+      "path": "open-studio.cjs",
+      "bytes": 5481,
+      "sha256": "fca4329a6166190d4fa5664057ab5b2f352c06cdf4b719c35142d9f148e18194"
+    },
+    {
+      "path": "pipeline-reader.cjs",
+      "bytes": 9462,
+      "sha256": "0430672349fe76e99226b5d4d2a81217d3c43640db7e4fd6cb5a910aaf20d828"
+    },
+    {
+      "path": "production-facts.cjs",
+      "bytes": 5405,
+      "sha256": "c92144511b9d370036be4ca1b463d99bb7d1db4b766836543237e6fd58e3fa47"
+    },
+    {
+      "path": "replit-read.cjs",
+      "bytes": 14671,
+      "sha256": "d11b1f1fb7b1cbef25b5f5ec7bd84230d48b8e3198804253ca4452c95d1dfa14"
+    },
+    {
+      "path": "sample-series.cjs",
+      "bytes": 3884,
+      "sha256": "a5efb13eca5c8ab2d5ca1fd306a06bb8f310a8939a3864949354a0611b3c55c9"
+    },
+    {
+      "path": "sampling-reader.cjs",
+      "bytes": 5233,
+      "sha256": "e6137bbd26dcd8988313407ec71894b5564b474fc4f900295523e6f7f2c8b877"
+    },
+    {
+      "path": "studio-assistant-byok.cjs",
+      "bytes": 4452,
+      "sha256": "ca348b9112967dab99315da7514e97f75a8e75e860aa2e08f9d94f1cfd9e45c6"
+    },
+    {
+      "path": "studio-assistant-remote.cjs",
+      "bytes": 2146,
+      "sha256": "14adc00d079015cb32222b5d1f7aeaad584f86381126d7394f72ae94c5a35adc"
+    },
+    {
+      "path": "studio-assistant-service.cjs",
+      "bytes": 43299,
+      "sha256": "9bc00786956072ae79d7a2db7e833dfedf6099668436551f72e5098ed65c8263"
+    },
+    {
+      "path": "studio-current-reader.cjs",
+      "bytes": 8880,
+      "sha256": "f5d46fa34b6355389525d25a4dd27cd615e119ddc450bd8b04b994d54b9b81e2"
+    },
+    {
+      "path": "studio-errors.cjs",
+      "bytes": 516,
+      "sha256": "8f5a22058610421d0d5e7208bd243bf72ab93b19a5d044cdeee9c0a388f09ca6"
+    },
+    {
+      "path": "studio-json-transport.cjs",
+      "bytes": 2569,
+      "sha256": "36f2bb35f1332a69f7a49a542bcad15e68a9b2ddef21b0ddaa11e7238f48b735"
+    },
+    {
+      "path": "studio-media.cjs",
+      "bytes": 7179,
+      "sha256": "888eb5c3bf32b8d2d9cef2cf6ce4466019fee373a7f6ba57aaef95aa522edf54"
+    },
+    {
+      "path": "studio-server.cjs",
+      "bytes": 14557,
+      "sha256": "c60396dcd428ee34f354b9b65ce0232ea7e953cb7f00ae3dbaee6e2c7a726dde"
+    },
+    {
+      "path": "topic-thumbnail.cjs",
+      "bytes": 3619,
+      "sha256": "c49a35bd83bb73f6d82bb203756b084b92559d43fee382c09627f66a339b9f12"
+    },
+    {
+      "path": "一键打开工作室.cmd",
+      "bytes": 90,
+      "sha256": "93aad4161e380b9dc6ef45211756591d4c17e139f2add56e41a36b934e62283a"
+    },
+    {
+      "path": "启动工作室只读.cjs",
+      "bytes": 3804,
+      "sha256": "25f1f3c7ab700c8a017147bec3bdc684bc26fe9f0da2eac16cfbe17b082e1d9d"
+    },
+    {
+      "path": "启动工作室只读.ps1",
+      "bytes": 749,
+      "sha256": "2d314d7222e14dc2c489147a18f60d632a013fa2a1fd8df1b31c1bb727d96b89"
+    },
+    {
+      "path": "安全保存并启动.cjs",
+      "bytes": 5343,
+      "sha256": "83e609354c7728b4aaa4f849d649504f59eb1cef75791323126953a95c3533a0"
+    },
+    {
+      "path": "实时只读接口契约.md",
+      "bytes": 3065,
+      "sha256": "688bd2dd831c56e1c288f84e4da56aa828d05df6d54c758932766564ee60d7e7"
+    },
+    {
+      "path": "当前接入与运行说明.md",
+      "bytes": 8052,
+      "sha256": "2bbf770b14874eb28de254cee527b72f795e262c0f53fdc19aabaf0e3f78ec03"
+    },
+    {
+      "path": "接入与部署方案.md",
+      "bytes": 5984,
+      "sha256": "e00538c77624b48181c262a5195316fd7b7ca5c94927dca01e902c4681a888c7"
+    },
+    {
+      "path": "dist/index.html",
+      "bytes": 47085,
+      "sha256": "6570ba18fac9f6cee70e48c2fdd8a2ab0d9bfb36b69fe353740501a31c2ec1fc"
+    },
+    {
+      "path": "dist/live-mode.js",
+      "bytes": 276378,
+      "sha256": "dbc5fd75f90d9d66d73871c9df18da865c5d7df839132003ceb8b249af8ad4ed"
+    },
+    {
+      "path": "dist/studio-model-settings.js",
+      "bytes": 14198,
+      "sha256": "0876921e9e38054d93c0a02fc358e0f18667094dd481030178ad65a59f3bdc4e"
+    },
+    {
+      "path": "dist/fann-3d.glb",
+      "bytes": 15425912,
+      "sha256": "0d3c516e1656973827d63f6101acc345e486d06d09d371562c1b57d8cc4a1063"
+    },
+    {
+      "path": "dist/fann-3d.js",
+      "bytes": 9828,
+      "sha256": "d4b8ab3e30c4dac892c271c65e958f96eb12eb65b06f9bc6de3e9f683ff3a869"
+    },
+    {
+      "path": "dist/fann-motion-controller.js",
+      "bytes": 6460,
+      "sha256": "7714e760e91ac97680feb85a27ff5c2346708ef0899f4bb655fd39c56237094a"
+    },
+    {
+      "path": "dist/fann-travel-timing.js",
+      "bytes": 3878,
+      "sha256": "90381a819526642eb54c530a561362fe06147d3110f228053962b667e9608db9"
+    }
+  ]
+}

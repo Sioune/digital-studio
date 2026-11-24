@@ -1,0 +1,26 @@
+{
+  "baseline": false,
+  "errors": [],
+  "selected": {
+    "id": "t_645655827833cc3205ca9e36",
+    "title": "OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告"
+  },
+  "answer": {
+    "request_id": "d77e0f58-5b48-46c2-b371-32b3ab514b39",
+    "text": "选题卡片\n标题：OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告\n当前状态：待处理 · 交付完成，待发布。\n制作关联：已关联 1 条制作记录；已知当前制作任务为 0，关联关系已确认，因此该选题不是“未关联待选”。\n补充：选题卡片提供“打开选题原页”入口，可点击下方卡片查看。",
+    "refs": [
+      {
+        "key": "topic:t_645655827833cc3205ca9e36",
+        "id": "t_645655827833cc3205ca9e36",
+        "title": "OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告",
+        "stage": "topics"
+      }
+    ]
+  },
+  "fann_images": 1,
+  "fann_cover": "/api/studio/cover/job_937888e2-8a6c-4e2e-b928-d71d28f76ab9/cover_4x3/e56919bcc38ed315de4cacd8e497364c67deda45c0d6f6c888233234d4afbfd0",
+  "screen_cover": "/api/studio/cover/job_937888e2-8a6c-4e2e-b928-d71d28f76ab9/cover_4x3/e56919bcc38ed315de4cacd8e497364c67deda45c0d6f6c888233234d4afbfd0",
+  "screen_cover_origin": "linked_video",
+  "observed_at": "2026-11-13T03:14:46.159Z",
+  "passed": true
+}

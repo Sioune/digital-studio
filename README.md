@@ -1,0 +1,89 @@
+# 数智化工作室 Digital Studio
+
+空间化的数字工作室：从全景进入工作区，在动态大屏上浏览真实任务，并通过 Fann 查询进度。项目包含原生网页、Node 本机服务、只读数据适配、DeepSeek BYOK、当前三维人物和后续人物接入所需资料。
+
+本仓库用于将当前项目交给 Grok bot 继续开发。用户已说明 Grok 一侧做好了新的 3D 人物，本次上传保留现有角色作为基线，不重新制作或自动替换新人物。
+
+## 从哪里开始
+
+1. 阅读 [Grok bot 接手说明](GROK_HANDOFF.md) 和 [Grok 转发指令](handoff/发给Grok-bot.md)。
+2. 代码在 [digital-studio-prototype](digital-studio-prototype/)；先读该目录的 [AGENTS.md](digital-studio-prototype/AGENTS.md)。
+3. Windows 原机双击 `digital-studio-prototype/一键打开工作室.cmd`，正常入口是 `http://127.0.0.1:18810/`。
+4. 换机器先按下方方法运行静态和接口框架，再由用户在目标机器配置自己的只读授权与模型服务。仓库不包含凭据。
+
+## 目录
+
+| 目录 | 内容 |
+| --- | --- |
+| `digital-studio-prototype/*.cjs` | 本机服务、来源读取、问答与配置 |
+| `digital-studio-prototype/dist/` | 正在维护的完整前端、Three.js、背景、头像和运行 GLB |
+| `digital-studio-prototype/tests/` | Node 与 Playwright 测试 |
+| `digital-studio-prototype/tools/` | 工作区几何检查等维护工具 |
+| `digital-studio-prototype/design/` | 已选择的设计图、交接资料、验收和历史制作脚本 |
+| `设计方案/` | 初期工作区效果图 |
+| `handoff/` | 本次交接状态、发布范围和验证记录 |
+
+`dist/` 是现有前端源文件，不是等待 React/Vite 重新构建的产物。不要为了运行本项目重搭前端框架。
+
+## 环境和运行
+
+现有原机使用 Node 24。仓库声明 Node 22 或以上作为接手目标，但其他版本和系统仍需实际验证。业务服务主要使用 Node 内建模块；Playwright 是开发测试依赖。图片压缩可选 Python 和 Pillow，缺失时保留来源原图。
+
+```sh
+cd digital-studio-prototype
+npm ci
+```
+
+Windows 原机使用已保存授权：
+
+```powershell
+$env:STUDIO_PORT='18810'
+node .\安全保存并启动.cjs start
+```
+
+没有原机授权的新环境，可以先启动服务框架：
+
+```powershell
+$env:STUDIO_PORT='18810'
+npm start
+```
+
+macOS 或 Linux：
+
+```sh
+STUDIO_PORT=18810 npm start
+```
+
+无来源授权时，实时数据会显示不可用或未配置，不代表没有任务。需要真实“怎么用好 AI”数据时，在目标机器的环境中配置 `STUDIO_READ_TOKEN` 再运行 `studio-server.cjs`。不要将令牌写进代码、Git、聊天或截图。
+
+Windows 原机的只读授权、中央调度授权和模型 Key 使用当前账号 DPAPI 保存，不能通过 Git 自动迁移。已有代码的跨平台模型凭据保存尚未完成：macOS/Linux 可先浏览和开发，但不能因此声称已有 Windows Key 或整个问答配置已迁移。
+
+低层 `npm start` 对应 `studio-server.cjs`，未显式设置 `STUDIO_PORT` 时默认端口为 8765；上述示例统一指定 18810。中央调度 reader 在 Windows 加密启动器中注入；通用入口未自动注入中央调度来源，接手见交接说明。
+
+## 测试
+
+```sh
+npm run test:core
+npx playwright install chromium
+npm run test:ui
+```
+
+测试脚本选择隔离数据与模拟模型，不调用真实付费服务。首次在新环境运行浏览器测试可能需要安装系统依赖。具体本次结果见 [发布与验证记录](handoff/发布与验证.md)，不要把历史用例数相加。
+
+## 当前业务边界
+
+- “怎么用好 AI”连接 `topicv.replit.app` 的选题、制作和流程只读来源；访问时重新取真实状态。
+- 中央调度已有独立场景、五屏 UI、区域几何与 `dispatch-read.cjs`，面向 `todocheck.replit.app` 项目簿。真实来源是否已配置和源站是否可用须重新检查，旧契约的“待实现”不能直接当成今天的状态。
+- Fann 基础统计和清单可直接由来源计算，复杂问题使用用户 BYOK。
+- 允许 Replit Agent 开发，禁止 Replit AI Integration，包括测试、代理、建议和自动回退。
+- 直接暂停、取消、分支优化和并回尚未形成已验证的执行链路。
+
+## 打包范围
+
+Git 中包含可继续开发的代码、测试、全部当前运行资源、关键参考图、可编辑 MPFB 候选源和交接证据。旧的 Python 环境、下载缓存、大模型权重、大量失败三维实验输出与重复压缩包不属于运行依赖，未上传；原机文件没有删除。详见 [发布范围](handoff/发布范围.md)。
+
+历史 DeepSeek 与 Mac 交接文档保留各自日期和局限，本次交接以 `GROK_HANDOFF.md` 与当前代码为准。上传 GitHub 不等于 Grok 已接收、完成新人物接入或发布部署。
+
+## 权利与来源
+
+本项目没有授予整体开源许可。仓库初始为私有开发交接用途。Three.js、MPFB、免费动作与其它第三方资源保留各自许可与来源记录；仅可按对应许可使用，见随文件附带的说明。运行 GLB 和生成背景保留为用户现有项目素材。

@@ -1,0 +1,29 @@
+{
+  "contract_version": "1.0",
+  "status": "proposed_for_mac_execution",
+  "character": "Fann",
+  "scope": "independent_candidate_only",
+  "target_device": {"chip": "Apple M4", "unified_memory_gb": 32, "macos": null},
+  "incremental_paid_services_allowed": false,
+  "replit_ai_integration_allowed": false,
+  "production_replacement_authorized": false,
+  "reference_priority": ["references/Fann-人物设计概念-v1.png", "references/Fann-三维建模参考-A姿-v1.png"],
+  "appearance_direction": "成年女性，半写实赛博工作室员工；深棕半束马尾、深蓝象牙白金边制服、克制青色发光细节",
+  "review_gates": ["appearance", "animation", "web_preview_and_handoff"],
+  "required_outputs": ["editable_blend", "runtime_glb", "appearance_review", "animation_review", "source_licenses", "model_contract"],
+  "runtime": {
+    "existing_three_revision": "183",
+    "gltf_up_axis": "Y",
+    "required_clip_names": ["Fann_Tech_Idle", "Fann_Tech_Walk_InPlace"],
+    "recommended_clip_names": ["Fann_Talk"],
+    "walk_mode": "in_place_for_external_translation",
+    "runtime_head_and_spine_mapping_required": true,
+    "face_controls_required": ["blink", "smile", "basic_visemes"],
+    "face_control_implementation": "morph_targets_or_documented_equivalent_face_rig",
+    "accurate_audio_lipsync_in_this_batch": false,
+    "movement_scope": "怎么用好AI所属工作区"
+  },
+  "suggested_budgets_not_measured": {"triangles": [50000, 100000], "texture_default_px": 2048, "runtime_file_target_mb": 25, "web_target_fps": 30, "initial_pixel_ratio_limit": 1.5},
+  "mac_validation": "pending",
+  "user_visual_approval": "pending"
+}

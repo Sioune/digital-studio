@@ -1,0 +1,10 @@
+{
+  "source_audit_at": "2026-11-13T09:48:14.854Z",
+  "status_url": "https://topicV.replit.app/api/v1/studio-read/status",
+  "expected_artifact_sha256": "3676fab2240782bf57bdb4018e1b92e686120f1bab468282bf8e4a4ead5accc8",
+  "agent_reported_targeted_tests": 28,
+  "agent_reported_build_succeeded": true,
+  "global_typecheck_unresolved": true,
+  "broader_smoke_library_http_status": 502,
+  "real_model_requests_for_verification": false
+}

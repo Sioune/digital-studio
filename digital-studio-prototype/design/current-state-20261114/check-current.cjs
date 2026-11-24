@@ -1,0 +1,14 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),{load}=require('../../安全保存并启动.cjs'),{createReplitReader}=require('../../replit-read.cjs'),{requestPage}=require('../../studio-json-transport.cjs');
+(async()=>{
+ let token=await load(),modelCalls=0;const reader=createReplitReader({token,askModel:()=>{modelCalls++;throw Error('model_forbidden_in_audit')}});
+ const results=await Promise.allSettled([reader(),requestPage('https://topicv.replit.app/api/v1/studio-read/status',token)]);token=null;
+ const report={checked_at:new Date().toISOString(),network_methods:['GET'],model_calls:modelCalls};
+ if(results[0].status==='fulfilled'){const s=results[0].value;report.sources=Object.fromEntries(['topics','production','pipeline'].map(k=>[k,{status:s[k+'_status'],observed_at:s[k+'_observed_at'],records:s[k+'_status']==='ok'?(k==='pipeline'?s.works:s[k]).length:null,...(k!=='pipeline'?{source_total:s[k+'_total']??null}:{})}]));if(s.production_status==='ok')report.production_current=s.production.filter(w=>(w.production_workspace?.sections||[w.production_workspace?.section]).includes('in_progress')).length;report.read_verified=['topics','production','pipeline'].every(k=>report.sources[k].status==='ok')}
+ else{report.read_verified=false;report.source_error=results[0].reason?.code||results[0].reason?.name||'unknown'}
+ if(results[1].status==='fulfilled'){const status=results[1].value,keys=['enabled','studio_ask_forwarding_enabled','manual_advice_enabled','automatic_advice_enabled','default_adapter_network_enabled','fallback_enabled'];report.replit_runtime={schema:status.schema,environment:status.runtime?.environment,version_id:status.runtime?.version_id,flags:Object.fromEntries(keys.map(k=>[k,status.replit_ai_integration?.[k]??null]))};report.replit_disabled_verified=status.schema==='topic-video-ai-runtime-status-v1'&&status.runtime?.environment==='published'&&keys.every(k=>status.replit_ai_integration?.[k]===false)}
+ else{report.replit_disabled_verified=false;report.replit_status_error=results[1].reason?.code||results[1].reason?.name||'unknown'}
+ const byok=await require('../../assistant-byok-config.cjs').store.status();report.local_config={configured:byok.configured,key_saved:byok.key_saved,provider:byok.provider,model:byok.model,transport:byok.transport};
+ const local=await Promise.allSettled(['/','/live-mode.js','/studio-model-settings.js','/api/studio/assistant/provider'].map(async uri=>({path:uri,status:(await fetch('http://127.0.0.1:18810'+uri,{signal:AbortSignal.timeout(5000)})).status})));report.local_routes=local.map((r,i)=>r.status==='fulfilled'?r.value:{path:['/','/live-mode.js','/studio-model-settings.js','/api/studio/assistant/provider'][i],error:r.reason?.name||'unknown'});
+ fs.writeFileSync(path.join(__dirname,'current-evidence.json'),JSON.stringify(report,null,2));console.log(JSON.stringify(report));
+})().catch(e=>{console.error('Current state audit incomplete: '+(e.code||e.name));process.exitCode=1});

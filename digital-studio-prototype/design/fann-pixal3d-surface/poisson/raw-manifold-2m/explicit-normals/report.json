@@ -1,0 +1,22 @@
+{
+  "source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\raw-manifold-2m\\surface.npz",
+  "source_sha256": "e9e026877b11026dd68b7cef071038b2410ab7f5fc75f482c8c4a96d89f63a88",
+  "vertices": 1726788,
+  "faces": 1999768,
+  "positions_moved": false,
+  "faces_or_vertex_ids_reordered": false,
+  "coincident_vertices_welded": false,
+  "vertex_normals_finite": true,
+  "zero_cancelled_normals_recovered_from_largest_incident_face": 1280,
+  "zero_length_normals": 0,
+  "unit_length_minimum": 0.9999999403953552,
+  "unit_length_maximum": 1.0,
+  "normal_strategy": "angle-weighted on canonical repaired split topology",
+  "normal_frame": "same decoder grid frame as vertices",
+  "glb_frame": "same Pixal (-x,y,-z) rotation for vertices and normals",
+  "npz": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\raw-manifold-2m\\explicit-normals\\surface.npz",
+  "npz_sha256": "99025d76c6b728f88f7bd8f40cd6dd0065d56b75bdc49512b043b4cff7d11493",
+  "glb": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\raw-manifold-2m\\explicit-normals\\Fann-raw-preserved-normals.glb",
+  "glb_sha256": "bb7586b815e9732ca7ed1f08ce834b0ec7038b553203b14e2d88584dc7901e85",
+  "glb_bytes": 65441136
+}

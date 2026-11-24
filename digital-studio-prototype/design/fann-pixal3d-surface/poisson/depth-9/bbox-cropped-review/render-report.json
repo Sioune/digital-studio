@@ -1,0 +1,30 @@
+{
+  "source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\depth-9\\bbox-cropped\\Fann-Poisson-surface.glb",
+  "source_sha256": "4e844ded97b5ce9fb23101044e657a75fbddea51d222ec74c067fdc6c69288cd",
+  "source_blender_bounds": [
+    [
+      -0.2679555118083954,
+      -0.0803774893283844,
+      -0.43965551257133484
+    ],
+    [
+      0.2685055732727051,
+      0.095613032579422,
+      0.4561489522457123
+    ]
+  ],
+  "normalized_review_height": 1,
+  "review_alignment_yaw_radians": 3.141592653589793,
+  "shading": "same neutral clay, Workbench studio light and cavity",
+  "textures_used": false,
+  "rendered_files": [
+    "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\depth-9\\bbox-cropped-review\\front.png",
+    "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\depth-9\\bbox-cropped-review\\threequarter.png",
+    "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\depth-9\\bbox-cropped-review\\side.png",
+    "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\depth-9\\bbox-cropped-review\\back.png",
+    "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\depth-9\\bbox-cropped-review\\face.png",
+    "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\depth-9\\bbox-cropped-review\\face-threequarter.png",
+    "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\depth-9\\bbox-cropped-review\\left-hand.png",
+    "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\depth-9\\bbox-cropped-review\\right-hand.png"
+  ]
+}

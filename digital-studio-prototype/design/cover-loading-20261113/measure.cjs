@@ -1,0 +1,21 @@
+'use strict';
+const {performance}=require('node:perf_hooks'),fs=require('node:fs'),path=require('node:path');
+const {chromium}=require('playwright'),{load}=require('../../安全保存并启动.cjs'),{createReplitReader}=require('../../replit-read.cjs'),{createStudioServer}=require('../../studio-server.cjs');
+const {createCoverCache,thumbnail}=require('../../cover-cache.cjs');
+const label=process.argv[2]||'baseline';if(!/^[a-z0-9-]+$/.test(label))throw Error('invalid report name');
+(async()=>{const started=performance.now(),at=()=>Math.round(performance.now()-started),loads=[],requests=[],images=new WeakMap(),report={label,loads,requests,errors:[],started_at:new Date().toISOString()};
+ const cache=createCoverCache({diskDir:label.startsWith('after-')?path.join(__dirname,'benchmark-cache'):undefined,transform:async image=>{const trace=images.get(image),t=at();const result=await thumbnail(image);if(trace){trace.transform_ms=at()-t;trace.display_bytes=result.body.length;trace.content_type=result.contentType}return result;}});
+ const measured={get:async(key,loader,...options)=>{const requested=at(),trace={key,requested_ms:requested};requests.push(trace);return cache.get(key,async()=>{trace.load_start_ms=at();trace.queue_ms=trace.load_start_ms-requested;loads.push(trace);try{const image=await loader();trace.load_ms=at()-trace.load_start_ms;trace.original_bytes=image.body.length;images.set(image,trace);return image}catch(e){trace.failure=e.code||e.name;throw e}},...options).then(image=>{trace.finished_ms=at();return image})}};
+ const reader=createReplitReader({token:await load(),coverCache:measured});let browser,server,p;
+ const save=()=>fs.writeFileSync(path.join(__dirname,label+'-report.json'),JSON.stringify(report,null,2));
+ try{server=createStudioServer({getSnapshot:reader});await new Promise(r=>server.listen(0,'127.0.0.1',r));report.base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch();p=await browser.newPage({viewport:{width:1600,height:1000}});p.on('pageerror',e=>report.errors.push(e.message));
+ await p.goto(report.base,{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready',null,{timeout:45000});report.ready_ms=at();
+ await p.locator('.screen-hit[data-stage="publish"]').click();await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready',null,{timeout:45000});report.focus_requested_ms=at();await p.locator('.zone-plaque[data-stage="publish"]').click();await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready',null,{timeout:45000});report.focus_ready_ms=at();
+ report.initial=await p.locator('.focus-grid img').evaluateAll(nodes=>nodes.map(n=>({url:n.getAttribute('src'),loaded:n.complete&&n.naturalWidth>0})));
+ try{await p.waitForFunction(()=>{const nodes=[...document.querySelectorAll('.focus-grid img')];return nodes.length>0&&nodes.every(n=>n.complete&&n.naturalWidth>0)},null,{timeout:45000});report.covers_ready_ms=at()}catch(e){report.cover_wait_error=e.name}
+ report.final=await p.locator('.focus-grid img').evaluateAll(nodes=>nodes.map(n=>({url:n.getAttribute('src'),loaded:n.complete&&n.naturalWidth>0})));
+ report.remaining_empty=await p.locator('.focus-grid .picture-empty').count();await p.screenshot({path:path.join(__dirname,label+'-desktop.png')});report.finished_at=new Date().toISOString();
+ report.summary={focus_to_all_covers_ms:report.covers_ready_ms?report.covers_ready_ms-report.focus_requested_ms:null,focus_to_data_ms:report.focus_ready_ms-report.focus_requested_ms,total_cover_requests:requests.length,actual_loads:loads.length,initial_loaded:report.initial.filter(n=>n.loaded).length,final_loaded:report.final.filter(n=>n.loaded).length,final_total:report.final.length,max_queue_ms:Math.max(0,...loads.map(r=>r.queue_ms||0)),network_total_ms:loads.reduce((n,r)=>n+(r.load_ms||0),0),transform_total_ms:loads.reduce((n,r)=>n+(r.transform_ms||0),0),original_bytes:loads.reduce((n,r)=>n+(r.original_bytes||0),0),display_bytes:loads.reduce((n,r)=>n+(r.display_bytes||0),0)};
+ console.log(JSON.stringify(report.summary));
+ }finally{save();await browser?.close();if(server){server.closeAllConnections();await new Promise(r=>server.close(r));}}
+})().catch(e=>{console.error(e);process.exitCode=1});

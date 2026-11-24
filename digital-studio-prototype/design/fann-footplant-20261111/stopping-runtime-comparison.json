@@ -1,0 +1,164 @@
+{
+  "measured_at": "2026-11-11T03:16:33.159Z",
+  "scope": "independent preview with current model and renderer; 2.2s equal CSS route duration, fixed tracked sole patches, stop settle and plant only; no ground-contact guarantee",
+  "interpretation": "Only matched_phase runs may be compared as paired evidence. Unmatched start phases make foot-displacement comparisons inconclusive.",
+  "runs": [
+    {
+      "stage": "topics",
+      "current": {
+        "samples": 14,
+        "start_phase": 0.23129328809982974,
+        "walk_phase_advance": 0.20620671190017026,
+        "perFoot": {
+          "Left": {
+            "max_x_px": 40.84510602113755,
+            "max_y_px": 3.756286205716492,
+            "first_world_y": 0.0008947555171895278
+          },
+          "Right": {
+            "max_x_px": 99.34507112505719,
+            "max_y_px": 38.90486780003931,
+            "first_world_y": 0.26775207730804845
+          }
+        }
+      },
+      "ik": {
+        "samples": 11,
+        "start_phase": 0.0720438430521555,
+        "walk_phase_advance": 0,
+        "perFoot": {
+          "Left": {
+            "max_x_px": 18.73303051181847,
+            "max_y_px": 1.1701159515806125,
+            "first_world_y": 0.010295765642432156
+          },
+          "Right": {
+            "max_x_px": 62.19691109403385,
+            "max_y_px": 10.271877460226165,
+            "first_world_y": 0.06695665962541443
+          }
+        }
+      },
+      "phase_distance": 0.15924944504767424,
+      "matched_phase": false
+    },
+    {
+      "stage": "analysis",
+      "current": {
+        "samples": 14,
+        "start_phase": 0.7383565193920338,
+        "walk_phase_advance": 0.19914348060796616,
+        "perFoot": {
+          "Left": {
+            "max_x_px": 86.07414852510817,
+            "max_y_px": 46.35954501720539,
+            "first_world_y": 0.34266046067774164
+          },
+          "Right": {
+            "max_x_px": 39.39113168912252,
+            "max_y_px": 2.6673084347270333,
+            "first_world_y": -0.000051137234766288964
+          }
+        }
+      },
+      "ik": {
+        "samples": 11,
+        "start_phase": 0.21675983324030668,
+        "walk_phase_advance": 0,
+        "perFoot": {
+          "Left": {
+            "max_x_px": 8.707699682489988,
+            "max_y_px": 2.3438753058091493,
+            "first_world_y": 0.000477518134385163
+          },
+          "Right": {
+            "max_x_px": 60.59413086337179,
+            "max_y_px": 33.18718659453805,
+            "first_world_y": 0.2633921461613122
+          }
+        }
+      },
+      "phase_distance": 0.47840331384827284,
+      "matched_phase": false
+    },
+    {
+      "stage": "production",
+      "current": {
+        "samples": 14,
+        "start_phase": 0.7124392201928123,
+        "walk_phase_advance": 0.22506077980718775,
+        "perFoot": {
+          "Left": {
+            "max_x_px": 95.76684125673785,
+            "max_y_px": 45.01388409617539,
+            "first_world_y": 0.33090514631433315
+          },
+          "Right": {
+            "max_x_px": 44.54813337722891,
+            "max_y_px": 3.1604523176965813,
+            "first_world_y": 0.0001082568892708943
+          }
+        }
+      },
+      "ik": {
+        "samples": 11,
+        "start_phase": 0.8254539019023808,
+        "walk_phase_advance": 0,
+        "perFoot": {
+          "Left": {
+            "max_x_px": 13.545756011066203,
+            "max_y_px": 29.238996708898327,
+            "first_world_y": 0.22152810237308912
+          },
+          "Right": {
+            "max_x_px": 22.76936184002227,
+            "max_y_px": 0.9078975542551859,
+            "first_world_y": 0.0007119173403227428
+          }
+        }
+      },
+      "phase_distance": 0.11301468170956852,
+      "matched_phase": false
+    },
+    {
+      "stage": "publish",
+      "current": {
+        "samples": 13,
+        "start_phase": 0.189431134813562,
+        "walk_phase_advance": 0.248068865186438,
+        "perFoot": {
+          "Left": {
+            "max_x_px": 49.18648710613411,
+            "max_y_px": 4.6337900081734915,
+            "first_world_y": 0.00015642967657446104
+          },
+          "Right": {
+            "max_x_px": 112.43021038257228,
+            "max_y_px": 29.192139055856188,
+            "first_world_y": 0.23591533579620705
+          }
+        }
+      },
+      "ik": {
+        "samples": 11,
+        "start_phase": 0.8967909028602161,
+        "walk_phase_advance": 0,
+        "perFoot": {
+          "Left": {
+            "max_x_px": 18.483684701454763,
+            "max_y_px": 10.739526937848268,
+            "first_world_y": 0.0804855631930187
+          },
+          "Right": {
+            "max_x_px": 35.14670543951081,
+            "max_y_px": 1.393773408801053,
+            "first_world_y": 0.0012778013876154563
+          }
+        }
+      },
+      "phase_distance": 0.2926402319533459,
+      "matched_phase": false
+    }
+  ],
+  "errors": []
+}

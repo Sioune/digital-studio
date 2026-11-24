@@ -1,0 +1,15 @@
+{
+  "source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-face-jaw-v2\\Fann-face-material-candidate.blend",
+  "boundary_vertices": 54,
+  "changed_vertices": 92,
+  "max_displacement": 0.003,
+  "fit_coefficients": [
+    -0.06710018652227014,
+    -0.0002827086781912344,
+    -0.0003494625298745259,
+    0.0019427131963399135,
+    5.7385547687302974e-05,
+    -0.002049733211649864
+  ],
+  "purpose": "isolated visual experiment; not production"
+}

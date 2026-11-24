@@ -1,0 +1,21 @@
+{
+  "renderer": "3d",
+  "modes": [
+    "turn",
+    "idle",
+    "start",
+    "walk",
+    "settle",
+    "plant",
+    "gesture",
+    "listen"
+  ],
+  "frames": 287,
+  "idleSamples": 112,
+  "walkSamples": 34,
+  "listenSamples": 50,
+  "finite": true,
+  "body": "真实只读 · 选题 365 条（未关联待选 338 · 已关联 27） · 当前制作 0 条（完成记录 27 条） · 作品 30 条 · 2026-11-12 21:50 北京时间",
+  "pauseStable": true,
+  "errors": []
+}

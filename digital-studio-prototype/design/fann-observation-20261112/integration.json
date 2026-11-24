@@ -1,0 +1,16 @@
+{
+  "applied_at": "2026-11-12T13:53:14.868Z",
+  "scope": "Upper-body observation only; model, route, stride and foot animation retained",
+  "changes": [
+    {
+      "name": "fann-motion-controller.js",
+      "before": "5a49d39c2dee6f493d46de3b86f5f97e7b829ddfb4ea6d851adf90a679b886f6",
+      "after": "7714e760e91ac97680feb85a27ff5c2346708ef0899f4bb655fd39c56237094a"
+    },
+    {
+      "name": "fann-3d.js",
+      "before": "3c297c4f9e2b39f1cff332eb93197486c7ffae8232aa148be004ea51888d2818",
+      "after": "d4b8ab3e30c4dac892c271c65e958f96eb12eb65b06f9bc6de3e9f683ff3a869"
+    }
+  ]
+}

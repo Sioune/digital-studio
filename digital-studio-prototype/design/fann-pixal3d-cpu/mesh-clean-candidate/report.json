@@ -1,0 +1,235 @@
+{
+  "source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-cpu\\output\\texture\\prepared-mesh.npz",
+  "source_sha256": "89e6dd9a9c1843c7d1bbcda11b4132f345cfbea9f2053344a65712e0f8fa4af4",
+  "source_backend": "fast_simplification 0.2.0 direct CPU QEM, confirmed by prepared-cache details",
+  "source_requested_face_budget": 250000,
+  "source_details": {
+    "raw": {
+      "vertices": 2968158,
+      "faces": 7017936
+    },
+    "uv_input_vertices": 230324,
+    "uv_input_faces": 922038,
+    "target_face_budget": 250000,
+    "degenerate_faces_removed": 0,
+    "tiny_fragment_faces_removed": 53869,
+    "tiny_fragments_removed": 49188,
+    "tiny_fragment_rule": "fewer than 8 faces and bbox diagonal < .0015 in normalized decoder frame",
+    "single_triangle_quad_hole_faces_added": 3909,
+    "official_cuda_cumesh_equivalence": "unverified; fast_simplification 0.2.0 CPU QEM and bounded small-hole repair"
+  },
+  "available_physical_gib_at_start": 8.295822143554688,
+  "degenerate_area_threshold": 5e-17,
+  "connected_components_removed": false,
+  "uv_or_texture_generation": false,
+  "stages": {
+    "original_prepared": {
+      "vertices": 230324,
+      "faces": 922038,
+      "canonical_duplicate_faces": 87690,
+      "degenerate_faces": 0,
+      "boundary_edges": 57788,
+      "nonmanifold_edges": 349326,
+      "two_face_winding_conflict_edges": 124464,
+      "winding_consistent": false,
+      "watertight": false,
+      "bounds": [
+        [
+          -0.2664036154747009,
+          -0.4380979835987091,
+          -0.07814746350049973
+        ],
+        [
+          0.2654682397842407,
+          0.45579981803894043,
+          0.09337854385375977
+        ]
+      ]
+    },
+    "deduplicated": {
+      "vertices": 230324,
+      "faces": 834348,
+      "canonical_duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "boundary_edges": 65845,
+      "nonmanifold_edges": 311063,
+      "two_face_winding_conflict_edges": 131357,
+      "winding_consistent": false,
+      "watertight": false,
+      "bounds": [
+        [
+          -0.2664036154747009,
+          -0.4380979835987091,
+          -0.07814746350049973
+        ],
+        [
+          0.2654682397842407,
+          0.45579981803894043,
+          0.09337854385375977
+        ]
+      ]
+    },
+    "normals_fixed": {
+      "vertices": 230324,
+      "faces": 834348,
+      "canonical_duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "boundary_edges": 65845,
+      "nonmanifold_edges": 311063,
+      "two_face_winding_conflict_edges": 1057,
+      "winding_consistent": false,
+      "watertight": false,
+      "bounds": [
+        [
+          -0.2664036154747009,
+          -0.4380979835987091,
+          -0.07814746350049973
+        ],
+        [
+          0.2654682397842407,
+          0.45579981803894043,
+          0.09337854385375977
+        ]
+      ]
+    },
+    "direct_qem_raw": {
+      "vertices": 88566,
+      "faces": 427999,
+      "canonical_duplicate_faces": 69884,
+      "degenerate_faces": 0,
+      "boundary_edges": 28403,
+      "nonmanifold_edges": 177902,
+      "two_face_winding_conflict_edges": 1630,
+      "winding_consistent": false,
+      "watertight": false,
+      "bounds": [
+        [
+          -0.2639001099352371,
+          -0.43825543769050135,
+          -0.07789726555347443
+        ],
+        [
+          0.2643038257406595,
+          0.4552965760231018,
+          0.09312136718294357
+        ]
+      ]
+    },
+    "direct_qem_cleaned": {
+      "vertices": 88566,
+      "faces": 358115,
+      "canonical_duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "boundary_edges": 35838,
+      "nonmanifold_edges": 157172,
+      "two_face_winding_conflict_edges": 86,
+      "winding_consistent": false,
+      "watertight": false,
+      "bounds": [
+        [
+          -0.2639001099352371,
+          -0.43825543769050135,
+          -0.07789726555347443
+        ],
+        [
+          0.2643038257406595,
+          0.4552965760231018,
+          0.09312136718294357
+        ]
+      ]
+    }
+  },
+  "cleanup_position_error": {
+    "metric": "bidirectional nearest-vertex distance in the normalized decoder frame",
+    "surface_hausdorff": "not measured; nearest vertices give an upper bound to target-surface distance",
+    "source_to_candidate": {
+      "samples": 230324,
+      "mean": 0.0,
+      "rms": 0.0,
+      "median": 0.0,
+      "p95": 0.0,
+      "p99": 0.0,
+      "maximum": 0.0
+    },
+    "candidate_to_source": {
+      "samples": 230324,
+      "mean": 0.0,
+      "rms": 0.0,
+      "median": 0.0,
+      "p95": 0.0,
+      "p99": 0.0,
+      "maximum": 0.0
+    }
+  },
+  "cleanup_files": {
+    "npz": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-cpu\\mesh-clean-candidate\\cleaned-prepared.npz",
+    "glb": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-cpu\\mesh-clean-candidate\\cleaned-prepared.glb",
+    "glb_frame": "original Pixal export rotation (-x,y,-z)",
+    "npz_sha256": "0af79dda63365091bb96fc28a2b94b8309a60d74749cfe9cf970246cc5b8a988",
+    "glb_sha256": "b1e1401128378ec6a00fbd314ca368aa1a7706ebebf35d3efcb699ba0ece4b19"
+  },
+  "qem": {
+    "requested_target_faces": 250000,
+    "aggressiveness": 7.0,
+    "preserve_border": false,
+    "calls": 1,
+    "actual_faces": 358115,
+    "target_reached": false,
+    "elapsed_seconds": 47.20299999997951,
+    "available_physical_gib_before": 9.071514129638672
+  },
+  "qem_position_error_from_cleaned": {
+    "metric": "bidirectional nearest-vertex distance in the normalized decoder frame",
+    "surface_hausdorff": "not measured; nearest vertices give an upper bound to target-surface distance",
+    "source_to_candidate": {
+      "samples": 230324,
+      "mean": 0.000915589262317872,
+      "rms": 0.0015828432578484412,
+      "median": 0.0007294996377889326,
+      "p95": 0.0022966252627256616,
+      "p99": 0.006744799605769975,
+      "maximum": 0.031581503750912655
+    },
+    "candidate_to_source": {
+      "samples": 88566,
+      "mean": 0.00027007321905706726,
+      "rms": 0.0004960777159800352,
+      "median": 0.0,
+      "p95": 0.0008844097784645732,
+      "p99": 0.0015745479681837365,
+      "maximum": 0.01403523547382953
+    }
+  },
+  "qem_position_error_from_original": {
+    "metric": "bidirectional nearest-vertex distance in the normalized decoder frame",
+    "surface_hausdorff": "not measured; nearest vertices give an upper bound to target-surface distance",
+    "source_to_candidate": {
+      "samples": 230324,
+      "mean": 0.000915589262317872,
+      "rms": 0.0015828432578484412,
+      "median": 0.0007294996377889326,
+      "p95": 0.0022966252627256616,
+      "p99": 0.006744799605769975,
+      "maximum": 0.031581503750912655
+    },
+    "candidate_to_source": {
+      "samples": 88566,
+      "mean": 0.00027007321905706726,
+      "rms": 0.0004960777159800352,
+      "median": 0.0,
+      "p95": 0.0008844097784645732,
+      "p99": 0.0015745479681837365,
+      "maximum": 0.01403523547382953
+    }
+  },
+  "qem_files": {
+    "npz": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-cpu\\mesh-clean-candidate\\cleaned-qem-250k.npz",
+    "glb": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-cpu\\mesh-clean-candidate\\cleaned-qem-250k.glb",
+    "glb_frame": "original Pixal export rotation (-x,y,-z)",
+    "npz_sha256": "2b5651316ebc7c8c1f29f8be1cc4605cb9a5cbe52c2415e64cafb0e18a17e0d2",
+    "glb_sha256": "7be547028f22d64613601d2499ad57d97ecd92451524fb10fbbcf834bb00f7bf"
+  },
+  "source_sha256_after": "89e6dd9a9c1843c7d1bbcda11b4132f345cfbea9f2053344a65712e0f8fa4af4",
+  "source_unchanged": true,
+  "elapsed_seconds": 107.28099999995902
+}

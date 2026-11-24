@@ -1,0 +1,131 @@
+{
+  "source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-rig\\candidate-v3-repaired\\Fann-Pixal3D-rig-candidate.glb",
+  "source_sha256": "7589b1961f306aed69ca3d974b6aebeec95fd6ebbc98a278a9241296c2bd1404",
+  "reference": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\Fann-\u4e09\u7ef4\u5efa\u6a21\u53c2\u8003-A\u59ff-v1.png",
+  "reference_sha256": "18fee4280e34fec7fac1cef286dbf2f25544e219820afeadb17e68923650138a",
+  "vertical_anchors_world_y_reference_pixel": [
+    [
+      0.825659,
+      230.0
+    ],
+    [
+      0.836215,
+      218.0
+    ],
+    [
+      0.844826,
+      207.0
+    ],
+    [
+      0.857604,
+      193.0
+    ],
+    [
+      0.869826,
+      173.0
+    ],
+    [
+      0.882048,
+      160.0
+    ],
+    [
+      0.887881,
+      151.0
+    ],
+    [
+      0.891215,
+      141.0
+    ],
+    [
+      0.894826,
+      132.0
+    ],
+    [
+      0.900104,
+      125.0
+    ],
+    [
+      0.912604,
+      110.0
+    ],
+    [
+      0.9245,
+      95.0
+    ],
+    [
+      0.9365,
+      75.0
+    ]
+  ],
+  "eye_centres_world_xy": [
+    [
+      -0.012495,
+      0.891215
+    ],
+    [
+      0.024171,
+      0.891215
+    ]
+  ],
+  "world_x_center": 0.005838000000000001,
+  "world_per_reference_pixel": 0.0007051153846153847,
+  "coordinate_frame": "glTF rest Y-up, front +Z; same world rest points as Blender x,-z,y",
+  "normal_texture": "input has none; no normal map added",
+  "materials": [
+    {
+      "material_index": 0,
+      "material": "Fann local source-skin forehead repair",
+      "base_image_index": 0,
+      "mr_image_index": 1,
+      "subset_triangles": 645,
+      "covered_pixels": 50807,
+      "nonzero_mask_pixels": 23529,
+      "near_full_mask_pixels": 20584,
+      "eye_covered_pixels": 174,
+      "maximum_mask": 0.996078431372549
+    },
+    {
+      "material_index": 1,
+      "material": "Material_0",
+      "base_image_index": 2,
+      "mr_image_index": 3,
+      "subset_triangles": 317669,
+      "covered_pixels": 192464,
+      "nonzero_mask_pixels": 14022,
+      "near_full_mask_pixels": 5141,
+      "eye_covered_pixels": 1435,
+      "maximum_mask": 0.996078431372549
+    },
+    {
+      "material_index": 2,
+      "material": "Fann source-boundary face-neck pinhole caps",
+      "base_image_index": 4,
+      "mr_image_index": 5,
+      "subset_triangles": 568,
+      "covered_pixels": 51571,
+      "nonzero_mask_pixels": 37357,
+      "near_full_mask_pixels": 18883,
+      "eye_covered_pixels": 4133,
+      "maximum_mask": 0.996078431372549
+    }
+  ],
+  "candidate": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-face-reference-v1\\candidate-v3\\Fann-reference-face.glb",
+  "elapsed_seconds": 39.0,
+  "image_replacement": {
+    "source_sha256": "7589b1961f306aed69ca3d974b6aebeec95fd6ebbc98a278a9241296c2bd1404",
+    "candidate_sha256": "20a5a637abbf29b5c248e024df70e21507df8a22d4c928198c0ec32eb0c68ce0",
+    "source_bytes": 168034668,
+    "candidate_bytes": 168503160,
+    "replaced_image_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "preserved_binary_views": 374,
+    "geometry_skin_animation_metadata_equal": true,
+    "other_binary_views_byte_identical": true
+  }
+}

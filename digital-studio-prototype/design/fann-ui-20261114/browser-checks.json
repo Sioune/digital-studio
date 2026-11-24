@@ -1,0 +1,52 @@
+{
+  "checked_at": "2026-11-14T11:56:23.506Z",
+  "real_read_only_topic_list_cards": 8,
+  "query_presence": "querying",
+  "query_scan_animation": "fannPortraitScan",
+  "query_signal_animation": "fannSignalBeat",
+  "mobile": {
+    "busy": "false",
+    "composerBottom": 817,
+    "dialog": {
+      "bottom": 832,
+      "height": 760,
+      "right": 380,
+      "width": 370,
+      "x": 10,
+      "y": 72
+    },
+    "horizontalOverflow": false,
+    "messageHeight": 443,
+    "shortcutsOverflow": false,
+    "taskCards": 8,
+    "viewport": {
+      "height": 844,
+      "width": 390
+    }
+  },
+  "short_viewport": {
+    "bottom": 380,
+    "draft": "界面检查草稿",
+    "expanded": "true",
+    "formBottom": 369,
+    "messagesHeight": 177,
+    "overflow": false,
+    "presence": "draft",
+    "right": 668,
+    "viewport": {
+      "height": 390,
+      "width": 700
+    },
+    "x": 16,
+    "y": 10
+  },
+  "draft_retained_after_reopen": true,
+  "viewport_reset": true,
+  "final_dialog": {
+    "height": 680,
+    "width": 440,
+    "x": 24,
+    "y": 16
+  },
+  "paid_model_test_performed": false
+}

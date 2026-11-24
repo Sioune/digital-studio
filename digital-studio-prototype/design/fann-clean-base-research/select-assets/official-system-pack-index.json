@@ -1,0 +1,4665 @@
+{
+  "source_url": "https://files2.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+  "source_page": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+  "retrieved_utc": "2026-11-11T01:40:19.810664+00:00",
+  "etag": "\"10bbb7ea-6160e7c0d7996\"",
+  "content_range": "bytes 280672213-280737769/280737770",
+  "central_directory_offset": 280682631,
+  "central_directory_bytes": 55117,
+  "entry_count": 517,
+  "entries": [
+    {
+      "name": "skins/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 0
+    },
+    {
+      "name": "skins/old_african_female/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 64
+    },
+    {
+      "name": "skins/old_african_female/old_african_female.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 362482686,
+      "compressed_bytes": 701,
+      "bytes": 1451,
+      "local_header_offset": 147
+    },
+    {
+      "name": "skins/old_african_female/old_african_female.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1232350995,
+      "compressed_bytes": 77357,
+      "bytes": 77565,
+      "local_header_offset": 955
+    },
+    {
+      "name": "skins/old_african_female/old_darkskinned_female_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3638138845,
+      "compressed_bytes": 4230025,
+      "bytes": 4229797,
+      "local_header_offset": 78419
+    },
+    {
+      "name": "skins/young_caucasian_male_special_suit/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 4308561
+    },
+    {
+      "name": "skins/young_caucasian_male_special_suit/young_caucasian_male_special_suit.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3155279864,
+      "compressed_bytes": 702,
+      "bytes": 1478,
+      "local_header_offset": 4308659
+    },
+    {
+      "name": "skins/young_caucasian_male_special_suit/young_caucasian_male_special_suit.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3510689071,
+      "compressed_bytes": 4360216,
+      "bytes": 4367336,
+      "local_header_offset": 4309498
+    },
+    {
+      "name": "skins/young_caucasian_male_special_suit/young_caucasian_male_special_suit.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3565972664,
+      "compressed_bytes": 83702,
+      "bytes": 83891,
+      "local_header_offset": 8669849
+    },
+    {
+      "name": "skins/young_african_male/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 8753688
+    },
+    {
+      "name": "skins/young_african_male/young_african_male.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3692868255,
+      "compressed_bytes": 78504,
+      "bytes": 78682,
+      "local_header_offset": 8753771
+    },
+    {
+      "name": "skins/young_african_male/young_darkskinned_male_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 46561097,
+      "compressed_bytes": 2972845,
+      "bytes": 2976491,
+      "local_header_offset": 8832382
+    },
+    {
+      "name": "skins/young_african_male/young_african_male.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1630516004,
+      "compressed_bytes": 697,
+      "bytes": 1453,
+      "local_header_offset": 11805344
+    },
+    {
+      "name": "skins/middleage_asian_male/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 11806148
+    },
+    {
+      "name": "skins/middleage_asian_male/middleage_asian_male.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3453719841,
+      "compressed_bytes": 80258,
+      "bytes": 80426,
+      "local_header_offset": 11806233
+    },
+    {
+      "name": "skins/middleage_asian_male/middleage_asian_male.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 496763690,
+      "compressed_bytes": 704,
+      "bytes": 1463,
+      "local_header_offset": 11886602
+    },
+    {
+      "name": "skins/middleage_asian_male/middleage_lightskinned_male_diffuse2.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 838396536,
+      "compressed_bytes": 3726706,
+      "bytes": 3730636,
+      "local_header_offset": 11887417
+    },
+    {
+      "name": "skins/middleage_asian_female/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 15614248
+    },
+    {
+      "name": "skins/middleage_asian_female/middleage_asian_female.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1008398091,
+      "compressed_bytes": 705,
+      "bytes": 1468,
+      "local_header_offset": 15614335
+    },
+    {
+      "name": "skins/middleage_asian_female/middleage_asian_female.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 958698140,
+      "compressed_bytes": 80279,
+      "bytes": 80500,
+      "local_header_offset": 15615155
+    },
+    {
+      "name": "skins/middleage_asian_female/middleage_lightskinned_female_diffuse2.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3755238026,
+      "compressed_bytes": 3808476,
+      "bytes": 3810424,
+      "local_header_offset": 15695549
+    },
+    {
+      "name": "skins/toon01/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 19504154
+    },
+    {
+      "name": "skins/toon01/toon01.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 716282430,
+      "compressed_bytes": 86649,
+      "bytes": 86805,
+      "local_header_offset": 19504225
+    },
+    {
+      "name": "skins/toon01/toon01.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 558299961,
+      "compressed_bytes": 582,
+      "bytes": 1155,
+      "local_header_offset": 19590957
+    },
+    {
+      "name": "skins/young_caucasian_female2/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 19591622
+    },
+    {
+      "name": "skins/young_caucasian_female2/young_caucasian_female2.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3328465107,
+      "compressed_bytes": 706,
+      "bytes": 1465,
+      "local_header_offset": 19591710
+    },
+    {
+      "name": "skins/young_caucasian_female2/young_lightskinned_female_diffuse2.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4100891070,
+      "compressed_bytes": 3724586,
+      "bytes": 3724137,
+      "local_header_offset": 19592533
+    },
+    {
+      "name": "skins/young_caucasian_female2/young_caucasian_female2.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 352899353,
+      "compressed_bytes": 77405,
+      "bytes": 77592,
+      "local_header_offset": 23317245
+    },
+    {
+      "name": "skins/young_caucasian_male/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 23394767
+    },
+    {
+      "name": "skins/young_caucasian_male/young_lightskinned_male_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3877881233,
+      "compressed_bytes": 3690012,
+      "bytes": 3693828,
+      "local_header_offset": 23394852
+    },
+    {
+      "name": "skins/young_caucasian_male/young_caucasian_male.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3637313905,
+      "compressed_bytes": 78826,
+      "bytes": 79031,
+      "local_header_offset": 27084984
+    },
+    {
+      "name": "skins/young_caucasian_male/young_caucasian_male.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3700994220,
+      "compressed_bytes": 703,
+      "bytes": 1462,
+      "local_header_offset": 27163921
+    },
+    {
+      "name": "skins/young_african_female/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 27164735
+    },
+    {
+      "name": "skins/young_african_female/young_african_female.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3612064657,
+      "compressed_bytes": 73926,
+      "bytes": 74156,
+      "local_header_offset": 27164820
+    },
+    {
+      "name": "skins/young_african_female/young_african_female.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1132314784,
+      "compressed_bytes": 699,
+      "bytes": 1457,
+      "local_header_offset": 27238857
+    },
+    {
+      "name": "skins/young_african_female/young_darkskinned_female_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4033131569,
+      "compressed_bytes": 4427955,
+      "bytes": 4427634,
+      "local_header_offset": 27239667
+    },
+    {
+      "name": "skins/young_asian_female/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 31667743
+    },
+    {
+      "name": "skins/young_asian_female/young_asian_female.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2611449671,
+      "compressed_bytes": 708,
+      "bytes": 1459,
+      "local_header_offset": 31667826
+    },
+    {
+      "name": "skins/young_asian_female/young_asian_female.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1833457619,
+      "compressed_bytes": 78823,
+      "bytes": 79011,
+      "local_header_offset": 31668641
+    },
+    {
+      "name": "skins/young_asian_female/young_lightskinned_female_diffuse3.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1036941696,
+      "compressed_bytes": 3884836,
+      "bytes": 3884420,
+      "local_header_offset": 31747571
+    },
+    {
+      "name": "skins/young_caucasian_male2/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 35632528
+    },
+    {
+      "name": "skins/young_caucasian_male2/young_lightskinned_male_diffuse2.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 873875478,
+      "compressed_bytes": 3591956,
+      "bytes": 3595270,
+      "local_header_offset": 35632614
+    },
+    {
+      "name": "skins/young_caucasian_male2/young_caucasian_male2.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1807412325,
+      "compressed_bytes": 705,
+      "bytes": 1464,
+      "local_header_offset": 39224692
+    },
+    {
+      "name": "skins/young_caucasian_male2/young_caucasian_male2.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2065204233,
+      "compressed_bytes": 80967,
+      "bytes": 81183,
+      "local_header_offset": 39225510
+    },
+    {
+      "name": "skins/old_asian_male/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 39306590
+    },
+    {
+      "name": "skins/old_asian_male/old_lightskinned_male_diffuse2.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1638043283,
+      "compressed_bytes": 4480595,
+      "bytes": 4485072,
+      "local_header_offset": 39306669
+    },
+    {
+      "name": "skins/old_asian_male/old_asian_male.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1973869747,
+      "compressed_bytes": 691,
+      "bytes": 1442,
+      "local_header_offset": 43787377
+    },
+    {
+      "name": "skins/old_asian_male/old_asian_male.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1094521683,
+      "compressed_bytes": 80267,
+      "bytes": 80465,
+      "local_header_offset": 43788167
+    },
+    {
+      "name": "skins/middleage_caucasian_male/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 43868533
+    },
+    {
+      "name": "skins/middleage_caucasian_male/middleage_lightskinned_male_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1696652457,
+      "compressed_bytes": 3664897,
+      "bytes": 3668589,
+      "local_header_offset": 43868622
+    },
+    {
+      "name": "skins/middleage_caucasian_male/middleage_caucasian_male.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1668187375,
+      "compressed_bytes": 81110,
+      "bytes": 81315,
+      "local_header_offset": 47533647
+    },
+    {
+      "name": "skins/middleage_caucasian_male/middleage_caucasian_male.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1610347184,
+      "compressed_bytes": 707,
+      "bytes": 1469,
+      "local_header_offset": 47614876
+    },
+    {
+      "name": "skins/middleage_african_female/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 47615702
+    },
+    {
+      "name": "skins/middleage_african_female/middleage_african_female.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 721788679,
+      "compressed_bytes": 709,
+      "bytes": 1472,
+      "local_header_offset": 47615791
+    },
+    {
+      "name": "skins/middleage_african_female/middleage_african_female.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1643353565,
+      "compressed_bytes": 75890,
+      "bytes": 76080,
+      "local_header_offset": 47616619
+    },
+    {
+      "name": "skins/middleage_african_female/middleage_darkskinned_female_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3555675380,
+      "compressed_bytes": 4197913,
+      "bytes": 4197671,
+      "local_header_offset": 47692628
+    },
+    {
+      "name": "skins/middleage_african_male/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 51890670
+    },
+    {
+      "name": "skins/middleage_african_male/middleage_darkskinned_male_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2480227115,
+      "compressed_bytes": 3043083,
+      "bytes": 3046762,
+      "local_header_offset": 51890757
+    },
+    {
+      "name": "skins/middleage_african_male/middleage_african_male.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3527728748,
+      "compressed_bytes": 79098,
+      "bytes": 79294,
+      "local_header_offset": 54933965
+    },
+    {
+      "name": "skins/middleage_african_male/middleage_african_male.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 978018252,
+      "compressed_bytes": 704,
+      "bytes": 1465,
+      "local_header_offset": 55013178
+    },
+    {
+      "name": "skins/young_asian_male/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 55013997
+    },
+    {
+      "name": "skins/young_asian_male/young_asian_male.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 307453584,
+      "compressed_bytes": 700,
+      "bytes": 1452,
+      "local_header_offset": 55014078
+    },
+    {
+      "name": "skins/young_asian_male/young_asian_male.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1171952585,
+      "compressed_bytes": 79134,
+      "bytes": 79327,
+      "local_header_offset": 55014881
+    },
+    {
+      "name": "skins/young_asian_male/young_lightskinned_male_diffuse3.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4054467912,
+      "compressed_bytes": 3589718,
+      "bytes": 3593099,
+      "local_header_offset": 55094118
+    },
+    {
+      "name": "skins/young_caucasian_female/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 58683953
+    },
+    {
+      "name": "skins/young_caucasian_female/young_caucasian_female.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3841631335,
+      "compressed_bytes": 704,
+      "bytes": 1464,
+      "local_header_offset": 58684040
+    },
+    {
+      "name": "skins/young_caucasian_female/young_caucasian_female.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1358742407,
+      "compressed_bytes": 78139,
+      "bytes": 78304,
+      "local_header_offset": 58684859
+    },
+    {
+      "name": "skins/young_caucasian_female/young_lightskinned_female_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4200317813,
+      "compressed_bytes": 4391823,
+      "bytes": 4391156,
+      "local_header_offset": 58763113
+    },
+    {
+      "name": "skins/old_african_male/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 63155060
+    },
+    {
+      "name": "skins/old_african_male/old_african_male.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4136821656,
+      "compressed_bytes": 692,
+      "bytes": 1444,
+      "local_header_offset": 63155141
+    },
+    {
+      "name": "skins/old_african_male/old_african_male.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3934577092,
+      "compressed_bytes": 81751,
+      "bytes": 81929,
+      "local_header_offset": 63155936
+    },
+    {
+      "name": "skins/old_african_male/old_darkskinned_male_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3850412548,
+      "compressed_bytes": 3332979,
+      "bytes": 3336963,
+      "local_header_offset": 63237790
+    },
+    {
+      "name": "skins/old_asian_female/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 66570882
+    },
+    {
+      "name": "skins/old_asian_female/old_asian_female.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3287969479,
+      "compressed_bytes": 81708,
+      "bytes": 81888,
+      "local_header_offset": 66570963
+    },
+    {
+      "name": "skins/old_asian_female/old_asian_female.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1457906505,
+      "compressed_bytes": 700,
+      "bytes": 1450,
+      "local_header_offset": 66652774
+    },
+    {
+      "name": "skins/old_asian_female/old_lightskinned_female_diffuse2.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3997556989,
+      "compressed_bytes": 4762680,
+      "bytes": 4766265,
+      "local_header_offset": 66653577
+    },
+    {
+      "name": "skins/old_caucasian_male/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 71416374
+    },
+    {
+      "name": "skins/old_caucasian_male/old_caucasian_male.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2599349581,
+      "compressed_bytes": 694,
+      "bytes": 1449,
+      "local_header_offset": 71416457
+    },
+    {
+      "name": "skins/old_caucasian_male/old_caucasian_male.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3057781355,
+      "compressed_bytes": 82571,
+      "bytes": 82772,
+      "local_header_offset": 71417258
+    },
+    {
+      "name": "skins/old_caucasian_male/old_lightskinned_male_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3588778234,
+      "compressed_bytes": 4301174,
+      "bytes": 4306141,
+      "local_header_offset": 71499936
+    },
+    {
+      "name": "skins/old_caucasian_female/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 75801226
+    },
+    {
+      "name": "skins/old_caucasian_female/old_caucasian_female.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3142111380,
+      "compressed_bytes": 702,
+      "bytes": 1457,
+      "local_header_offset": 75801311
+    },
+    {
+      "name": "skins/old_caucasian_female/old_lightskinned_female_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1090924874,
+      "compressed_bytes": 4712799,
+      "bytes": 4716109,
+      "local_header_offset": 75802124
+    },
+    {
+      "name": "skins/old_caucasian_female/old_caucasian_female.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 874619657,
+      "compressed_bytes": 81484,
+      "bytes": 81695,
+      "local_header_offset": 80515043
+    },
+    {
+      "name": "skins/young_caucasian_female_special_suit/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 80596638
+    },
+    {
+      "name": "skins/young_caucasian_female_special_suit/young_caucasian_female_special_suit.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1439400016,
+      "compressed_bytes": 3680862,
+      "bytes": 3680870,
+      "local_header_offset": 80596738
+    },
+    {
+      "name": "skins/young_caucasian_female_special_suit/young_caucasian_female_special_suit.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2769665698,
+      "compressed_bytes": 706,
+      "bytes": 1482,
+      "local_header_offset": 84277739
+    },
+    {
+      "name": "skins/young_caucasian_female_special_suit/young_caucasian_female_special_suit.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2276381441,
+      "compressed_bytes": 81040,
+      "bytes": 81249,
+      "local_header_offset": 84278586
+    },
+    {
+      "name": "skins/middleage_caucasian_female/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 84359767
+    },
+    {
+      "name": "skins/middleage_caucasian_female/middleage_caucasian_female.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 402249784,
+      "compressed_bytes": 705,
+      "bytes": 1475,
+      "local_header_offset": 84359858
+    },
+    {
+      "name": "skins/middleage_caucasian_female/middleage_caucasian_female.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 395605633,
+      "compressed_bytes": 78280,
+      "bytes": 78480,
+      "local_header_offset": 84360686
+    },
+    {
+      "name": "skins/middleage_caucasian_female/middleage_lightskinned_female_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2790367363,
+      "compressed_bytes": 4364342,
+      "bytes": 4363877,
+      "local_header_offset": 84439089
+    },
+    {
+      "name": "clothes/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 88803563
+    },
+    {
+      "name": "clothes/fedora_cocked/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 88803629
+    },
+    {
+      "name": "clothes/fedora_cocked/fedora_cocked.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1668466799,
+      "compressed_bytes": 31078,
+      "bytes": 32211,
+      "local_header_offset": 88803709
+    },
+    {
+      "name": "clothes/fedora_cocked/fedora.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3806338656,
+      "compressed_bytes": 626,
+      "bytes": 1394,
+      "local_header_offset": 88834886
+    },
+    {
+      "name": "clothes/fedora_cocked/fedora_cocked.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4117532766,
+      "compressed_bytes": 17213,
+      "bytes": 47872,
+      "local_header_offset": 88835604
+    },
+    {
+      "name": "clothes/fedora_cocked/fedora_normal.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 426949067,
+      "compressed_bytes": 158135,
+      "bytes": 158434,
+      "local_header_offset": 88852914
+    },
+    {
+      "name": "clothes/fedora_cocked/fedora_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4052577069,
+      "compressed_bytes": 7397906,
+      "bytes": 7418240,
+      "local_header_offset": 89011146
+    },
+    {
+      "name": "clothes/fedora_cocked/fedora_cocked.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 236863602,
+      "compressed_bytes": 15704,
+      "bytes": 43504,
+      "local_header_offset": 96409150
+    },
+    {
+      "name": "clothes/shoes04/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 96424953
+    },
+    {
+      "name": "clothes/shoes04/shoes04.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3670231585,
+      "compressed_bytes": 37631,
+      "bytes": 136910,
+      "local_header_offset": 96425027
+    },
+    {
+      "name": "clothes/shoes04/shoes04.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 701270514,
+      "compressed_bytes": 556,
+      "bytes": 1161,
+      "local_header_offset": 96462743
+    },
+    {
+      "name": "clothes/shoes04/shoes04_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3279831801,
+      "compressed_bytes": 712627,
+      "bytes": 714208,
+      "local_header_offset": 96463386
+    },
+    {
+      "name": "clothes/shoes04/shoes04_normal.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2886314582,
+      "compressed_bytes": 875242,
+      "bytes": 875473,
+      "local_header_offset": 97176106
+    },
+    {
+      "name": "clothes/shoes04/shoes04.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1075237117,
+      "compressed_bytes": 36498,
+      "bytes": 37350,
+      "local_header_offset": 98051440
+    },
+    {
+      "name": "clothes/shoes04/shoes04.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1636472158,
+      "compressed_bytes": 37559,
+      "bytes": 119049,
+      "local_header_offset": 98088025
+    },
+    {
+      "name": "clothes/shoes04/shoes04.mhw",
+      "flags": 0,
+      "method": 8,
+      "crc32": 296084277,
+      "compressed_bytes": 25130,
+      "bytes": 324727,
+      "local_header_offset": 98125671
+    },
+    {
+      "name": "clothes/male_casualsuit04/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 98150886
+    },
+    {
+      "name": "clothes/male_casualsuit04/male_casualsuit04_normal.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2574698187,
+      "compressed_bytes": 6053909,
+      "bytes": 6112410,
+      "local_header_offset": 98150970
+    },
+    {
+      "name": "clothes/male_casualsuit04/male_casualsuit04.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3653453128,
+      "compressed_bytes": 32258,
+      "bytes": 32838,
+      "local_header_offset": 104204991
+    },
+    {
+      "name": "clothes/male_casualsuit04/male_casualsuit04.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3011514520,
+      "compressed_bytes": 43117,
+      "bytes": 133848,
+      "local_header_offset": 104237356
+    },
+    {
+      "name": "clothes/male_casualsuit04/male_casualsuit04_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4293878042,
+      "compressed_bytes": 2732840,
+      "bytes": 2742499,
+      "local_header_offset": 104280578
+    },
+    {
+      "name": "clothes/male_casualsuit04/male_casualsuit04.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 445502132,
+      "compressed_bytes": 42767,
+      "bytes": 116682,
+      "local_header_offset": 107013531
+    },
+    {
+      "name": "clothes/male_casualsuit04/male_casualsuit04_ao.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3790923144,
+      "compressed_bytes": 1740944,
+      "bytes": 1755179,
+      "local_header_offset": 107056405
+    },
+    {
+      "name": "clothes/male_casualsuit04/male_casualsuit04.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2803299573,
+      "compressed_bytes": 634,
+      "bytes": 1396,
+      "local_header_offset": 108797457
+    },
+    {
+      "name": "clothes/shoes05/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 108798198
+    },
+    {
+      "name": "clothes/shoes05/shoes05.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3097651551,
+      "compressed_bytes": 586,
+      "bytes": 1184,
+      "local_header_offset": 108798272
+    },
+    {
+      "name": "clothes/shoes05/shoes05_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3090551316,
+      "compressed_bytes": 1289694,
+      "bytes": 1291907,
+      "local_header_offset": 108798945
+    },
+    {
+      "name": "clothes/shoes05/shoes05.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 943065774,
+      "compressed_bytes": 40368,
+      "bytes": 41218,
+      "local_header_offset": 110088732
+    },
+    {
+      "name": "clothes/shoes05/shoes05.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2216852263,
+      "compressed_bytes": 34275,
+      "bytes": 125457,
+      "local_header_offset": 110129187
+    },
+    {
+      "name": "clothes/shoes05/shoes05.mhw",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4105285752,
+      "compressed_bytes": 24109,
+      "bytes": 309023,
+      "local_header_offset": 110163547
+    },
+    {
+      "name": "clothes/shoes05/shoes05.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2509739001,
+      "compressed_bytes": 25723,
+      "bytes": 110217,
+      "local_header_offset": 110187741
+    },
+    {
+      "name": "clothes/male_casualsuit02/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 110213551
+    },
+    {
+      "name": "clothes/male_casualsuit02/male_casualsuit02.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 174530685,
+      "compressed_bytes": 55662,
+      "bytes": 145975,
+      "local_header_offset": 110213635
+    },
+    {
+      "name": "clothes/male_casualsuit02/male_casualsuit02_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2001058449,
+      "compressed_bytes": 3090328,
+      "bytes": 3094130,
+      "local_header_offset": 110269404
+    },
+    {
+      "name": "clothes/male_casualsuit02/male_casualsuit02.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3411520198,
+      "compressed_bytes": 633,
+      "bytes": 1396,
+      "local_header_offset": 113359845
+    },
+    {
+      "name": "clothes/male_casualsuit02/male_casualsuit02.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3361211900,
+      "compressed_bytes": 37451,
+      "bytes": 37906,
+      "local_header_offset": 113360585
+    },
+    {
+      "name": "clothes/male_casualsuit02/male_casualsuit02_normal.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4091670083,
+      "compressed_bytes": 5977953,
+      "bytes": 6036834,
+      "local_header_offset": 113398143
+    },
+    {
+      "name": "clothes/male_casualsuit02/male_casualsuit02_ao.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1764437252,
+      "compressed_bytes": 717238,
+      "bytes": 722980,
+      "local_header_offset": 119376208
+    },
+    {
+      "name": "clothes/male_casualsuit02/male_casualsuit02.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 551146716,
+      "compressed_bytes": 53781,
+      "bytes": 170324,
+      "local_header_offset": 120093554
+    },
+    {
+      "name": "clothes/female_casualsuit02/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 120147440
+    },
+    {
+      "name": "clothes/female_casualsuit02/female_casualsuit02_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4094072370,
+      "compressed_bytes": 4338517,
+      "bytes": 4340869,
+      "local_header_offset": 120147526
+    },
+    {
+      "name": "clothes/female_casualsuit02/female_casualsuit02.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3235179234,
+      "compressed_bytes": 634,
+      "bytes": 1404,
+      "local_header_offset": 124486160
+    },
+    {
+      "name": "clothes/female_casualsuit02/female_casualsuit02_ao.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 300827945,
+      "compressed_bytes": 1638936,
+      "bytes": 1653679,
+      "local_header_offset": 124486905
+    },
+    {
+      "name": "clothes/female_casualsuit02/female_casualsuit02.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3364082086,
+      "compressed_bytes": 68634,
+      "bytes": 196616,
+      "local_header_offset": 126125953
+    },
+    {
+      "name": "clothes/female_casualsuit02/female_casualsuit02.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4097673938,
+      "compressed_bytes": 52031,
+      "bytes": 52518,
+      "local_header_offset": 126194698
+    },
+    {
+      "name": "clothes/female_casualsuit02/female_casualsuit02.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 823093151,
+      "compressed_bytes": 77272,
+      "bytes": 231599,
+      "local_header_offset": 126246840
+    },
+    {
+      "name": "clothes/female_casualsuit02/female_casualsuit02_normal.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1083141493,
+      "compressed_bytes": 1589189,
+      "bytes": 1646961,
+      "local_header_offset": 126324221
+    },
+    {
+      "name": "clothes/male_casualsuit05/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 127913526
+    },
+    {
+      "name": "clothes/male_casualsuit05/male_casualsuit05.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2252518676,
+      "compressed_bytes": 78965,
+      "bytes": 217422,
+      "local_header_offset": 127913610
+    },
+    {
+      "name": "clothes/male_casualsuit05/male_casualsuit05.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1176120487,
+      "compressed_bytes": 38934,
+      "bytes": 39378,
+      "local_header_offset": 127992682
+    },
+    {
+      "name": "clothes/male_casualsuit05/male_casualsuit05.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3999338722,
+      "compressed_bytes": 634,
+      "bytes": 1396,
+      "local_header_offset": 128031723
+    },
+    {
+      "name": "clothes/male_casualsuit05/male_casualsuit05_ao.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2593096803,
+      "compressed_bytes": 1710818,
+      "bytes": 1724222,
+      "local_header_offset": 128032464
+    },
+    {
+      "name": "clothes/male_casualsuit05/male_casualsuit05.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1720704342,
+      "compressed_bytes": 85137,
+      "bytes": 261223,
+      "local_header_offset": 129743390
+    },
+    {
+      "name": "clothes/male_casualsuit05/male_casualsuit05_normal.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 432793936,
+      "compressed_bytes": 9260982,
+      "bytes": 9295328,
+      "local_header_offset": 129828632
+    },
+    {
+      "name": "clothes/male_casualsuit05/male_casualsuit05_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1407251684,
+      "compressed_bytes": 3336906,
+      "bytes": 3345738,
+      "local_header_offset": 139089726
+    },
+    {
+      "name": "clothes/male_worksuit01/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 142426745
+    },
+    {
+      "name": "clothes/male_worksuit01/male_worksuit01.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1808471650,
+      "compressed_bytes": 99631,
+      "bytes": 302272,
+      "local_header_offset": 142426827
+    },
+    {
+      "name": "clothes/male_worksuit01/male_worksuit01.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 30244783,
+      "compressed_bytes": 33376,
+      "bytes": 33917,
+      "local_header_offset": 142526559
+    },
+    {
+      "name": "clothes/male_worksuit01/male_worksuit01_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 815248123,
+      "compressed_bytes": 3223344,
+      "bytes": 3230491,
+      "local_header_offset": 142560038
+    },
+    {
+      "name": "clothes/male_worksuit01/male_worksuit01_normal.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 174419622,
+      "compressed_bytes": 7339643,
+      "bytes": 7345267,
+      "local_header_offset": 145783491
+    },
+    {
+      "name": "clothes/male_worksuit01/male_worksuit01.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 234616583,
+      "compressed_bytes": 633,
+      "bytes": 1389,
+      "local_header_offset": 153123242
+    },
+    {
+      "name": "clothes/male_worksuit01/male_worksuit01.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3882980729,
+      "compressed_bytes": 93877,
+      "bytes": 254911,
+      "local_header_offset": 153123978
+    },
+    {
+      "name": "clothes/male_worksuit01/male_worksuit01_ao.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4203406661,
+      "compressed_bytes": 1203092,
+      "bytes": 1205288,
+      "local_header_offset": 153217958
+    },
+    {
+      "name": "clothes/male_casualsuit03/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 154421154
+    },
+    {
+      "name": "clothes/male_casualsuit03/male_casualsuit03.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2924299459,
+      "compressed_bytes": 66669,
+      "bytes": 200956,
+      "local_header_offset": 154421238
+    },
+    {
+      "name": "clothes/male_casualsuit03/male_casualsuit03_normal.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 767038205,
+      "compressed_bytes": 9574331,
+      "bytes": 9610278,
+      "local_header_offset": 154488012
+    },
+    {
+      "name": "clothes/male_casualsuit03/male_casualsuit03_ao.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3757387731,
+      "compressed_bytes": 2202083,
+      "bytes": 2214964,
+      "local_header_offset": 164062455
+    },
+    {
+      "name": "clothes/male_casualsuit03/male_casualsuit03_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3895519840,
+      "compressed_bytes": 3435986,
+      "bytes": 3439064,
+      "local_header_offset": 166264646
+    },
+    {
+      "name": "clothes/male_casualsuit03/male_casualsuit03.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 77636317,
+      "compressed_bytes": 65267,
+      "bytes": 170546,
+      "local_header_offset": 169700745
+    },
+    {
+      "name": "clothes/male_casualsuit03/male_casualsuit03.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3021046204,
+      "compressed_bytes": 40108,
+      "bytes": 40578,
+      "local_header_offset": 169766119
+    },
+    {
+      "name": "clothes/male_casualsuit03/male_casualsuit03.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2183155409,
+      "compressed_bytes": 634,
+      "bytes": 1396,
+      "local_header_offset": 169806334
+    },
+    {
+      "name": "clothes/shoes01/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 169807075
+    },
+    {
+      "name": "clothes/shoes01/shoes01.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2593371472,
+      "compressed_bytes": 37561,
+      "bytes": 119049,
+      "local_header_offset": 169807149
+    },
+    {
+      "name": "clothes/shoes01/shoes01_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1358859260,
+      "compressed_bytes": 1331187,
+      "bytes": 1335772,
+      "local_header_offset": 169844797
+    },
+    {
+      "name": "clothes/shoes01/shoes01.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1584507340,
+      "compressed_bytes": 39421,
+      "bytes": 40319,
+      "local_header_offset": 171176077
+    },
+    {
+      "name": "clothes/shoes01/shoes01_normal.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2886314582,
+      "compressed_bytes": 875242,
+      "bytes": 875473,
+      "local_header_offset": 171215585
+    },
+    {
+      "name": "clothes/shoes01/shoes01.mhw",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2251781883,
+      "compressed_bytes": 25130,
+      "bytes": 324727,
+      "local_header_offset": 172090919
+    },
+    {
+      "name": "clothes/shoes01/shoes01.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2108331996,
+      "compressed_bytes": 556,
+      "bytes": 1161,
+      "local_header_offset": 172116134
+    },
+    {
+      "name": "clothes/shoes01/shoes01.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3670231585,
+      "compressed_bytes": 37631,
+      "bytes": 136910,
+      "local_header_offset": 172116777
+    },
+    {
+      "name": "clothes/male_casualsuit06/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 172154493
+    },
+    {
+      "name": "clothes/male_casualsuit06/male_casualsuit06.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1884205869,
+      "compressed_bytes": 31116,
+      "bytes": 31691,
+      "local_header_offset": 172154577
+    },
+    {
+      "name": "clothes/male_casualsuit06/male_casualsuit06.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1430387989,
+      "compressed_bytes": 100775,
+      "bytes": 300507,
+      "local_header_offset": 172185800
+    },
+    {
+      "name": "clothes/male_casualsuit06/male_casualsuit06.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 905526491,
+      "compressed_bytes": 634,
+      "bytes": 1396,
+      "local_header_offset": 172286680
+    },
+    {
+      "name": "clothes/male_casualsuit06/male_casualsuit06_ao.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2266728294,
+      "compressed_bytes": 1648980,
+      "bytes": 1663549,
+      "local_header_offset": 172287421
+    },
+    {
+      "name": "clothes/male_casualsuit06/male_casualsuit06.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2795156865,
+      "compressed_bytes": 96135,
+      "bytes": 252642,
+      "local_header_offset": 173936509
+    },
+    {
+      "name": "clothes/male_casualsuit06/male_casualsuit06_normal.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2342105782,
+      "compressed_bytes": 2227595,
+      "bytes": 2235477,
+      "local_header_offset": 174032751
+    },
+    {
+      "name": "clothes/male_casualsuit06/male_casualsuit06_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2093751095,
+      "compressed_bytes": 1913786,
+      "bytes": 1923464,
+      "local_header_offset": 176260458
+    },
+    {
+      "name": "clothes/shoes03/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 178174357
+    },
+    {
+      "name": "clothes/shoes03/shoes03_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1661654646,
+      "compressed_bytes": 305551,
+      "bytes": 309009,
+      "local_header_offset": 178174431
+    },
+    {
+      "name": "clothes/shoes03/shoes03.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3946716184,
+      "compressed_bytes": 49614,
+      "bytes": 177420,
+      "local_header_offset": 178480075
+    },
+    {
+      "name": "clothes/shoes03/shoes03.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1802490664,
+      "compressed_bytes": 36927,
+      "bytes": 37720,
+      "local_header_offset": 178529774
+    },
+    {
+      "name": "clothes/shoes03/shoes03.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3925036976,
+      "compressed_bytes": 583,
+      "bytes": 1184,
+      "local_header_offset": 178566788
+    },
+    {
+      "name": "clothes/shoes03/shoes03.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 52689514,
+      "compressed_bytes": 48615,
+      "bytes": 152873,
+      "local_header_offset": 178567458
+    },
+    {
+      "name": "clothes/shoes03/shoes03.mhw",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1372449671,
+      "compressed_bytes": 31210,
+      "bytes": 410069,
+      "local_header_offset": 178616160
+    },
+    {
+      "name": "clothes/shoes06/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 178647455
+    },
+    {
+      "name": "clothes/shoes06/shoes06_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 250619018,
+      "compressed_bytes": 1461229,
+      "bytes": 1463398,
+      "local_header_offset": 178647529
+    },
+    {
+      "name": "clothes/shoes06/shoes06.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2216852263,
+      "compressed_bytes": 34275,
+      "bytes": 125457,
+      "local_header_offset": 180108851
+    },
+    {
+      "name": "clothes/shoes06/shoes06.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3098026132,
+      "compressed_bytes": 25724,
+      "bytes": 110217,
+      "local_header_offset": 180143211
+    },
+    {
+      "name": "clothes/shoes06/shoes06.mhw",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1277193792,
+      "compressed_bytes": 24109,
+      "bytes": 309023,
+      "local_header_offset": 180169022
+    },
+    {
+      "name": "clothes/shoes06/shoes06.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3475129723,
+      "compressed_bytes": 587,
+      "bytes": 1184,
+      "local_header_offset": 180193216
+    },
+    {
+      "name": "clothes/shoes06/shoes06.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 267152693,
+      "compressed_bytes": 42429,
+      "bytes": 43267,
+      "local_header_offset": 180193890
+    },
+    {
+      "name": "clothes/fedora01/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 180236406
+    },
+    {
+      "name": "clothes/fedora01/fedora01.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1634099031,
+      "compressed_bytes": 26357,
+      "bytes": 27659,
+      "local_header_offset": 180236481
+    },
+    {
+      "name": "clothes/fedora01/fedora.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4092796116,
+      "compressed_bytes": 16808,
+      "bytes": 47959,
+      "local_header_offset": 180262927
+    },
+    {
+      "name": "clothes/fedora01/fedora01.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3726713095,
+      "compressed_bytes": 15642,
+      "bytes": 43570,
+      "local_header_offset": 180279820
+    },
+    {
+      "name": "clothes/fedora01/fedora.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3806338656,
+      "compressed_bytes": 626,
+      "bytes": 1394,
+      "local_header_offset": 180295551
+    },
+    {
+      "name": "clothes/fedora01/fedora_normal.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 426949067,
+      "compressed_bytes": 158135,
+      "bytes": 158434,
+      "local_header_offset": 180296264
+    },
+    {
+      "name": "clothes/fedora01/fedora_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4052577069,
+      "compressed_bytes": 7397906,
+      "bytes": 7418240,
+      "local_header_offset": 180454491
+    },
+    {
+      "name": "clothes/female_sportsuit01/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 187852490
+    },
+    {
+      "name": "clothes/female_sportsuit01/female_sportsuit01_ao.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 19214649,
+      "compressed_bytes": 1676641,
+      "bytes": 1692805,
+      "local_header_offset": 187852575
+    },
+    {
+      "name": "clothes/female_sportsuit01/female_sportsuit01.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 705537371,
+      "compressed_bytes": 46737,
+      "bytes": 124049,
+      "local_header_offset": 189529326
+    },
+    {
+      "name": "clothes/female_sportsuit01/female_sportsuit01.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4026609872,
+      "compressed_bytes": 24995,
+      "bytes": 25816,
+      "local_header_offset": 189576172
+    },
+    {
+      "name": "clothes/female_sportsuit01/female_sportsuit01.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1583660822,
+      "compressed_bytes": 633,
+      "bytes": 1400,
+      "local_header_offset": 189601276
+    },
+    {
+      "name": "clothes/female_sportsuit01/female_sportsuit01_normal.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2473053535,
+      "compressed_bytes": 249312,
+      "bytes": 250945,
+      "local_header_offset": 189602018
+    },
+    {
+      "name": "clothes/female_sportsuit01/female_sportsuit01_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3136450980,
+      "compressed_bytes": 1386038,
+      "bytes": 1396429,
+      "local_header_offset": 189851444
+    },
+    {
+      "name": "clothes/female_sportsuit01/female_sportsuit01.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4230774976,
+      "compressed_bytes": 48797,
+      "bytes": 142064,
+      "local_header_offset": 191237597
+    },
+    {
+      "name": "clothes/female_casualsuit01/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 191286501
+    },
+    {
+      "name": "clothes/female_casualsuit01/female_casualsuit01.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2006717902,
+      "compressed_bytes": 634,
+      "bytes": 1404,
+      "local_header_offset": 191286587
+    },
+    {
+      "name": "clothes/female_casualsuit01/female_casualsuit01_ao.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 572552312,
+      "compressed_bytes": 2140214,
+      "bytes": 2153148,
+      "local_header_offset": 191287332
+    },
+    {
+      "name": "clothes/female_casualsuit01/female_casualsuit01_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1193788078,
+      "compressed_bytes": 3013925,
+      "bytes": 3019656,
+      "local_header_offset": 193427658
+    },
+    {
+      "name": "clothes/female_casualsuit01/female_casualsuit01.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3244128014,
+      "compressed_bytes": 30658,
+      "bytes": 31184,
+      "local_header_offset": 196441700
+    },
+    {
+      "name": "clothes/female_casualsuit01/female_casualsuit01.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2690004820,
+      "compressed_bytes": 56690,
+      "bytes": 150568,
+      "local_header_offset": 196472469
+    },
+    {
+      "name": "clothes/female_casualsuit01/female_casualsuit01.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 35850351,
+      "compressed_bytes": 59617,
+      "bytes": 175427,
+      "local_header_offset": 196529270
+    },
+    {
+      "name": "clothes/female_casualsuit01/female_casualsuit01_normal.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2202741439,
+      "compressed_bytes": 5682822,
+      "bytes": 5744103,
+      "local_header_offset": 196588996
+    },
+    {
+      "name": "clothes/male_elegantsuit01/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 202271934
+    },
+    {
+      "name": "clothes/male_elegantsuit01/male_elegantsuit01.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 787640814,
+      "compressed_bytes": 183353,
+      "bytes": 515810,
+      "local_header_offset": 202272019
+    },
+    {
+      "name": "clothes/male_elegantsuit01/male_elegantsuit01.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2589661317,
+      "compressed_bytes": 36222,
+      "bytes": 36659,
+      "local_header_offset": 202455481
+    },
+    {
+      "name": "clothes/male_elegantsuit01/male_elegantsuit01.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3063319230,
+      "compressed_bytes": 614,
+      "bytes": 1293,
+      "local_header_offset": 202491812
+    },
+    {
+      "name": "clothes/male_elegantsuit01/male_elegantsuit01_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4009366799,
+      "compressed_bytes": 1924154,
+      "bytes": 1945326,
+      "local_header_offset": 202492535
+    },
+    {
+      "name": "clothes/male_elegantsuit01/male_elegantsuit01.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1818109989,
+      "compressed_bytes": 210399,
+      "bytes": 633330,
+      "local_header_offset": 204416804
+    },
+    {
+      "name": "clothes/shoes02/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 204627310
+    },
+    {
+      "name": "clothes/shoes02/shoes02.mhw",
+      "flags": 0,
+      "method": 8,
+      "crc32": 915652513,
+      "compressed_bytes": 24109,
+      "bytes": 309023,
+      "local_header_offset": 204627384
+    },
+    {
+      "name": "clothes/shoes02/shoes02.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 673359169,
+      "compressed_bytes": 25726,
+      "bytes": 110217,
+      "local_header_offset": 204651578
+    },
+    {
+      "name": "clothes/shoes02/shoes02.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2061358347,
+      "compressed_bytes": 586,
+      "bytes": 1184,
+      "local_header_offset": 204677391
+    },
+    {
+      "name": "clothes/shoes02/shoes02_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1554810037,
+      "compressed_bytes": 1280653,
+      "bytes": 1282057,
+      "local_header_offset": 204678064
+    },
+    {
+      "name": "clothes/shoes02/shoes02.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2216852263,
+      "compressed_bytes": 34275,
+      "bytes": 125457,
+      "local_header_offset": 205958810
+    },
+    {
+      "name": "clothes/shoes02/shoes02.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1330282783,
+      "compressed_bytes": 43142,
+      "bytes": 43978,
+      "local_header_offset": 205993170
+    },
+    {
+      "name": "clothes/male_casualsuit01/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 206036399
+    },
+    {
+      "name": "clothes/male_casualsuit01/male_casualsuit01_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1944317385,
+      "compressed_bytes": 5525333,
+      "bytes": 5531728,
+      "local_header_offset": 206036483
+    },
+    {
+      "name": "clothes/male_casualsuit01/male_casualsuit01_normal.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2536398508,
+      "compressed_bytes": 1729674,
+      "bytes": 1738660,
+      "local_header_offset": 211561929
+    },
+    {
+      "name": "clothes/male_casualsuit01/male_casualsuit01.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 862194220,
+      "compressed_bytes": 38960,
+      "bytes": 39401,
+      "local_header_offset": 213291715
+    },
+    {
+      "name": "clothes/male_casualsuit01/male_casualsuit01.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3594465301,
+      "compressed_bytes": 606,
+      "bytes": 1345,
+      "local_header_offset": 213330782
+    },
+    {
+      "name": "clothes/male_casualsuit01/male_casualsuit01.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1274658053,
+      "compressed_bytes": 199174,
+      "bytes": 570419,
+      "local_header_offset": 213331495
+    },
+    {
+      "name": "clothes/male_casualsuit01/male_casualsuit01_ao.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1769256326,
+      "compressed_bytes": 753676,
+      "bytes": 785596,
+      "local_header_offset": 213530776
+    },
+    {
+      "name": "clothes/male_casualsuit01/male_casualsuit01.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3427442410,
+      "compressed_bytes": 232791,
+      "bytes": 699545,
+      "local_header_offset": 214284560
+    },
+    {
+      "name": "clothes/female_elegantsuit01/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 214517456
+    },
+    {
+      "name": "clothes/female_elegantsuit01/female_elegantsuit01_ao.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1831575123,
+      "compressed_bytes": 1342328,
+      "bytes": 1350953,
+      "local_header_offset": 214517543
+    },
+    {
+      "name": "clothes/female_elegantsuit01/female_elegantsuit01.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 106340989,
+      "compressed_bytes": 633,
+      "bytes": 1408,
+      "local_header_offset": 215859985
+    },
+    {
+      "name": "clothes/female_elegantsuit01/female_elegantsuit01_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2681533733,
+      "compressed_bytes": 1969155,
+      "bytes": 1996561,
+      "local_header_offset": 215860731
+    },
+    {
+      "name": "clothes/female_elegantsuit01/female_elegantsuit01.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1507628047,
+      "compressed_bytes": 58815,
+      "bytes": 174924,
+      "local_header_offset": 217830005
+    },
+    {
+      "name": "clothes/female_elegantsuit01/female_elegantsuit01_normal.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2636163386,
+      "compressed_bytes": 1523337,
+      "bytes": 1549042,
+      "local_header_offset": 217888931
+    },
+    {
+      "name": "clothes/female_elegantsuit01/female_elegantsuit01.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 992726805,
+      "compressed_bytes": 49463,
+      "bytes": 50008,
+      "local_header_offset": 219412386
+    },
+    {
+      "name": "clothes/female_elegantsuit01/female_elegantsuit01.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2294046375,
+      "compressed_bytes": 55164,
+      "bytes": 151008,
+      "local_header_offset": 219461962
+    },
+    {
+      "name": "teeth/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 219517239
+    },
+    {
+      "name": "teeth/teeth_shape02/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 219517303
+    },
+    {
+      "name": "teeth/teeth_shape02/teeth_shape02.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3257802842,
+      "compressed_bytes": 51284,
+      "bytes": 52201,
+      "local_header_offset": 219517381
+    },
+    {
+      "name": "teeth/teeth_shape02/teeth_shape02.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1185555739,
+      "compressed_bytes": 70038,
+      "bytes": 263309,
+      "local_header_offset": 219568762
+    },
+    {
+      "name": "teeth/teeth_shape02/teeth.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 100449754,
+      "compressed_bytes": 531,
+      "bytes": 1086,
+      "local_header_offset": 219638897
+    },
+    {
+      "name": "teeth/teeth_shape02/teeth.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3203849251,
+      "compressed_bytes": 1791924,
+      "bytes": 1799930,
+      "local_header_offset": 219639517
+    },
+    {
+      "name": "teeth/teeth_shape02/teeth_shape02.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3723682601,
+      "compressed_bytes": 92273,
+      "bytes": 313139,
+      "local_header_offset": 221431528
+    },
+    {
+      "name": "teeth/teeth_shape01/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 221523896
+    },
+    {
+      "name": "teeth/teeth_shape01/teeth_shape01.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1826561848,
+      "compressed_bytes": 69652,
+      "bytes": 263298,
+      "local_header_offset": 221523974
+    },
+    {
+      "name": "teeth/teeth_shape01/teeth_shape01.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 520472396,
+      "compressed_bytes": 92330,
+      "bytes": 313110,
+      "local_header_offset": 221593723
+    },
+    {
+      "name": "teeth/teeth_shape01/teeth.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 100449754,
+      "compressed_bytes": 531,
+      "bytes": 1086,
+      "local_header_offset": 221686148
+    },
+    {
+      "name": "teeth/teeth_shape01/teeth.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3203849251,
+      "compressed_bytes": 1791924,
+      "bytes": 1799930,
+      "local_header_offset": 221686768
+    },
+    {
+      "name": "teeth/teeth_shape01/teeth_shape01.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1584282058,
+      "compressed_bytes": 49489,
+      "bytes": 50417,
+      "local_header_offset": 223478779
+    },
+    {
+      "name": "teeth/teeth_base/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 223528365
+    },
+    {
+      "name": "teeth/teeth_base/teeth_base.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1512583142,
+      "compressed_bytes": 92301,
+      "bytes": 313110,
+      "local_header_offset": 223528440
+    },
+    {
+      "name": "teeth/teeth_base/teeth_base.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3551084828,
+      "compressed_bytes": 69749,
+      "bytes": 263220,
+      "local_header_offset": 223620830
+    },
+    {
+      "name": "teeth/teeth_base/teeth.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 100449754,
+      "compressed_bytes": 531,
+      "bytes": 1086,
+      "local_header_offset": 223690670
+    },
+    {
+      "name": "teeth/teeth_base/teeth.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3203849251,
+      "compressed_bytes": 1791924,
+      "bytes": 1799930,
+      "local_header_offset": 223691287
+    },
+    {
+      "name": "teeth/teeth_base/teeth_base.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4274912837,
+      "compressed_bytes": 49218,
+      "bytes": 50147,
+      "local_header_offset": 225483295
+    },
+    {
+      "name": "teeth/teeth_shape05/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 225532604
+    },
+    {
+      "name": "teeth/teeth_shape05/teeth_shape05.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3070520012,
+      "compressed_bytes": 49464,
+      "bytes": 50387,
+      "local_header_offset": 225532682
+    },
+    {
+      "name": "teeth/teeth_shape05/teeth_shape05.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3280737063,
+      "compressed_bytes": 69725,
+      "bytes": 263247,
+      "local_header_offset": 225582243
+    },
+    {
+      "name": "teeth/teeth_shape05/teeth.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 100449754,
+      "compressed_bytes": 531,
+      "bytes": 1086,
+      "local_header_offset": 225652065
+    },
+    {
+      "name": "teeth/teeth_shape05/teeth_shape05.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3704522104,
+      "compressed_bytes": 92301,
+      "bytes": 313110,
+      "local_header_offset": 225652685
+    },
+    {
+      "name": "teeth/teeth_shape05/teeth.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3203849251,
+      "compressed_bytes": 1791924,
+      "bytes": 1799930,
+      "local_header_offset": 225745081
+    },
+    {
+      "name": "teeth/teeth_shape03/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 227537092
+    },
+    {
+      "name": "teeth/teeth_shape03/teeth_shape03.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2638441920,
+      "compressed_bytes": 49437,
+      "bytes": 50360,
+      "local_header_offset": 227537170
+    },
+    {
+      "name": "teeth/teeth_shape03/teeth_shape03.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3861268418,
+      "compressed_bytes": 69727,
+      "bytes": 263281,
+      "local_header_offset": 227586704
+    },
+    {
+      "name": "teeth/teeth_shape03/teeth.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 100449754,
+      "compressed_bytes": 531,
+      "bytes": 1086,
+      "local_header_offset": 227656528
+    },
+    {
+      "name": "teeth/teeth_shape03/teeth.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3203849251,
+      "compressed_bytes": 1791924,
+      "bytes": 1799930,
+      "local_header_offset": 227657148
+    },
+    {
+      "name": "teeth/teeth_shape03/teeth_shape03.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1132097518,
+      "compressed_bytes": 92339,
+      "bytes": 313140,
+      "local_header_offset": 229449159
+    },
+    {
+      "name": "teeth/teeth_shape04/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 229541593
+    },
+    {
+      "name": "teeth/teeth_shape04/teeth_shape04.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 609873413,
+      "compressed_bytes": 50121,
+      "bytes": 51052,
+      "local_header_offset": 229541671
+    },
+    {
+      "name": "teeth/teeth_shape04/teeth_shape04.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 534064301,
+      "compressed_bytes": 69771,
+      "bytes": 263244,
+      "local_header_offset": 229591889
+    },
+    {
+      "name": "teeth/teeth_shape04/teeth.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 100449754,
+      "compressed_bytes": 531,
+      "bytes": 1086,
+      "local_header_offset": 229661757
+    },
+    {
+      "name": "teeth/teeth_shape04/teeth.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3203849251,
+      "compressed_bytes": 1791924,
+      "bytes": 1799930,
+      "local_header_offset": 229662377
+    },
+    {
+      "name": "teeth/teeth_shape04/teeth_shape04.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2989701648,
+      "compressed_bytes": 92315,
+      "bytes": 313110,
+      "local_header_offset": 231454388
+    },
+    {
+      "name": "eyelashes/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 231546798
+    },
+    {
+      "name": "eyelashes/eyelashes01/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 231546866
+    },
+    {
+      "name": "eyelashes/eyelashes01/eyelashes01.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3313467970,
+      "compressed_bytes": 6080,
+      "bytes": 18832,
+      "local_header_offset": 231546946
+    },
+    {
+      "name": "eyelashes/eyelashes01/eyelashes01.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1539840392,
+      "compressed_bytes": 952,
+      "bytes": 2265,
+      "local_header_offset": 231553121
+    },
+    {
+      "name": "eyelashes/eyelashes01/eyelashes01.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3377491695,
+      "compressed_bytes": 90109,
+      "bytes": 91600,
+      "local_header_offset": 231554170
+    },
+    {
+      "name": "eyelashes/eyelashes01/eyelashes01.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2384260682,
+      "compressed_bytes": 553,
+      "bytes": 1074,
+      "local_header_offset": 231644374
+    },
+    {
+      "name": "eyelashes/eyelashes01/eyelashes01.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 358608292,
+      "compressed_bytes": 140570,
+      "bytes": 140641,
+      "local_header_offset": 231645024
+    },
+    {
+      "name": "eyelashes/eyelashes03/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 231785691
+    },
+    {
+      "name": "eyelashes/eyelashes03/eyelashes03.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2769989502,
+      "compressed_bytes": 131286,
+      "bytes": 132260,
+      "local_header_offset": 231785771
+    },
+    {
+      "name": "eyelashes/eyelashes03/eyelashes03.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4063858750,
+      "compressed_bytes": 553,
+      "bytes": 1074,
+      "local_header_offset": 231917152
+    },
+    {
+      "name": "eyelashes/eyelashes03/eyelashes03.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 273115817,
+      "compressed_bytes": 141160,
+      "bytes": 141232,
+      "local_header_offset": 231917802
+    },
+    {
+      "name": "eyelashes/eyelashes03/eyelashes03.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1132462806,
+      "compressed_bytes": 2341,
+      "bytes": 8191,
+      "local_header_offset": 232059059
+    },
+    {
+      "name": "eyelashes/eyelashes03/eyelashes03.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2219387812,
+      "compressed_bytes": 6092,
+      "bytes": 18836,
+      "local_header_offset": 232061497
+    },
+    {
+      "name": "eyelashes/eyelashes02/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 232067684
+    },
+    {
+      "name": "eyelashes/eyelashes02/eyelashes02.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3626087033,
+      "compressed_bytes": 131313,
+      "bytes": 132278,
+      "local_header_offset": 232067764
+    },
+    {
+      "name": "eyelashes/eyelashes02/eyelashes02.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 883024161,
+      "compressed_bytes": 2093,
+      "bytes": 6717,
+      "local_header_offset": 232199172
+    },
+    {
+      "name": "eyelashes/eyelashes02/eyelashes02.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 102009175,
+      "compressed_bytes": 140911,
+      "bytes": 140984,
+      "local_header_offset": 232201362
+    },
+    {
+      "name": "eyelashes/eyelashes02/eyelashes02.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3425382148,
+      "compressed_bytes": 553,
+      "bytes": 1074,
+      "local_header_offset": 232342370
+    },
+    {
+      "name": "eyelashes/eyelashes02/eyelashes02.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2604345619,
+      "compressed_bytes": 6079,
+      "bytes": 18832,
+      "local_header_offset": 232343020
+    },
+    {
+      "name": "eyelashes/eyelashes04/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 232349194
+    },
+    {
+      "name": "eyelashes/eyelashes04/eyelashes04.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1463446781,
+      "compressed_bytes": 93083,
+      "bytes": 93914,
+      "local_header_offset": 232349274
+    },
+    {
+      "name": "eyelashes/eyelashes04/eyelashes04.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1089123176,
+      "compressed_bytes": 2893,
+      "bytes": 8271,
+      "local_header_offset": 232442452
+    },
+    {
+      "name": "eyelashes/eyelashes04/eyelashes04.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2341556873,
+      "compressed_bytes": 5451,
+      "bytes": 16389,
+      "local_header_offset": 232445442
+    },
+    {
+      "name": "eyelashes/eyelashes04/eyelashes04.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4117326492,
+      "compressed_bytes": 551,
+      "bytes": 1072,
+      "local_header_offset": 232450988
+    },
+    {
+      "name": "eyelashes/eyelashes04/eyelashes04.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 879743502,
+      "compressed_bytes": 140519,
+      "bytes": 140585,
+      "local_header_offset": 232451636
+    },
+    {
+      "name": "hair/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 232592252
+    },
+    {
+      "name": "hair/bob02/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 232592315
+    },
+    {
+      "name": "hair/bob02/bob02.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3691265581,
+      "compressed_bytes": 42079,
+      "bytes": 112326,
+      "local_header_offset": 232592384
+    },
+    {
+      "name": "hair/bob02/bob02_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1349048345,
+      "compressed_bytes": 3363284,
+      "bytes": 3373723,
+      "local_header_offset": 232634543
+    },
+    {
+      "name": "hair/bob02/bob02.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2259074051,
+      "compressed_bytes": 53958,
+      "bytes": 54657,
+      "local_header_offset": 235997913
+    },
+    {
+      "name": "hair/bob02/bob02.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 289254898,
+      "compressed_bytes": 40254,
+      "bytes": 109498,
+      "local_header_offset": 236051951
+    },
+    {
+      "name": "hair/bob02/bob02.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1067987890,
+      "compressed_bytes": 644,
+      "bytes": 1319,
+      "local_header_offset": 236092283
+    },
+    {
+      "name": "hair/short01/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 236093007
+    },
+    {
+      "name": "hair/short01/short01.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4224504678,
+      "compressed_bytes": 34218,
+      "bytes": 35055,
+      "local_header_offset": 236093078
+    },
+    {
+      "name": "hair/short01/short01.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2069295345,
+      "compressed_bytes": 68368,
+      "bytes": 201588,
+      "local_header_offset": 236127380
+    },
+    {
+      "name": "hair/short01/short01.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1479685553,
+      "compressed_bytes": 642,
+      "bytes": 1314,
+      "local_header_offset": 236195832
+    },
+    {
+      "name": "hair/short01/short01.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 98592969,
+      "compressed_bytes": 67065,
+      "bytes": 194450,
+      "local_header_offset": 236196558
+    },
+    {
+      "name": "hair/short01/short01_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2320943918,
+      "compressed_bytes": 2338834,
+      "bytes": 2354146,
+      "local_header_offset": 236263705
+    },
+    {
+      "name": "hair/afro01/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 238602629
+    },
+    {
+      "name": "hair/afro01/afro01.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2807643688,
+      "compressed_bytes": 46616,
+      "bytes": 47414,
+      "local_header_offset": 238602699
+    },
+    {
+      "name": "hair/afro01/afro01.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1407668219,
+      "compressed_bytes": 51632,
+      "bytes": 149574,
+      "local_header_offset": 238649397
+    },
+    {
+      "name": "hair/afro01/afro01.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3884771118,
+      "compressed_bytes": 531,
+      "bytes": 1030,
+      "local_header_offset": 238701111
+    },
+    {
+      "name": "hair/afro01/afro01.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1663250277,
+      "compressed_bytes": 34735,
+      "bytes": 130040,
+      "local_header_offset": 238701724
+    },
+    {
+      "name": "hair/afro01/afro_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 953081953,
+      "compressed_bytes": 4807104,
+      "bytes": 4817185,
+      "local_header_offset": 238736539
+    },
+    {
+      "name": "hair/short03/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 243543729
+    },
+    {
+      "name": "hair/short03/short03.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3744815383,
+      "compressed_bytes": 38550,
+      "bytes": 39414,
+      "local_header_offset": 243543800
+    },
+    {
+      "name": "hair/short03/short03_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4065313520,
+      "compressed_bytes": 2379485,
+      "bytes": 2392930,
+      "local_header_offset": 243582434
+    },
+    {
+      "name": "hair/short03/short03.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2661580316,
+      "compressed_bytes": 27104,
+      "bytes": 74766,
+      "local_header_offset": 245962009
+    },
+    {
+      "name": "hair/short03/short03.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1860339413,
+      "compressed_bytes": 25622,
+      "bytes": 69048,
+      "local_header_offset": 245989195
+    },
+    {
+      "name": "hair/short03/short03.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2108287408,
+      "compressed_bytes": 634,
+      "bytes": 1309,
+      "local_header_offset": 246014901
+    },
+    {
+      "name": "hair/bob01/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 246015619
+    },
+    {
+      "name": "hair/bob01/bob01.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1315034785,
+      "compressed_bytes": 52918,
+      "bytes": 53628,
+      "local_header_offset": 246015688
+    },
+    {
+      "name": "hair/bob01/bob01.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3818770036,
+      "compressed_bytes": 116992,
+      "bytes": 352019,
+      "local_header_offset": 246068686
+    },
+    {
+      "name": "hair/bob01/bob01.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1498726963,
+      "compressed_bytes": 640,
+      "bytes": 1312,
+      "local_header_offset": 246185758
+    },
+    {
+      "name": "hair/bob01/bob01_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1656468869,
+      "compressed_bytes": 4241081,
+      "bytes": 4243598,
+      "local_header_offset": 246186478
+    },
+    {
+      "name": "hair/bob01/bob01.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2655678121,
+      "compressed_bytes": 136544,
+      "bytes": 396190,
+      "local_header_offset": 250427645
+    },
+    {
+      "name": "hair/ponytail01/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 250564267
+    },
+    {
+      "name": "hair/ponytail01/ponytail01.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2835480296,
+      "compressed_bytes": 87120,
+      "bytes": 264384,
+      "local_header_offset": 250564341
+    },
+    {
+      "name": "hair/ponytail01/ponytail01_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3412443288,
+      "compressed_bytes": 3906581,
+      "bytes": 3910782,
+      "local_header_offset": 250651549
+    },
+    {
+      "name": "hair/ponytail01/ponytail01.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1792184878,
+      "compressed_bytes": 82028,
+      "bytes": 252080,
+      "local_header_offset": 254558226
+    },
+    {
+      "name": "hair/ponytail01/ponytail01.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3114122810,
+      "compressed_bytes": 47809,
+      "bytes": 47981,
+      "local_header_offset": 254640344
+    },
+    {
+      "name": "hair/ponytail01/ponytail01.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1099673810,
+      "compressed_bytes": 631,
+      "bytes": 1305,
+      "local_header_offset": 254688243
+    },
+    {
+      "name": "hair/short02/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 254688964
+    },
+    {
+      "name": "hair/short02/short02.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1543425394,
+      "compressed_bytes": 40255,
+      "bytes": 41127,
+      "local_header_offset": 254689035
+    },
+    {
+      "name": "hair/short02/short02.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1005823987,
+      "compressed_bytes": 50161,
+      "bytes": 139742,
+      "local_header_offset": 254729374
+    },
+    {
+      "name": "hair/short02/short02.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 377146603,
+      "compressed_bytes": 43333,
+      "bytes": 119240,
+      "local_header_offset": 254779617
+    },
+    {
+      "name": "hair/short02/short02.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 367839644,
+      "compressed_bytes": 644,
+      "bytes": 1323,
+      "local_header_offset": 254823034
+    },
+    {
+      "name": "hair/short02/short02_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1488863504,
+      "compressed_bytes": 3526253,
+      "bytes": 3553543,
+      "local_header_offset": 254823762
+    },
+    {
+      "name": "hair/short02/short02_normal.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3449626045,
+      "compressed_bytes": 1608604,
+      "bytes": 1626745,
+      "local_header_offset": 258350105
+    },
+    {
+      "name": "hair/braid01/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 259958798
+    },
+    {
+      "name": "hair/braid01/braid01.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1970467545,
+      "compressed_bytes": 101271,
+      "bytes": 302165,
+      "local_header_offset": 259958869
+    },
+    {
+      "name": "hair/braid01/braid01.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 777493280,
+      "compressed_bytes": 94741,
+      "bytes": 305086,
+      "local_header_offset": 260060222
+    },
+    {
+      "name": "hair/braid01/braid01.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 694890787,
+      "compressed_bytes": 28475,
+      "bytes": 28768,
+      "local_header_offset": 260155047
+    },
+    {
+      "name": "hair/braid01/braid01.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 543379345,
+      "compressed_bytes": 630,
+      "bytes": 1299,
+      "local_header_offset": 260183606
+    },
+    {
+      "name": "hair/braid01/braid01_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 63333359,
+      "compressed_bytes": 2604367,
+      "bytes": 2615248,
+      "local_header_offset": 260184320
+    },
+    {
+      "name": "hair/long01/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 262788777
+    },
+    {
+      "name": "hair/long01/long01_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 404196468,
+      "compressed_bytes": 2906544,
+      "bytes": 2915253,
+      "local_header_offset": 262788847
+    },
+    {
+      "name": "hair/long01/long01.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2265657150,
+      "compressed_bytes": 629,
+      "bytes": 1297,
+      "local_header_offset": 265695479
+    },
+    {
+      "name": "hair/long01/long01.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1344197710,
+      "compressed_bytes": 72272,
+      "bytes": 215324,
+      "local_header_offset": 265696190
+    },
+    {
+      "name": "hair/long01/long01.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1883604236,
+      "compressed_bytes": 73147,
+      "bytes": 220891,
+      "local_header_offset": 265768542
+    },
+    {
+      "name": "hair/long01/long01.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2806004994,
+      "compressed_bytes": 35140,
+      "bytes": 35530,
+      "local_header_offset": 265841771
+    },
+    {
+      "name": "hair/short04/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 265876993
+    },
+    {
+      "name": "hair/short04/short04.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 937100313,
+      "compressed_bytes": 641,
+      "bytes": 1316,
+      "local_header_offset": 265877064
+    },
+    {
+      "name": "hair/short04/short04.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 485057326,
+      "compressed_bytes": 20042,
+      "bytes": 55152,
+      "local_header_offset": 265877789
+    },
+    {
+      "name": "hair/short04/short04.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4246018849,
+      "compressed_bytes": 20793,
+      "bytes": 59195,
+      "local_header_offset": 265897913
+    },
+    {
+      "name": "hair/short04/short04_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1505717266,
+      "compressed_bytes": 2294596,
+      "bytes": 2308132,
+      "local_header_offset": 265918790
+    },
+    {
+      "name": "hair/short04/short04.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1516849492,
+      "compressed_bytes": 40914,
+      "bytes": 41792,
+      "local_header_offset": 268213476
+    },
+    {
+      "name": "tongue/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 268254474
+    },
+    {
+      "name": "tongue/tongue01/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 268254539
+    },
+    {
+      "name": "tongue/tongue01/tongue01.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3622247430,
+      "compressed_bytes": 49112,
+      "bytes": 49815,
+      "local_header_offset": 268254613
+    },
+    {
+      "name": "tongue/tongue01/tongue01.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1118128776,
+      "compressed_bytes": 5666,
+      "bytes": 17155,
+      "local_header_offset": 268303813
+    },
+    {
+      "name": "tongue/tongue01/tongue01.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3616849708,
+      "compressed_bytes": 599,
+      "bytes": 1261,
+      "local_header_offset": 268309565
+    },
+    {
+      "name": "tongue/tongue01/tongue01_diffuse.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2338159375,
+      "compressed_bytes": 621916,
+      "bytes": 625419,
+      "local_header_offset": 268310252
+    },
+    {
+      "name": "tongue/tongue01/tongue01.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 388477905,
+      "compressed_bytes": 906,
+      "bytes": 2113,
+      "local_header_offset": 268932262
+    },
+    {
+      "name": "packs/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 268933256
+    },
+    {
+      "name": "packs/makehuman_system_assets.json",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1110686446,
+      "compressed_bytes": 1219,
+      "bytes": 39220,
+      "local_header_offset": 268933320
+    },
+    {
+      "name": "proxymeshes/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 268934631
+    },
+    {
+      "name": "proxymeshes/female_muscle_13442/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 268934701
+    },
+    {
+      "name": "proxymeshes/female_muscle_13442/female_muscle_13442.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2431403524,
+      "compressed_bytes": 419591,
+      "bytes": 1300679,
+      "local_header_offset": 268934791
+    },
+    {
+      "name": "proxymeshes/female_muscle_13442/female_muscle_13442.proxy",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3469863085,
+      "compressed_bytes": 115517,
+      "bytes": 323533,
+      "local_header_offset": 269354495
+    },
+    {
+      "name": "proxymeshes/female_muscle_13442/female_muscle_13442.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1149762599,
+      "compressed_bytes": 70695,
+      "bytes": 70929,
+      "local_header_offset": 269470127
+    },
+    {
+      "name": "proxymeshes/male_generic/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 269540937
+    },
+    {
+      "name": "proxymeshes/male_generic/male_generic.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1041817808,
+      "compressed_bytes": 71961,
+      "bytes": 72166,
+      "local_header_offset": 269541020
+    },
+    {
+      "name": "proxymeshes/male_generic/male_generic.proxy",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3216556873,
+      "compressed_bytes": 81452,
+      "bytes": 233465,
+      "local_header_offset": 269613082
+    },
+    {
+      "name": "proxymeshes/male_generic/male_generic.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1421606646,
+      "compressed_bytes": 394846,
+      "bytes": 1315832,
+      "local_header_offset": 269694635
+    },
+    {
+      "name": "proxymeshes/male_muscle_13290/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 270089580
+    },
+    {
+      "name": "proxymeshes/male_muscle_13290/male_muscle_13290.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 729460194,
+      "compressed_bytes": 72046,
+      "bytes": 72231,
+      "local_header_offset": 270089668
+    },
+    {
+      "name": "proxymeshes/male_muscle_13290/male_muscle_13290.proxy",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1810956737,
+      "compressed_bytes": 118105,
+      "bytes": 324446,
+      "local_header_offset": 270161825
+    },
+    {
+      "name": "proxymeshes/male_muscle_13290/male_muscle_13290.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 781093685,
+      "compressed_bytes": 367157,
+      "bytes": 1168318,
+      "local_header_offset": 270280041
+    },
+    {
+      "name": "proxymeshes/female_generic/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 270647307
+    },
+    {
+      "name": "proxymeshes/female_generic/female_generic.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 899997614,
+      "compressed_bytes": 69904,
+      "bytes": 70139,
+      "local_header_offset": 270647392
+    },
+    {
+      "name": "proxymeshes/female_generic/female_generic.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1356677503,
+      "compressed_bytes": 376758,
+      "bytes": 1216200,
+      "local_header_offset": 270717401
+    },
+    {
+      "name": "proxymeshes/female_generic/female_generic.proxy",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3443922535,
+      "compressed_bytes": 73204,
+      "bytes": 208044,
+      "local_header_offset": 271094262
+    },
+    {
+      "name": "proxymeshes/female1605/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 271167571
+    },
+    {
+      "name": "proxymeshes/female1605/female1605.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2248315459,
+      "compressed_bytes": 60989,
+      "bytes": 61202,
+      "local_header_offset": 271167652
+    },
+    {
+      "name": "proxymeshes/female1605/female1605.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 508646969,
+      "compressed_bytes": 41213,
+      "bytes": 131067,
+      "local_header_offset": 271228738
+    },
+    {
+      "name": "proxymeshes/female1605/female1605.proxy",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2236145518,
+      "compressed_bytes": 41559,
+      "bytes": 109182,
+      "local_header_offset": 271270046
+    },
+    {
+      "name": "proxymeshes/male1591/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 271311702
+    },
+    {
+      "name": "proxymeshes/male1591/male1591.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2655707751,
+      "compressed_bytes": 62636,
+      "bytes": 62851,
+      "local_header_offset": 271311781
+    },
+    {
+      "name": "proxymeshes/male1591/male1591.proxy",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4285549655,
+      "compressed_bytes": 39038,
+      "bytes": 108133,
+      "local_header_offset": 271374510
+    },
+    {
+      "name": "proxymeshes/male1591/male1591.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3054248838,
+      "compressed_bytes": 40247,
+      "bytes": 129940,
+      "local_header_offset": 271413641
+    },
+    {
+      "name": "proxymeshes/proxy741/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 271453979
+    },
+    {
+      "name": "proxymeshes/proxy741/proxy741.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1255834668,
+      "compressed_bytes": 19339,
+      "bytes": 58768,
+      "local_header_offset": 271454058
+    },
+    {
+      "name": "proxymeshes/proxy741/proxy741.proxy",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2101562928,
+      "compressed_bytes": 18148,
+      "bytes": 50775,
+      "local_header_offset": 271473488
+    },
+    {
+      "name": "proxymeshes/proxy741/proxy741.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 344220790,
+      "compressed_bytes": 58204,
+      "bytes": 58430,
+      "local_header_offset": 271491729
+    },
+    {
+      "name": "eyebrows/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 271550026
+    },
+    {
+      "name": "eyebrows/eyebrow001/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 271550093
+    },
+    {
+      "name": "eyebrows/eyebrow001/eyebrow001.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 132765174,
+      "compressed_bytes": 2873,
+      "bytes": 8227,
+      "local_header_offset": 271550171
+    },
+    {
+      "name": "eyebrows/eyebrow001/eyebrow001.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3589177450,
+      "compressed_bytes": 88049,
+      "bytes": 89619,
+      "local_header_offset": 271553136
+    },
+    {
+      "name": "eyebrows/eyebrow001/eyebrow001.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1496989710,
+      "compressed_bytes": 3038,
+      "bytes": 9141,
+      "local_header_offset": 271641277
+    },
+    {
+      "name": "eyebrows/eyebrow001/eyebrow001.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2614383907,
+      "compressed_bytes": 137464,
+      "bytes": 137534,
+      "local_header_offset": 271644409
+    },
+    {
+      "name": "eyebrows/eyebrow001/eyebrow001.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1674605508,
+      "compressed_bytes": 555,
+      "bytes": 1098,
+      "local_header_offset": 271781967
+    },
+    {
+      "name": "eyebrows/eyebrow005/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 271782616
+    },
+    {
+      "name": "eyebrows/eyebrow005/eyebrow005.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2189086057,
+      "compressed_bytes": 2836,
+      "bytes": 8227,
+      "local_header_offset": 271782694
+    },
+    {
+      "name": "eyebrows/eyebrow005/eyebrow005.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2895208016,
+      "compressed_bytes": 555,
+      "bytes": 1098,
+      "local_header_offset": 271785622
+    },
+    {
+      "name": "eyebrows/eyebrow005/eyebrow005.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2860876413,
+      "compressed_bytes": 74340,
+      "bytes": 75733,
+      "local_header_offset": 271786271
+    },
+    {
+      "name": "eyebrows/eyebrow005/eyebrow005.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2343993040,
+      "compressed_bytes": 136748,
+      "bytes": 136820,
+      "local_header_offset": 271860703
+    },
+    {
+      "name": "eyebrows/eyebrow005/eyebrow005.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 872522102,
+      "compressed_bytes": 2950,
+      "bytes": 9120,
+      "local_header_offset": 271997545
+    },
+    {
+      "name": "eyebrows/eyebrow009/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 272000589
+    },
+    {
+      "name": "eyebrows/eyebrow009/eyebrow009.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 639839917,
+      "compressed_bytes": 556,
+      "bytes": 1098,
+      "local_header_offset": 272000667
+    },
+    {
+      "name": "eyebrows/eyebrow009/eyebrow009.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 286934996,
+      "compressed_bytes": 229383,
+      "bytes": 230800,
+      "local_header_offset": 272001317
+    },
+    {
+      "name": "eyebrows/eyebrow009/eyebrow009.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 578257398,
+      "compressed_bytes": 3173,
+      "bytes": 9122,
+      "local_header_offset": 272230792
+    },
+    {
+      "name": "eyebrows/eyebrow009/eyebrow009.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3958513443,
+      "compressed_bytes": 137295,
+      "bytes": 137369,
+      "local_header_offset": 272234059
+    },
+    {
+      "name": "eyebrows/eyebrow009/eyebrow009.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3810923204,
+      "compressed_bytes": 2894,
+      "bytes": 8227,
+      "local_header_offset": 272371448
+    },
+    {
+      "name": "eyebrows/eyebrow007/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 272374434
+    },
+    {
+      "name": "eyebrows/eyebrow007/eyebrow007.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 781611755,
+      "compressed_bytes": 136486,
+      "bytes": 136558,
+      "local_header_offset": 272374512
+    },
+    {
+      "name": "eyebrows/eyebrow007/eyebrow007.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3409037466,
+      "compressed_bytes": 555,
+      "bytes": 1098,
+      "local_header_offset": 272511092
+    },
+    {
+      "name": "eyebrows/eyebrow007/eyebrow007.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1065692944,
+      "compressed_bytes": 2859,
+      "bytes": 9134,
+      "local_header_offset": 272511741
+    },
+    {
+      "name": "eyebrows/eyebrow007/eyebrow007.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4289490956,
+      "compressed_bytes": 2797,
+      "bytes": 8227,
+      "local_header_offset": 272514694
+    },
+    {
+      "name": "eyebrows/eyebrow007/eyebrow007.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3867732059,
+      "compressed_bytes": 17410,
+      "bytes": 18685,
+      "local_header_offset": 272517583
+    },
+    {
+      "name": "eyebrows/eyebrow011/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 272535085
+    },
+    {
+      "name": "eyebrows/eyebrow011/eyebrow011.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1833452543,
+      "compressed_bytes": 41078,
+      "bytes": 42634,
+      "local_header_offset": 272535163
+    },
+    {
+      "name": "eyebrows/eyebrow011/eyebrow011.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1749640285,
+      "compressed_bytes": 3058,
+      "bytes": 9156,
+      "local_header_offset": 272576333
+    },
+    {
+      "name": "eyebrows/eyebrow011/eyebrow011.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 188990929,
+      "compressed_bytes": 2885,
+      "bytes": 8227,
+      "local_header_offset": 272579485
+    },
+    {
+      "name": "eyebrows/eyebrow011/eyebrow011.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 898675986,
+      "compressed_bytes": 137037,
+      "bytes": 137113,
+      "local_header_offset": 272582462
+    },
+    {
+      "name": "eyebrows/eyebrow011/eyebrow011.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 499709279,
+      "compressed_bytes": 556,
+      "bytes": 1099,
+      "local_header_offset": 272719593
+    },
+    {
+      "name": "eyebrows/eyebrow010/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 272720243
+    },
+    {
+      "name": "eyebrows/eyebrow010/eyebrow010.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2876873027,
+      "compressed_bytes": 555,
+      "bytes": 1099,
+      "local_header_offset": 272720321
+    },
+    {
+      "name": "eyebrows/eyebrow010/eyebrow010.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 184036988,
+      "compressed_bytes": 2877,
+      "bytes": 8227,
+      "local_header_offset": 272720970
+    },
+    {
+      "name": "eyebrows/eyebrow010/eyebrow010.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1471256609,
+      "compressed_bytes": 137215,
+      "bytes": 137287,
+      "local_header_offset": 272723939
+    },
+    {
+      "name": "eyebrows/eyebrow010/eyebrow010.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3379430402,
+      "compressed_bytes": 70491,
+      "bytes": 72383,
+      "local_header_offset": 272861248
+    },
+    {
+      "name": "eyebrows/eyebrow010/eyebrow010.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 68314591,
+      "compressed_bytes": 3031,
+      "bytes": 9142,
+      "local_header_offset": 272931831
+    },
+    {
+      "name": "eyebrows/eyebrow002/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 272934956
+    },
+    {
+      "name": "eyebrows/eyebrow002/eyebrow002.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1921888345,
+      "compressed_bytes": 137774,
+      "bytes": 137855,
+      "local_header_offset": 272935034
+    },
+    {
+      "name": "eyebrows/eyebrow002/eyebrow002.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 933277291,
+      "compressed_bytes": 555,
+      "bytes": 1098,
+      "local_header_offset": 273072902
+    },
+    {
+      "name": "eyebrows/eyebrow002/eyebrow002.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 438149080,
+      "compressed_bytes": 2993,
+      "bytes": 9132,
+      "local_header_offset": 273073551
+    },
+    {
+      "name": "eyebrows/eyebrow002/eyebrow002.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 248823617,
+      "compressed_bytes": 94747,
+      "bytes": 96277,
+      "local_header_offset": 273076638
+    },
+    {
+      "name": "eyebrows/eyebrow002/eyebrow002.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1004603008,
+      "compressed_bytes": 2874,
+      "bytes": 8227,
+      "local_header_offset": 273171477
+    },
+    {
+      "name": "eyebrows/eyebrow012/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 273174443
+    },
+    {
+      "name": "eyebrows/eyebrow012/eyebrow012.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1478913814,
+      "compressed_bytes": 136606,
+      "bytes": 136682,
+      "local_header_offset": 273174521
+    },
+    {
+      "name": "eyebrows/eyebrow012/eyebrow012.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3762081577,
+      "compressed_bytes": 92558,
+      "bytes": 94186,
+      "local_header_offset": 273311221
+    },
+    {
+      "name": "eyebrows/eyebrow012/eyebrow012.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1952429433,
+      "compressed_bytes": 2881,
+      "bytes": 8227,
+      "local_header_offset": 273403871
+    },
+    {
+      "name": "eyebrows/eyebrow012/eyebrow012.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 493504314,
+      "compressed_bytes": 556,
+      "bytes": 1099,
+      "local_header_offset": 273406844
+    },
+    {
+      "name": "eyebrows/eyebrow012/eyebrow012.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1388119273,
+      "compressed_bytes": 3196,
+      "bytes": 9158,
+      "local_header_offset": 273407494
+    },
+    {
+      "name": "eyebrows/eyebrow006/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 273410784
+    },
+    {
+      "name": "eyebrows/eyebrow006/eyebrow006.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 538025418,
+      "compressed_bytes": 18324,
+      "bytes": 19381,
+      "local_header_offset": 273410862
+    },
+    {
+      "name": "eyebrows/eyebrow006/eyebrow006.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1031024988,
+      "compressed_bytes": 136766,
+      "bytes": 136833,
+      "local_header_offset": 273429278
+    },
+    {
+      "name": "eyebrows/eyebrow006/eyebrow006.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2436663736,
+      "compressed_bytes": 2845,
+      "bytes": 8227,
+      "local_header_offset": 273566138
+    },
+    {
+      "name": "eyebrows/eyebrow006/eyebrow006.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2647737417,
+      "compressed_bytes": 2898,
+      "bytes": 9142,
+      "local_header_offset": 273569075
+    },
+    {
+      "name": "eyebrows/eyebrow006/eyebrow006.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4175528959,
+      "compressed_bytes": 556,
+      "bytes": 1098,
+      "local_header_offset": 273572067
+    },
+    {
+      "name": "eyebrows/eyebrow004/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 273572717
+    },
+    {
+      "name": "eyebrows/eyebrow004/eyebrow004.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1041407478,
+      "compressed_bytes": 87675,
+      "bytes": 88931,
+      "local_header_offset": 273572795
+    },
+    {
+      "name": "eyebrows/eyebrow004/eyebrow004.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3291753938,
+      "compressed_bytes": 2828,
+      "bytes": 8227,
+      "local_header_offset": 273660562
+    },
+    {
+      "name": "eyebrows/eyebrow004/eyebrow004.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 802670110,
+      "compressed_bytes": 3013,
+      "bytes": 9147,
+      "local_header_offset": 273663482
+    },
+    {
+      "name": "eyebrows/eyebrow004/eyebrow004.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3734430643,
+      "compressed_bytes": 136548,
+      "bytes": 136616,
+      "local_header_offset": 273666589
+    },
+    {
+      "name": "eyebrows/eyebrow004/eyebrow004.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2671842613,
+      "compressed_bytes": 555,
+      "bytes": 1098,
+      "local_header_offset": 273803231
+    },
+    {
+      "name": "eyebrows/eyebrow008/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 273803880
+    },
+    {
+      "name": "eyebrows/eyebrow008/eyebrow008.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2296566087,
+      "compressed_bytes": 98981,
+      "bytes": 100364,
+      "local_header_offset": 273803958
+    },
+    {
+      "name": "eyebrows/eyebrow008/eyebrow008.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1641672095,
+      "compressed_bytes": 3033,
+      "bytes": 9142,
+      "local_header_offset": 273903031
+    },
+    {
+      "name": "eyebrows/eyebrow008/eyebrow008.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3817876013,
+      "compressed_bytes": 2862,
+      "bytes": 8227,
+      "local_header_offset": 273906158
+    },
+    {
+      "name": "eyebrows/eyebrow008/eyebrow008.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 24798220,
+      "compressed_bytes": 137378,
+      "bytes": 137457,
+      "local_header_offset": 273909112
+    },
+    {
+      "name": "eyebrows/eyebrow008/eyebrow008.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 368272840,
+      "compressed_bytes": 555,
+      "bytes": 1098,
+      "local_header_offset": 274046584
+    },
+    {
+      "name": "eyebrows/eyebrow003/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 274047233
+    },
+    {
+      "name": "eyebrows/eyebrow003/eyebrow003.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 74507534,
+      "compressed_bytes": 555,
+      "bytes": 1098,
+      "local_header_offset": 274047311
+    },
+    {
+      "name": "eyebrows/eyebrow003/eyebrow003.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3401478585,
+      "compressed_bytes": 2997,
+      "bytes": 9148,
+      "local_header_offset": 274047960
+    },
+    {
+      "name": "eyebrows/eyebrow003/eyebrow003.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1427810814,
+      "compressed_bytes": 137629,
+      "bytes": 137706,
+      "local_header_offset": 274051051
+    },
+    {
+      "name": "eyebrows/eyebrow003/eyebrow003.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2901492989,
+      "compressed_bytes": 90809,
+      "bytes": 92174,
+      "local_header_offset": 274188774
+    },
+    {
+      "name": "eyebrows/eyebrow003/eyebrow003.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2865131690,
+      "compressed_bytes": 2848,
+      "bytes": 8227,
+      "local_header_offset": 274279675
+    },
+    {
+      "name": "eyes/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 274282615
+    },
+    {
+      "name": "eyes/materials/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 274282678
+    },
+    {
+      "name": "eyes/materials/brown.thumb",
+      "flags": 0,
+      "method": 0,
+      "crc32": 4247198548,
+      "compressed_bytes": 29627,
+      "bytes": 29627,
+      "local_header_offset": 274282751
+    },
+    {
+      "name": "eyes/materials/brownlight.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 210507669,
+      "compressed_bytes": 34957,
+      "bytes": 34947,
+      "local_header_offset": 274312462
+    },
+    {
+      "name": "eyes/materials/brownlight.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3214481384,
+      "compressed_bytes": 598,
+      "bytes": 1256,
+      "local_header_offset": 274347508
+    },
+    {
+      "name": "eyes/materials/bluegreen_eye.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4196621807,
+      "compressed_bytes": 695142,
+      "bytes": 697879,
+      "local_header_offset": 274348195
+    },
+    {
+      "name": "eyes/materials/ice.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1831484648,
+      "compressed_bytes": 593,
+      "bytes": 1242,
+      "local_header_offset": 275043427
+    },
+    {
+      "name": "eyes/materials/brown.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2179107890,
+      "compressed_bytes": 595,
+      "bytes": 1247,
+      "local_header_offset": 275044102
+    },
+    {
+      "name": "eyes/materials/deepblue_eye.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1156583272,
+      "compressed_bytes": 656033,
+      "bytes": 658984,
+      "local_header_offset": 275044781
+    },
+    {
+      "name": "eyes/materials/grey_eye.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3272591027,
+      "compressed_bytes": 666778,
+      "bytes": 669883,
+      "local_header_offset": 275700903
+    },
+    {
+      "name": "eyes/materials/grey.thumb",
+      "flags": 0,
+      "method": 0,
+      "crc32": 863971927,
+      "compressed_bytes": 32862,
+      "bytes": 32862,
+      "local_header_offset": 276367766
+    },
+    {
+      "name": "eyes/materials/bluegreen.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 578053341,
+      "compressed_bytes": 36559,
+      "bytes": 36549,
+      "local_header_offset": 276400711
+    },
+    {
+      "name": "eyes/materials/green.thumb",
+      "flags": 0,
+      "method": 0,
+      "crc32": 3794510066,
+      "compressed_bytes": 32775,
+      "bytes": 32775,
+      "local_header_offset": 276437358
+    },
+    {
+      "name": "eyes/materials/green_eye.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2865378939,
+      "compressed_bytes": 659403,
+      "bytes": 662241,
+      "local_header_offset": 276470217
+    },
+    {
+      "name": "eyes/materials/bluegreen.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3559985013,
+      "compressed_bytes": 595,
+      "bytes": 1250,
+      "local_header_offset": 277129706
+    },
+    {
+      "name": "eyes/materials/brown_eye.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1664999219,
+      "compressed_bytes": 607878,
+      "bytes": 610817,
+      "local_header_offset": 277130389
+    },
+    {
+      "name": "eyes/materials/deepblue.thumb",
+      "flags": 0,
+      "method": 0,
+      "crc32": 4069366631,
+      "compressed_bytes": 32356,
+      "bytes": 32356,
+      "local_header_offset": 277738353
+    },
+    {
+      "name": "eyes/materials/green.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 512767586,
+      "compressed_bytes": 596,
+      "bytes": 1246,
+      "local_header_offset": 277770796
+    },
+    {
+      "name": "eyes/materials/lightblue.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 604062407,
+      "compressed_bytes": 36929,
+      "bytes": 36919,
+      "local_header_offset": 277771476
+    },
+    {
+      "name": "eyes/materials/lightblue_eye.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1261719543,
+      "compressed_bytes": 698750,
+      "bytes": 701486,
+      "local_header_offset": 277808493
+    },
+    {
+      "name": "eyes/materials/lightblue.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 415634436,
+      "compressed_bytes": 597,
+      "bytes": 1254,
+      "local_header_offset": 278507333
+    },
+    {
+      "name": "eyes/materials/ice.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3844461736,
+      "compressed_bytes": 34120,
+      "bytes": 34110,
+      "local_header_offset": 278508018
+    },
+    {
+      "name": "eyes/materials/blue.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4094496345,
+      "compressed_bytes": 33310,
+      "bytes": 33300,
+      "local_header_offset": 278542220
+    },
+    {
+      "name": "eyes/materials/blue.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3838979859,
+      "compressed_bytes": 593,
+      "bytes": 1243,
+      "local_header_offset": 278575613
+    },
+    {
+      "name": "eyes/materials/deepblue.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2628968064,
+      "compressed_bytes": 596,
+      "bytes": 1252,
+      "local_header_offset": 278576289
+    },
+    {
+      "name": "eyes/materials/brownlight_eye.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3530178351,
+      "compressed_bytes": 677796,
+      "bytes": 680577,
+      "local_header_offset": 278576972
+    },
+    {
+      "name": "eyes/materials/blue_eye.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3796402117,
+      "compressed_bytes": 663267,
+      "bytes": 666029,
+      "local_header_offset": 279254859
+    },
+    {
+      "name": "eyes/materials/ice_eye.png",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3054188606,
+      "compressed_bytes": 673628,
+      "bytes": 676501,
+      "local_header_offset": 279918211
+    },
+    {
+      "name": "eyes/materials/grey.mhmat",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1639168635,
+      "compressed_bytes": 593,
+      "bytes": 1244,
+      "local_header_offset": 280591923
+    },
+    {
+      "name": "eyes/high-poly/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 280592599
+    },
+    {
+      "name": "eyes/high-poly/high-poly.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3977861638,
+      "compressed_bytes": 29513,
+      "bytes": 100882,
+      "local_header_offset": 280592672
+    },
+    {
+      "name": "eyes/high-poly/high-poly.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 1506575818,
+      "compressed_bytes": 20161,
+      "bytes": 21076,
+      "local_header_offset": 280622271
+    },
+    {
+      "name": "eyes/high-poly/high-poly.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3747890432,
+      "compressed_bytes": 21322,
+      "bytes": 72490,
+      "local_header_offset": 280642520
+    },
+    {
+      "name": "eyes/low-poly/",
+      "flags": 0,
+      "method": 0,
+      "crc32": 0,
+      "compressed_bytes": 0,
+      "bytes": 0,
+      "local_header_offset": 280663930
+    },
+    {
+      "name": "eyes/low-poly/low-poly.thumb",
+      "flags": 0,
+      "method": 8,
+      "crc32": 3546053844,
+      "compressed_bytes": 15539,
+      "bytes": 15938,
+      "local_header_offset": 280664002
+    },
+    {
+      "name": "eyes/low-poly/low-poly.mhclo",
+      "flags": 0,
+      "method": 8,
+      "crc32": 4159985196,
+      "compressed_bytes": 673,
+      "bytes": 1344,
+      "local_header_offset": 280679627
+    },
+    {
+      "name": "eyes/low-poly/low-poly.obj",
+      "flags": 0,
+      "method": 8,
+      "crc32": 2028967984,
+      "compressed_bytes": 2161,
+      "bytes": 6604,
+      "local_header_offset": 280680386
+    }
+  ]
+}

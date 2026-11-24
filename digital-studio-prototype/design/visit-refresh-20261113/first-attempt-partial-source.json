@@ -1,0 +1,17 @@
+{
+  "errors": [],
+  "reads": [
+    {
+      "kind": "foreground",
+      "pipeline": "2026-11-13T06:12:48.371Z",
+      "works": 30
+    },
+    {
+      "kind": "network-recovery",
+      "pipeline": "2026-11-13T06:12:57.235Z",
+      "works": 30
+    }
+  ],
+  "page_events": [],
+  "coalesced_requests": 1
+}

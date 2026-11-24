@@ -1,0 +1,35 @@
+{
+  "base": "http://127.0.0.1:18810/",
+  "errors": [],
+  "normal": {
+    "request_id": "bc93ce44-e0b3-404b-a0e3-9c9a46f4415d",
+    "outcome": "ok",
+    "elapsed_ms": 2572
+  },
+  "cancel": {
+    "request_id": "3cd42104-607b-4ac8-9956-21481568eba0",
+    "outcome": "read_cancelled",
+    "elapsed_ms": 103
+  },
+  "browser": {
+    "observed_at": "2026-11-12T21:21:44.826Z",
+    "current": 0,
+    "completed": 27,
+    "scope": "completed",
+    "displayed": 24,
+    "latest_trace": {
+      "request_id": "c3991cbc-5b1f-4cfd-8adb-cbe1ece1278d",
+      "outcome": "ok",
+      "elapsed_ms": 2081
+    },
+    "cancelled_reads": [
+      {
+        "request_id": "034bb753-beb6-43b9-af84-2c2d4332f7f1",
+        "outcome": "read_cancelled",
+        "elapsed_ms": 551
+      }
+    ]
+  },
+  "passed": true,
+  "completed_at": "2026-11-12T21:21:47.031Z"
+}

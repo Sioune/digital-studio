@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-11-14T09:43:22.382Z",
+  "local_url": "http://127.0.0.1:18810/#model-settings",
+  "provider_status": 404,
+  "settings_script_status": 404,
+  "served_frontend_sha256": "a6a370716dfcc5d8ce5d61fb617256f323c1aa83afff65dbf525f4c163c1ec69",
+  "recovery_visible": true,
+  "startup_port_correct": true,
+  "connected_claimed": false,
+  "escape_closed_only_recovery": true,
+  "model_question_posts": 0,
+  "service_restarted": false
+}

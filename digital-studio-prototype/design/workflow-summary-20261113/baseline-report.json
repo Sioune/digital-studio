@@ -1,0 +1,107 @@
+{
+  "base": "http://127.0.0.1:18810/",
+  "baseline": true,
+  "errors": [],
+  "answers": [
+    {
+      "question": "请汇总怎么用好AI：选题总量、当前制作、已入仓作品、站内发布完成作品、发布待处理作品，以及待采样作品数和待采样任务数。请区分作品和任务，不把站内发布回执说成公开核验。",
+      "status": 200,
+      "elapsed_ms": 14222,
+      "text": "“怎么用好AI”工作区汇总：\n- 选题总量：393 条。\n- 当前制作：0 个制作任务；制作屏若显示完成记录，是供回看的历史完成记录，不计入当前制作。\n- 已入仓作品：事实未提供全量入仓作品汇总，无法据候选明细确定总数。\n- 站内发布完成作品：事实未提供全量作品汇总，无法确定总数；已标为“站内发布完成”的仅是执行器回执，不等同于平台公开核验。所示记录中没有已核验公开的作品。\n- 发布待处理作品：事实未提供全量汇总，无法确定总数。当前已知有发布进行中、等待中或待核对的作品，但候选明细不能当作完整总数。\n- 待采样作品数：全量汇总未提供，无法确定；所示明细中至少有 3 部作品存在等待采样安排。\n- 待采样任务数：7 个。另有 14 部作品没有采样计划；该采样统计仅覆盖计划采样，不代表实时数据或后续跟进。\n\n补充：当前制作为 0，但不表示后续环节为空；发布与采样是独立环节。",
+      "request_id": "d4615123-268b-4de5-96a8-be127544dd96",
+      "refs": [],
+      "cards": [],
+      "links": [],
+      "observed_at": "2026-11-13T02:37:45.690Z",
+      "counts": {
+        "topics": {
+          "available": true,
+          "total": 393,
+          "unlinked_pending": 366,
+          "linked": 27
+        },
+        "production": {
+          "available": true,
+          "current": 0,
+          "executing": 0,
+          "awaiting_owner": 0,
+          "waiting": 0,
+          "failures": 0,
+          "completed_records": 27
+        },
+        "workflows": {
+          "available": true,
+          "total": 30
+        },
+        "sampling": {
+          "known": true,
+          "known_total": 116,
+          "unknown_work_count": 0,
+          "no_plan": 14,
+          "collected": 101,
+          "pending": 7,
+          "due": 0,
+          "current_failed": 0,
+          "historical_failed": 3,
+          "current_unknown": 0,
+          "due_unknown": 0
+        }
+      },
+      "retrieval": {
+        "total_records": 423,
+        "provided_records": 26,
+        "note": "汇总数量覆盖完整快照；明细为按问题、上轮引用、当前关注及近期时间选出的候选，不能把候选数当作全部任务数。"
+      },
+      "fact_bytes": 169799,
+      "full_status_counts": {
+        "topics": {
+          "all": 393,
+          "unlinked": 366,
+          "in_production": 0,
+          "linked": 27,
+          "rejected": 0,
+          "unknown": 0
+        },
+        "production": {
+          "all": 27,
+          "owner": 0,
+          "rework": 0,
+          "blocked": 0,
+          "running": 0,
+          "waiting": 0,
+          "done": 27,
+          "unknown": 0
+        },
+        "archive": {
+          "all": 30,
+          "blocked": 0,
+          "review": 0,
+          "running": 0,
+          "done": 30,
+          "unknown": 0
+        },
+        "publish": {
+          "all": 30,
+          "blocked": 0,
+          "review": 1,
+          "running": 4,
+          "done": 12,
+          "unknown": 13
+        },
+        "analysis": {
+          "all": 30,
+          "blocked": 0,
+          "due": 0,
+          "pending": 3,
+          "done": 11,
+          "historical": 2,
+          "unknown": 1,
+          "no_plan": 14
+        }
+      }
+    }
+  ],
+  "clicked_actor": true,
+  "passed": true,
+  "completed_at": "2026-11-13T02:37:58.808Z"
+}

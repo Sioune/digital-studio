@@ -1,0 +1,354 @@
+{
+  "raw_source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-cpu\\output\\Fann-Pixal3D-CPU-geometry.glb",
+  "raw_sha256": "10029b0a18fb98f2212485a53154aae94bb6b96350530269ca89ff72b3596e1a",
+  "base_source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\raw-manifold-2m\\explicit-normals\\surface.npz",
+  "base_sha256": "99025d76c6b728f88f7bd8f40cd6dd0065d56b75bdc49512b043b4cff7d11493",
+  "decoded_texture_source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-cpu\\output\\texture\\decoded-texture.npz",
+  "decoded_texture_sha256": "ff73190e878b8f988e884eb3013172f7ba82eece6507e7c70e4cf264133caf89",
+  "forehead_fit_source": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\forehead-patch-v2\\report.json",
+  "forehead_fit_sha256": "50a13c44932d8a658fda5d29d726f340d4b5f512ddddb680d215a180fc511043",
+  "grid_dimensions": [
+    128,
+    192
+  ],
+  "source_frame": "original decoder grid",
+  "ray_camera": "orthographic +Z, origin z=.2, direction -Z",
+  "manual_outline_xy": [
+    [
+      -0.012,
+      0.292
+    ],
+    [
+      0.017,
+      0.292
+    ],
+    [
+      0.036,
+      0.306
+    ],
+    [
+      0.05,
+      0.334
+    ],
+    [
+      0.054,
+      0.366
+    ],
+    [
+      0.047,
+      0.405
+    ],
+    [
+      -0.039,
+      0.405
+    ],
+    [
+      -0.048,
+      0.374
+    ],
+    [
+      -0.049,
+      0.345
+    ],
+    [
+      -0.039,
+      0.319
+    ],
+    [
+      -0.026,
+      0.303
+    ]
+  ],
+  "base_modified": false,
+  "neural_generation": false,
+  "whole_body_remesh": false,
+  "uv_atlas_rebaked": false,
+  "new_external_upload": false,
+  "events": [
+    {
+      "phase": "raw_and_base_depth_sampled",
+      "elapsed_seconds": 8.062000000034459,
+      "grid_points": 24576,
+      "outline_points": 19127,
+      "initial_valid_raw_points": 14663,
+      "missing_raw_outline_points": 4464
+    },
+    {
+      "phase": "local_depth_filled",
+      "elapsed_seconds": 9.21799999999348,
+      "valid_raw_samples_retained": 9368,
+      "hair_or_non_skin_forehead_side_samples_rejected": 5295,
+      "unprotected_raw_outliers_over_0025_replaced_by_3x3_median": 139,
+      "linear_interpolation_outline_cells": 9759,
+      "forehead_missing_or_hair_cells_using_existing_real_skin_fit": 5001,
+      "missing_fill_smoothing_sigma_grid_cells": 0.65,
+      "protected_nose_lips_xy": [
+        [
+          -0.019,
+          0.303
+        ],
+        [
+          0.027,
+          0.353
+        ]
+      ],
+      "valid_protected_nose_lip_samples_replaced_by_filter": 0,
+      "skin_classification": "nearest decoded voxel RGB, R>.35, R>1.08G, G>1.02B",
+      "control_to_voxel_distance_maximum": 0.0005562458597625163
+    },
+    {
+      "phase": "eye_depth_transition_applied",
+      "elapsed_seconds": 9.234000000054948,
+      "eyes": [
+        {
+          "center_xy": [
+            -0.014,
+            0.359
+          ],
+          "radii_xy": [
+            0.017,
+            0.01
+          ],
+          "fit_annulus": [
+            1.05,
+            1.8
+          ],
+          "real_skin_ring_samples": 436,
+          "baseline_coefficients": [
+            0.07895268379496,
+            -0.00011540498812771266,
+            0.004211824951223647,
+            -0.020797887229394043,
+            0.004177127528751995,
+            0.0003909155481791513
+          ],
+          "maximum_recess_from_baseline": 0.002,
+          "full_adjustment_radius": 0.8,
+          "outer_feather_radius": 1.3,
+          "grid_cells_raised_over_0001": 394,
+          "maximum_depth_raise": 0.0056883676418963275
+        },
+        {
+          "center_xy": [
+            0.022,
+            0.359
+          ],
+          "radii_xy": [
+            0.017,
+            0.01
+          ],
+          "fit_annulus": [
+            1.05,
+            1.8
+          ],
+          "real_skin_ring_samples": 593,
+          "baseline_coefficients": [
+            0.07849439891091385,
+            0.008323336890813528,
+            0.004309107145748636,
+            -0.0147232150578085,
+            -0.003241167945094464,
+            -0.0003655840444753139
+          ],
+          "maximum_recess_from_baseline": 0.002,
+          "full_adjustment_radius": 0.8,
+          "outer_feather_radius": 1.3,
+          "grid_cells_raised_over_0001": 407,
+          "maximum_depth_raise": 0.0059963552225136
+        }
+      ]
+    },
+    {
+      "phase": "continuous_front_face_saved",
+      "elapsed_seconds": 9.5,
+      "body_minus_rebuilt_before_bias_quantiles": [
+        0.0,
+        0.0,
+        5.130656063556671e-05,
+        0.00015832576900720596,
+        0.02632114291191101
+      ],
+      "uniform_core_positive_z_clearance": 0.0003083257690072059,
+      "rim_feather_world_width": 0.004,
+      "remaining_core_skin_grid_points_with_body_in_front": 14,
+      "protected_valid_nose_lip_shape_changes_before_uniform_clearance": 0.0018368512392044067,
+      "vertices": 19127,
+      "faces": 37638,
+      "bounds": [
+        [
+          -0.048937007784843445,
+          0.2925916314125061,
+          1.8239668861497194e-05
+        ],
+        [
+          0.053267717361450195,
+          0.40440836548805237,
+          0.08894408494234085
+        ]
+      ],
+      "npz": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\continuous-front-face-v1\\surface.npz",
+      "npz_sha256": "ea91671292f32451ccce020b291effbd007457159950372755cf59d8c8ffef1d",
+      "glb": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\continuous-front-face-v1\\Fann-continuous-front-face.glb",
+      "glb_sha256": "44cf26f5a249a1c3a58e274693e1f2f57670714da03c6725e7b3fe04f335da16",
+      "glb_bytes": 911772,
+      "new_texture_or_material": false,
+      "explicit_normals": true,
+      "decoder_to_glb_rotation": [
+        -1,
+        1,
+        -1
+      ],
+      "review_yaw_baked_into_asset": false,
+      "source_raw_unchanged": true,
+      "source_base_unchanged": true
+    }
+  ],
+  "depth_filling": {
+    "valid_raw_samples_retained": 9368,
+    "hair_or_non_skin_forehead_side_samples_rejected": 5295,
+    "unprotected_raw_outliers_over_0025_replaced_by_3x3_median": 139,
+    "linear_interpolation_outline_cells": 9759,
+    "forehead_missing_or_hair_cells_using_existing_real_skin_fit": 5001,
+    "missing_fill_smoothing_sigma_grid_cells": 0.65,
+    "protected_nose_lips_xy": [
+      [
+        -0.019,
+        0.303
+      ],
+      [
+        0.027,
+        0.353
+      ]
+    ],
+    "valid_protected_nose_lip_samples_replaced_by_filter": 0,
+    "skin_classification": "nearest decoded voxel RGB, R>.35, R>1.08G, G>1.02B",
+    "control_to_voxel_distance_maximum": 0.0005562458597625163
+  },
+  "eye_transition": [
+    {
+      "center_xy": [
+        -0.014,
+        0.359
+      ],
+      "radii_xy": [
+        0.017,
+        0.01
+      ],
+      "fit_annulus": [
+        1.05,
+        1.8
+      ],
+      "real_skin_ring_samples": 436,
+      "baseline_coefficients": [
+        0.07895268379496,
+        -0.00011540498812771266,
+        0.004211824951223647,
+        -0.020797887229394043,
+        0.004177127528751995,
+        0.0003909155481791513
+      ],
+      "maximum_recess_from_baseline": 0.002,
+      "full_adjustment_radius": 0.8,
+      "outer_feather_radius": 1.3,
+      "grid_cells_raised_over_0001": 394,
+      "maximum_depth_raise": 0.0056883676418963275
+    },
+    {
+      "center_xy": [
+        0.022,
+        0.359
+      ],
+      "radii_xy": [
+        0.017,
+        0.01
+      ],
+      "fit_annulus": [
+        1.05,
+        1.8
+      ],
+      "real_skin_ring_samples": 593,
+      "baseline_coefficients": [
+        0.07849439891091385,
+        0.008323336890813528,
+        0.004309107145748636,
+        -0.0147232150578085,
+        -0.003241167945094464,
+        -0.0003655840444753139
+      ],
+      "maximum_recess_from_baseline": 0.002,
+      "full_adjustment_radius": 0.8,
+      "outer_feather_radius": 1.3,
+      "grid_cells_raised_over_0001": 407,
+      "maximum_depth_raise": 0.0059963552225136
+    }
+  ],
+  "overlay_clearance": {
+    "body_minus_rebuilt_before_bias_quantiles": [
+      0.0,
+      0.0,
+      5.130656063556671e-05,
+      0.00015832576900720596,
+      0.02632114291191101
+    ],
+    "uniform_core_positive_z_clearance": 0.0003083257690072059,
+    "rim_feather_world_width": 0.004,
+    "remaining_core_skin_grid_points_with_body_in_front": 14,
+    "protected_valid_nose_lip_shape_changes_before_uniform_clearance": 0.0018368512392044067
+  },
+  "output": {
+    "vertices": 19127,
+    "faces": 37638,
+    "bounds": [
+      [
+        -0.048937007784843445,
+        0.2925916314125061,
+        1.8239668861497194e-05
+      ],
+      [
+        0.053267717361450195,
+        0.40440836548805237,
+        0.08894408494234085
+      ]
+    ],
+    "npz": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\continuous-front-face-v1\\surface.npz",
+    "npz_sha256": "ea91671292f32451ccce020b291effbd007457159950372755cf59d8c8ffef1d",
+    "glb": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\continuous-front-face-v1\\Fann-continuous-front-face.glb",
+    "glb_sha256": "44cf26f5a249a1c3a58e274693e1f2f57670714da03c6725e7b3fe04f335da16",
+    "glb_bytes": 911772,
+    "new_texture_or_material": false,
+    "explicit_normals": true,
+    "decoder_to_glb_rotation": [
+      -1,
+      1,
+      -1
+    ],
+    "review_yaw_baked_into_asset": false,
+    "source_raw_unchanged": true,
+    "source_base_unchanged": true
+  },
+  "actual_clay_assessment": {
+    "accepted": false,
+    "rounds_run": 1,
+    "central_face_result": "continuous nose/lip/cheek surface covers much of the fine cracking",
+    "observed_failures": [
+      "stepped plate-like surfaces at forehead and temples",
+      "strong circular eye recess impression",
+      "old eye fragments protrude through rebuilt surface"
+    ],
+    "cause_analysis": "frontmost hair/occlusion depths and local forehead skin fit were combined beyond a sufficiently limited skin domain; the forehead polynomial was extrapolated beyond its control domain",
+    "followup_geometry_run_started": false,
+    "material_created": false,
+    "actual_review_images": [
+      "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\continuous-front-face-v1\\combined-review\\face.png",
+      "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\fann-pixal3d-surface\\poisson\\continuous-front-face-v1\\combined-review\\face-threequarter.png"
+    ],
+    "adjacent_depth_jump_quantiles": [
+      0.0004967302083969116,
+      0.006494479253888118,
+      0.019491290003061247,
+      0.08125212788581848
+    ],
+    "adjacent_edges_with_depth_jump_over_003": 3805,
+    "adjacent_edges_with_depth_jump_over_01": 1095
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "source": "face-basecolor.png",
+  "output": "face-basecolor-q96.jpg",
+  "size": [
+    4096,
+    4096
+  ],
+  "jpeg_quality": 96,
+  "chroma_subsampling": "4:4:4",
+  "source_bytes": 8108228,
+  "output_bytes": 5085121,
+  "sha256": "b8e95e3501b32f0e1ca99c8fa78ebde4412ef015f8b65e2bd0af19bd7d0b5a94",
+  "full_atlas_psnr_db": 47.659402105611775,
+  "full_atlas_absolute_error_p95": 2.0,
+  "full_atlas_absolute_error_p99": 4.0,
+  "note": "The lossless PNG and original bake remain available. These atlas metrics do not establish facial identity or runtime visual acceptance."
+}

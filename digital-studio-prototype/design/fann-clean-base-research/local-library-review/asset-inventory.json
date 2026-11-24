@@ -1,0 +1,166 @@
+{
+  "workflow": "3D-library-matching",
+  "scene_brief": "Audit source-licensed local character head, eyes, hands and hair against the approved semi-realistic Asian Fann, using cropped neutral studio PBR views.",
+  "reference": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\ChatGPT\\\u6570\u667a\u5316\u5de5\u4f5c\u5ba4\\digital-studio-prototype\\design\\Fann-\u4e09\u7ef4\u5efa\u6a21\u53c2\u8003-A\u59ff-v1.png",
+  "reference_sha256": "18fee4280e34fec7fac1cef286dbf2f25544e219820afeadb17e68923650138a",
+  "objects": [
+    {
+      "id": "female-head",
+      "role": "core face base",
+      "priority": "core",
+      "decision": "local-asset",
+      "use": "review-only remodel candidate",
+      "source": {
+        "library": "Quaternius Universal Base Characters Standard",
+        "author": "Quaternius",
+        "license": "CC0 1.0 Universal",
+        "commercial_use": true,
+        "source_url": "https://quaternius.com/packs/universalbasecharacters.html",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "local_path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Base Characters\\Godot - UE\\Superhero_Female_FullBody.gltf",
+      "statistics": {
+        "selection": "source body vertices with Head bone weight > .5",
+        "vertices": 1479,
+        "triangles_all_three_vertices_selected": 2700,
+        "eye_mesh_vertices": 556,
+        "eye_mesh_triangles": 768,
+        "brow_mesh_vertices": 912,
+        "brow_mesh_triangles": 1480
+      },
+      "match_assessment": "Clean continuous stylized hero face and readable independent eyes. Strong nose, jaw, cheek planes and heavy stylized eye rim differ from the soft Asian Fann reference. Requires identity modelling before adoption.",
+      "preview": "head-dark-brows-front.png"
+    },
+    {
+      "id": "independent-eyes",
+      "role": "clean eye geometry",
+      "priority": "core",
+      "decision": "local-asset",
+      "use": "standby eye-part candidate",
+      "source": {
+        "library": "Quaternius Universal Base Characters Standard",
+        "author": "Quaternius",
+        "license": "CC0 1.0 Universal",
+        "commercial_use": true,
+        "source_url": "https://quaternius.com/packs/universalbasecharacters.html",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "local_path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Base Characters\\Godot - UE\\Superhero_Female_FullBody.gltf",
+      "statistics": {
+        "vertices": 556,
+        "triangles": 768,
+        "material": "MI_Eyes"
+      },
+      "match_assessment": "Complete brown iris and eye surface. Stylized eyelid/rim geometry needs fitting and appearance changes. No blink morphs are provided.",
+      "preview": "head-dark-brows-front.png"
+    },
+    {
+      "id": "female-hands",
+      "role": "clean rigged hand topology",
+      "priority": "core",
+      "decision": "local-asset",
+      "use": "standby hand-source candidate",
+      "source": {
+        "library": "Quaternius Universal Base Characters Standard",
+        "author": "Quaternius",
+        "license": "CC0 1.0 Universal",
+        "commercial_use": true,
+        "source_url": "https://quaternius.com/packs/universalbasecharacters.html",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "local_path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Base Characters\\Godot - UE\\Superhero_Female_FullBody.gltf",
+      "statistics": {
+        "hand_bone_weighted_vertices_per_side": 963,
+        "rig_bones": 65
+      },
+      "match_assessment": "Five separated fingers, coherent thumb/webbing and nails. Low-poly finger tips are angular. Retargeting and wrist fit remain required.",
+      "preview": "hand-l-top.png"
+    },
+    {
+      "id": "female-brows",
+      "role": "eyebrow geometry",
+      "priority": "detail",
+      "decision": "local-asset",
+      "use": "standby brow-remodelling candidate",
+      "source": {
+        "library": "Quaternius Universal Base Characters Standard",
+        "author": "Quaternius",
+        "license": "CC0 1.0 Universal",
+        "commercial_use": true,
+        "source_url": "https://quaternius.com/packs/universalbasecharacters.html",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "local_path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Hairstyles\\Origin at 0\\glTF (Godot)\\Eyebrows_Female.gltf",
+      "statistics": {
+        "vertices": 912,
+        "triangles": 1480
+      },
+      "match_assessment": "Clean separate brow mesh, currently thick and angular. Fann needs a finer softer arch. Source imports white before the disclosed review-only shader tint.",
+      "preview": "head-dark-brows-front.png"
+    },
+    {
+      "id": "hair-long",
+      "role": "Fann hair silhouette",
+      "priority": "core",
+      "decision": "removed",
+      "use": "excluded from direct Fann shortlist",
+      "source": {
+        "library": "Quaternius Universal Base Characters Standard",
+        "author": "Quaternius",
+        "license": "CC0 1.0 Universal",
+        "commercial_use": true,
+        "source_url": "https://quaternius.com/packs/universalbasecharacters.html",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "local_path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Hairstyles\\Origin at 0\\glTF (Godot)\\Hair_Long.gltf",
+      "statistics": {
+        "vertices": 3080,
+        "triangles": 2906
+      },
+      "match_assessment": "Actual silhouette is centre-part shoulder-length hair, incompatible with the approved high gathered hair and side-falling ponytail.",
+      "preview": "Hair_Long-dark-threequarter.png"
+    },
+    {
+      "id": "hair-buns",
+      "role": "Fann hair silhouette",
+      "priority": "core",
+      "decision": "removed",
+      "use": "excluded from direct Fann shortlist",
+      "source": {
+        "library": "Quaternius Universal Base Characters Standard",
+        "author": "Quaternius",
+        "license": "CC0 1.0 Universal",
+        "commercial_use": true,
+        "source_url": "https://quaternius.com/packs/universalbasecharacters.html",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "local_path": "C:\\Users\\\u8d75\u5143\u7ae0\\Documents\\3D\u6e38\u620f\u7ec3\u624b\\tools\\vendor-assets\\quaternius\\universal-base-characters\\Universal Base Characters[Standard]\\Hairstyles\\Origin at 0\\glTF (Godot)\\Hair_Buns.gltf",
+      "statistics": {
+        "vertices": 3502,
+        "triangles": 3284
+      },
+      "match_assessment": "Actual silhouette is two lateral space buns with chunky strands, incompatible with the approved asymmetrical high gathered hair.",
+      "preview": "Hair_Buns-dark-front.png"
+    }
+  ],
+  "substitutions_made": [],
+  "deployed_to_fann": false,
+  "source_files_modified": false,
+  "scope_reduction": "Only head/neck, isolated hands, and head-mounted hairstyles were rendered. No full-body review image was produced.",
+  "shader_variant": {
+    "purpose": "readability under the approved dark-hair direction",
+    "linear_colour_multiplier": [
+      0.045,
+      0.025,
+      0.015,
+      1
+    ],
+    "scope": "review material nodes only; no source image or source model edits"
+  },
+  "validation": {
+    "original_archive_file_matches": true,
+    "official_source_pages_http_200": true,
+    "blender_source_bone_helpers_excluded": true,
+    "interactive_scene_or_production_export": "outside this research task"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "source_sha256": "e6fb0a5e23cc359f9a66eeb8d7632f7c8886ca3b2af84622521e3bbfb3690101",
+  "candidate_sha256": "7a90a9b26d72ddb6772b9f140bb954e4172a3332b0d6da826b2e0a66179f327e",
+  "source_bytes": 10755520,
+  "candidate_bytes": 15395056,
+  "replaced_image_indices": [
+    1,
+    0,
+    2
+  ],
+  "preserved_binary_views": 345,
+  "geometry_skin_animation_metadata_equal": true,
+  "other_binary_views_byte_identical": true
+}

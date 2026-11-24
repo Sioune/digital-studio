@@ -1,0 +1,55 @@
+{
+  "scope": "source ankle-bone height and speed heuristics, not verified sole contact; horizontal endpoint drift per qualifying window, same scene coordinates and proportional source scale",
+  "thresholds": {
+    "height_above_lowest": 0.015,
+    "per_frame_horizontal": 0.005,
+    "min_frames": 3
+  },
+  "windows": [
+    {
+      "side": "foot_left",
+      "start": 73,
+      "end": 79,
+      "samples": 7,
+      "source_horizontal": 0.0022761138572883737,
+      "fann_horizontal": 0.016356496434694362,
+      "scaled_source_horizontal": 0.0013249600180354217
+    },
+    {
+      "side": "foot_left",
+      "start": 107,
+      "end": 113,
+      "samples": 7,
+      "source_horizontal": 0.006453795006430463,
+      "fann_horizontal": 0.011614141199823192,
+      "scaled_source_horizontal": 0.0037568508801682694
+    },
+    {
+      "side": "foot_left",
+      "start": 115,
+      "end": 118,
+      "samples": 4,
+      "source_horizontal": 0.010297544808574683,
+      "fann_horizontal": 0.005521305304995368,
+      "scaled_source_horizontal": 0.005994355296243452
+    },
+    {
+      "side": "foot_right",
+      "start": 58,
+      "end": 66,
+      "samples": 9,
+      "source_horizontal": 0.013235234787712663,
+      "fann_horizontal": 0.012617334897320356,
+      "scaled_source_horizontal": 0.0077044286984493575
+    },
+    {
+      "side": "foot_right",
+      "start": 92,
+      "end": 95,
+      "samples": 4,
+      "source_horizontal": 0.00876821971363215,
+      "fann_horizontal": 0.002426634390589979,
+      "scaled_source_horizontal": 0.005104112218600979
+    }
+  ]
+}

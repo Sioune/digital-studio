@@ -1,0 +1,24 @@
+{
+  "replId": "3c7870ed-0b2e-45fd-a88e-f7ba8e46fbc5",
+  "deploymentId": "eea24456-a90e-4d48-b328-f730e324b6c8",
+  "status": "success",
+  "url": "https://topicV.replit.app",
+  "source_audit": {
+    "agent_reported_global_ai_integrations_enabled": false,
+    "agent_reported_ask_disabled": true,
+    "agent_reported_automatic_fallback": false,
+    "agent_reported_isolated_tests": 28
+  },
+  "integration_endpoint_called_for_verification": false,
+  "runtime_policy_verified": true,
+  "runtime_checked_at": "2026-11-13T09:52:27.870Z",
+  "runtime_version_id": "sha256:3676fab2240782bf57bdb4018e1b92e686120f1bab468282bf8e4a4ead5accc8",
+  "runtime_replit_ai_integration": {
+    "enabled": false,
+    "studio_ask_forwarding_enabled": false,
+    "manual_advice_enabled": false,
+    "automatic_advice_enabled": false,
+    "default_adapter_network_enabled": false,
+    "fallback_enabled": false
+  }
+}

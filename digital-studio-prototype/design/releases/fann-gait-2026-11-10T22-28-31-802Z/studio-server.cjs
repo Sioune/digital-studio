@@ -1,0 +1,98 @@
+'use strict';
+
+// Loopback-only development server for normalized, read-only studio snapshots.
+const http = require('node:http');
+const fs = require('node:fs/promises');
+const path = require('node:path');
+const { StudioReadError, SAFE_CODES } = require('./studio-errors.cjs');
+
+const ASSETS = new Map([
+  ['/', ['index.html', 'text/html; charset=utf-8']],
+  ['/index.html', ['index.html', 'text/html; charset=utf-8']],
+  ['/live-mode.js', ['live-mode.js', 'text/javascript; charset=utf-8']],
+  ['/pipeline-state.js', ['pipeline-state.js', 'text/javascript; charset=utf-8']],
+  ['/sampling-state.js', ['sampling-state.js', 'text/javascript; charset=utf-8']],
+  ['/sample-series.js', ['sample-series.js', 'text/javascript; charset=utf-8']],
+  ['/monitor-glyphs.js', ['monitor-glyphs.js', 'text/javascript; charset=utf-8']],
+  ['/studio-assistant.js', ['studio-assistant.js', 'text/javascript; charset=utf-8']],
+  ['/production-detail.js', ['production-detail.js', 'text/javascript; charset=utf-8']],
+  ['/work-attention.js', ['work-attention.js', 'text/javascript; charset=utf-8']],
+  ['/data.json', ['data.json', 'application/json; charset=utf-8']],
+  ['/studio-scene.png', ['studio-scene.png', 'image/png']],
+  ['/studio-scene-control.png', ['studio-scene-control.png', 'image/png']],
+  ['/studio-scene-control-empty-v1.png', ['studio-scene-control-empty-v1.png', 'image/png']],
+  ['/studio-scene-layered.png', ['studio-scene-layered.png', 'image/png']],
+  ['/ai-workspace-room-v2.png', ['ai-workspace-room-v2.png', 'image/png']],
+  ['/ai-workspace-room-empty-v1.png', ['ai-workspace-room-empty-v1.png', 'image/png']],
+  ['/fann-walk.png', ['fann-walk.png', 'image/png']],
+  ['/fann-steps.png', ['fann-steps.png', 'image/png']],
+  ['/fann-3d.js', ['fann-3d.js', 'text/javascript; charset=utf-8']],
+  ['/fann-motion-controller.js', ['fann-motion-controller.js', 'text/javascript; charset=utf-8']],
+  ['/fann-3d.glb', ['fann-3d.glb', 'model/gltf-binary']],
+  ['/vendor/three.module.js', ['vendor/three.module.js', 'text/javascript; charset=utf-8']],
+  ['/vendor/three.core.js', ['vendor/three.core.js', 'text/javascript; charset=utf-8']],
+  ['/vendor/GLTFLoader.js', ['vendor/GLTFLoader.js', 'text/javascript; charset=utf-8']],
+  ['/vendor/BufferGeometryUtils.js', ['vendor/BufferGeometryUtils.js', 'text/javascript; charset=utf-8']],
+  ['/vendor/SkeletonUtils.js', ['vendor/SkeletonUtils.js', 'text/javascript; charset=utf-8']],
+]);
+const DIST = path.join(__dirname, 'dist');
+// The local snapshot combines many bounded upstream pages and independent
+// topic/production feeds. Its budget must exceed a single upstream page.
+const MAX_RESPONSE = 16 * 1024 * 1024;
+
+function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover } = {}) {
+  const server = http.createServer(async (req, res) => {
+    const headers = {'Cache-Control':'private, no-store', 'X-Content-Type-Options':'nosniff', 'Referrer-Policy':'no-referrer'};
+    function send(status, body, type='application/json; charset=utf-8') {
+      res.writeHead(status, {...headers, 'Content-Type':type});
+      res.end(req.method === 'HEAD' ? undefined : body);
+    }
+    const address = server.address();
+    const host = address && typeof address === 'object' ? `127.0.0.1:${address.port}` : '';
+    const raw = req.url || '/';
+    // A link from another app/site is a normal way to open this local page.
+    // Limit that exception to the entry document; APIs and assets still
+    // reject cross-site reads, and Host/Origin checks always apply.
+    const entryNavigation = (req.method === 'GET' || req.method === 'HEAD') &&
+      (raw === '/' || raw === '/index.html') &&
+      req.headers['sec-fetch-mode'] === 'navigate' && req.headers['sec-fetch-dest'] === 'document';
+    if (req.headers.host !== host || (req.headers.origin && req.headers.origin !== `http://${host}`) || (req.headers['sec-fetch-site'] === 'cross-site' && !entryNavigation)) {
+      return send(403, '{"status":"forbidden"}');
+    }
+    if (req.method !== 'GET' && req.method !== 'HEAD') return send(405, '{"status":"method_not_allowed"}');
+    const cover=raw.match(/^\/api\/studio\/cover\/([A-Za-z0-9_-]{1,160})\/(cover_3x4|cover_4x3)\/([a-f0-9]{64})$/);
+    if(cover){
+      if(typeof getCover!=='function')return send(503,'{"status":"unavailable"}');
+      try{const value=await getCover(cover[1],cover[2],cover[3]);if(!value||!Buffer.isBuffer(value.body)||!['image/png','image/jpeg','image/webp'].includes(value.contentType))throw new Error('unavailable');return send(200,value.body,value.contentType)}catch{return send(404,'{"status":"unavailable"}')}
+    }
+    if (raw === '/api/studio/live') {
+      if (typeof getSnapshot !== 'function') return send(503, JSON.stringify({status:'unavailable',code:'not_configured'}));
+      // The provider is either the fixed Replit reader or an injected test mock.
+      try {
+        const value = await Promise.race([
+          getSnapshot(),
+          new Promise((_, reject) => { const t=setTimeout(() => reject(new StudioReadError('upstream_timeout')), 35000); t.unref(); }),
+        ]);
+        const body = JSON.stringify(value);
+        if (!value || value.version !== 1 || value.status !== 'ok' || !Array.isArray(value.works)) throw new StudioReadError('invalid_schema');
+        if (Buffer.byteLength(body) > MAX_RESPONSE) throw new StudioReadError('response_too_large');
+        return send(200, body);
+      } catch (error) { const code=error instanceof StudioReadError && SAFE_CODES.has(error.code)?error.code:'unavailable'; return send(503, JSON.stringify({status:'unavailable',code})); }
+    }
+    const asset = ASSETS.get(raw);
+    if (!asset) return send(404, '{"status":"not_found"}');
+    try { return send(200, await fs.readFile(path.join(DIST, asset[0])), asset[1]); }
+    catch { return send(404, '{"status":"not_found"}'); }
+  });
+  return server;
+}
+
+if (require.main === module) {
+  const port = Number(process.env.STUDIO_PORT || 8765);
+  if (!Number.isInteger(port) || port < 1 || port > 65535) throw new Error('Invalid STUDIO_PORT');
+  const { createReplitReader } = require('./replit-read.cjs');
+  const reader = createReplitReader({ token: process.env.STUDIO_READ_TOKEN });
+  delete process.env.STUDIO_READ_TOKEN;
+  createStudioServer({getSnapshot:reader}).listen(port, '127.0.0.1', () => console.log(`Studio listening on http://127.0.0.1:${port}`));
+}
+module.exports = { createStudioServer };

@@ -1,0 +1,5 @@
+{
+  "scope": "same mesh foot and toe weighted vertices, 32 integer plus 32 half-frame samples, local animation without CSS scene movement",
+  "sampled_vertex_positions": 174784,
+  "max_position_difference": 0
+}

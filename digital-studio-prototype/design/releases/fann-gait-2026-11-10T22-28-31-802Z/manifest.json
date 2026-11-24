@@ -1,0 +1,25 @@
+{
+  "created_at": "2026-11-10T22:28:31.806Z",
+  "files": {
+    "dist/index.html": {
+      "sha256": "71d40d43844e16c8d7f96e333153ca69868a431204012a2de833125c97c8b022",
+      "bytes": 44391
+    },
+    "dist/live-mode.js": {
+      "sha256": "d43222b5e25eb45eed27dad127ef85e8bf443b7282a3c220d2d60ceade62ce98",
+      "bytes": 128166
+    },
+    "dist/fann-3d.js": {
+      "sha256": "ccbbeffc3d2c8d53104b74a3a086838749a831547a30d72d8310cac7a22c13b3",
+      "bytes": 7613
+    },
+    "replit-read.cjs": {
+      "sha256": "7673aec679feea67c2a0640d359c8adaba46e638538ced41d56f949f225d8aae",
+      "bytes": 12443
+    },
+    "studio-server.cjs": {
+      "sha256": "98e201ba98d778df6007aedafbf9b92d1c6a66da4d037478d95ea1e464af76b5",
+      "bytes": 6507
+    }
+  }
+}

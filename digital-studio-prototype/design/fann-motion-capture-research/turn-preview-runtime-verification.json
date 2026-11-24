@@ -1,0 +1,52 @@
+{
+  "tested_at": "2026-11-11T04:40:06.611Z",
+  "scope": "research preview, horizontal hip anchor and heading only; experimental bounds are not real workspace boundaries; no foot contact verification",
+  "results": [
+    {
+      "direction": "left",
+      "end": {
+        "x": -1.453040598118838,
+        "z": -1.0290799982535312,
+        "heading": 1.5284282682615067,
+        "transition": "idle",
+        "clip": "left"
+      },
+      "settled": {
+        "x": -1.4531820900670738,
+        "z": -1.0288736812061399,
+        "heading": 1.528428268261506,
+        "transition": "idle",
+        "clip": "idle"
+      },
+      "position": 0.0002501733308326044,
+      "heading": 6.661338147750939e-16
+    },
+    {
+      "direction": "right",
+      "end": {
+        "x": 1.639511627352109,
+        "z": -1.407594693936168,
+        "heading": -1.6581683640399378,
+        "transition": "idle",
+        "clip": "right"
+      },
+      "settled": {
+        "x": 1.6396001146366748,
+        "z": -1.4077370555139943,
+        "heading": -1.658168364039938,
+        "transition": "idle",
+        "clip": "idle"
+      },
+      "position": 0.00016762105587000417,
+      "heading": 2.220446049250313e-16
+    }
+  ],
+  "boundary": {
+    "x": 1.85,
+    "z": -1.5047611768586437,
+    "heading": -1.7662107621801522,
+    "transition": "idle",
+    "clip": "left"
+  },
+  "errors": []
+}

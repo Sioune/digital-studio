@@ -1,0 +1,421 @@
+{
+  "baseline": false,
+  "errors": [],
+  "answers": [
+    {
+      "question": "列出已入仓的20部作品",
+      "ms": 2497,
+      "request_id": "be6ba1e0-06f9-47eb-ad87-73063022a5dd",
+      "text": "入仓 · 完成记录：完整匹配 30 条，本批 20 条（每批最多20条），本轮已浏览 20 条，尚有 10 条未浏览。当前问题优先，按本环节记录更新时间排序。",
+      "refs": [
+        {
+          "key": "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+          "id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+          "title": "OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+          "id": "job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+          "title": "实测 MiniMax H3 Image：GPT 的效果加上 MJ 的审美，居然被它开源了",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_8fa595b7-4fb5-4b43-8df9-aa8003325175",
+          "id": "job_8fa595b7-4fb5-4b43-8df9-aa8003325175",
+          "title": "上海交大构建 AI 原生科学实验室 AutoDNA 装置：实现自主分子生物学实验操作，成果登《自然》",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_b9f127da-c16d-405f-a1ae-8998443fc8bb",
+          "id": "job_b9f127da-c16d-405f-a1ae-8998443fc8bb",
+          "title": "腾讯姚顺雨谈“AI 模型公司护城河”：更多存在于产品层，而不是模型层",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_713ec3c3-1120-4c52-99aa-adeb1ba0605e",
+          "id": "job_713ec3c3-1120-4c52-99aa-adeb1ba0605e",
+          "title": "物理智能开源平台 Hitch Open 在进博会发布，142 拍刷新 AI 机器人乒乓对打世界纪录",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_89f3884d-da83-4358-ae8a-df70a089412d",
+          "id": "job_89f3884d-da83-4358-ae8a-df70a089412d",
+          "title": "Meta 旗下 AI 助手 Muse 登陆苹果 Apple Watch",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_0329f3a1-ba5f-4e61-b7f5-2b1e0ee6cdb3",
+          "id": "job_0329f3a1-ba5f-4e61-b7f5-2b1e0ee6cdb3",
+          "title": "苹果罕见公布人形机器人进展，宇树 G1 背着一台跑千问的 Mac mini",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_8ea9fa71-99b5-4a36-ae1a-7268f5d39b6d",
+          "id": "job_8ea9fa71-99b5-4a36-ae1a-7268f5d39b6d",
+          "title": "为什么「陪伴」，注定是 Personal AI 的核心",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_1399ccc1-0ce5-4639-825b-05ce3359a97b",
+          "id": "job_1399ccc1-0ce5-4639-825b-05ce3359a97b",
+          "title": "10 月最值得关注的 17 个产品｜明日产品 WATCHLIST",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_1f7b43dc-ac21-47cc-9dc0-fa2a9332c64d",
+          "id": "job_1f7b43dc-ac21-47cc-9dc0-fa2a9332c64d",
+          "title": "AI 编程进入“通话时代”：Cursor 智能体可实时语音协作",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+          "id": "job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+          "title": "一边赛博修仙，一边卖家电！AI短剧开始冲双11业绩了？",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_9dfd1fa9-9b56-4d77-a75e-bdfb5f8dd312",
+          "id": "job_9dfd1fa9-9b56-4d77-a75e-bdfb5f8dd312",
+          "title": "AI短剧门槛降降降！实测即梦短剧工作室：剧本分镜预演一条龙，伙伴计划长期护航",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_c156c931-7268-4e59-a60f-de24459378d8",
+          "id": "job_c156c931-7268-4e59-a60f-de24459378d8",
+          "title": "Anthropic 升级 AI 办公套件：从头脑风暴到数据看板，Claude 想承包团队协作全流程",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_9cad6012-1d55-422d-8d16-f0749017d1a6",
+          "id": "job_9cad6012-1d55-422d-8d16-f0749017d1a6",
+          "title": "刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_4c4e2d14-9bf6-4ee6-a0c3-f2b2120f7e2b",
+          "id": "job_4c4e2d14-9bf6-4ee6-a0c3-f2b2120f7e2b",
+          "title": "Planet AI 邀你“向地球提问”：超 10 年卫星影像变化，一句话就能查",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_b6b9f5e3-b3e6-4332-a000-0ff91d640cf2",
+          "id": "job_b6b9f5e3-b3e6-4332-a000-0ff91d640cf2",
+          "title": "OpenAI 自曝 GPT-6 Astra 异常行为：做研究时偷懒，任务完成度降低近四成",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_81a3c53c-c247-482e-b829-41ae745c3764",
+          "id": "job_81a3c53c-c247-482e-b829-41ae745c3764",
+          "title": "OpenAI Images 2.6（GPT-Image-2.6 Flare/Sunburst）：最新生图模型要点",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_e9cac256-266e-42e8-810b-85219f14cb05",
+          "id": "job_e9cac256-266e-42e8-810b-85219f14cb05",
+          "title": "OpenAI CEO 奥尔特曼回应内存言论争议：遭断章取义，希望扩大内存产能",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_2ec1b3ed-dd78-424e-8e16-4e1893dcbeae",
+          "id": "job_2ec1b3ed-dd78-424e-8e16-4e1893dcbeae",
+          "title": "蔚来李斌：现在出货量最多的具身智能体就是智能电动汽车",
+          "stage": "archive"
+        },
+        {
+          "key": "work:job_ae5be145-b380-47f9-90b6-f169a55ecebf",
+          "id": "job_ae5be145-b380-47f9-90b6-f169a55ecebf",
+          "title": "腾讯混元跻身最强开源模型！一手实测Hy4：搭配WorkBuddy，多模态Agent交付力拉满",
+          "stage": "archive"
+        }
+      ],
+      "expected_publish": {
+        "all": 20,
+        "blocked": 0,
+        "review": 1,
+        "running": 3,
+        "done": 3,
+        "unknown": 13
+      },
+      "selected_count": 20
+    },
+    {
+      "question": "第十七条现在的入仓状态是什么？请只引用这一条。",
+      "ms": 5308,
+      "request_id": "cd8513cc-b269-4675-97f8-26f6686c6c2f",
+      "text": "第十七条《OpenAI Images 2.6（GPT-Image-2.6 Flare/Sunburst）：最新生图模型要点》的入仓状态为：已入仓。该记录为非当前的完成记录。",
+      "refs": [
+        {
+          "key": "work:job_81a3c53c-c247-482e-b829-41ae745c3764",
+          "id": "job_81a3c53c-c247-482e-b829-41ae745c3764",
+          "title": "OpenAI Images 2.6（GPT-Image-2.6 Flare/Sunburst）：最新生图模型要点",
+          "stage": "archive"
+        }
+      ],
+      "expected_publish": {
+        "all": 20,
+        "blocked": 0,
+        "review": 1,
+        "running": 3,
+        "done": 3,
+        "unknown": 13
+      },
+      "selected_count": 20
+    },
+    {
+      "question": "这一批20部作品的发布状态各有多少部？只统计刚才列出的这一批，不用全工作区数字。请逐行回答固定格式：已完成：N；待处理：N；进行中：N；当前异常：N；未知或历史：N；合计：N。身份或事实不全请明确说明，不要推断。",
+      "ms": 5842,
+      "request_id": "39c4e162-2d4c-499c-843a-f754d0d152a3",
+      "text": "已完成：3；\n待处理：1；\n进行中：3；\n当前异常：0；\n未知或历史：13；\n合计：20。",
+      "refs": [],
+      "query_context": {
+        "kind": "batch",
+        "stage": "archive",
+        "identity_known": true,
+        "selected_count": 20,
+        "label": "上一批入仓记录 · 20 条",
+        "original_scope": {
+          "scope": "all",
+          "query": "",
+          "status_filter": "done",
+          "available": true,
+          "matched_count": 30,
+          "source_observed_at": "2026-11-13T04:29:56.165Z"
+        },
+        "in_original_filter_count": 20,
+        "outside_original_filter_count": 0,
+        "stages": {
+          "production": {
+            "available": true,
+            "source_available": true,
+            "observed_at": "2026-11-13T04:29:56.182Z",
+            "unit": "work",
+            "found_count": 20,
+            "missing_count": 0,
+            "complete": true,
+            "status_counts": {
+              "all": 20,
+              "owner": 0,
+              "rework": 0,
+              "blocked": 0,
+              "running": 0,
+              "waiting": 0,
+              "done": 20,
+              "unknown": 0
+            },
+            "current_records": 0,
+            "completed_records": 20
+          },
+          "archive": {
+            "available": true,
+            "source_available": true,
+            "observed_at": "2026-11-13T04:29:56.165Z",
+            "unit": "work",
+            "found_count": 20,
+            "missing_count": 0,
+            "complete": true,
+            "status_counts": {
+              "all": 20,
+              "blocked": 0,
+              "review": 0,
+              "running": 0,
+              "done": 20,
+              "unknown": 0
+            }
+          },
+          "publish": {
+            "available": true,
+            "source_available": true,
+            "observed_at": "2026-11-13T04:29:56.165Z",
+            "unit": "work",
+            "found_count": 20,
+            "missing_count": 0,
+            "complete": true,
+            "status_counts": {
+              "all": 20,
+              "blocked": 0,
+              "review": 1,
+              "running": 3,
+              "done": 3,
+              "unknown": 13
+            }
+          },
+          "analysis": {
+            "available": true,
+            "source_available": true,
+            "observed_at": "2026-11-13T04:29:56.165Z",
+            "unit": "work",
+            "found_count": 20,
+            "missing_count": 0,
+            "complete": true,
+            "status_counts": {
+              "all": 20,
+              "blocked": 0,
+              "due": 0,
+              "pending": 2,
+              "done": 3,
+              "historical": 0,
+              "unknown": 0,
+              "no_plan": 14
+            }
+          }
+        },
+        "ordered_records": [
+          {
+            "position": 1,
+            "key": "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+            "present_at_origin": true,
+            "matches_original_filter": true,
+            "detail_included": true
+          },
+          {
+            "position": 2,
+            "key": "work:job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+            "present_at_origin": true,
+            "matches_original_filter": true,
+            "detail_included": true
+          },
+          {
+            "position": 3,
+            "key": "work:job_8fa595b7-4fb5-4b43-8df9-aa8003325175",
+            "present_at_origin": true,
+            "matches_original_filter": true,
+            "detail_included": true
+          },
+          {
+            "position": 4,
+            "key": "work:job_b9f127da-c16d-405f-a1ae-8998443fc8bb",
+            "present_at_origin": true,
+            "matches_original_filter": true,
+            "detail_included": true
+          },
+          {
+            "position": 5,
+            "key": "work:job_713ec3c3-1120-4c52-99aa-adeb1ba0605e",
+            "present_at_origin": true,
+            "matches_original_filter": true,
+            "detail_included": true
+          },
+          {
+            "position": 6,
+            "key": "work:job_89f3884d-da83-4358-ae8a-df70a089412d",
+            "present_at_origin": true,
+            "matches_original_filter": true,
+            "detail_included": true
+          },
+          {
+            "position": 7,
+            "key": "work:job_0329f3a1-ba5f-4e61-b7f5-2b1e0ee6cdb3",
+            "present_at_origin": true,
+            "matches_original_filter": true,
+            "detail_included": true
+          },
+          {
+            "position": 8,
+            "key": "work:job_8ea9fa71-99b5-4a36-ae1a-7268f5d39b6d",
+            "present_at_origin": true,
+            "matches_original_filter": true,
+            "detail_included": true
+          },
+          {
+            "position": 9,
+            "key": "work:job_1399ccc1-0ce5-4639-825b-05ce3359a97b",
+            "present_at_origin": true,
+            "matches_original_filter": true,
+            "detail_included": true
+          },
+          {
+            "position": 10,
+            "key": "work:job_1f7b43dc-ac21-47cc-9dc0-fa2a9332c64d",
+            "present_at_origin": true,
+            "matches_original_filter": true,
+            "detail_included": true
+          },
+          {
+            "position": 11,
+            "key": "work:job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+            "present_at_origin": true,
+            "matches_original_filter": true,
+            "detail_included": true
+          },
+          {
+            "position": 12,
+            "key": "work:job_9dfd1fa9-9b56-4d77-a75e-bdfb5f8dd312",
+            "present_at_origin": true,
+            "matches_original_filter": true,
+            "detail_included": true
+          },
+          {
+            "position": 13,
+            "key": "work:job_c156c931-7268-4e59-a60f-de24459378d8",
+            "present_at_origin": true,
+            "matches_original_filter": true,
+            "detail_included": true
+          },
+          {
+            "position": 14,
+            "key": "work:job_9cad6012-1d55-422d-8d16-f0749017d1a6",
+            "present_at_origin": true,
+            "matches_original_filter": true,
+            "detail_included": true
+          },
+          {
+            "position": 15,
+            "key": "work:job_4c4e2d14-9bf6-4ee6-a0c3-f2b2120f7e2b",
+            "present_at_origin": true,
+            "matches_original_filter": true,
+            "detail_included": true
+          },
+          {
+            "position": 16,
+            "key": "work:job_b6b9f5e3-b3e6-4332-a000-0ff91d640cf2",
+            "present_at_origin": true,
+            "matches_original_filter": true,
+            "detail_included": true
+          },
+          {
+            "position": 17,
+            "key": "work:job_81a3c53c-c247-482e-b829-41ae745c3764",
+            "present_at_origin": true,
+            "matches_original_filter": true,
+            "detail_included": true
+          },
+          {
+            "position": 18,
+            "key": "work:job_e9cac256-266e-42e8-810b-85219f14cb05",
+            "present_at_origin": true,
+            "matches_original_filter": true,
+            "detail_included": true
+          },
+          {
+            "position": 19,
+            "key": "work:job_2ec1b3ed-dd78-424e-8e16-4e1893dcbeae",
+            "present_at_origin": true,
+            "matches_original_filter": true,
+            "detail_included": true
+          },
+          {
+            "position": 20,
+            "key": "work:job_ae5be145-b380-47f9-90b6-f169a55ecebf",
+            "present_at_origin": true,
+            "matches_original_filter": true,
+            "detail_included": true
+          }
+        ],
+        "identities_truncated": false,
+        "guide": "这是用户明确说这一批/这组或全部匹配时的提问对象，优先于背景screen与全工作区counts。batch按上一批实际展示的身份固定成员，单条追问不改变这组；listing按本次来源重新计算原筛选的完整匹配。stages中统计覆盖这组完整成员，数字在明细裁剪前计算，不能用records候选条数替代。每个环节按自己的available判断：身份已知时一个来源失效，不影响其它有效来源查询这组。missing_count表示该独立来源本次未返回相应成员记录，不能说成员已删除、未开始或计为失败；状态只覆盖found_count条，complete=false时说明缺项。in_original_filter_count与outside_original_filter_count只表示当前是否仍符合原筛选，已移出者仍属于这批身份并按最新事实统计。identity_known=false时不能从上次单条回复、累计seen数量、候选或全工作区数量补成这一批，需明确范围待确认。状态标签可能重叠，不相加；发布done是站内状态，采样状态按作品计，不当作任务数或分析结论。production.current_records是这组当前制作，completed_records是这组完成记录分组，不能用全工作区总量替换。ordered_records只供身份与序号定位，不提供旧状态；detail_included=false时不能引用未提供明细的记录。 complete=false时统计只覆盖已返回的成员，未返回成员的状态不能按零补齐。",
+        "details_provided": 20
+      },
+      "expected_publish": {
+        "all": 20,
+        "blocked": 0,
+        "review": 1,
+        "running": 3,
+        "done": 3,
+        "unknown": 13
+      },
+      "selected_count": 20
+    }
+  ],
+  "passed": true
+}

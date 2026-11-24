@@ -1,0 +1,88 @@
+{
+  "errors": [],
+  "screens": [
+    {
+      "stage": "analysis",
+      "key": "historical",
+      "matched": 2,
+      "total": 30,
+      "observed_at": "2026-11-12T22:22:54.797Z",
+      "ids": [
+        "job_1d9f9325-982b-44f6-ad14-5a0c6203d57a",
+        "job_b1843cb3-9482-467f-9122-03551bbc8f08"
+      ]
+    },
+    {
+      "stage": "publish",
+      "key": "review",
+      "matched": 2,
+      "total": 30,
+      "observed_at": "2026-11-12T22:23:00.999Z",
+      "ids": [
+        "job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+        "job_1f7b43dc-ac21-47cc-9dc0-fa2a9332c64d"
+      ]
+    }
+  ],
+  "answer": {
+    "status": 200,
+    "elapsed_ms": 7571,
+    "request_id": "2f50f77b-2f06-4dd0-8487-f3212eba3212",
+    "text": "当前筛选结果共 2 个发布作品，均为当前发布环节的“等待中”：\n1.《AI 编程进入“通话时代”：Cursor 智能体可实时语音协作》：制作已交付、已入仓；哔哩哔哩、抖音、快手、微信视频号均在等待发布，尚无平台公开核验记录。该任务未标记需要你手动处理。可点击下方“发布”任务卡片进入作品发布任务。\n2.《一边赛博修仙，一边卖家电！AI短剧开始冲双11业绩了？》：制作已交付、已入仓；哔哩哔哩、抖音、快手、微信视频号均在等待发布，尚无平台公开核验记录。该任务未标记需要你手动处理。可点击下方“发布”任务卡片进入作品发布任务。",
+    "refs": [
+      {
+        "key": "work:job_1f7b43dc-ac21-47cc-9dc0-fa2a9332c64d",
+        "id": "job_1f7b43dc-ac21-47cc-9dc0-fa2a9332c64d",
+        "title": "AI 编程进入“通话时代”：Cursor 智能体可实时语音协作",
+        "stage": "publish"
+      },
+      {
+        "key": "work:job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+        "id": "job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+        "title": "一边赛博修仙，一边卖家电！AI短剧开始冲双11业绩了？",
+        "stage": "publish"
+      }
+    ],
+    "view_context": {
+      "surface": "focus",
+      "stage": "publish",
+      "scope": "all",
+      "query": "",
+      "status_filter": "review",
+      "observed_at": "2026-11-12T22:23:00.999Z",
+      "displayed_keys": [
+        "work:job_1f7b43dc-ac21-47cc-9dc0-fa2a9332c64d",
+        "work:job_1cbdc457-225d-45aa-a68b-83a35e1c2b77"
+      ],
+      "selected_key": null,
+      "label": "发布工作屏 · 待处理",
+      "available": true,
+      "source_observed_at": "2026-11-12T22:23:05.555Z",
+      "matched_count": 2,
+      "matched_record_keys": [
+        "work:job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+        "work:job_1f7b43dc-ac21-47cc-9dc0-fa2a9332c64d"
+      ],
+      "displayed_records": [
+        {
+          "position": 1,
+          "key": "work:job_1f7b43dc-ac21-47cc-9dc0-fa2a9332c64d",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        },
+        {
+          "position": 2,
+          "key": "work:job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        }
+      ],
+      "guide": "这是用户提问时所看的范围，统计已用本次最新来源重新计算。status_filter是当前状态标记，matched_count为筛选后完整结果数；各标记可能重叠，数量不能相加。这里/这些作品默认指本范围；明确问全工作室或其它环节时服从问题。单条搜索结果可对应这条；多条且指代不明时先澄清。屏上第几条按displayed_records的身份顺序查询最新事实，移出范围要说明变化；普通连续追问第一条优先沿用上轮回答顺序。浏览器记录不代替来源事实；available=false或未提供明细时不得推断完成、正常或零任务。",
+      "matched_records_provided": 2
+    }
+  },
+  "passed": true,
+  "completed_at": "2026-11-12T22:23:13.925Z"
+}

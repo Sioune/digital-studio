@@ -1,0 +1,53 @@
+{
+  "lastPlan": {
+    "calibrated": true,
+    "durationMs": 4641,
+    "distancePx": 288.5396728515625,
+    "bodyHeightPx": 106.15464066970826,
+    "distanceBodyHeights": 2.718107009088098,
+    "averageSpeedBodyHeightsPerSecond": 0.5857224722687007,
+    "direction": "left",
+    "easing": "ease-in-out",
+    "reason": "distance_based_css_duration",
+    "host": "mini"
+  },
+  "modes": [
+    "idle",
+    "start",
+    "walk",
+    "settle",
+    "plant",
+    "turn"
+  ],
+  "final": {
+    "mode": "idle",
+    "yaw": 3.141592653589793,
+    "walkPhase": 0.9375,
+    "walkTotal": 5.9375,
+    "idleTime": 13.399399999999927,
+    "talkTime": 0,
+    "weights": {
+      "idle": 1,
+      "walk": 0,
+      "talk": 0
+    },
+    "speed": 8.522350644092119e-7,
+    "conversation": false,
+    "speechSerial": 0,
+    "pendingSpeech": null,
+    "gestureRemaining": 0,
+    "gestureDuration": 0,
+    "stop": null,
+    "turnTarget": -1.5707963267948966,
+    "headLead": 0,
+    "contactPhases": [
+      0.4375,
+      0.9375
+    ],
+    "modelScale": 1.7033253149437484,
+    "host": "mini",
+    "x": 51.83349609375,
+    "height": 106.25860595703125,
+    "time": 15201.199999928474
+  }
+}

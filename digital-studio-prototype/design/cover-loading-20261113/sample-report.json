@@ -1,0 +1,18 @@
+{
+  "source": "sample-source.png",
+  "bytes": 2074122,
+  "results": [
+    {
+      "ms": 339,
+      "bytes": 60194
+    },
+    {
+      "ms": 412,
+      "bytes": 60194
+    },
+    {
+      "ms": 415,
+      "bytes": 60194
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "baseline": true,
+  "errors": [],
+  "answers": [
+    {
+      "question": "查找“OpenAI”的未关联制作选题，列出20条",
+      "ms": 6183,
+      "text": "当前提供的独立选题明细中，仅找到 1 条标题含“OpenAI”且标记为“待处理 · 未关联制作”的选题，无法据此列出 20 条：\n1. How Amplitude ships product improvements in 1–2 days with OpenAI\n\n选题库总计有 366 条未关联待选，但本次提供的候选明细不足以确认其中其余与“OpenAI”匹配的条目。",
+      "request_id": "5674b48b-0679-40ea-9348-eac9b26bb505",
+      "refs": [
+        {
+          "key": "topic:t_a491aa90d650ab2bf91e0a7d",
+          "id": "t_a491aa90d650ab2bf91e0a7d",
+          "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
+          "stage": "topics"
+        }
+      ],
+      "full_match_count": 25
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,114 @@
+{
+  "checked_at": "2026-11-11T01:58:28.743Z",
+  "finished_at": "2026-11-11T01:58:32.169Z",
+  "source": {
+    "topics": 330,
+    "topics_at": "2026-11-11T01:58:29.632Z",
+    "topic_statuses": {
+      "pending": 329,
+      "produced": 1
+    },
+    "unlinked_pending": 305,
+    "linked": 25,
+    "production": 25,
+    "production_at": "2026-11-11T01:58:29.355Z",
+    "production_labels": {
+      "交付完成，待发布": 25
+    },
+    "in_progress": 0,
+    "completed": 25,
+    "published": 8,
+    "works": 28
+  },
+  "port18767": {
+    "observed_at": "2026-11-11T01:58:29.343Z",
+    "topics_observed_at": "2026-11-11T01:58:30.138Z",
+    "production_observed_at": "2026-11-11T01:58:30.237Z",
+    "topics": 330,
+    "topic_identity": {
+      "local_only": [],
+      "missing": []
+    },
+    "topic_fact_differences": 330,
+    "topics_with_relation_status": 0,
+    "production": 25,
+    "production_identity": {
+      "local_only": [],
+      "missing": []
+    },
+    "production_workspace_differences": 0,
+    "production_with_details": 0,
+    "works": 28,
+    "publication_links": 0
+  },
+  "port18768": {
+    "observed_at": "2026-11-11T01:58:29.168Z",
+    "topics_observed_at": "2026-11-11T01:58:29.178Z",
+    "production_observed_at": "2026-11-11T01:58:29.434Z",
+    "topics": 330,
+    "topic_identity": {
+      "local_only": [],
+      "missing": []
+    },
+    "topic_fact_differences": 0,
+    "topics_with_relation_status": 330,
+    "production": 25,
+    "production_identity": {
+      "local_only": [],
+      "missing": []
+    },
+    "production_workspace_differences": 0,
+    "production_with_details": 25,
+    "works": 28,
+    "publication_links": 28
+  },
+  "previous_two_reads": {
+    "first": {
+      "observed_at": "2026-11-11T01:55:20.360Z",
+      "topics_observed_at": "2026-11-11T01:55:21.692Z",
+      "production_observed_at": "2026-11-11T01:55:21.633Z",
+      "topics_status": "ok",
+      "topics_total": 330,
+      "production_status": "ok",
+      "production_total": 25,
+      "works": 28,
+      "publication_links": 0
+    },
+    "second": {
+      "http": 200,
+      "observed_at": "2026-11-11T01:55:24.239Z",
+      "topics_observed_at": "2026-11-11T01:55:25.516Z",
+      "production_observed_at": "2026-11-11T01:55:25.664Z",
+      "topics": 330,
+      "production": 25,
+      "source_timestamps_advanced": true
+    }
+  },
+  "runtime_processes": {
+    "port18767": {
+      "pid": 45748,
+      "created_at_local": "2026-11-11 03:58:34",
+      "process_name": "node",
+      "command_line_available": false
+    },
+    "port18768": {
+      "pid": 52984,
+      "created_at_local": "2026-11-11 06:34:32",
+      "command_line": "C:\\Program Files\\nodejs\\node.exe C:\\Users\\赵元章\\Documents\\ChatGPT\\数智化工作室\\digital-studio-prototype\\安全保存并启动.cjs start"
+    },
+    "evidence": "Dedicated live keep-alive sockets were matched to ESTABLISHED netstat server-side rows"
+  },
+  "tests": {
+    "count": 43,
+    "pass": 43,
+    "fail": 0,
+    "files": [
+      "studio-current-reader.test.cjs",
+      "live-refresh-ui.test.cjs",
+      "snapshot-concurrency.test.cjs",
+      "production-facts.test.cjs",
+      "production-detail.test.cjs",
+      "publication-links.test.cjs"
+    ]
+  }
+}

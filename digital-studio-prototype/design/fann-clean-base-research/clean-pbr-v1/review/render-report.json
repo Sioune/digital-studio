@@ -1,0 +1,61 @@
+{
+  "source": "design\\fann-clean-base-research\\clean-pbr-v1\\Fann-clean-pbr.blend",
+  "rendered": [
+    {
+      "file": "head-front.png",
+      "target": [
+        -2.795085310935974e-05,
+        -0.0497250109910965,
+        1.4188623428344727
+      ],
+      "scale": 0.36
+    },
+    {
+      "file": "head-threequarter.png",
+      "target": [
+        -2.795085310935974e-05,
+        -0.0497250109910965,
+        1.4188623428344727
+      ],
+      "scale": 0.36
+    },
+    {
+      "file": "left-hand.png",
+      "target": [
+        0.41277962923049927,
+        -0.21356254816055298,
+        0.8659772872924805
+      ],
+      "scale": 0.23
+    },
+    {
+      "file": "right-hand.png",
+      "target": [
+        -0.41277962923049927,
+        -0.21356254816055298,
+        0.8659772872924805
+      ],
+      "scale": 0.23
+    }
+  ],
+  "visible_body_before_review_subdivision": {
+    "vertices": 13380,
+    "polygons": 13378
+  },
+  "review_subdivision": 1,
+  "materials": [
+    {
+      "object": "Fann_Clean_Body",
+      "materials": [
+        "Fann_Skin_PBR_CC0"
+      ]
+    },
+    {
+      "object": "Fann_Clean_Eyes",
+      "materials": [
+        "Fann_Clean_Body.high-poly"
+      ]
+    }
+  ],
+  "full_body_preview": "deferred until clothing is fitted"
+}

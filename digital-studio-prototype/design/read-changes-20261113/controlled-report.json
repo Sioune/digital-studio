@@ -1,0 +1,20 @@
+{
+  "controlled": true,
+  "production_source_modified": false,
+  "errors": [],
+  "selected": [
+    {
+      "id": "one",
+      "change": "changed",
+      "animation": "readChangeFlash"
+    },
+    {
+      "id": "two",
+      "change": "appeared",
+      "animation": "readChangeFlash"
+    }
+  ],
+  "passed": true,
+  "completed_at": "2026-11-12T23:36:31.841Z",
+  "video": "controlled-changes.webm"
+}

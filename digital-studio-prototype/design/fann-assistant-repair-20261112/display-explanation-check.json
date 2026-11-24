@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "kind": "conversation",
+  "text": "最新制作屏并非全是完成：它设置为只显示当前制作任务，目前有2条，均为“成片包装待本人审核”。已完成制作记录不会混入该列表。若你看到的仍全是“完成”，这与本次最新数据不一致；现有事实无法确定旧画面的具体原因。",
+  "cards": [
+    {
+      "key": "work:job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+      "id": "job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+      "title": "实测 MiniMax H3 Image：GPT 的效果加上 MJ 的审美，居然被它开源了",
+      "cover_url": "/api/studio/cover/job_e0556fb0-deda-4a06-b31b-a29d4945fc1e/cover_4x3/2f458898c7a0dd54c203176ff74d1f1f998d1995738147f9ad6d815c117fa0cb",
+      "detail": "制作：成片包装待本人审核"
+    },
+    {
+      "key": "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+      "id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+      "title": "OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告",
+      "cover_url": "/api/studio/cover/job_937888e2-8a6c-4e2e-b928-d71d28f76ab9/cover_4x3/e56919bcc38ed315de4cacd8e497364c67deda45c0d6f6c888233234d4afbfd0",
+      "detail": "制作：成片包装待本人审核"
+    }
+  ],
+  "links": [
+    {
+      "stage": "production",
+      "work_id": "job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+      "label": "打开制作任务",
+      "url": "https://topicv.replit.app/production?job=job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+      "row_key": "work:job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+      "title": "实测 MiniMax H3 Image：GPT 的效果加上 MJ 的审美，居然被它开源了"
+    },
+    {
+      "stage": "production",
+      "work_id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+      "label": "打开制作任务",
+      "url": "https://topicv.replit.app/production?job=job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+      "row_key": "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+      "title": "OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告"
+    }
+  ],
+  "refs": [
+    {
+      "key": "work:job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+      "id": "job_e0556fb0-deda-4a06-b31b-a29d4945fc1e",
+      "title": "实测 MiniMax H3 Image：GPT 的效果加上 MJ 的审美，居然被它开源了",
+      "stage": "production"
+    },
+    {
+      "key": "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+      "id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+      "title": "OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告",
+      "stage": "production"
+    }
+  ],
+  "feed_times": {
+    "pipeline": "2026-11-12T17:11:16.862Z",
+    "topics": "2026-11-12T17:11:16.862Z",
+    "production": "2026-11-12T17:11:17.043Z"
+  },
+  "source_times": {
+    "pipeline": {
+      "available": true,
+      "observed_at": "2026-11-12T17:11:16.862Z"
+    },
+    "topics": {
+      "available": true,
+      "observed_at": "2026-11-12T17:11:16.862Z"
+    },
+    "production": {
+      "available": true,
+      "observed_at": "2026-11-12T17:11:17.043Z"
+    }
+  }
+}

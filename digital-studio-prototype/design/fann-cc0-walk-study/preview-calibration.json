@@ -1,0 +1,15 @@
+{
+  "camera_vertical_span": 1.72,
+  "recommended_stride_body_front": 0.5728981793500976,
+  "actor_scale": 1.7033253149437484,
+  "body_to_host": {
+    "front": 0.9990215824272621,
+    "side": 0.9736626010033924,
+    "back": 0.9499757774676996
+  },
+  "walk_duration": 1.3333333730697632,
+  "measured_model_forward_stride": 0.5779405390000001,
+  "recommended_stride_host": 0.5723376457040319,
+  "source_model_sha256": "ae73a506d5b6ff0cb335a8ac313201892d8d99594f4d4cd68a9bf140bc1247a0",
+  "model_height": 0.9980477511168451
+}

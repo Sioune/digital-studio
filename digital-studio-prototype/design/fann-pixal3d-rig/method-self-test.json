@@ -1,0 +1,73 @@
+{
+  "method": "POLYINTERP_NEAREST",
+  "synthetic_vertices": 3,
+  "interpolated_weights": [
+    {
+      "Left": 0.800000011920929,
+      "Right": 0.19999998807907104
+    },
+    {
+      "Left": 0.19999995827674866,
+      "Right": 0.7999999523162842
+    },
+    {
+      "Left": 0.800000011920929,
+      "Right": 0.20000001788139343
+    }
+  ],
+  "normalization": {
+    "unbound_vertices": 0,
+    "maximum_influences_before": 2,
+    "maximum_influences_after": 2,
+    "changed_vertices": 0,
+    "weight_sum_min": 0.9999999105930328,
+    "weight_sum_max": 1.0000000298023224,
+    "removed_weight_mass_max": 0.0,
+    "removed_weight_mass_mean": 0.0
+  },
+  "pruning": {
+    "unbound_vertices": 0,
+    "maximum_influences_before": 6,
+    "maximum_influences_after": 4,
+    "changed_vertices": 1,
+    "weight_sum_min": 0.9999999105930328,
+    "weight_sum_max": 1.0000000298023224,
+    "removed_weight_mass_max": 0.1052631600618032,
+    "removed_weight_mass_mean": 0.035087720020601065
+  },
+  "pruned_first_vertex": {
+    "Left": 0.47058823704719543,
+    "Right": 0.11764705181121826,
+    "Extra2": 0.1764705926179886,
+    "Extra3": 0.23529411852359772
+  },
+  "surface_attributes_unchanged": [
+    "vertices",
+    "loops",
+    "polygons",
+    "uv",
+    "corner_normals",
+    "has_custom_normals"
+  ],
+  "region_statistics": {
+    "torso_and_upper_arms": {
+      "vertices": 3,
+      "bounds_world_rest": [
+        [
+          0.20000000298023224,
+          0.20000000298023224,
+          0.009999999776482582
+        ],
+        [
+          0.800000011920929,
+          0.800000011920929,
+          0.009999999776482582
+        ]
+      ],
+      "distance_to_source_median": 0.009999999776482582,
+      "distance_to_source_p95": 0.009999999776482582,
+      "distance_to_source_max": 0.009999999776482582
+    }
+  },
+  "scope": "method-only; no final Pixal rig or deformation acceptance"
+}

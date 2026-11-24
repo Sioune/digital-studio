@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-11-13T10:37:42.613Z",
+  "local_url": "http://127.0.0.1:18810/",
+  "served_frontend_sha256": "49dedbd3505d6e8c06cd02b49c6e4e36403183031b2ccc53e813aca0a8693e99",
+  "source": "real_read_only_website",
+  "selected_key": "work:job_97422161-837b-48ac-8fb4-75da0bb312b4",
+  "before_offset": 266.25,
+  "after_offset": 266.25,
+  "focus_identity_preserved": true,
+  "source_link_preserved": true,
+  "refresh_source_reads": 1,
+  "model_question_posts": 0,
+  "limitation": "New urgent records were inserted only in isolated regression tests; no production records were modified."
+}

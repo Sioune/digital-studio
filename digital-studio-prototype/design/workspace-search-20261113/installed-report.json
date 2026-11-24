@@ -1,0 +1,54 @@
+{
+  "base": "http://127.0.0.1:18810/",
+  "errors": [],
+  "requests": [
+    {
+      "url": "http://127.0.0.1:18810/api/studio/live",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:18810/api/studio/live",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:18810/api/studio/live",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:18810/api/studio/live",
+      "method": "GET"
+    }
+  ],
+  "raw_counts": {
+    "topics": 393,
+    "works": 30
+  },
+  "total_records": 396,
+  "observed_at": "2026-11-13T02:10:31.444Z",
+  "queries": [
+    {
+      "query": "AI",
+      "visible": 12,
+      "matched": 193,
+      "ms": 67
+    },
+    {
+      "query": "OpenAI",
+      "visible": 12,
+      "matched": 30,
+      "ms": 48
+    }
+  ],
+  "selected": {
+    "key": "work:job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+    "title": "一边赛博修仙，一边卖家电！AI短剧开始冲双11业绩了？"
+  },
+  "located": {
+    "stage": "production",
+    "id": "job_1cbdc457-225d-45aa-a68b-83a35e1c2b77",
+    "observed_at": "2026-11-13T02:10:34.954Z"
+  },
+  "escape_retains_work_screen": true,
+  "passed": true,
+  "completed_at": "2026-11-13T02:10:37.813Z"
+}

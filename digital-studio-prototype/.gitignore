@@ -1,0 +1,4 @@
+# Defense in depth: live credentials belong in the current user's local app data.
+*.dpapi
+credential-*.tmp
+.sites-runtime/

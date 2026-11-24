@@ -1,0 +1,17 @@
+[
+  {
+    "name": "fann-3d.glb",
+    "sha256": "0d3c516e1656973827d63f6101acc345e486d06d09d371562c1b57d8cc4a1063",
+    "unchanged": true
+  },
+  {
+    "name": "fann-3d.js",
+    "sha256": "d4b8ab3e30c4dac892c271c65e958f96eb12eb65b06f9bc6de3e9f683ff3a869",
+    "unchanged": true
+  },
+  {
+    "name": "fann-motion-controller.js",
+    "sha256": "7714e760e91ac97680feb85a27ff5c2346708ef0899f4bb655fd39c56237094a",
+    "unchanged": true
+  }
+]

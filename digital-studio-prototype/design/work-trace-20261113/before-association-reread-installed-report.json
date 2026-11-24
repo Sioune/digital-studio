@@ -1,0 +1,72 @@
+{
+  "base": "http://127.0.0.1:18810/",
+  "errors": [],
+  "stages": [
+    {
+      "stage": "archive",
+      "observed_at": "2026-11-13T00:37:56.740Z",
+      "id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9"
+    },
+    {
+      "stage": "publish",
+      "observed_at": "2026-11-13T00:38:00.018Z",
+      "id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9"
+    },
+    {
+      "stage": "analysis",
+      "observed_at": "2026-11-13T00:38:11.466Z",
+      "id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9"
+    }
+  ],
+  "selected": {
+    "id": "job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+    "title": "OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告"
+  },
+  "answer": {
+    "status": 200,
+    "text": "这条《OpenAI 扩展 ChatGPT 商业功能：企业可认领资料并创建 AI 智能体，为 Business Agent 投放广告》的发布记录为历史“已取消”，不是当前发布任务。哔哩哔哩、抖音、快手、微信视频号四个平台均显示“待核对”，没有执行器发布回执，也没有平台公开核验或公开时间记录。由于目标平台集合未知，不能据此判断是否已覆盖所有应发布的平台。",
+    "ms": 8499,
+    "request_id": "ee5c62f7-dc05-4c7b-aac7-53b20eecfe50",
+    "view_context": {
+      "surface": "focus",
+      "stage": "publish",
+      "scope": "all",
+      "query": "",
+      "status_filter": "all",
+      "observed_at": "2026-11-13T00:38:00.198Z",
+      "displayed_keys": [
+        "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9"
+      ],
+      "selected_key": "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+      "label": "发布工作屏 · 已定位作品",
+      "available": true,
+      "source_observed_at": "2026-11-13T00:38:04.992Z",
+      "matched_count": 1,
+      "status_counts": {
+        "all": 1,
+        "blocked": 0,
+        "review": 0,
+        "running": 0,
+        "done": 0,
+        "unknown": 1
+      },
+      "matched_record_keys": [
+        "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9"
+      ],
+      "displayed_records": [
+        {
+          "position": 1,
+          "key": "work:job_937888e2-8a6c-4e2e-b928-d71d28f76ab9",
+          "available": true,
+          "still_in_results": true,
+          "detail_included": true
+        }
+      ],
+      "guide": "这是用户提问时所看的范围，统计已用本次最新来源重新计算。status_filter是当前状态标记，matched_count为筛选后完整结果数，status_counts覆盖同一完整匹配集，不能用有限候选明细替代它；各标记可能重叠，数量不能相加。这里/这些作品默认指本范围；明确问全工作室或其它环节时服从问题。单条搜索结果可对应这条；多条且指代不明时先澄清。屏上第几条按displayed_records的身份顺序查询最新事实，移出范围要说明变化；普通连续追问第一条优先沿用上轮回答顺序。浏览器记录不代替来源事实；available=false或未提供明细时不得推断完成、正常或零任务。",
+      "matched_records_provided": 1
+    }
+  },
+  "returned_to_original": true,
+  "passed": true,
+  "completed_at": "2026-11-13T00:38:21.919Z"
+}

@@ -1,0 +1,95 @@
+{
+  "errors": [],
+  "questions": [
+    {
+      "question": "请只查询《刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5》的制作进度，并给出对应的制作任务入口。",
+      "status": 200,
+      "elapsed_ms": 6469,
+      "request_id": "ed0a667e-c70d-4fcd-a62c-37e93ceb2c67",
+      "text": "《刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5》对应制作任务已交付完成、已入仓；该制作记录不是当前制作任务。当前发布状态为：抖音、快手、微信视频号显示“已发布（执行器回执）”，哔哩哔哩待核对；采样环节当前等待后续采样。请点击下方“制作任务”卡片进入对应制作任务入口。",
+      "refs": [
+        {
+          "key": "work:job_9cad6012-1d55-422d-8d16-f0749017d1a6",
+          "id": "job_9cad6012-1d55-422d-8d16-f0749017d1a6",
+          "title": "刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5",
+          "stage": "production"
+        }
+      ],
+      "view_context": {
+        "surface": "panorama",
+        "stage": null,
+        "scope": "all",
+        "query": "",
+        "status_filter": "all",
+        "observed_at": "2026-11-12T23:01:07.300Z",
+        "displayed_keys": [],
+        "selected_key": null,
+        "label": "工作室全景",
+        "available": true,
+        "source_observed_at": "2026-11-12T23:01:12.361Z",
+        "matched_count": null,
+        "matched_record_keys": [],
+        "displayed_records": [],
+        "guide": "这是用户提问时所看的范围，统计已用本次最新来源重新计算。status_filter是当前状态标记，matched_count为筛选后完整结果数；各标记可能重叠，数量不能相加。这里/这些作品默认指本范围；明确问全工作室或其它环节时服从问题。单条搜索结果可对应这条；多条且指代不明时先澄清。屏上第几条按displayed_records的身份顺序查询最新事实，移出范围要说明变化；普通连续追问第一条优先沿用上轮回答顺序。浏览器记录不代替来源事实；available=false或未提供明细时不得推断完成、正常或零任务。",
+        "matched_records_provided": 0
+      }
+    },
+    {
+      "question": "这条现在属于正在制作，还是完成记录？只查询当前定位作品。",
+      "status": 200,
+      "elapsed_ms": 6517,
+      "request_id": "af615919-e698-48c8-92fd-5a4aa48e5515",
+      "text": "当前定位的《刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5》属于完成记录，不是正在制作。其制作环节为“交付完成，待发布”，且已入仓；制作记录标记为非当前。当前制作任务总数为 0，因此制作界面会展示完成记录供回看。",
+      "refs": [
+        {
+          "key": "work:job_9cad6012-1d55-422d-8d16-f0749017d1a6",
+          "id": "job_9cad6012-1d55-422d-8d16-f0749017d1a6",
+          "title": "刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5",
+          "stage": "production"
+        }
+      ],
+      "view_context": {
+        "surface": "focus",
+        "stage": "production",
+        "scope": "all",
+        "query": "",
+        "status_filter": "all",
+        "observed_at": "2026-11-12T23:01:20.277Z",
+        "displayed_keys": [
+          "work:job_9cad6012-1d55-422d-8d16-f0749017d1a6"
+        ],
+        "selected_key": "work:job_9cad6012-1d55-422d-8d16-f0749017d1a6",
+        "label": "制作工作屏 · 全部记录 · 已定位作品",
+        "available": true,
+        "source_observed_at": "2026-11-12T23:01:24.729Z",
+        "matched_count": 1,
+        "matched_record_keys": [
+          "work:job_9cad6012-1d55-422d-8d16-f0749017d1a6"
+        ],
+        "displayed_records": [
+          {
+            "position": 1,
+            "key": "work:job_9cad6012-1d55-422d-8d16-f0749017d1a6",
+            "available": true,
+            "still_in_results": true,
+            "detail_included": true
+          }
+        ],
+        "guide": "这是用户提问时所看的范围，统计已用本次最新来源重新计算。status_filter是当前状态标记，matched_count为筛选后完整结果数；各标记可能重叠，数量不能相加。这里/这些作品默认指本范围；明确问全工作室或其它环节时服从问题。单条搜索结果可对应这条；多条且指代不明时先澄清。屏上第几条按displayed_records的身份顺序查询最新事实，移出范围要说明变化；普通连续追问第一条优先沿用上轮回答顺序。浏览器记录不代替来源事实；available=false或未提供明细时不得推断完成、正常或零任务。",
+        "matched_records_provided": 1
+      }
+    }
+  ],
+  "target": {
+    "id": "job_9cad6012-1d55-422d-8d16-f0749017d1a6",
+    "title": "刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5",
+    "url": "https://topicv.replit.app/production?job=job_9cad6012-1d55-422d-8d16-f0749017d1a6"
+  },
+  "located": {
+    "observed_at": "2026-11-12T23:01:20.277Z",
+    "work_id": "job_9cad6012-1d55-422d-8d16-f0749017d1a6",
+    "source_label": "交付完成，待发布"
+  },
+  "passed": true,
+  "completed_at": "2026-11-12T23:01:34.622Z"
+}

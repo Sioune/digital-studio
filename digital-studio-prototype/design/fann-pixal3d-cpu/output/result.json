@@ -1,0 +1,40 @@
+{
+  "state_sha256": "e5cecbbf497dbf2e4094d6ebe51b252475af2330b261a34b622a2c0b4416e334",
+  "weights_sha256": "e3b718d3e43e4f8780e9a24ac6fff231811a67e3b058e336e10fe654c911d581",
+  "state_resolution": 1536,
+  "input_grid_size": 96,
+  "input_voxels": 6365,
+  "input_coordinates_modified": false,
+  "input_latents_denormalized_again": false,
+  "checkpoint_parameters": 292,
+  "torch": "2.4.1+cpu",
+  "threads": 6,
+  "available_physical_gib_at_start": 9.55621337890625,
+  "temporary_mib": 64,
+  "precision": "FP32 entry/output/LayerNorm affine, FP16 torso boundaries, FP32 sparse-conv accumulation",
+  "cuda_bitwise_equivalence": "unverified",
+  "postprocessing": "raw flexible dual grid, original Pixal export frame rotation; no CuMesh fill_holes/remesh, no texture or rig",
+  "output_vertices": 2968158,
+  "output_faces": 7017936,
+  "output_bounds": [
+    [
+      -0.2656087279319763,
+      -0.4380917549133301,
+      -0.09337854385375977
+    ],
+    [
+      0.2652549743652344,
+      0.4559258222579956,
+      0.07816487550735474
+    ]
+  ],
+  "output_glb_sha256": "10029b0a18fb98f2212485a53154aae94bb6b96350530269ca89ff72b3596e1a",
+  "output_glb_bytes": 119833940,
+  "elapsed_seconds": 207.34299999999348,
+  "process_memory": {
+    "working_set_gib": 2.4810409545898438,
+    "peak_working_set_gib": 4.569877624511719,
+    "pagefile_gib": 2.959705352783203,
+    "peak_pagefile_gib": 5.052947998046875
+  }
+}

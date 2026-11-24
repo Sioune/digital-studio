@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-17",
+  "method": "built-in image generation; selected original PNGs copied without crop, resize or JPEG conversion",
+  "production_assets_replaced": false,
+  "images": [
+    {
+      "file": "中央调度区-独立场景-v2.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2117988,
+      "sha256": "b70deaab4fc656f3da2857f5628af8e39a9e8ab48294492348bc5bd99b8d531c"
+    },
+    {
+      "file": "工作室全景-中央调度改版-v1.png",
+      "width": 1670,
+      "height": 942,
+      "bytes": 2567878,
+      "sha256": "176129f53aeaeb66301827a70fec3894de7ed328924a3884f0335c8e0367f13f"
+    }
+  ]
+}
