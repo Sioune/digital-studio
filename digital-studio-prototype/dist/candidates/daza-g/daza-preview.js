@@ -3,7 +3,7 @@
  if(document.documentElement.dataset.candidate!=='daza-g')return;
  const workspace=globalThis.StudioDazaWorkspace;
  const stages=['topics','production','archive','publish','analysis'];
- let patrol=true,index=2,timer=0,greetCount=0;
+ let patrol=false,index=2,timer=0,greetCount=0,previewSerial=0;
 
  const style=document.createElement('style');
  style.textContent=`
@@ -14,6 +14,7 @@
 .daza-preview-bar button{border:1px solid #6eaaa055;border-radius:999px;background:#12343b;color:#e7fff8;padding:5px 9px;cursor:pointer}
 .daza-preview-bar button[aria-pressed="true"]{background:#1c6d66;border-color:#b6fff0}
 .daza-preview-note{flex:1 0 100%;color:#9ec4bb;font-size:11px}
+.daza-gesture-label{flex:1 0 100%;color:#e7d7b0;font-size:11px;letter-spacing:.04em}
 .daza-bounds-overlay{display:none;position:absolute;z-index:2;pointer-events:none;border:3px dashed #e7fff8;background:rgba(80,255,220,.14);box-shadow:inset 0 0 0 1px #04221faa,0 0 0 1px #04221f88;color:#f4fffc;font:600 13px/1 "Microsoft YaHei",system-ui,sans-serif;padding:8px 10px;text-shadow:0 1px 2px #021016}
 body[data-daza-bounds="on"] .daza-bounds-overlay{display:block}
 .daza-panorama-bounds{display:none;fill:#39d8c214;stroke:#8dffe4;stroke-width:3;stroke-dasharray:8 6;pointer-events:none}
@@ -45,15 +46,27 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
   ['closeup','近景','查看面部、头发和领口'],
   ['full','全身','查看全身和脚底'],
   ['bounds','工作区边界','显示允许活动的范围'],
+  ['breathe','呼吸','手动预览待机呼吸，转向使用者以便查看，不是工作状态'],
+  ['welcome','欢迎','手动重放一次招手，转向使用者以便查看，不是工作状态'],
+  ['explain','讲解','手动预览讲解手势，转向使用者以便查看，不是工作状态'],
+  ['think','思考','手动预览思考，转向使用者以便查看，不会发起查询'],
+  ['nod','点头','手动预览一次确认，转向使用者以便查看，不是工作状态'],
+  ['settle','恢复待机','结束手动预览，回到真实对话状态'],
  ];
- for(const [id,label,title] of actions){
+ for(const [id,text,title] of actions){
+  if(id==='breathe'){
+   const marker=document.createElement('div');
+   marker.className='daza-gesture-label';
+   marker.textContent='手动动作预览 · 不代表真实查询或调度';
+   bar.append(marker);
+  }
   const button=document.createElement('button');
-  button.type='button';button.dataset.dazaAction=id;button.textContent=label;button.title=title;
+  button.type='button';button.dataset.dazaAction=id;button.textContent=text;button.title=title;
   bar.append(button);
  }
  const note=document.createElement('div');
  note.className='daza-preview-note';
- note.textContent='打杂G · 嘴部只有 jawOpen 近似张合，没有音素对口型。转身使用程序朝向，不叠加骨骼 Turn。';
+ note.textContent='待机呼吸。打开问答会招手一次。思考只在问题真正等待回应时出现。';
  bar.append(note);
  document.body.append(bar);
 
@@ -104,12 +117,31 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
   }
   host().suspendAuto=true;host().stop?.();
  }
+ const gestureNames=['breathe','welcome','explain','think','nod'];
+ function clearPreview(actor){
+  if(!actor)return;
+  delete actor.dataset.dazaPreview;delete actor.dataset.dazaPreviewSerial;
+  for(const id of gestureNames)setPressed(id,false);
+ }
  function idle(){
   patrol=false;stopPatrolTimer();clearCamera();
   const actor=room();if(!actor)return;
   delete actor.dataset.dazaMouth;setPressed('mouth',false);
+  clearPreview(actor);
   freeze();
   setPressed('walk',false);setPressed('idle',true);
+ }
+ function previewGesture(name){
+  const actor=room();if(!actor)return;
+  patrol=false;stopPatrolTimer();
+  delete actor.dataset.dazaMouth;setPressed('mouth',false);
+  freeze();
+  actor.dataset.dazaFacing='user';
+  setPressed('walk',false);setPressed('idle',false);
+  previewSerial+=1;
+  actor.dataset.dazaPreview=name;
+  actor.dataset.dazaPreviewSerial=String(previewSerial);
+  for(const id of gestureNames)setPressed(id,id===name);
  }
  function arm(delay){
   stopPatrolTimer();
@@ -132,6 +164,7 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
  function walk(){
   const actor=room();if(!actor)return;
   clearCamera();delete actor.dataset.dazaMouth;setPressed('mouth',false);
+  clearPreview(actor);
   patrol=true;setPressed('idle',false);setPressed('walk',true);
   if(!document.querySelector('.studio-board')?.classList.contains('open'))host().openWorkspace();
   ensureOverlays();
@@ -142,10 +175,7 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
   clearCamera();
   host().openChat?.({preventDefault(){},stopPropagation(){},currentTarget:actor});
  }
- function greet(){
-  const actor=room();if(!actor)return;
-  greetCount+=1;actor.dataset.dazaGreet=String(greetCount);
- }
+ function greet(){previewGesture('welcome');const actor=room();if(!actor)return;greetCount+=1;actor.dataset.dazaGreet=String(greetCount);}
  function mouth(){
   const actor=room();if(!actor)return;
   const on=actor.dataset.dazaMouth!=='preview';
@@ -170,7 +200,18 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
   if(on)document.body.dataset.dazaBounds='on';else delete document.body.dataset.dazaBounds;
   ensureOverlays();setPressed('bounds',on);
  }
- const handlers={idle,walk,talk,greet,mouth,closeup,full:fullBody,bounds};
+ function gestureNote(){
+  const actor=room();if(!actor)return;
+  const pose=actor.dataset.dazaGesture||'breathe',source=actor.dataset.dazaGestureSource||'live';
+  const names={breathe:'待机呼吸',welcome:'招手欢迎',explain:'讲解',think:'思考',nod:'点头确认',start:'行走',walk:'行走',turn:'转身',settle:'收步',plant:'停稳',listen:'倾听',idle:'待机',greet:'招手欢迎'};
+  if(source==='preview')note.textContent=pose==='breathe'&&actor.dataset.dazaPreview==='welcome'?'手动预览：招手已收回。这不是正在进行的查询，也不表示调度或模型状态。':'手动预览：'+(names[pose]||pose)+'。这不是正在进行的查询，也不表示调度或模型状态。';
+  else if(pose==='think')note.textContent='真实等待回应：思考。只在这次问答尚未返回时保持，不代表业务任务。';
+  else if(pose==='nod'||pose==='explain')note.textContent='真实回答：'+(names[pose]||pose)+'。来自这次问答的返回，不是手动预览。';
+  else if(pose==='welcome')note.textContent='真实对话：招手一次。随后回到待机呼吸。';
+  else if(pose==='walk'||pose==='start'||pose==='turn'||pose==='settle'||pose==='plant')note.textContent='工作区行走。原来的行走、转身、接地和边界都保持不变。';
+  else note.textContent='待机呼吸。打开问答会招手一次。思考只在问题真正等待回应时出现。';
+ }
+ const handlers={idle,walk,talk,greet,mouth,closeup,full:fullBody,bounds,breathe:()=>previewGesture('breathe'),welcome:()=>greet(),explain:()=>previewGesture('explain'),think:()=>previewGesture('think'),nod:()=>previewGesture('nod'),settle:()=>idle()};
  bar.addEventListener('click',event=>{
   const button=event.target.closest('button[data-daza-action]');
   if(!button)return;
@@ -184,6 +225,7 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
    if(actor.dataset.conversation==='open'){stopPatrolTimer();return}
    if(patrol)arm(420);
   }).observe(actor,{attributes:true,attributeFilter:['data-conversation']});
+  new MutationObserver(()=>{if(actor.dataset.dazaGesture||actor.dataset.dazaGestureSource)gestureNote()}).observe(actor,{attributes:true,attributeFilter:['data-daza-gesture','data-daza-gesture-source']});
   actor.addEventListener('transitionend',event=>{
    if(event.propertyName==='left'&&patrol&&actor.dataset.conversation!=='open')arm(180);
   });
@@ -222,9 +264,17 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
   ensureOverlays();
   watchPortraits();
   watchConversation();
-  api.openWorkspace();
+  // The studio restores the panorama on pageshow after this script opens the
+  // workspace. Hold it open once, then leave later navigation alone.
+  let hold=true;
+  const keepOpen=()=>{if(hold&&!document.querySelector('.studio-board')?.classList.contains('open'))api.openWorkspace();};
+  const release=()=>{keepOpen();hold=false;};
+  keepOpen();
+  window.addEventListener('pageshow',()=>setTimeout(release,0));
+  if(document.readyState==='complete')setTimeout(release,0);
   const wait=()=>{
-   if(api.room.dataset.renderer==='3d'){ensureOverlays();setPressed('walk',true);walk();}
+   keepOpen();
+   if(api.room.isConnected&&api.room.dataset.renderer==='3d'){ensureOverlays();idle();}
    else setTimeout(wait,80);
   };
   wait();

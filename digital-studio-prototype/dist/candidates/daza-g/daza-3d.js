@@ -14,23 +14,45 @@ export async function loadDazaModel(loader,url,isDisposed=()=>false,wait=()=>new
  }
 }
 
-export function createDazaObservationLayer(model){
+export function createDazaObservationLayer(model,actor){
  const names=[];model.traverse(o=>{if(o.isBone)names.push(o.name)});
  const resolved=globalThis.DazaMotionController.resolveBones(names);
- let head,spine;model.traverse(o=>{if(!o.isBone)return;if(o.name===resolved.head)head=o;if(o.name===resolved.spine)spine=o;});
- const baseHead=new THREE.Quaternion(),baseSpine=new THREE.Quaternion(),inverse=new THREE.Quaternion(),rotation=new THREE.Quaternion(),axis=new THREE.Vector3();
- function rotate(bone,x,y,z,angle){
+ const gesture=globalThis.DazaMotionController.resolveGestureBones(names);
+ const bones={};model.traverse(o=>{if(!o.isBone)return;for(const [key,name] of Object.entries(gesture))if(name&&o.name===name)bones[key]=o;});
+ const space=actor||model;
+ const saved=new Map(),parentWorld=new Map(),inverse=new THREE.Quaternion(),rotation=new THREE.Quaternion(),axis=new THREE.Vector3();
+ function rotate(bone,x,y,z,angle,character){
   if(!bone?.parent||!angle)return;
-  inverse.copy(bone.parent.getWorldQuaternion(inverse)).invert();
-  axis.set(x,y,z).applyQuaternion(inverse).normalize();
+  const basis=parentWorld.get(bone.parent);
+  inverse.copy(basis||bone.parent.getWorldQuaternion(inverse)).invert();
+  axis.set(x,y,z);
+  if(character)axis.applyQuaternion(space.quaternion);
+  axis.applyQuaternion(inverse).normalize();
   bone.quaternion.premultiply(rotation.setFromAxisAngle(axis,angle));
  }
- return {bones:resolved,withPose({headLead=0,headYaw=0,headPitch=0,spineRoll=0},draw){
-  if(head)baseHead.copy(head.quaternion);if(spine)baseSpine.copy(spine.quaternion);
+ return {bones:resolved,gesture,withPose(pose,draw){
+  for(const bone of Object.values(bones))if(bone)saved.set(bone,bone.quaternion.clone());
+  model.updateMatrixWorld(true);
+  parentWorld.clear();
+  for(const bone of Object.values(bones))if(bone?.parent&&!parentWorld.has(bone.parent))parentWorld.set(bone.parent,bone.parent.getWorldQuaternion(new THREE.Quaternion()));
   try{
-   rotate(spine,0,0,1,spineRoll);rotate(head,0,1,0,headLead+headYaw);rotate(head,1,0,0,headPitch);
+   const angles=globalThis.DazaMotionController.poseAngles(pose);
+   rotate(bones.spine,0,0,1,pose.spineRoll||0,false);
+   rotate(bones.head,0,1,0,(pose.headLead||0)+(pose.headYaw||0),false);
+   rotate(bones.head,1,0,0,pose.headPitch||0,false);
+   rotate(bones.spine,1,0,0,angles.spineX||0,true);
+   rotate(bones.clavicleR,0,0,1,-(angles.clavicle||0),true);
+   rotate(bones.clavicleL,0,0,1,angles.clavicle||0,true);
+   rotate(bones.head,1,0,0,angles.headX||0,true);
+   rotate(bones.head,0,0,1,angles.headZ||0,true);
+   rotate(bones.upperR,-1,0,0,angles.upperR||0,true);
+   rotate(bones.upperR,0,0,1,angles.upperRIn||0,true);
+   rotate(bones.lowerR,-1,0,0,angles.lowerR||0,true);
+   rotate(bones.upperL,-1,0,0,angles.upperL||0,true);
+   rotate(bones.upperL,0,0,1,-(angles.upperLIn||0),true);
+   rotate(bones.lowerL,-1,0,0,angles.lowerL||0,true);
    return draw();
-  }finally{if(head)head.quaternion.copy(baseHead);if(spine)spine.quaternion.copy(baseSpine);}
+  }finally{for(const [bone,quaternion] of saved)bone.quaternion.copy(quaternion);saved.clear();parentWorld.clear();}
  }};
 }
 
@@ -117,6 +139,7 @@ export async function mountDaza3D({room,mini,board,isPaused,isAmbientPaused=isPa
   mixer=new THREE.AnimationMixer(model);
   const actions={idle:mixer.clipAction(clips.idle),walk:mixer.clipAction(clips.walk),greet:clips.greet?mixer.clipAction(clips.greet):null};
   for(const action of Object.values(actions))if(action){action.play();action.setEffectiveTimeScale(0);action.setEffectiveWeight(0);}
+  if(actions.greet){actions.greet.setLoop(THREE.LoopOnce,1);actions.greet.clampWhenFinished=true;}
   actions.idle.setEffectiveWeight(1);mixer.update(0);
   const jawTargets=collectJaw(model);
   const calibration=globalThis.StudioDazaTravelTiming?.calibration;
@@ -128,13 +151,25 @@ export async function mountDaza3D({room,mini,board,isPaused,isAmbientPaused=isPa
    greetDuration:clips.greet?.duration||2.5833332538604736,
    contactPhases:stoppingPhases,
   });
-  let targetHost=null,previousSample=null,last=performance.now(),speechSerial=0,speechDuration=1.6,lastSpeech='',lastBubble=null,greetSerial=0;
+  let targetHost=null,previousSample=null,last=performance.now(),speechSerial=0,speechDuration=1.6,lastSpeech='',lastBubble=null,greetSerial=0,answerSerial=0,wasWaiting=false;
   const messages=document.querySelector('.fann-chat-messages');
   function readSpeech(){
    if(room.dataset.conversation!=='open')return;
    const bubbles=messages?.querySelectorAll('.fann-bubble:not(.user)'),bubble=bubbles?.length?bubbles[bubbles.length-1]:null,text=bubble?.textContent.trim()||'';
    if(!text||bubble===lastBubble&&text===lastSpeech||/^正在读取|^读取中/.test(text))return;
    lastBubble=bubble;lastSpeech=text;speechSerial++;speechDuration=Math.min(3.2,Math.max(1.2,text.length/18));
+  }
+  function liveSignals(){
+   const chat=document.querySelector('.fann-chat');
+   const live=document.querySelector('#studio-mode')?.value!=='demo';
+   const waiting=live&&room.dataset.conversation==='open'&&chat?.dataset.presence==='querying';
+   if(waiting)wasWaiting=true;
+   else if(wasWaiting){
+    wasWaiting=false;
+    const bubbles=messages?.querySelectorAll('.fann-bubble:not(.user)'),text=bubbles?.length?bubbles[bubbles.length-1].textContent.trim():'';
+    if(live&&globalThis.DazaMotionController.isConfirmedAnswer(text))answerSerial++;
+   }
+   return {waiting,answerSerial};
   }
   if(messages){messageObserver=new MutationObserver(readSpeech);messageObserver.observe(messages,{childList:true,subtree:true,characterData:true});}
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
@@ -149,7 +184,7 @@ export async function mountDaza3D({room,mini,board,isPaused,isAmbientPaused=isPa
    }
   }
   resizeObserver=new ResizeObserver(syncHost);resizeObserver.observe(roomHost);resizeObserver.observe(miniHost);syncHost();
-  const observationMotion=globalThis.DazaMotionController.createObservationMotion(),observationLayer=createDazaObservationLayer(model);
+  const observationMotion=globalThis.DazaMotionController.createObservationMotion(),observationLayer=createDazaObservationLayer(model,actor);
   room.dataset.dazaModel='daza-g';
   room.dataset.dazaHeight=size.y.toFixed(4);
   room.dataset.dazaBones=(observationLayer.bones.head||'')+'/'+(observationLayer.bones.spine||'');
@@ -165,7 +200,8 @@ export async function mountDaza3D({room,mini,board,isPaused,isAmbientPaused=isPa
    const parsedGreet=Number(room.dataset.dazaGreet||0);
    if(Number.isFinite(parsedGreet)&&parsedGreet!==greetSerial)greetSerial=parsedGreet;
    const faceUser=room.dataset.dazaFacing==='user'||room.dataset.dazaCamera==='closeup';
-   const view=controller.step({dt,walkRequested:room.dataset.motion==='walk'&&!isPaused(),departureDirection,distanceHeights,direction:room.dataset.direction,conversation,ambientPaused,reduced:reduced.matches,speechSerial,speechDuration,greetSerial,faceUser,mouthPreview:room.dataset.dazaMouth==='preview'});
+   const signals=liveSignals();
+   const view=controller.step({dt,walkRequested:room.dataset.motion==='walk'&&!isPaused(),departureDirection,distanceHeights,direction:room.dataset.direction,conversation,ambientPaused,reduced:reduced.matches,speechSerial,speechDuration,greetSerial,faceUser,mouthPreview:room.dataset.dazaMouth==='preview',waiting:signals.waiting,answerSerial:signals.answerSerial,gesturePreview:room.dataset.dazaPreview||'',previewSerial:Number(room.dataset.dazaPreviewSerial||0)});
    actor.rotation.y=view.yaw;
    for(const [name,action]of Object.entries(actions))if(action){
     action.setEffectiveWeight(view.weights[name]||0);
@@ -173,9 +209,9 @@ export async function mountDaza3D({room,mini,board,isPaused,isAmbientPaused=isPa
    }
    mixer.update(0);
    for(const item of jawTargets)if(item.mesh.morphTargetInfluences)item.mesh.morphTargetInfluences[item.index]=view.jaw;
-   const observation=observationMotion.step({dt,mode:view.mode,paused:ambientPaused,reduced:reduced.matches,walkWeight:view.weights.walk,greetWeight:view.weights.greet});
-   observationLayer.withPose({...observation,headLead:!reduced.matches&&!ambientPaused?view.headLead:0},()=>renderer.render(scene,camera));
-   lastView={...view,observation};room.dataset.fann3dState=view.mode;room.dataset.dazaYaw=view.yaw.toFixed(3);room.dataset.dazaPhase=(view.walkPhase||0).toFixed(3);
+   const observation=observationMotion.step({dt,mode:view.mode,paused:ambientPaused,reduced:reduced.matches,walkWeight:view.weights.walk,greetWeight:view.weights.greet,think:view.overlay?.think||0,nod:view.overlay?.nod||0});
+   observationLayer.withPose({...observation,...view.overlay,headLead:!reduced.matches&&!ambientPaused?view.headLead:0},()=>renderer.render(scene,camera));
+   lastView={...view,observation};room.dataset.fann3dState=view.mode;room.dataset.dazaGesture=view.pose||'';room.dataset.dazaGestureSource=view.gestureSource||'';room.dataset.dazaYaw=view.yaw.toFixed(3);room.dataset.dazaPhase=(view.walkPhase||0).toFixed(3);
    if(!room.classList.contains('fann-3d-ready')){room.classList.add('fann-3d-ready');mini.classList.add('fann-3d-ready');room.dataset.renderer='3d';mini.dataset.renderer='3d';}
    if(onFrame)onFrame({...lastView,modelScale:actor.scale.x,host:targetHost===roomHost?'room':'mini',x:sample?.x??null,height:sample?.height??null});
   }

@@ -102,5 +102,16 @@ test('the daza-g preview walks inside one workspace and opens the real studio Q&
  });
  assert.equal(assistant.status,200);
  assert.match(assistant.body.text,/当前制作/);
+ const motionButton=page.locator('#motion');
+ assert.equal(await motionButton.count(),1);
+ await page.locator('[data-daza-action="idle"]').click();
+ await page.locator('[data-daza-action="think"]').click();
+ await page.waitForFunction(()=>document.querySelector('.fann-room')?.dataset.dazaGesture==='think'&&document.querySelector('.fann-room')?.dataset.dazaGestureSource==='preview');
+ assert.notEqual(await page.locator('.fann-chat').getAttribute('data-presence'),'querying');
+ const parked=await page.locator('.fann-room').evaluate(node=>node.style.left);
+ await page.waitForTimeout(700);
+ assert.equal(await page.locator('.fann-room').evaluate(node=>node.style.left),parked);
+ await page.locator('[data-daza-action="settle"]').click();
+ await page.waitForFunction(()=>document.querySelector('.fann-room')?.dataset.dazaGestureSource!=='preview');
  assert.deepEqual(errors,[]);
 });

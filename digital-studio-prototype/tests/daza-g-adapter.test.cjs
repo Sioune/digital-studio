@@ -66,6 +66,65 @@ test('procedural yaw faces the user while jawOpen stays closed until speech or t
  assert.ok(mouth.jaw>0.05);
 });
 
+test('conversation gestures breathe, wave once, think only while waiting, then nod and explain once',()=>{
+ const bones=motion.resolveGestureBones(['Head','neck_01','spine_02','clavicle_l','upperarm_r','lowerarm_r','thigh_l']);
+ assert.equal(bones.head,'Head');
+ assert.equal(bones.upperR,'upperarm_r');
+ assert.equal(bones.thighL,undefined);
+ assert.equal(motion.isConfirmedAnswer('当前制作 2 条。'),true);
+ assert.equal(motion.isConfirmedAnswer('选题数据暂不可用，不能据此判断没有任务。'),true);
+ assert.equal(motion.isConfirmedAnswer('本次未能取得最新数据，暂时无法回答。'),false);
+ assert.equal(motion.isConfirmedAnswer('正在读取最新进度'),false);
+ assert.equal(motion.isConfirmedAnswer('BYOK 模型尚不可用，请检查模型设置。'),false);
+ const angles=motion.poseAngles({breath:1,think:1,explain:1,nod:1,breathPhase:1.2,explainPhase:.4});
+ assert.ok(Math.abs(angles.spineX)<=.045);
+ assert.ok(Math.abs(angles.headX)<=.24);
+ assert.ok(angles.upperR<=.78&&angles.lowerR<=.86);
+ assert.ok(angles.upperL<=.32&&angles.lowerL<=.28);
+ assert.equal(angles.handR,undefined);
+ const once=motion.createController({greetDuration:.3,contactPhases:[.21,.51]});
+ let view=once.step({dt:.05,conversation:true});
+ assert.equal(view.mode,'greet');
+ assert.equal(view.pose,'welcome');
+ assert.equal(view.welcomed,true);
+ assert.equal(view.gestureSource,'live');
+ for(let i=0;i<16;i++)view=once.step({dt:.05,conversation:true});
+ assert.equal(view.pose,'breathe');
+ assert.ok(view.overlay.breath>.4);
+ view=once.step({dt:.05,conversation:false});
+ view=once.step({dt:.05,conversation:true});
+ assert.notEqual(view.mode,'greet');
+ view=once.step({dt:.05,conversation:true,gesturePreview:'welcome',previewSerial:1});
+ assert.equal(view.mode,'greet');
+ assert.equal(view.gestureSource,'preview');
+ const waiting=motion.createController({greetDuration:2.5});
+ view=waiting.step({dt:.05,conversation:true,waiting:true});
+ view=waiting.step({dt:.25,conversation:true,waiting:true});
+ assert.equal(view.pose,'think');
+ assert.equal(view.gestureSource,'live');
+ assert.ok(view.overlay.think>.5);
+ assert.equal(view.weights.greet<.2,true);
+ view=waiting.step({dt:.05,conversation:true,waiting:false,answerSerial:1});
+ assert.equal(view.pose,'nod');
+ let sawExplain=false;
+ for(let i=0;i<70;i++){view=waiting.step({dt:.05,conversation:true,waiting:false,answerSerial:1});if(view.pose==='explain')sawExplain=true;}
+ assert.equal(sawExplain,true);
+ assert.equal(view.pose,'breathe');
+ assert.equal(view.plan,null);
+ view=waiting.step({dt:.05,conversation:true,waiting:false,answerSerial:1});
+ assert.notEqual(view.pose,'nod');
+ const walking=motion.createController();
+ view=walking.step({dt:.05,walkRequested:true,distanceHeights:.03,direction:'right'});
+ view=walking.step({dt:.05,walkRequested:true,distanceHeights:.03,direction:'right',waiting:true});
+ assert.ok(view.mode==='start'||view.mode==='walk'||view.mode==='settle');
+ assert.equal(view.overlay.think,0);
+ assert.ok(view.weights.walk>0);
+ const reduced=motion.createController();
+ view=reduced.step({dt:.05,conversation:true,waiting:true,reduced:true});
+ assert.equal(view.overlay.think,0);
+ assert.equal(view.greeting,false);
+});
+
 test('daza travel timing is calibrated from her in-place Walk, not copied from Fann',()=>{
  const calibration=timing.calibration;
  assert.equal(calibration.source_model_sha256,SHA);
