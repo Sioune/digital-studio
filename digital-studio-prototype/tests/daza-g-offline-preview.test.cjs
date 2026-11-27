@@ -5,7 +5,7 @@ const http = require('node:http');
 const {createHash} = require('node:crypto');
 const {createOfflinePreviewServer, ASSETS} = require('../offline-preview/serve-preview.cjs');
 
-const MODEL_SHA = '5c7dafc993414785ffdfbc75fdce95812966718214e786213741ee3104049a86';
+const MODEL_SHA = 'f78b94af276ea503cd5f7e9dfdaca5f332c1bd9d7c27e677b19d7b12e2dd5c84';
 
 function listen(server) {
   return new Promise(resolve => server.listen(0, '127.0.0.1', () => resolve(server.address().port)));

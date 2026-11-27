@@ -12,7 +12,7 @@ const {createDispatchReader} = require('./dispatch-read.cjs');
 const {normalize, ByokConfigError} = require('./assistant-byok-config.cjs');
 const {requestByokAssistant} = require('./studio-assistant-byok.cjs');
 
-const COLORED_GLB_SHA256 = '5c7dafc993414785ffdfbc75fdce95812966718214e786213741ee3104049a86';
+const COLORED_GLB_SHA256 = 'f78b94af276ea503cd5f7e9dfdaca5f332c1bd9d7c27e677b19d7b12e2dd5c84';
 const TOPIC_TOKEN = /^sr_[A-Za-z0-9_-]{12,}$/;
 const DISPATCH_TOKEN = /^sd_[A-Za-z0-9_-]{12,}$/;
 const RESERVED_PORTS = new Set([8765, 18810]);

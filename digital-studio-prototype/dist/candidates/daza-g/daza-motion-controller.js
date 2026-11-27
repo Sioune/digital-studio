@@ -43,7 +43,9 @@
  }
  function nodLevel(t){
   if(t<=0||t>=NOD_SPAN)return 0;
-  return Math.sin(Math.PI*clamp(t/NOD_SPAN,0,1));
+  const u=clamp(t/NOD_SPAN,0,1);
+  const edge=u<0.28?u/0.28:u>0.72?(1-u)/0.28:1;
+  return Math.sin(edge*Math.PI/2);
  }
  function poseAngles(overlay){
   const breath=clamp(overlay?.breath||0,0,1),think=clamp(overlay?.think||0,0,1),explain=clamp(overlay?.explain||0,0,1),nod=clamp(overlay?.nod||0,-1,1),point=clamp(overlay?.point||0,0,1);
@@ -53,9 +55,9 @@
   return {
    spineX:clamp(breath*inhale*.04,-.045,.045),
    clavicle:clamp(breath*Math.max(0,inhale)*.08,0,.1),
-   headX:clamp(nod*.34+think*.04,-.36,.36),
+   headX:clamp(nod*.36+think*.04,-.36,.36),
    headZ:clamp(-think*.09,-.12,.12),
-   upperR:clamp(think*.72+explain*.62+point*.58,0,.78),
+   upperR:clamp(think*.72+explain*.7+point*.58,0,.78),
    upperRIn:clamp(think*.18+explain*.08,0,.24),
    lowerR:clamp(think*.8+explain*.38,0,.86),
    upperL:clamp(explain*.3,0,.32),

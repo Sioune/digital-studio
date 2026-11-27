@@ -1,6 +1,6 @@
 {
   "changed": "candidate daza-g.glb only",
-  "method": "color blocks on the existing StudioCloth UV, plus the existing SuitTrim material color. No new clothing mesh, no cloth simulation, no edits to face, hair, eyes, mouth, skin texture, body shape, skeleton, or animation clips.",
+  "method": "Same candidate body. The chin crease is 79 skin vertex normals retargeted so the idle pose no longer shades that fold as a near-black mask. Positions, the jawOpen morph, the skin albedo, the skin normal map, and the hair mesh are unchanged. StudioCloth keeps the same suit and the same UV islands, redrawn at 2048 with a hard gold edge, the original cyan positions, and a little navy weave. SuitTrim is still the collar and the shorts hem. No new garment shell, no cloth simulation, no skeleton or clip edits.",
   "color_reference": {
     "primary_file": "digital-studio-prototype/design/Fann-三维建模参考-A姿-v1.png",
     "also_checked": [
@@ -64,7 +64,7 @@
     }
   },
   "materials": {
-    "StudioCloth": "new embedded sRGB PNG T_Daza_StudioCloth_FannPalette, baseColorFactor [1,1,1,1], roughness 0.62. Navy body, ivory chest panel, gold panel edge, two cyan chest marks, ivory sleeve cuffs.",
+    "StudioCloth": "embedded sRGB PNG T_Daza_StudioCloth_FannPalette, now 2048, baseColorFactor [1,1,1,1], roughness 0.62. Navy body with slight weave, ivory chest panel, hard gold panel edge, two cyan marks in the original place, ivory sleeve cuffs.",
     "SuitTrim": "baseColorFactor linear [0.552011, 0.304987, 0.116971, 1] (sRGB gold 196,150,96). This existing thin mesh is the collar and the shorts hem, so the edge follows the mesh instead of a jagged texture cut.",
     "unchanged": [
       "MI_Superhero_Female skin texture",
@@ -79,6 +79,16 @@
   "original_bytes": 16551608,
   "recolored_model_sha256": "5c7dafc993414785ffdfbc75fdce95812966718214e786213741ee3104049a86",
   "recolored_bytes": 16582116,
+  "polished_model_sha256": "f78b94af276ea503cd5f7e9dfdaca5f332c1bd9d7c27e677b19d7b12e2dd5c84",
+  "polished_bytes": 16602072,
+  "polish": {
+    "jaw_normals": 79,
+    "jaw_positions_unchanged": true,
+    "skin_texture_unchanged": true,
+    "hair": "Hair_Long was not reshaped. A small laplacian pass opened gaps, so the blocky cards remain.",
+    "remaining": "A softer dark patch can still show under the lip in close-up, and the gold edge follows the small UV island so it is crisp but slightly stepped. jawOpen is still an approximate open, not viseme lip-sync."
+  },
   "skin_texture_sha256": "d366843ee7d9e9f37ec87a0e1c98c7f2e45573c08eeb80a51a6d9344e68cf288",
-  "avatar": "daza-avatar.png is a shoulders-up render of this same recolored model, three-quarter view, transparent background. It is not a separately generated face."
+  "avatar": "daza-avatar.png is a shoulders-up render of this same polished model, transparent background. It is not a separately generated face.",
+  "source": "Body, hair, idle and walk still come from Quaternius Universal Base Characters and Universal Animation Library, CC0. This note covers the candidate daza-g only. Official Fann is untouched."
 }
