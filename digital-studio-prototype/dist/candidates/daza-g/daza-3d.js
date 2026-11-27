@@ -108,7 +108,13 @@ export async function mountDaza3D({room,mini,board,isPaused,isAmbientPaused=isPa
   if(THREE.ACESFilmicToneMapping!=null){renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.08;}
   renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
   renderer.domElement.className='fann-3d-canvas';
-  renderer.domElement.addEventListener('webglcontextlost',event=>{event.preventDefault();fallback();},{once:true});
+  let contextLost=false;
+  renderer.domElement.addEventListener('webglcontextlost',event=>{event.preventDefault();contextLost=true;room.dataset.dazaWebgl='lost';});
+  renderer.domElement.addEventListener('webglcontextrestored',()=>{
+   contextLost=false;room.dataset.dazaWebgl='restored';
+   model?.traverse(node=>{const materials=Array.isArray(node.material)?node.material:node.material?[node.material]:[];for(const material of materials)material.needsUpdate=true;});
+   renderer.resetState?.();
+  });
   const gltf=await loadDazaModel(new GLTFLoader(),modelUrl,()=>disposed);if(disposed)return null;
   const mapped=globalThis.DazaMotionController.mapClips(gltf.animations.map(clip=>clip.name));
   const clips={
@@ -189,8 +195,14 @@ export async function mountDaza3D({room,mini,board,isPaused,isAmbientPaused=isPa
   room.dataset.dazaHeight=size.y.toFixed(4);
   room.dataset.dazaBones=(observationLayer.bones.head||'')+'/'+(observationLayer.bones.spine||'');
   room.dataset.dazaJaw=jawTargets.length?'jawOpen':'missing';
+  let markedFrame=false;
   function render(now){
-   if(disposed)return;frame=requestAnimationFrame(render);if(document.hidden){last=now;previousSample=null;return;}syncHost();
+   if(disposed)return;frame=requestAnimationFrame(render);
+   const lostNow=contextLost||renderer.getContext()?.isContextLost?.()===true;
+   if(document.hidden||lostNow){last=now;previousSample=null;room.dataset.dazaAnimate='paused';if(lostNow){contextLost=true;room.dataset.dazaWebgl='lost';}return;}
+   if(room.dataset.dazaWebgl==='lost'){room.dataset.dazaWebgl='restored';model?.traverse(node=>{const materials=Array.isArray(node.material)?node.material:node.material?[node.material]:[];for(const material of materials)material.needsUpdate=true;});renderer.resetState?.();}
+   room.dataset.dazaAnimate='running';
+   syncHost();
    const dt=Math.min(.08,Math.max(0,(now-last)/1000));last=now;
    const actorElement=targetHost===roomHost?room:mini,reference=actorElement.parentElement,rect=targetHost.getBoundingClientRect(),referenceRect=reference?.getBoundingClientRect();
    const sample=referenceRect&&rect.height>0?{x:rect.left+rect.width/2-referenceRect.left,height:rect.height}:null;
@@ -201,7 +213,8 @@ export async function mountDaza3D({room,mini,board,isPaused,isAmbientPaused=isPa
    if(Number.isFinite(parsedGreet)&&parsedGreet!==greetSerial)greetSerial=parsedGreet;
    const faceUser=room.dataset.dazaFacing==='user'||room.dataset.dazaCamera==='closeup';
    const signals=liveSignals();
-   const view=controller.step({dt,walkRequested:room.dataset.motion==='walk'&&!isPaused(),departureDirection,distanceHeights,direction:room.dataset.direction,conversation,ambientPaused,reduced:reduced.matches,speechSerial,speechDuration,greetSerial,faceUser,mouthPreview:room.dataset.dazaMouth==='preview',waiting:signals.waiting,answerSerial:signals.answerSerial,gesturePreview:room.dataset.dazaPreview||'',previewSerial:Number(room.dataset.dazaPreviewSerial||0)});
+   const attend=Boolean(room.dataset.dazaAttentionStation)&&room.dataset.conversation!=='open'&&room.dataset.dazaGestureSource!=='preview'&&!room.dataset.dazaPreview;
+   const view=controller.step({dt,walkRequested:room.dataset.motion==='walk'&&!isPaused(),departureDirection,distanceHeights,direction:room.dataset.direction,conversation,ambientPaused,reduced:reduced.matches,speechSerial,speechDuration,greetSerial,faceUser,mouthPreview:room.dataset.dazaMouth==='preview',waiting:signals.waiting,answerSerial:signals.answerSerial,gesturePreview:room.dataset.dazaPreview||'',previewSerial:Number(room.dataset.dazaPreviewSerial||0),attend});
    actor.rotation.y=view.yaw;
    for(const [name,action]of Object.entries(actions))if(action){
     action.setEffectiveWeight(view.weights[name]||0);
@@ -213,6 +226,8 @@ export async function mountDaza3D({room,mini,board,isPaused,isAmbientPaused=isPa
    observationLayer.withPose({...observation,...view.overlay,headLead:!reduced.matches&&!ambientPaused?view.headLead:0},()=>renderer.render(scene,camera));
    lastView={...view,observation};room.dataset.fann3dState=view.mode;room.dataset.dazaGesture=view.pose||'';room.dataset.dazaGestureSource=view.gestureSource||'';room.dataset.dazaYaw=view.yaw.toFixed(3);room.dataset.dazaPhase=(view.walkPhase||0).toFixed(3);
    if(!room.classList.contains('fann-3d-ready')){room.classList.add('fann-3d-ready');mini.classList.add('fann-3d-ready');room.dataset.renderer='3d';mini.dataset.renderer='3d';}
+   if(!markedFrame){markedFrame=true;globalThis.StudioDazaPerfInstrument?.markFirstFrame?.();}
+   globalThis.StudioDazaPerfInstrument?.sampleFrame?.(dt,renderer.info);
    if(onFrame)onFrame({...lastView,modelScale:actor.scale.x,host:targetHost===roomHost?'room':'mini',x:sample?.x??null,height:sample?.height??null});
   }
   frame=requestAnimationFrame(render);

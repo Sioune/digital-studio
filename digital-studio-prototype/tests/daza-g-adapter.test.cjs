@@ -78,7 +78,8 @@ test('conversation gestures breathe, wave once, think only while waiting, then n
  assert.equal(motion.isConfirmedAnswer('BYOK 模型尚不可用，请检查模型设置。'),false);
  const angles=motion.poseAngles({breath:1,think:1,explain:1,nod:1,breathPhase:1.2,explainPhase:.4});
  assert.ok(Math.abs(angles.spineX)<=.045);
- assert.ok(Math.abs(angles.headX)<=.24);
+ assert.ok(Math.abs(angles.headX)<=.36);
+ assert.ok(Math.abs(motion.poseAngles({nod:1}).headX)>=.3);
  assert.ok(angles.upperR<=.78&&angles.lowerR<=.86);
  assert.ok(angles.upperL<=.32&&angles.lowerL<=.28);
  assert.equal(angles.handR,undefined);
@@ -212,6 +213,8 @@ test('the preview route is independent and the official Fann entry is unchanged'
   assert.match(page,/data-candidate="daza-g"/);
   assert.match(page,/<base href="\/">/);
   assert.match(page,/src="\/candidates\/daza-g\/daza-preview\.js"/);
+  assert.match(page,/src="\/candidates\/daza-g\/daza-supervision\.js"/);
+  assert.match(page,/src="\/candidates\/daza-g\/daza-supervision-ui\.js"/);
   assert.match(page,/src="\/candidates\/daza-g\/daza-travel-timing\.js"/);
   const previewScript=await request('/candidates/daza-g/daza-preview.js');
   assert.equal(previewScript.status,200);

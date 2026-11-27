@@ -3,7 +3,7 @@
  if(document.documentElement.dataset.candidate!=='daza-g')return;
  const workspace=globalThis.StudioDazaWorkspace;
  const stages=['topics','production','archive','publish','analysis'];
- let patrol=false,index=2,timer=0,greetCount=0,previewSerial=0;
+ let patrol=false,index=2,timer=0,greetCount=0,previewSerial=0,userHold=false;
 
  const style=document.createElement('style');
  style.textContent=`
@@ -123,17 +123,30 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
   delete actor.dataset.dazaPreview;delete actor.dataset.dazaPreviewSerial;
   for(const id of gestureNames)setPressed(id,false);
  }
+ function followAttention(){
+  const station=document.documentElement.dataset.dazaAttentionStation||'';
+  const actor=room();if(!actor)return;
+  if(!station){delete actor.dataset.dazaAttentionApplied;return;}
+  if(userHold||actor.dataset.dazaPreview||actor.dataset.conversation==='open'||!stages.includes(station))return;
+  if(actor.dataset.dazaAttentionApplied===station)return;
+  patrol=false;stopPatrolTimer();
+  actor.dataset.dazaAttentionApplied=station;
+  host().suspendAuto=true;
+  if(!document.querySelector('.studio-board')?.classList.contains('open'))host().openWorkspace();
+  host().applyStage(station);
+ }
  function idle(){
-  patrol=false;stopPatrolTimer();clearCamera();
+  userHold=false;patrol=false;stopPatrolTimer();clearCamera();
   const actor=room();if(!actor)return;
   delete actor.dataset.dazaMouth;setPressed('mouth',false);
   clearPreview(actor);
   freeze();
   setPressed('walk',false);setPressed('idle',true);
+  followAttention();
  }
  function previewGesture(name){
   const actor=room();if(!actor)return;
-  patrol=false;stopPatrolTimer();
+  userHold=true;patrol=false;stopPatrolTimer();
   delete actor.dataset.dazaMouth;setPressed('mouth',false);
   freeze();
   actor.dataset.dazaFacing='user';
@@ -163,6 +176,7 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
  }
  function walk(){
   const actor=room();if(!actor)return;
+  userHold=true;
   clearCamera();delete actor.dataset.dazaMouth;setPressed('mouth',false);
   clearPreview(actor);
   patrol=true;setPressed('idle',false);setPressed('walk',true);
@@ -203,10 +217,11 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
  function gestureNote(){
   const actor=room();if(!actor)return;
   const pose=actor.dataset.dazaGesture||'breathe',source=actor.dataset.dazaGestureSource||'live';
-  const names={breathe:'待机呼吸',welcome:'招手欢迎',explain:'讲解',think:'思考',nod:'点头确认',start:'行走',walk:'行走',turn:'转身',settle:'收步',plant:'停稳',listen:'倾听',idle:'待机',greet:'招手欢迎'};
+  const names={breathe:'待机呼吸',welcome:'招手欢迎',explain:'讲解',think:'思考',nod:'点头确认',point:'指向工位',start:'行走',walk:'行走',turn:'转身',settle:'收步',plant:'停稳',listen:'倾听',idle:'待机',greet:'招手欢迎'};
   if(source==='preview')note.textContent=pose==='breathe'&&actor.dataset.dazaPreview==='welcome'?'手动预览：招手已收回。这不是正在进行的查询，也不表示调度或模型状态。':'手动预览：'+(names[pose]||pose)+'。这不是正在进行的查询，也不表示调度或模型状态。';
   else if(pose==='think')note.textContent='真实等待回应：思考。只在这次问答尚未返回时保持，不代表业务任务。';
   else if(pose==='nod'||pose==='explain')note.textContent='真实回答：'+(names[pose]||pose)+'。来自这次问答的返回，不是手动预览。';
+  else if(pose==='point')note.textContent='真实待办：指向需要处理的工位，并标出同一条。这不是手动预览，也不是查询中。';
   else if(pose==='welcome')note.textContent='真实对话：招手一次。随后回到待机呼吸。';
   else if(pose==='walk'||pose==='start'||pose==='turn'||pose==='settle'||pose==='plant')note.textContent='工作区行走。原来的行走、转身、接地和边界都保持不变。';
   else note.textContent='待机呼吸。打开问答会招手一次。思考只在问题真正等待回应时出现。';
@@ -226,6 +241,7 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
    if(patrol)arm(420);
   }).observe(actor,{attributes:true,attributeFilter:['data-conversation']});
   new MutationObserver(()=>{if(actor.dataset.dazaGesture||actor.dataset.dazaGestureSource)gestureNote()}).observe(actor,{attributes:true,attributeFilter:['data-daza-gesture','data-daza-gesture-source']});
+  new MutationObserver(followAttention).observe(document.documentElement,{attributes:true,attributeFilter:['data-daza-attention-station']});
   actor.addEventListener('transitionend',event=>{
    if(event.propertyName==='left'&&patrol&&actor.dataset.conversation!=='open')arm(180);
   });

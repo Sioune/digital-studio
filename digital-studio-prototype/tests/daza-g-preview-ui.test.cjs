@@ -115,3 +115,77 @@ test('the daza-g preview walks inside one workspace and opens the real studio Q&
  await page.waitForFunction(()=>document.querySelector('.fann-room')?.dataset.dazaGestureSource!=='preview');
  assert.deepEqual(errors,[]);
 });
+
+test('the supervision console shows scope, failures, and the station the character is bound to',{timeout:120000},async t=>{
+ const at=NOW();
+ const owner={
+  id:'owner-1',title:'成片待本人审核',updated_at:at,
+  stage_urls:{production:'https://topicv.replit.app/production?job=owner-1'},
+  stages:{production:{state:'waiting',active:true,updated_at:at}},
+  production_workspace:{section:'in_progress',sections:['in_progress'],label:'成片待本人审核',updated_at:at,progress:{owner_review:{state:'awaiting_owner_review'}}},
+ };
+ const done={...owner,id:'done-1',title:'已经交付',production_workspace:{section:'completed',sections:['completed'],label:'交付完成',updated_at:at,progress:{}}};
+ let current={version:1,status:'ok',observed_at:at,works:[],topics_status:'ok',topics_observed_at:at,topics:[],production_status:'ok',production_observed_at:at,production:[owner,done]};
+ const server=createStudioServer({getSnapshot:()=>current});
+ await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+ t.after(async()=>{await new Promise(resolve=>server.close(resolve));});
+ const page=await browser.newPage({viewport:{width:1440,height:900}});
+ t.after(()=>page.close());
+ const errors=[];
+ page.on('pageerror',error=>errors.push(error.message));
+ page.on('console',message=>{if(message.type()==='error'&&!/status of 503/.test(message.text()))errors.push(message.text());});
+ await page.goto('http://127.0.0.1:'+server.address().port+'/preview/daza-g');
+ await page.waitForFunction(()=>document.querySelector('.fann-room')?.dataset.renderer==='3d',null,{timeout:45000});
+ const panel=page.locator('[data-supervision="daza-g"]');
+ await page.waitForFunction(()=>document.querySelector('[data-field="current"]')?.dataset.count==='1');
+ assert.match(await panel.locator('[data-field="list"]').innerText(),/制作列表 2/);
+ assert.match(await panel.locator('[data-field="current"]').innerText(),/当前制作 1/);
+ assert.match(await panel.locator('[data-field="definition"]').innerText(),/不表示执行器正在运行/);
+ assert.match(await panel.locator('[data-field="headline"]').innerText(),/待处理 1 条/);
+ assert.match(await panel.innerText(),/成片待本人审核/);
+ assert.match(await panel.innerText(),/站主处理/);
+ assert.match(await panel.innerText(),/内容生产 未接入/);
+ assert.match(await panel.innerText(),/中央调度 未接入/);
+ assert.equal(await panel.locator('[data-station="create"]').getAttribute('data-count'),'');
+ await page.waitForFunction(()=>document.documentElement.dataset.dazaAttentionStation==='production');
+ assert.notEqual(await page.locator('.fann-room').getAttribute('data-daza-gesture'),'think');
+ await panel.getByRole('button',{name:'成片待本人审核'}).click();
+ await page.waitForFunction(()=>document.querySelector('[data-work-id="owner-1"]')?.classList.contains('daza-focus-work'));
+ assert.match(await panel.locator('[data-field="detail"]').innerText(),/原站入口|工作区画面仍在/);
+ const plan=await page.evaluate(()=>StudioDazaSupervision.pollPlan(document.hidden));
+ assert.equal(plan.animate,true);
+ assert.equal(plan.intervalMs,30000);
+ const hiddenPlan=await page.evaluate(()=>StudioDazaSupervision.pollPlan(true));
+ assert.equal(hiddenPlan.animate,false);
+ assert.equal(hiddenPlan.intervalMs,120000);
+ await panel.locator('[data-field="perf"]').click();
+ assert.match(await panel.locator('.daza-perf').innerText(),/不是 M4 Mac mini 实机验收/);
+ assert.equal(await panel.locator('.daza-perf').getAttribute('data-mac-mini'),'false');
+ current={...current,production_status:'unavailable',production_observed_at:null,production:[]};
+ await page.locator('button',{hasText:'刷新数据'}).evaluate(node=>node.click());
+ await page.waitForFunction(()=>document.querySelector('[data-field="current"]')?.dataset.known==='false');
+ const failed=await panel.locator('[data-field="current"]').innerText();
+ assert.match(failed,/不可用/);
+ assert.doesNotMatch(failed,/当前制作 0/);
+ assert.equal(await panel.locator('[data-field="current"]').getAttribute('data-count'),'');
+ await page.locator('#studio-mode').selectOption('demo');
+ await page.waitForFunction(()=>document.querySelector('[data-field="mode"]')?.textContent.includes('模拟演示'));
+ assert.match(await panel.locator('[data-field="mode"]').innerText(),/非真实数据/);
+ assert.equal(await panel.locator('[data-field="current"]').getAttribute('data-count'),'');
+ assert.equal(await page.locator('.fann-room').getAttribute('data-daza-attention-station'),null);
+ const canLose=await page.evaluate(()=>{
+  const canvas=document.querySelector('.fann-room .fann-3d-canvas');
+  const gl=canvas.getContext('webgl2')||canvas.getContext('webgl');
+  const ext=gl.getExtension('WEBGL_lose_context');
+  if(!ext)return false;
+  globalThis.__dazaLose=ext;
+  ext.loseContext();
+  return true;
+ });
+ if(canLose){
+  await page.waitForFunction(()=>document.querySelector('.fann-room')?.dataset.dazaWebgl==='lost');
+  await page.evaluate(()=>globalThis.__dazaLose.restoreContext());
+  await page.waitForFunction(()=>document.querySelector('.fann-room')?.dataset.dazaWebgl==='restored');
+ }
+ assert.deepEqual(errors,[]);
+});
