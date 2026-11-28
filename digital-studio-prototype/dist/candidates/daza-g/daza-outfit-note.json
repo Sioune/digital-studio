@@ -1,6 +1,6 @@
 {
   "changed": "candidate daza-g.glb only",
-  "method": "Checkpoint of the workspace model the owner reviewed. The old low-poly head is removed. The face is MakeHuman hm08 (CC0, 2020-09) blended with asian-female-young 0.40, aligned to the existing neck and eyes, and skinned to Head (joint 6) and neck_01 (joint 5). Resting lips are closed. The shirt collar is pulled forward onto the neck, so the front and three-quarter opening is closed. SuitTrim stays where it was and still reads as a low-poly sawtooth crown; that crown is accepted and was not moved for this checkpoint. StudioCloth keeps the navy / ivory / gold / cyan palette. No new garment. Skeleton and clips are unchanged. Official Fann is untouched. This face is not required to be the original Daza-G.",
+  "method": "The reviewed checkpoint, plus a face pass. The head is still MakeHuman hm08 (CC0, 2020-09) blended with asian-female-young 0.40, skinned to Head (joint 6) and neck_01 (joint 5). The resting lip corners are lifted a few millimetres together so the seam stays shut. Skin roughness is higher, with a light even cheek warmth and no spots. The original eye mesh now uses a smaller iris and a light sclera, and the upper lid covers the top of the iris. The shirt collar and SuitTrim are the checkpoint: the opening stays closed and the sawtooth crown was not moved. StudioCloth keeps the navy / ivory / gold / cyan palette. Official Fann is untouched. This face is not required to be the original Daza-G.",
   "color_reference": {
     "primary_file": "digital-studio-prototype/design/Fann-三维建模参考-A姿-v1.png",
     "also_checked": [
@@ -81,13 +81,13 @@
   "recolored_bytes": 16582116,
   "rejected_polish_sha256": "f78b94af276ea503cd5f7e9dfdaca5f332c1bd9d7c27e677b19d7b12e2dd5c84",
   "rejected_polish_bytes": 16602072,
-  "redo_model_sha256": "aa05261e77c06d685f0d3b6d9c9ba4c372aa3d7c8c8b3f05ce6ffdd9394cc718",
-  "redo_bytes": 16997672,
+  "redo_model_sha256": "85ab3348601783f2d9931056f9d462d33f78039723c46eaae498b0774d350e46",
+  "redo_bytes": 17002444,
   "polish": {
     "closeup_standard_met": false,
-    "chin": "The low-poly head is gone. The replacement has no dark line under the chin. Resting lips are closed.",
-    "hair": "The character's own CC0 Hair_Long, silver-white and chin length. Eyes and silver-white brows are the original cards.",
-    "gold": "SuitTrim is unmoved and still plugs the neck opening. The front is a low-poly sawtooth crown. That crown is accepted for this checkpoint.",
+    "chin": "The low-poly head is gone. There is no dark line under the chin. Resting lips stay closed; the corners are a few millimetres higher than the checkpoint.",
+    "hair": "The character's own CC0 Hair_Long, silver-white and chin length. Brows are the original silver cards. The eye mesh is the original one, with a repainted iris and sclera.",
+    "gold": "SuitTrim is unmoved and still plugs the neck opening. The front is a low-poly sawtooth crown. That crown was not edited.",
     "jawOpen": "0.65 shows the upper teeth. It is still approximate open and close, not viseme lip-sync."
   },
   "skin_texture_sha256": "d366843ee7d9e9f37ec87a0e1c98c7f2e45573c08eeb80a51a6d9344e68cf288",

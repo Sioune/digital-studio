@@ -11,7 +11,7 @@ const motion=require('../dist/candidates/daza-g/daza-motion-controller.js');
 const fannTiming=require('../dist/fann-travel-timing.js');
 
 const SHA='9f1f1bf0d6349a2078e8d609f451d77bd5fa460feca32d78e5839e563afe8939';
-const OUTFIT_SHA='aa05261e77c06d685f0d3b6d9c9ba4c372aa3d7c8c8b3f05ce6ffdd9394cc718';
+const OUTFIT_SHA='85ab3348601783f2d9931056f9d462d33f78039723c46eaae498b0774d350e46';
 const SKIN_SHA='d366843ee7d9e9f37ec87a0e1c98c7f2e45573c08eeb80a51a6d9344e68cf288';
 const root=path.join(__dirname,'..');
 
@@ -230,7 +230,7 @@ test('the preview route is independent and the official Fann entry is unchanged'
   assert.equal(model.status,200);
   assert.equal(model.headers['content-type'],'model/gltf-binary');
   assert.equal(model.headers.etag,'"'+OUTFIT_SHA+'"');
-  assert.equal(model.bytes.length,16997672);
+  assert.equal(model.bytes.length,17002444);
   assert.equal(model.bytes.toString('ascii',0,4),'glTF');
   const jsonLength=model.bytes.readUInt32LE(12);
   const metadata=JSON.parse(model.bytes.subarray(20,20+jsonLength).toString('utf8').trim());
