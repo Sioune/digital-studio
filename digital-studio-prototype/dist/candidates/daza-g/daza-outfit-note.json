@@ -1,6 +1,6 @@
 {
   "changed": "candidate daza-g.glb only",
-  "method": "The previous polish was rejected and is not this file. This round starts from the recolored candidate. Skin positions, skin normals, the jawOpen morph, the skin textures, and the hair mesh are that candidate again: folding the chin shelf or retargeting its normals made a worse mouth, and a hair-card alpha fringe turned the silhouette into a saw edge, so neither was kept. StudioCloth is the same suit and the same UV islands. The panel and cuff gold is a supersampled band with a short smooth falloff, not a hard threshold. Ivory interiors and the cyan marks are the original texels. SuitTrim is still the collar and the shorts hem. No new garment, no skeleton or clip edits.",
+  "method": "Checkpoint of the workspace model the owner reviewed. The old low-poly head is removed. The face is MakeHuman hm08 (CC0, 2020-09) blended with asian-female-young 0.40, aligned to the existing neck and eyes, and skinned to Head (joint 6) and neck_01 (joint 5). Resting lips are closed. The shirt collar is pulled forward onto the neck, so the front and three-quarter opening is closed. SuitTrim stays where it was and still reads as a low-poly sawtooth crown; that crown is accepted and was not moved for this checkpoint. StudioCloth keeps the navy / ivory / gold / cyan palette. No new garment. Skeleton and clips are unchanged. Official Fann is untouched. This face is not required to be the original Daza-G.",
   "color_reference": {
     "primary_file": "digital-studio-prototype/design/Fann-三维建模参考-A姿-v1.png",
     "also_checked": [
@@ -81,16 +81,16 @@
   "recolored_bytes": 16582116,
   "rejected_polish_sha256": "f78b94af276ea503cd5f7e9dfdaca5f332c1bd9d7c27e677b19d7b12e2dd5c84",
   "rejected_polish_bytes": 16602072,
-  "redo_model_sha256": "827346888da586c87dd000e56b13d6282b34bc9ae9807086fa8b8ec4355f39a9",
-  "redo_bytes": 16597644,
+  "redo_model_sha256": "aa05261e77c06d685f0d3b6d9c9ba4c372aa3d7c8c8b3f05ce6ffdd9394cc718",
+  "redo_bytes": 16997672,
   "polish": {
     "closeup_standard_met": false,
-    "chin": "Unchanged from the recolored candidate. The dark line under the lip is still the low-poly shelf. Moving that shelf or aiming its normals made a stain or a broken mouth, so those edits were discarded.",
-    "hair": "Unchanged. An edge alpha followed the card UV outline and made a saw-tooth silhouette, so it was discarded. The cards remain blocky.",
-    "gold": "Clearer than the recolored blur, and not the stair-stepped threshold from the rejected polish.",
-    "jawOpen": "Still the original approximate open, not viseme lip-sync."
+    "chin": "The low-poly head is gone. The replacement has no dark line under the chin. Resting lips are closed.",
+    "hair": "The character's own CC0 Hair_Long, silver-white and chin length. Eyes and silver-white brows are the original cards.",
+    "gold": "SuitTrim is unmoved and still plugs the neck opening. The front is a low-poly sawtooth crown. That crown is accepted for this checkpoint.",
+    "jawOpen": "0.65 shows the upper teeth. It is still approximate open and close, not viseme lip-sync."
   },
   "skin_texture_sha256": "d366843ee7d9e9f37ec87a0e1c98c7f2e45573c08eeb80a51a6d9344e68cf288",
-  "avatar": "daza-avatar.png is a shoulders-up render of this redo model, transparent background. The chin line is still visible because the face mesh was not changed.",
+  "avatar": "daza-avatar.png is a shoulders-up render of this checkpoint model, transparent background.",
   "source": "Body, hair, idle and walk still come from Quaternius Universal Base Characters and Universal Animation Library, CC0. This note covers the candidate daza-g only. Official Fann is untouched."
 }
