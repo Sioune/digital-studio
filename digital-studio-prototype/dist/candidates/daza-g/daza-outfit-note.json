@@ -1,6 +1,6 @@
 {
   "changed": "candidate daza-g.glb only",
-  "method": "The reviewed checkpoint, plus a face pass. The head is still MakeHuman hm08 (CC0, 2020-09) blended with asian-female-young 0.40, skinned to Head (joint 6) and neck_01 (joint 5). The resting lip corners are lifted a few millimetres together so the seam stays shut. Skin roughness is higher, with a light even cheek warmth and no spots. The original eye mesh now uses a smaller iris and a light sclera, and the upper lid covers the top of the iris. The shirt collar and SuitTrim are the checkpoint: the opening stays closed and the sawtooth crown was not moved. StudioCloth keeps the navy / ivory / gold / cyan palette. Official Fann is untouched. This face is not required to be the original Daza-G.",
+  "method": "The reviewed checkpoint, with the head replaced. The face is Microsoft Rocketbox Female_Adult_08 (MIT, Copyright (c) 2020 Microsoft), skinned to Head (joint 6) and neck_01 (joint 5). Its native hair shell is removed so Hair_Long is the only hair, the ear tips are tucked under that hair, the brows are a continuous dark-brown arc, and the iris is brown. The mouth is the Rocketbox mesh: closed at rest, and jawOpen 0.65 drops the lower lip. The shirt collar and SuitTrim are the checkpoint: the opening stays closed and the sawtooth crown was not moved. StudioCloth keeps the navy / ivory / gold / cyan palette. Official Fann is untouched. This face is not the original Daza-G.",
   "color_reference": {
     "primary_file": "digital-studio-prototype/design/Fann-三维建模参考-A姿-v1.png",
     "also_checked": [
@@ -81,17 +81,17 @@
   "recolored_bytes": 16582116,
   "rejected_polish_sha256": "f78b94af276ea503cd5f7e9dfdaca5f332c1bd9d7c27e677b19d7b12e2dd5c84",
   "rejected_polish_bytes": 16602072,
-  "redo_model_sha256": "f119327fb87907fa5d73dccd86ae408b0665e0da76eb4f696ec564310a3e3f2c",
-  "redo_bytes": 22148928,
+  "redo_model_sha256": "00f12694dbe65e5896c91318f107b00570c10f3308d8518816a401eb6023e747",
+  "redo_bytes": 23348724,
   "polish": {
     "closeup_standard_met": true,
-    "chin": "The low-poly head is gone. The neck still meets the collar with no dark line. The chin is the Vitruvian head.",
-    "hair": "Hair_Long is unchanged as a mesh and recolored dark brown. Brows are one continuous dark-brown ribbon per side. The eye mesh is the original one, seated in the new sockets, with a repainted iris and sclera.",
+    "chin": "The neck still meets the collar with no dark line. The chin is the Rocketbox head.",
+    "hair": "Hair_Long is unchanged as a mesh and recolored dark brown. The Rocketbox hair shell is not in the model. Brows are one continuous dark-brown arc per side. The iris is brown.",
     "gold": "SuitTrim is unmoved and still plugs the neck opening. The front is a low-poly sawtooth crown. That crown was not edited.",
-    "jawOpen": "0.65 drops the lower lip of the Vitruvian mouth and shows the upper teeth. It is still approximate open and close, not viseme lip-sync.",
-    "mouth": "The face and the mouth interior are the CC0 Vitruvian head (Sean Buckley and Olaf Delgado-Friedrichs, from the CharMorph Vitruvian base). Resting lips are a closed pair with volume. The mouth interior texture is vit_mouth.png from the same CC0 asset. CharMorph program code is not included."
+    "jawOpen": "0.65 drops the lower lip of the Rocketbox mouth and shows the upper teeth and tongue. It is still approximate open and close, not viseme lip-sync.",
+    "mouth": "The face and the mouth are Microsoft Rocketbox Female_Adult_08, MIT, Copyright (c) 2020 Microsoft. Source: https://github.com/microsoft/Microsoft-Rocketbox Assets/Avatars/Adults/Female_Adult_08. Resting lips are closed, with a slight smile. The notice is in LICENSE.rocketbox.md."
   },
   "skin_texture_sha256": "d366843ee7d9e9f37ec87a0e1c98c7f2e45573c08eeb80a51a6d9344e68cf288",
   "avatar": "daza-avatar.png is a shoulders-up render of this checkpoint model, transparent background.",
-  "source": "Body, hair, idle and walk still come from Quaternius Universal Base Characters and Universal Animation Library, CC0. This note covers the candidate daza-g only. Official Fann is untouched."
+  "source": "Body, hair, idle and walk still come from Quaternius Universal Base Characters and Universal Animation Library, CC0. The head is Microsoft Rocketbox Female_Adult_08, MIT, Copyright (c) 2020 Microsoft. This note covers the candidate daza-g only. Official Fann is untouched."
 }
