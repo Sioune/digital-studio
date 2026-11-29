@@ -86,7 +86,7 @@
   "polish": {
     "closeup_standard_met": true,
     "chin": "The neck still meets the collar with no dark line. The chin is the Rocketbox head.",
-    "hair": "Hair_Long is unchanged as a mesh and recolored dark brown. The Rocketbox hair shell is not in the model. Brows are one continuous dark-brown arc per side. The iris is brown.",
+    "hair": "Hair_Long is unchanged as a mesh and stays dark brown. The candidate preview shades only that hair: backfacing cards keep a dark-brown diffuse floor, and the cyan rim stays an edge. Skin, eyes, and clothes use the same lights as before. The Rocketbox hair shell is not in the model. Brows are one continuous dark-brown arc per side. The iris is brown.",
     "gold": "SuitTrim is unmoved and still plugs the neck opening. The front is a low-poly sawtooth crown. That crown was not edited.",
     "jawOpen": "0.65 drops the lower lip of the Rocketbox mouth and shows the upper teeth and tongue. It is still approximate open and close, not viseme lip-sync.",
     "mouth": "The face and the mouth are Microsoft Rocketbox Female_Adult_08, MIT, Copyright (c) 2020 Microsoft. Source: https://github.com/microsoft/Microsoft-Rocketbox Assets/Avatars/Adults/Female_Adult_08. Resting lips are closed, with a slight smile. The notice is in LICENSE.rocketbox.md."

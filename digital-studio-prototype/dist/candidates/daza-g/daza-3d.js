@@ -14,6 +14,45 @@ export async function loadDazaModel(loader,url,isDisposed=()=>false,wait=()=>new
  }
 }
 
+// Hair_Long only. The mesh, the vertex normals, and every other material stay
+// as authored. Backfacing and grazing cards keep a dark-brown diffuse floor
+// instead of crushing to black, and the cyan rim stays a thin edge.
+function shadeDazaHair(model){
+ const hairWrap=0.65,hairFloor=0.16,hairCool=0.08,hairLift=0.045,hairGate=0.42;
+ model.traverse(node=>{
+  if(!node.isMesh||node.name!=='Hair_Long')return;
+  const materials=Array.isArray(node.material)?node.material:node.material?[node.material]:[];
+  for(const material of materials){
+   if(!material||!material.isMeshStandardMaterial)continue;
+   material.metalness=0;
+   material.customProgramCacheKey=()=>`hair-wrap-${hairWrap}-${hairFloor}-${hairCool}-${hairLift}-${hairGate}`;
+   material.onBeforeCompile=shader=>{
+    const needle='float dotNL = saturate( dot( geometryNormal, directLight.direction ) );\n\tvec3 irradiance = dotNL * directLight.color;';
+    const body=`float rawNL = dot( geometryNormal, directLight.direction );
+	float warm = step( directLight.color.g, directLight.color.r + 0.04 );
+	float wrapped = saturate( ( rawNL + ${hairWrap.toFixed(3)} ) / ( 1.0 + ${hairWrap.toFixed(3)} ) );
+	float hairNL = max( wrapped, ${hairFloor.toFixed(3)} );
+	float edge = smoothstep( 0.08, 0.28, rawNL ) * ( 1.0 - smoothstep( 0.45, 0.75, rawNL ) );
+	float cool = max( rawNL, 0.0 ) * mix( 0.0, ${hairCool.toFixed(3)}, edge );
+	float specNL = warm > 0.5 ? max( rawNL, 0.0 ) : cool;
+	vec3 irradiance = specNL * directLight.color;
+	vec3 hairDiffuse = ( warm > 0.5 ? hairNL : cool ) * directLight.color;`;
+    const tail='reflectedLight.directDiffuse += irradiance * BRDF_Lambert( material.diffuseContribution );';
+    const tailBody=`reflectedLight.directDiffuse += hairDiffuse * BRDF_Lambert( material.diffuseContribution );
+	if ( warm > 0.5 ) {
+		float hole = 1.0 - smoothstep( -0.15, ${hairGate.toFixed(3)}, rawNL );
+		reflectedLight.directDiffuse += hole * vec3( ${hairLift.toFixed(3)}, ${(hairLift*0.52).toFixed(3)}, ${(hairLift*0.26).toFixed(3)} );
+	}`;
+    const chunk=THREE.ShaderChunk.lights_physical_pars_fragment;
+    if(!chunk.includes(needle)||!chunk.includes(tail))return;
+    const patched=chunk.replace(needle,body).replace(tail,tailBody);
+    shader.fragmentShader=shader.fragmentShader.replace('#include <lights_physical_pars_fragment>',patched);
+   };
+   material.needsUpdate=true;
+  }
+ });
+}
+
 export function createDazaObservationLayer(model,actor){
  const names=[];model.traverse(o=>{if(o.isBone)names.push(o.name)});
  const resolved=globalThis.DazaMotionController.resolveBones(names);
@@ -124,6 +163,7 @@ export async function mountDaza3D({room,mini,board,isPaused,isAmbientPaused=isPa
   };
   if(!gltf.scene||!clips.idle||!clips.walk)throw Error('Missing required daza clips');
   model=gltf.scene;
+  shadeDazaHair(model);
   model.updateMatrixWorld(true);
   const box=new THREE.Box3().setFromObject(model),size=box.getSize(new THREE.Vector3()),center=box.getCenter(new THREE.Vector3());
   if(!Number.isFinite(size.y)||size.y<=0)throw Error('Invalid model bounds');
