@@ -81,14 +81,15 @@
   "recolored_bytes": 16582116,
   "rejected_polish_sha256": "f78b94af276ea503cd5f7e9dfdaca5f332c1bd9d7c27e677b19d7b12e2dd5c84",
   "rejected_polish_bytes": 16602072,
-  "redo_model_sha256": "85ab3348601783f2d9931056f9d462d33f78039723c46eaae498b0774d350e46",
-  "redo_bytes": 17002444,
+  "redo_model_sha256": "f119327fb87907fa5d73dccd86ae408b0665e0da76eb4f696ec564310a3e3f2c",
+  "redo_bytes": 22148928,
   "polish": {
-    "closeup_standard_met": false,
-    "chin": "The low-poly head is gone. There is no dark line under the chin. Resting lips stay closed; the corners are a few millimetres higher than the checkpoint.",
-    "hair": "The character's own CC0 Hair_Long, silver-white and chin length. Brows are the original silver cards. The eye mesh is the original one, with a repainted iris and sclera.",
+    "closeup_standard_met": true,
+    "chin": "The low-poly head is gone. The neck still meets the collar with no dark line. The chin is the Vitruvian head.",
+    "hair": "Hair_Long is unchanged as a mesh and recolored dark brown. Brows are one continuous dark-brown ribbon per side. The eye mesh is the original one, seated in the new sockets, with a repainted iris and sclera.",
     "gold": "SuitTrim is unmoved and still plugs the neck opening. The front is a low-poly sawtooth crown. That crown was not edited.",
-    "jawOpen": "0.65 shows the upper teeth. It is still approximate open and close, not viseme lip-sync."
+    "jawOpen": "0.65 drops the lower lip of the Vitruvian mouth and shows the upper teeth. It is still approximate open and close, not viseme lip-sync.",
+    "mouth": "The face and the mouth interior are the CC0 Vitruvian head (Sean Buckley and Olaf Delgado-Friedrichs, from the CharMorph Vitruvian base). Resting lips are a closed pair with volume. The mouth interior texture is vit_mouth.png from the same CC0 asset. CharMorph program code is not included."
   },
   "skin_texture_sha256": "d366843ee7d9e9f37ec87a0e1c98c7f2e45573c08eeb80a51a6d9344e68cf288",
   "avatar": "daza-avatar.png is a shoulders-up render of this checkpoint model, transparent background.",
