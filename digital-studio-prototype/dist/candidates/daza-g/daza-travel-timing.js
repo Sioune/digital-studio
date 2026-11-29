@@ -3,36 +3,34 @@
  else root.StudioDazaTravelTiming=factory();
 })(typeof globalThis!=='undefined'?globalThis:this,function(){
  'use strict';
- // Measured from the original daza-g.glb Walk (SHA-256 9f1f1bf0…), not from Fann.
- // A later color-only cloth texture changed the file hash. The clips did not.
- // Root translation is identically 0. The armature faces +Z after the root
- // quaternion. Over one 1.333s cycle the stance toe (ball_l / ball_r) travels
- // backward along Z while the pelvis stays planted:
- //   ball_l contact 0.086–0.586 → ΔZ −0.6108
- //   ball_r contact 0.586–1.000 plus 0–0.086 → ΔZ −0.5993
- // Cycle stride is the sum, 1.2101 model units. The container must cover that
- // distance once per cycle or the in-place feet skate. Stop phases are the
- // lowest foot_l / foot_r samples so a stop lands in a grounded stance.
- // The skeletal Turn clip is intentionally absent here: yaw is procedural.
+ // Measured from Female_Adult_01 Walk in daza-g.glb, not from Fann and not
+ // from the previous Quaternius clip. The cycle starts and ends with Bip01
+ // translation at the origin. Peak root travel during the cycle is under 3cm,
+ // so the container still supplies the travel. She faces +Z. Over one 1.2s
+ // cycle the stance foot travels backward along Z:
+ //   Bip01 L Foot contact 0.22–0.72 → ΔZ −0.6576
+ //   Bip01 R Foot contact 0.75–1.00 plus 0–0.17 → ΔZ −0.5941
+ // Cycle stride is the sum, 1.2517 model units. Stop phases are the lowest
+ // foot samples so a stop lands in a grounded stance. Yaw stays procedural.
  const GAIT_CALIBRATION=Object.freeze({
   source_model:'daza-g.glb',
-  source_model_sha256:'9f1f1bf0d6349a2078e8d609f451d77bd5fa460feca32d78e5839e563afe8939',
+  source_model_sha256:'6e92966226e32dded647dc91fb410e7d99b181a0ee10ba9fba28f1e736538aa7',
   facing:'+Z',
   root_translation:[0,0,0],
   in_place:true,
-  walk_duration:1.3333333730697632,
-  model_height:1.8,
-  measured_model_forward_stride:1.2101,
-  step_lengths:{ball_l:0.6108,ball_r:0.5993},
-  recommended_stride_body_front:1.2101/1.8,
-  actor_scale:1.7/1.8,
+  walk_duration:1.2000000476837158,
+  model_height:1.7433474310132309,
+  measured_model_forward_stride:1.2517,
+  step_lengths:{foot_l:0.6576,foot_r:0.5941},
+  recommended_stride_body_front:1.2517/1.7433474310132309,
+  actor_scale:1.7/1.7433474310132309,
   camera_vertical_span:1.72,
   body_to_host:{front:1.7/1.72,side:1.7/1.72,back:1.7/1.72},
-  recommended_stride_host:(1.2101/1.8)*(1.7/1.72),
-  cadence_hz:1/1.3333333730697632,
+  recommended_stride_host:(1.2517/1.7433474310132309)*(1.7/1.72),
+  cadence_hz:1/1.2000000476837158,
   stopping:{
-   stop_phases:[0.2109375,0.5078125],
-   method:'lowest world-Y of foot_l and foot_r across 128 Walk samples; skeletal Turn is not used',
+   stop_phases:[0.40625,0.8125],
+   method:'lowest world-Y of Bip01 L Foot and Bip01 R Foot across 64 Walk samples; skeletal Turn is not used',
   },
  });
  const finite=x=>typeof x==='number'&&Number.isFinite(x);

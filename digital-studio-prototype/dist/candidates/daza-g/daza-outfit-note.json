@@ -1,97 +1,21 @@
 {
-  "changed": "candidate daza-g.glb only",
-  "method": "The reviewed checkpoint, with the head replaced. The face is Microsoft Rocketbox Female_Adult_08 (MIT, Copyright (c) 2020 Microsoft), skinned to Head (joint 6) and neck_01 (joint 5). Its native hair shell is removed so Hair_Long is the only hair, the ear tips are tucked under that hair, the brows are a continuous dark-brown arc, and the iris is brown. The mouth is the Rocketbox mesh: closed at rest, and jawOpen 0.65 drops the lower lip. The shirt collar and SuitTrim are the checkpoint: the opening stays closed and the sawtooth crown was not moved. StudioCloth keeps the navy / ivory / gold / cyan palette. Official Fann is untouched. This face is not the original Daza-G.",
-  "color_reference": {
-    "primary_file": "digital-studio-prototype/design/Fann-三维建模参考-A姿-v1.png",
-    "also_checked": [
-      "digital-studio-prototype/design/Fann-人物设计概念-v1.png",
-      "digital-studio-prototype/dist/fann-walk.png",
-      "digital-studio-prototype/dist/fann-3d.glb (base color image futuristic_female_3d_model_basecolor)"
-    ],
-    "sampled_srgb": {
-      "midnight_navy_on_apose": [
-        40,
-        40,
-        55
-      ],
-      "navy_swatch_center": [
-        8,
-        18,
-        36
-      ],
-      "official_fann_glb_navy_mode": [
-        32,
-        32,
-        48
-      ],
-      "ivory_chest_on_apose": [
-        208,
-        192,
-        176
-      ],
-      "gold_trim_on_apose": [
-        191,
-        150,
-        96
-      ],
-      "cyan_on_apose": [
-        50,
-        215,
-        228
-      ]
-    },
-    "painted_srgb": {
-      "navy": [
-        34,
-        44,
-        72
-      ],
-      "ivory": [
-        214,
-        198,
-        178
-      ],
-      "gold": [
-        196,
-        150,
-        96
-      ],
-      "cyan": [
-        46,
-        214,
-        226
-      ]
-    }
+  "changed": "candidate daza-g.glb replaced with a complete person",
+  "character": "Microsoft Rocketbox Female_Adult_01",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2020 Microsoft",
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "source_path": "Assets/Avatars/Adults/Female_Adult_01",
+  "notice": "dist/candidates/daza-g/LICENSE.rocketbox.md",
+  "method": "The preview character is Female_Adult_01 herself: her head, her hair, and her body. The previous Quaternius body, Hair_Long, and navy suit are not in this file. Her own clothes stay (pink shirt, jeans). No jawOpen morph is present and none is faked. Official Fann is untouched.",
+  "clips": {
+    "Idle": "f_idle_neutral_01, looped while she is standing",
+    "Walk": "f_walk_neutral_01, played while the workspace figure is actually moving",
+    "Wave": "f_wave_01, the visible raise from 1.15s, once when a conversation opens",
+    "Think": "f_gestic_thoughtful_01, the held pose from 2.0s to 7.2s, while a question is waiting",
+    "Talk": "f_gestic_talk_neutral_01, the open-hand section from 6.7s for 1.8s, after a confirmed answer"
   },
-  "materials": {
-    "StudioCloth": "embedded sRGB PNG T_Daza_StudioCloth_FannPalette, 2048, baseColorFactor [1,1,1,1], roughness 0.62. Navy body, ivory chest panel, smooth gold panel and cuff bands, two cyan marks in the original place.",
-    "SuitTrim": "baseColorFactor linear [0.552011, 0.304987, 0.116971, 1] (sRGB gold 196,150,96). This existing thin mesh is the collar and the shorts hem, so the edge follows the mesh instead of a jagged texture cut.",
-    "unchanged": [
-      "MI_Superhero_Female skin texture",
-      "hair",
-      "eyes",
-      "StudioMouth",
-      "Slipper",
-      "Sole"
-    ]
-  },
-  "original_model_sha256": "9f1f1bf0d6349a2078e8d609f451d77bd5fa460feca32d78e5839e563afe8939",
-  "original_bytes": 16551608,
-  "recolored_model_sha256": "5c7dafc993414785ffdfbc75fdce95812966718214e786213741ee3104049a86",
-  "recolored_bytes": 16582116,
-  "rejected_polish_sha256": "f78b94af276ea503cd5f7e9dfdaca5f332c1bd9d7c27e677b19d7b12e2dd5c84",
-  "rejected_polish_bytes": 16602072,
-  "redo_model_sha256": "00f12694dbe65e5896c91318f107b00570c10f3308d8518816a401eb6023e747",
-  "redo_bytes": 23348724,
-  "polish": {
-    "closeup_standard_met": true,
-    "chin": "The neck still meets the collar with no dark line. The chin is the Rocketbox head.",
-    "hair": "Hair_Long is unchanged as a mesh and stays dark brown. The candidate preview shades only that hair: backfacing cards keep a dark-brown diffuse floor, and the cyan rim stays an edge. Skin, eyes, and clothes use the same lights as before. The Rocketbox hair shell is not in the model. Brows are one continuous dark-brown arc per side. The iris is brown.",
-    "gold": "SuitTrim is unmoved and still plugs the neck opening. The front is a low-poly sawtooth crown. That crown was not edited.",
-    "jawOpen": "0.65 drops the lower lip of the Rocketbox mouth and shows the upper teeth and tongue. It is still approximate open and close, not viseme lip-sync.",
-    "mouth": "The face and the mouth are Microsoft Rocketbox Female_Adult_08, MIT, Copyright (c) 2020 Microsoft. Source: https://github.com/microsoft/Microsoft-Rocketbox Assets/Avatars/Adults/Female_Adult_08. Resting lips are closed, with a slight smile. The notice is in LICENSE.rocketbox.md."
-  },
-  "skin_texture_sha256": "d366843ee7d9e9f37ec87a0e1c98c7f2e45573c08eeb80a51a6d9344e68cf288",
-  "avatar": "daza-avatar.png is a shoulders-up render of this checkpoint model, transparent background.",
-  "source": "Body, hair, idle and walk still come from Quaternius Universal Base Characters and Universal Animation Library, CC0. The head is Microsoft Rocketbox Female_Adult_08, MIT, Copyright (c) 2020 Microsoft. This note covers the candidate daza-g only. Official Fann is untouched."
+  "not_present": ["nod clip", "point clip", "jawOpen", "Hair_Long", "Quaternius body", "navy suit"],
+  "model_sha256": "6e92966226e32dded647dc91fb410e7d99b181a0ee10ba9fba28f1e736538aa7",
+  "bytes": 6688744,
+  "avatar": "daza-avatar.png is a shoulders-up render of Female_Adult_01, transparent background."
 }

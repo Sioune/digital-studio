@@ -10,9 +10,8 @@ const timing=require('../dist/candidates/daza-g/daza-travel-timing.js');
 const motion=require('../dist/candidates/daza-g/daza-motion-controller.js');
 const fannTiming=require('../dist/fann-travel-timing.js');
 
-const SHA='9f1f1bf0d6349a2078e8d609f451d77bd5fa460feca32d78e5839e563afe8939';
-const OUTFIT_SHA='00f12694dbe65e5896c91318f107b00570c10f3308d8518816a401eb6023e747';
-const SKIN_SHA='d366843ee7d9e9f37ec87a0e1c98c7f2e45573c08eeb80a51a6d9344e68cf288';
+const SHA='6e92966226e32dded647dc91fb410e7d99b181a0ee10ba9fba28f1e736538aa7';
+const OUTFIT_SHA=SHA;
 const root=path.join(__dirname,'..');
 
 async function runServer(fn){
@@ -28,13 +27,14 @@ async function runServer(fn){
  try{await fn(request,port);}finally{await new Promise(resolve=>server.close(resolve));}
 }
 
-test('daza clip mapping does not invent a talk clip or stack the skeletal turn',()=>{
- const mapped=motion.mapClips(['Idle','Walk','Turn','Greet']);
- assert.deepEqual({idle:mapped.idle,walk:mapped.walk,greet:mapped.greet,talk:mapped.talk,turn:mapped.turn},
-  {idle:'Idle',walk:'Walk',greet:'Greet',talk:null,turn:null});
- assert.equal(mapped.missingTalk,true);
+test('daza clip mapping uses her Wave Think and Talk clips and does not stack a skeletal turn',()=>{
+ const mapped=motion.mapClips(['Idle','Walk','Turn','Wave','Think','Talk']);
+ assert.deepEqual({idle:mapped.idle,walk:mapped.walk,greet:mapped.greet,think:mapped.think,talk:mapped.talk,turn:mapped.turn},
+  {idle:'Idle',walk:'Walk',greet:'Wave',think:'Think',talk:'Talk',turn:null});
+ assert.equal(mapped.missingTalk,false);
  assert.equal(mapped.usesSkeletalTurn,false);
  assert.equal(motion.mapClips(['Idle']).walk,null);
+ assert.equal(motion.mapClips(['Idle','Greet']).greet,'Greet');
 });
 
 test('bone lookup prefers Head and spine_02, then Spine2',()=>{
@@ -44,29 +44,27 @@ test('bone lookup prefers Head and spine_02, then Spine2',()=>{
  assert.deepEqual(motion.resolveBones(['pelvis','root']),{head:null,spine:null});
 });
 
-test('procedural yaw faces the user while jawOpen stays closed until speech or the preview',()=>{
- const controller=motion.createController({strideHeights:0.67,greetDuration:0.24,contactPhases:[0.21,0.51]});
+test('procedural yaw faces the user and this character never opens a fake jaw',()=>{
+ const controller=motion.createController({strideHeights:0.67,greetDuration:0.24,contactPhases:[0.40625,0.8125]});
  let view=controller.step({dt:0.05,conversation:true});
  assert.equal(view.mode,'greet');
  assert.ok(view.yaw<Math.PI-0.1);
  assert.equal(view.jaw,0);
- assert.equal(view.weights.talk,undefined);
+ assert.ok(view.greetTime>=1.15);
  for(let i=0;i<30;i++)view=controller.step({dt:0.05,conversation:true});
  assert.ok(view.mode==='listen'||view.mode==='turn');
  assert.ok(view.weights.greet<0.5);
  view=controller.step({dt:0.05,conversation:true,speechSerial:1,speechDuration:1.2});
  view=controller.step({dt:0.08,conversation:true,speechSerial:1});
- assert.ok(view.jaw>0.04,'speaking should ease jawOpen open');
+ assert.equal(view.jaw,0);
  const quiet=motion.createController();
  let closed=quiet.step({dt:0.1});
- closed=quiet.step({dt:0.1});
+ closed=quiet.step({dt:0.1,mouthPreview:true});
+ closed=quiet.step({dt:0.12,mouthPreview:true});
  assert.equal(closed.jaw,0);
- let mouth=quiet.step({dt:0.1,mouthPreview:true});
- mouth=quiet.step({dt:0.12,mouthPreview:true});
- assert.ok(mouth.jaw>0.05);
 });
 
-test('conversation gestures breathe, wave once, think only while waiting, then nod and explain once',()=>{
+test('conversation gestures breathe, wave once, think only while waiting, then explain once',()=>{
  const bones=motion.resolveGestureBones(['Head','neck_01','spine_02','clavicle_l','upperarm_r','lowerarm_r','thigh_l']);
  assert.equal(bones.head,'Head');
  assert.equal(bones.upperR,'upperarm_r');
@@ -103,17 +101,20 @@ test('conversation gestures breathe, wave once, think only while waiting, then n
  view=waiting.step({dt:.25,conversation:true,waiting:true});
  assert.equal(view.pose,'think');
  assert.equal(view.gestureSource,'live');
- assert.ok(view.overlay.think>.5);
+ assert.ok(view.weights.think>.5);
+ assert.equal(view.overlay.think,0);
+ assert.ok(view.thinkTime>=2);
  assert.equal(view.weights.greet<.2,true);
  view=waiting.step({dt:.05,conversation:true,waiting:false,answerSerial:1});
- assert.equal(view.pose,'nod');
+ assert.equal(view.pose,'explain');
+ assert.ok(view.talkTime>=6.7);
  let sawExplain=false;
  for(let i=0;i<70;i++){view=waiting.step({dt:.05,conversation:true,waiting:false,answerSerial:1});if(view.pose==='explain')sawExplain=true;}
  assert.equal(sawExplain,true);
  assert.equal(view.pose,'breathe');
  assert.equal(view.plan,null);
  view=waiting.step({dt:.05,conversation:true,waiting:false,answerSerial:1});
- assert.notEqual(view.pose,'nod');
+ assert.notEqual(view.pose,'explain');
  const walking=motion.createController();
  view=walking.step({dt:.05,walkRequested:true,distanceHeights:.03,direction:'right'});
  view=walking.step({dt:.05,walkRequested:true,distanceHeights:.03,direction:'right',waiting:true});
@@ -132,10 +133,10 @@ test('daza travel timing is calibrated from her in-place Walk, not copied from F
  assert.equal(calibration.facing,'+Z');
  assert.equal(calibration.in_place,true);
  assert.deepEqual(calibration.root_translation,[0,0,0]);
- assert.equal(calibration.walk_duration,1.3333333730697632);
- assert.equal(calibration.measured_model_forward_stride,1.2101);
+ assert.equal(calibration.walk_duration,1.2000000476837158);
+ assert.equal(calibration.measured_model_forward_stride,1.2517);
  assert.notEqual(calibration.measured_model_forward_stride,fannTiming.calibration.measured_model_forward_stride);
- assert.deepEqual(calibration.stopping.stop_phases,[0.2109375,0.5078125]);
+ assert.deepEqual(calibration.stopping.stop_phases,[0.40625,0.8125]);
  assert.ok(Math.abs(calibration.cadence_hz-1/calibration.walk_duration)<1e-9);
  const shared={fromCenterPx:100,targetCenterPx:460,hostHeightPx:400,bodyToHost:calibration.body_to_host.front,strideBodyHeights:calibration.recommended_stride_body_front,cadenceHz:calibration.cadence_hz};
  const dazaPlan=timing.plan(shared);
@@ -230,23 +231,18 @@ test('the preview route is independent and the official Fann entry is unchanged'
   assert.equal(model.status,200);
   assert.equal(model.headers['content-type'],'model/gltf-binary');
   assert.equal(model.headers.etag,'"'+OUTFIT_SHA+'"');
-  assert.equal(model.bytes.length,23348724);
+  assert.equal(model.bytes.length,6688744);
   assert.equal(model.bytes.toString('ascii',0,4),'glTF');
   const jsonLength=model.bytes.readUInt32LE(12);
   const metadata=JSON.parse(model.bytes.subarray(20,20+jsonLength).toString('utf8').trim());
-  assert.deepEqual(metadata.animations.map(item=>item.name).sort(),['Greet','Idle','Turn','Walk']);
-  assert.equal(metadata.images.every(image=>!image.uri&&image.bufferView!=null),true);
-  const body=metadata.meshes.find(item=>item.name==='Superhero_Female');
-  assert.deepEqual(body.primitives.map(item=>metadata.accessors[item.attributes.POSITION].count),[5886,1971,27,590]);
-  const skinImage=metadata.images.find(image=>image.name==='T_Superhero_Female_Dark_BaseColor');
-  const binStart=20+jsonLength+8;
-  const skinView=metadata.bufferViews[skinImage.bufferView];
-  const skin=model.bytes.subarray(binStart+(skinView.byteOffset||0), binStart+(skinView.byteOffset||0)+skinView.byteLength);
-  assert.equal(require('node:crypto').createHash('sha256').update(skin).digest('hex'), SKIN_SHA);
-  const cloth=metadata.materials.find(item=>item.name==='StudioCloth').pbrMetallicRoughness;
-  assert.deepEqual(cloth.baseColorFactor,[1,1,1,1]);
-  assert.equal(metadata.images[metadata.textures[cloth.baseColorTexture.index].source].name,'T_Daza_StudioCloth_FannPalette');
-  assert.deepEqual(metadata.materials.find(item=>item.name==='SuitTrim').pbrMetallicRoughness.baseColorFactor,[0.552011,0.304987,0.116971,1]);
+  assert.deepEqual(metadata.animations.map(item=>item.name).sort(),['Idle','Talk','Think','Walk','Wave']);
+  assert.match(metadata.asset.copyright,/Copyright \(c\) 2020 Microsoft/);
+  assert.match(metadata.asset.copyright,/MIT/);
+  assert.match(metadata.asset.copyright,/Female_Adult_01/);
+  assert.equal(metadata.images.every(image=>!image.uri&&image.bufferView!=null&&image.mimeType==='image/png'),true);
+  assert.equal(metadata.meshes.some(item=>item.name==='Superhero_Female'),false);
+  assert.equal(metadata.meshes.some(item=>item.name==='f001_hipoly_81_bones_opacity'),true);
+  assert.equal(metadata.materials.some(item=>item.name==='StudioCloth'||item.name==='Hair_Long'),false);
   const fannModel=await request('/fann-3d.glb');
   const fannMeta=JSON.parse(fannModel.bytes.subarray(20,20+fannModel.bytes.readUInt32LE(12)).toString('utf8').trim());
   assert.deepEqual(fannMeta.animations.map(item=>item.name).sort(),['Fann_Talk','Fann_Tech_Idle','Fann_Tech_Walk_InPlace']);

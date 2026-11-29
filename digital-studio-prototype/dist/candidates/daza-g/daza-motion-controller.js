@@ -6,18 +6,23 @@
  const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
  const modulo=x=>((x%1)+1)%1;
  const difference=(a,b)=>Math.atan2(Math.sin(a-b),Math.cos(a-b));
- // Clip names on daza-g. There is no Talk / Fann_Talk track. The baked Turn
- // clip yaws the root and must not be stacked on procedural actor.rotation.y.
+ // Female_Adult_01 clips. Wave is the greet. Think and Talk are her own
+ // gestic clips. There is no nod, no point, and no jawOpen. The baked Turn
+ // clip is not used: yaw stays on actor.rotation.y.
+ const THINK_START=2,THINK_SPAN=5.2,TALK_START=6.7,TALK_SPAN=1.8,WAVE_START=1.15;
  function mapClips(names){
   const set=new Set(names||[]);
+  const wave=set.has('Wave')?'Wave':set.has('Greet')?'Greet':null;
   return {
    idle:set.has('Idle')?'Idle':null,
    walk:set.has('Walk')?'Walk':null,
-   greet:set.has('Greet')?'Greet':null,
-   talk:null,
+   greet:wave,
+   think:set.has('Think')?'Think':null,
+   talk:set.has('Talk')?'Talk':null,
    turn:null,
-   missingTalk:!set.has('Talk')&&!set.has('Fann_Talk'),
+   missingTalk:!set.has('Talk'),
    usesSkeletalTurn:false,
+   windows:{think:[THINK_START,THINK_SPAN],talk:[TALK_START,TALK_SPAN],wave:[WAVE_START]},
   };
  }
  function resolveBones(names){
@@ -65,21 +70,23 @@
    lowerL:clamp(explain*.24,0,.28),
   };
  }
- function createController({strideHeights=.67,greetDuration=2.5833332538604736,contactPhases=[0.2109375,0.5078125]}={}){
+ function createController({strideHeights=.72,greetDuration=2.4,contactPhases=[0.40625,0.8125]}={}){
   const contacts=contactPhases.filter(Number.isFinite).map(modulo).sort((a,b)=>a-b);
   if(!contacts.length)contacts.push(0,.5);
-  const state={mode:'idle',yaw:Math.PI,walkPhase:0,walkTotal:0,idleTime:0,greetTime:0,weights:{idle:1,walk:0,greet:0},speed:0,conversation:false,speechSerial:0,greetSerial:0,jaw:0,jawRemaining:0,gestureRemaining:0,gestureDuration:0,stop:null,turnTarget:Math.PI,departureReady:false,greeting:false,welcomed:false,answerSerial:0,plan:null,previewPose:'',previewSerial:0,previewT:0,pose:'breathe',gestureSource:'live',overlay:{breath:1,think:0,explain:0,nod:0,point:0,breathPhase:0,explainPhase:0}};
+  const state={mode:'idle',yaw:Math.PI,walkPhase:0,walkTotal:0,idleTime:0,greetTime:WAVE_START,thinkTime:THINK_START,talkTime:TALK_START,thinkClock:0,weights:{idle:1,walk:0,greet:0,think:0,talk:0},speed:0,conversation:false,speechSerial:0,greetSerial:0,jaw:0,jawRemaining:0,gestureRemaining:0,gestureDuration:0,stop:null,turnTarget:Math.PI,departureReady:false,greeting:false,welcomed:false,answerSerial:0,plan:null,previewPose:'',previewSerial:0,previewT:0,pose:'breathe',gestureSource:'live',overlay:{breath:1,think:0,explain:0,nod:0,point:0,breathPhase:0,explainPhase:0}};
   function snapshot(){
    state.yaw=Math.atan2(Math.sin(state.yaw),Math.cos(state.yaw));
    return {...state,weights:{...state.weights},overlay:{...state.overlay},plan:state.plan?{...state.plan}:null,stop:state.stop?{...state.stop}:null,contactPhases:[...contacts]};
   }
-  function blend(walk,greet,dt){
+  function blend(targets,dt){
    const rate=1-Math.exp(-dt/.12);
-   state.weights.walk+=(walk-state.weights.walk)*rate;
-   state.weights.greet+=(greet-state.weights.greet)*rate;
-   const sum=state.weights.walk+state.weights.greet;
-   if(sum>1){state.weights.walk/=sum;state.weights.greet/=sum;}
-   state.weights.idle=1-state.weights.walk-state.weights.greet;
+   let sum=0;
+   for(const key of ['walk','greet','think','talk']){
+    state.weights[key]+=(targets[key]-(state.weights[key]||0))*rate;
+    sum+=state.weights[key];
+   }
+   if(sum>1){for(const key of ['walk','greet','think','talk'])state.weights[key]/=sum;sum=1;}
+   state.weights.idle=Math.max(0,1-sum);
   }
   function nextContact(){
    let advance=Infinity;
@@ -87,7 +94,7 @@
    return advance<.015?0:advance;
   }
   function startGreet(){
-   state.greeting=true;state.gestureDuration=Math.max(.8,greetDuration);state.gestureRemaining=state.gestureDuration;state.greetTime=0;
+   state.greeting=true;state.gestureDuration=Math.max(.8,greetDuration);state.gestureRemaining=state.gestureDuration;state.greetTime=WAVE_START;
   }
   function step(input={}){
    const dt=clamp(Number.isFinite(input.dt)?input.dt:0,0,.08),conversation=input.conversation===true;
@@ -107,11 +114,11 @@
     if(preview==='welcome'&&!routeRequested)startGreet();
    }
    if(Number.isFinite(input.greetSerial)&&input.greetSerial!==state.greetSerial){state.greetSerial=input.greetSerial;if(!routeRequested)startGreet();}
-   if(Number.isFinite(input.speechSerial)&&input.speechSerial!==state.speechSerial){state.speechSerial=input.speechSerial;if(conversation)state.jawRemaining=clamp(input.speechDuration||1.6,0.8,3.2);}
+   if(Number.isFinite(input.speechSerial)&&input.speechSerial!==state.speechSerial)state.speechSerial=input.speechSerial;
    if(opened&&!state.welcomed&&!preview&&input.waiting!==true){state.welcomed=true;if(!routeRequested)startGreet();}
-   if(!conversation&&!state.greeting)state.jawRemaining=input.mouthPreview===true?state.jawRemaining:0;
+   state.jaw=0;state.jawRemaining=0;
    if(input.reduced===true){
-    state.mode=conversation?'listen':'idle';state.yaw=conversation||input.faceUser===true?0:Math.PI;state.weights={idle:1,walk:0,greet:0};state.speed=0;state.stop=null;state.jaw=0;state.jawRemaining=0;state.greeting=false;state.gestureRemaining=0;state.plan=null;state.pose='breathe';state.gestureSource='live';state.overlay={breath:0,think:0,explain:0,nod:0,point:0,breathPhase:state.overlay.breathPhase,explainPhase:0};return snapshot();
+    state.mode=conversation?'listen':'idle';state.yaw=conversation||input.faceUser===true?0:Math.PI;state.weights={idle:1,walk:0,greet:0,think:0,talk:0};state.speed=0;state.stop=null;state.jaw=0;state.jawRemaining=0;state.greeting=false;state.gestureRemaining=0;state.plan=null;state.pose='breathe';state.gestureSource='live';state.overlay={breath:0,think:0,explain:0,nod:0,point:0,breathPhase:state.overlay.breathPhase,explainPhase:0};return snapshot();
    }
    if(input.ambientPaused===true){
     if(conversation||input.faceUser===true)state.yaw+=difference(0,state.yaw)*Math.min(1,dt*5);
@@ -127,7 +134,7 @@
    if(waiting||moving){state.plan=null;if(waiting){state.greeting=false;state.gestureRemaining=0;}}
    else if(Number.isFinite(input.answerSerial)&&input.answerSerial!==state.answerSerial){
     state.answerSerial=input.answerSerial;
-    if(input.answerSerial>0&&!previewHold){state.plan={kind:'nod',t:0};state.greeting=false;state.gestureRemaining=0;}
+    if(input.answerSerial>0&&!previewHold){state.plan={kind:'explain',t:0};state.greeting=false;state.gestureRemaining=0;state.talkTime=TALK_START;}
    }
    if(state.plan||(previewHold&&state.previewPose==='think')){state.greeting=false;state.gestureRemaining=0;}
    let targetWalk=0,targetGreet=0,desired=restingYaw;
@@ -148,48 +155,45 @@
      }
     }else if(state.greeting||state.gestureRemaining>0){
      state.mode='greet';targetGreet=1;desired=0;
-     state.greetTime=Math.min(greetDuration-.0001,state.greetTime+dt);
+     state.greetTime=Math.min(WAVE_START+2.6,state.greetTime+dt);
      state.gestureRemaining=Math.max(0,state.gestureRemaining-dt);
      if(state.gestureRemaining<=0){state.greeting=false;targetGreet=0;state.mode=conversation?'listen':'idle';desired=restingYaw;}
     }else if(conversation)state.mode='listen';
     else state.mode='idle';
    }
-   blend(targetWalk,targetGreet,dt);
+   let targetThink=0,targetTalk=0;
+   if(!moving&&!state.stop&&waiting)targetThink=1;
+   else if(!moving&&!state.stop&&previewHold&&state.previewPose==='think')targetThink=1;
+   else if(!moving&&!state.stop&&previewHold&&state.previewPose==='explain')targetTalk=1;
+   else if(!moving&&!state.stop&&state.plan&&state.plan.kind==='explain')targetTalk=1;
+   blend({walk:targetWalk,greet:targetGreet,think:targetThink,talk:targetTalk},dt);
    const turn=difference(desired,state.yaw),maxTurn=dt*(moving?7:4.5);
    state.yaw+=clamp(turn,-maxTurn,maxTurn);
    if(!moving&&!state.stop&&Math.abs(turn)>.04&&state.mode!=='greet')state.mode='turn';
    state.departureReady=departing&&!state.stop&&state.weights.walk<.015&&state.weights.greet<.015&&Math.abs(difference(departureYaw,state.yaw))<.025;
    state.headLead=clamp(difference(desired,state.yaw)*.15,-.12,.12);
-   const speaking=state.jawRemaining>0&& (conversation||state.greeting);
-   if(speaking)state.jawRemaining=Math.max(0,state.jawRemaining-dt);
-   const mouth=input.mouthPreview===true;
-   const jawTarget=mouth?(0.22+0.48*(0.5+0.5*Math.sin(state.idleTime*2.2))):speaking?(0.12+0.28*Math.abs(Math.sin(state.idleTime*8.4))):0;
-   state.jaw+=(jawTarget-state.jaw)*(1-Math.exp(-dt*12));
-   if(state.jaw<0.001)state.jaw=0;
-   let thinkTarget=0,explainTarget=0,nodTarget=0,pointTarget=0,breathTarget=moving||state.stop?0:1;
+   state.jaw=0;state.jawRemaining=0;
    const attend=input.attend===true&&!conversation;
-   if(moving||state.stop){thinkTarget=explainTarget=nodTarget=pointTarget=0;breathTarget=0;state.pose=state.mode;state.gestureSource='live';}
-   else if(waiting){thinkTarget=1;breathTarget=.45;state.pose='think';state.gestureSource='live';}
+   let breathTarget=moving||state.stop?0:1;
+   if(targetThink>0){state.thinkClock+=dt;state.thinkTime=THINK_START+(state.thinkClock%THINK_SPAN);}
+   if(moving||state.stop){breathTarget=0;state.pose=state.mode;state.gestureSource='live';}
+   else if(waiting){breathTarget=.45;state.pose='think';state.gestureSource='live';}
    else if(previewHold){
     state.gestureSource='preview';
-    if(state.previewPose==='think'){thinkTarget=1;breathTarget=.4;state.pose='think';}
+    if(state.previewPose==='think'){breathTarget=.4;state.pose='think';}
     else if(state.previewPose==='welcome'){breathTarget=.2;state.pose=state.greeting?'welcome':'breathe';}
-    else if(state.previewPose==='nod'){state.previewT+=dt;nodTarget=nodLevel(state.previewT);breathTarget=.35;state.pose=nodLevel(state.previewT)>0?'nod':'breathe';}
-    else if(state.previewPose==='explain'){state.previewT+=dt;explainTarget=explainLevel(state.previewT);state.overlay.explainPhase=state.previewT;breathTarget=.3;state.pose=explainLevel(state.previewT)>0?'explain':'breathe';}
+    else if(state.previewPose==='nod'){breathTarget=1;state.pose='breathe';}
+    else if(state.previewPose==='explain'){state.previewT+=dt;state.talkTime=TALK_START+Math.min(TALK_SPAN,state.previewT);breathTarget=.3;state.pose=state.previewT<TALK_SPAN?'explain':'breathe';}
     else {breathTarget=1;state.pose='breathe';}
-   }else if(state.plan){
-    state.plan.t+=dt;state.gestureSource='live';
-    if(state.plan.kind==='nod'){nodTarget=nodLevel(state.plan.t);breathTarget=.35;state.pose='nod';if(state.plan.t>=NOD_SPAN)state.plan={kind:'explain',t:0};}
-    else {explainTarget=explainLevel(state.plan.t);state.overlay.explainPhase=state.plan.t;breathTarget=.3;state.pose='explain';if(state.plan.t>=EXPLAIN_SPAN)state.plan=null;}
+   }else if(state.plan&&state.plan.kind==='explain'){
+    state.plan.t+=dt;state.gestureSource='live';state.talkTime=TALK_START+Math.min(TALK_SPAN,state.plan.t);breathTarget=.3;state.pose='explain';
+    if(state.plan.t>=TALK_SPAN)state.plan=null;
    }else if(state.greeting){breathTarget=.15;state.pose='welcome';state.gestureSource=state.previewPose==='welcome'?'preview':'live';}
-   else if(attend){pointTarget=1;breathTarget=.4;state.pose='point';state.gestureSource='live';}
+   else if(attend){breathTarget=.4;state.pose='attend';state.gestureSource='live';}
    else {breathTarget=1;state.pose='breathe';state.gestureSource='live';}
    const rate=1-Math.exp(-dt/.16);
    state.overlay.breath+=(breathTarget-state.overlay.breath)*rate;
-   state.overlay.think+=(thinkTarget-state.overlay.think)*rate;
-   state.overlay.explain+=(explainTarget-state.overlay.explain)*rate;
-   state.overlay.nod+=(nodTarget-state.overlay.nod)*(1-Math.exp(-dt/.07));
-   state.overlay.point+=(pointTarget-state.overlay.point)*rate;
+   state.overlay.think=0;state.overlay.explain=0;state.overlay.nod=0;state.overlay.point=0;
    state.overlay.breathPhase=state.idleTime*1.15;
    for(const key of ['breath','think','explain','nod','point'])if(Math.abs(state.overlay[key])<.001)state.overlay[key]=0;
    return snapshot();

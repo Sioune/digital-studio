@@ -160,6 +160,8 @@ export async function mountDaza3D({room,mini,board,isPaused,isAmbientPaused=isPa
    idle:gltf.animations.find(clip=>clip.name===mapped.idle),
    walk:gltf.animations.find(clip=>clip.name===mapped.walk),
    greet:mapped.greet?gltf.animations.find(clip=>clip.name===mapped.greet):null,
+   think:mapped.think?gltf.animations.find(clip=>clip.name===mapped.think):null,
+   talk:mapped.talk?gltf.animations.find(clip=>clip.name===mapped.talk):null,
   };
   if(!gltf.scene||!clips.idle||!clips.walk)throw Error('Missing required daza clips');
   model=gltf.scene;
@@ -183,18 +185,24 @@ export async function mountDaza3D({room,mini,board,isPaused,isAmbientPaused=isPa
   const camera=new THREE.OrthographicCamera(-.7,.7,.9,-.9,.05,40);
   frameCamera(camera,'full',2/3);
   mixer=new THREE.AnimationMixer(model);
-  const actions={idle:mixer.clipAction(clips.idle),walk:mixer.clipAction(clips.walk),greet:clips.greet?mixer.clipAction(clips.greet):null};
+  const actions={
+   idle:mixer.clipAction(clips.idle),
+   walk:mixer.clipAction(clips.walk),
+   greet:clips.greet?mixer.clipAction(clips.greet):null,
+   think:clips.think?mixer.clipAction(clips.think):null,
+   talk:clips.talk?mixer.clipAction(clips.talk):null,
+  };
   for(const action of Object.values(actions))if(action){action.play();action.setEffectiveTimeScale(0);action.setEffectiveWeight(0);}
   if(actions.greet){actions.greet.setLoop(THREE.LoopOnce,1);actions.greet.clampWhenFinished=true;}
   actions.idle.setEffectiveWeight(1);mixer.update(0);
   const jawTargets=collectJaw(model);
   const calibration=globalThis.StudioDazaTravelTiming?.calibration;
   const stoppingPhases=Array.isArray(calibration?.stopping?.stop_phases)?calibration.stopping.stop_phases:undefined;
-  const strideModel=calibration?.measured_model_forward_stride??1.2101;
+  const strideModel=calibration?.measured_model_forward_stride??1.2517;
   const cameraSpan=calibration?.camera_vertical_span??1.72;
   const controller=globalThis.DazaMotionController.createController({
    strideHeights:strideModel*scale/cameraSpan,
-   greetDuration:clips.greet?.duration||2.5833332538604736,
+   greetDuration:2.4,
    contactPhases:stoppingPhases,
   });
   let targetHost=null,previousSample=null,last=performance.now(),speechSerial=0,speechDuration=1.6,lastSpeech='',lastBubble=null,greetSerial=0,answerSerial=0,wasWaiting=false;
@@ -258,11 +266,12 @@ export async function mountDaza3D({room,mini,board,isPaused,isAmbientPaused=isPa
    actor.rotation.y=view.yaw;
    for(const [name,action]of Object.entries(actions))if(action){
     action.setEffectiveWeight(view.weights[name]||0);
-    action.time=name==='walk'?view.walkPhase*clips.walk.duration:name==='greet'?Math.min(clips.greet.duration-0.0001,view.greetTime):view.idleTime%clips.idle.duration;
+    const span=clips[name]?.duration||1;
+    action.time=name==='walk'?view.walkPhase*span:name==='greet'?Math.min(span-0.0001,view.greetTime):name==='think'?view.thinkTime:name==='talk'?view.talkTime:view.idleTime%span;
    }
    mixer.update(0);
    for(const item of jawTargets)if(item.mesh.morphTargetInfluences)item.mesh.morphTargetInfluences[item.index]=view.jaw;
-   const observation=observationMotion.step({dt,mode:view.mode,paused:ambientPaused,reduced:reduced.matches,walkWeight:view.weights.walk,greetWeight:view.weights.greet,think:view.overlay?.think||0,nod:view.overlay?.nod||0});
+   const observation=observationMotion.step({dt,mode:view.mode,paused:ambientPaused,reduced:reduced.matches,walkWeight:view.weights.walk,greetWeight:(view.weights.greet||0)+(view.weights.think||0)+(view.weights.talk||0),think:view.weights.think||0,nod:0});
    observationLayer.withPose({...observation,...view.overlay,headLead:!reduced.matches&&!ambientPaused?view.headLead:0},()=>renderer.render(scene,camera));
    lastView={...view,observation};room.dataset.fann3dState=view.mode;room.dataset.dazaGesture=view.pose||'';room.dataset.dazaGestureSource=view.gestureSource||'';room.dataset.dazaYaw=view.yaw.toFixed(3);room.dataset.dazaPhase=(view.walkPhase||0).toFixed(3);
    if(!room.classList.contains('fann-3d-ready')){room.classList.add('fann-3d-ready');mini.classList.add('fann-3d-ready');room.dataset.renderer='3d';mini.dataset.renderer='3d';}

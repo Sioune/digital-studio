@@ -47,7 +47,7 @@ test('the daza-g preview walks inside one workspace and opens the real studio Q&
  assert.deepEqual(models.filter(path=>path.endsWith('.glb')),['/candidates/daza-g/daza-g.glb']);
  assert.equal(models.includes('/fann-3d.js'),false);
  assert.equal(await page.locator('.fann-room').getAttribute('data-daza-model'),'daza-g');
- assert.match(await page.locator('.fann-room').getAttribute('data-daza-bones')||'',/Head\/spine_02/);
+ assert.match(await page.locator('.fann-room').getAttribute('data-daza-bones')||'',/Bip01_Head\/Bip01_Spine2/);
  const opaque=await page.evaluate(()=>{
   const canvas=document.querySelector('.fann-room .fann-3d-canvas');
   const gl=canvas.getContext('webgl2')||canvas.getContext('webgl');

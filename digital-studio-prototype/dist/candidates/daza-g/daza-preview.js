@@ -42,7 +42,7 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
   ['walk','工作区行走','只在怎么用好 AI 工作区里走'],
   ['talk','转身对话','停下，转向使用者，打开工作室问答'],
   ['greet','问候','挥手后回到待机'],
-  ['mouth','张嘴预览','jawOpen 近似张合，不是音素口型'],
+  ['mouth','嘴部','这个人没有 jawOpen，不伪造口型'],
   ['closeup','近景','查看面部、头发和领口'],
   ['full','全身','查看全身和脚底'],
   ['bounds','工作区边界','显示允许活动的范围'],
@@ -195,7 +195,7 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
   const on=actor.dataset.dazaMouth!=='preview';
   if(on)actor.dataset.dazaMouth='preview';else delete actor.dataset.dazaMouth;
   setPressed('mouth',on);
-  note.textContent=on?'jawOpen 近似张合预览。这不是音素口型。':'打杂G · 嘴部只有 jawOpen 近似张合，没有音素对口型。转身使用程序朝向，不叠加骨骼 Turn。';
+  note.textContent='Female_Adult_01 没有 jawOpen。不张嘴，也不做音素口型。招手、思考、讲解用她自己的片段。没有点头和指向片段。';
  }
  function closeup(){
   const actor=room();if(!actor)return;
@@ -217,14 +217,15 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
  function gestureNote(){
   const actor=room();if(!actor)return;
   const pose=actor.dataset.dazaGesture||'breathe',source=actor.dataset.dazaGestureSource||'live';
-  const names={breathe:'待机呼吸',welcome:'招手欢迎',explain:'讲解',think:'思考',nod:'点头确认',point:'指向工位',start:'行走',walk:'行走',turn:'转身',settle:'收步',plant:'停稳',listen:'倾听',idle:'待机',greet:'招手欢迎'};
-  if(source==='preview')note.textContent=pose==='breathe'&&actor.dataset.dazaPreview==='welcome'?'手动预览：招手已收回。这不是正在进行的查询，也不表示调度或模型状态。':'手动预览：'+(names[pose]||pose)+'。这不是正在进行的查询，也不表示调度或模型状态。';
-  else if(pose==='think')note.textContent='真实等待回应：思考。只在这次问答尚未返回时保持，不代表业务任务。';
-  else if(pose==='nod'||pose==='explain')note.textContent='真实回答：'+(names[pose]||pose)+'。来自这次问答的返回，不是手动预览。';
-  else if(pose==='point')note.textContent='真实待办：指向需要处理的工位，并标出同一条。这不是手动预览，也不是查询中。';
-  else if(pose==='welcome')note.textContent='真实对话：招手一次。随后回到待机呼吸。';
-  else if(pose==='walk'||pose==='start'||pose==='turn'||pose==='settle'||pose==='plant')note.textContent='工作区行走。原来的行走、转身、接地和边界都保持不变。';
-  else note.textContent='待机呼吸。打开问答会招手一次。思考只在问题真正等待回应时出现。';
+  const names={breathe:'待机',welcome:'招手',explain:'讲解',think:'思考',attend:'停在工位',start:'行走',walk:'行走',turn:'转身',settle:'收步',plant:'停稳',listen:'倾听',idle:'待机',greet:'招手'};
+  if(actor.dataset.dazaPreview==='nod')note.textContent='手动预览：这个人没有点头片段，保持待机。这不是正在进行的查询。';
+  else if(source==='preview')note.textContent=pose==='breathe'&&actor.dataset.dazaPreview==='welcome'?'手动预览：招手已收回。这不是正在进行的查询，也不表示调度或模型状态。':'手动预览：'+(names[pose]||pose)+'。这不是正在进行的查询，也不表示调度或模型状态。';
+  else if(pose==='think')note.textContent='真实等待回应：播放她的思考片段。只在这次问答尚未返回时保持，不代表业务任务。';
+  else if(pose==='explain')note.textContent='真实回答：播放她的讲解片段。来自这次问答的返回，不是手动预览。没有点头片段。';
+  else if(pose==='attend')note.textContent='真实待办：已经走到该工位并待机。这个人没有指向片段，所以不摆手。';
+  else if(pose==='welcome')note.textContent='真实对话：播放她的招手片段一次。随后回到待机。';
+  else if(pose==='walk'||pose==='start'||pose==='turn'||pose==='settle'||pose==='plant')note.textContent='工作区行走。播放她的走路片段。人物仍只在指定工作区内移动。';
+  else note.textContent='待机，播放她的待机片段。打开问答会招手一次。思考只在问题真正等待回应时出现。';
  }
  const handlers={idle,walk,talk,greet,mouth,closeup,full:fullBody,bounds,breathe:()=>previewGesture('breathe'),welcome:()=>greet(),explain:()=>previewGesture('explain'),think:()=>previewGesture('think'),nod:()=>previewGesture('nod'),settle:()=>idle()};
  bar.addEventListener('click',event=>{

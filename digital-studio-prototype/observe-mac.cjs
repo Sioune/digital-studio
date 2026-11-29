@@ -12,7 +12,7 @@ const {createDispatchReader} = require('./dispatch-read.cjs');
 const {normalize, ByokConfigError} = require('./assistant-byok-config.cjs');
 const {requestByokAssistant} = require('./studio-assistant-byok.cjs');
 
-const COLORED_GLB_SHA256 = '00f12694dbe65e5896c91318f107b00570c10f3308d8518816a401eb6023e747';
+const COLORED_GLB_SHA256 = '6e92966226e32dded647dc91fb410e7d99b181a0ee10ba9fba28f1e736538aa7';
 const TOPIC_TOKEN = /^sr_[A-Za-z0-9_-]{12,}$/;
 const DISPATCH_TOKEN = /^sd_[A-Za-z0-9_-]{12,}$/;
 const RESERVED_PORTS = new Set([8765, 18810]);
@@ -80,7 +80,7 @@ async function resolveStatic({codeRoot, distRoot, overlay}) {
   if (missing.length) throw new ObserveError('静态文件缺失：' + missing.join(', ') + '。未监听，未访问上游。');
   const glb = await fs.readFile(found.get('candidates/daza-g/daza-g.glb'));
   const sha = createHash('sha256').update(glb).digest('hex');
-  if (sha !== COLORED_GLB_SHA256) throw new ObserveError('候选模型不是已核对的配色版本。未监听，未改离线目录。');
+  if (sha !== COLORED_GLB_SHA256) throw new ObserveError('候选模型不是已核对的 Female_Adult_01。未监听，未改离线目录。');
   return found;
 }
 

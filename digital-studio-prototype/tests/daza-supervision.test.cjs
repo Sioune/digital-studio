@@ -116,7 +116,7 @@ test('character pose follows real waiting, answers, and a single station',()=>{
  assert.equal(view.pose,'think');
  assert.equal(view.gestureSource,'live');
  view=controller.step({dt:.05,conversation:true,waiting:false,answerSerial:1});
- assert.equal(view.pose,'nod');
+ assert.equal(view.pose,'explain');
  for(let i=0;i<80&&view.pose!=='breathe';i++)view=controller.step({dt:.05,conversation:true,waiting:false,answerSerial:1});
  assert.equal(view.pose,'breathe');
  const preview=motion.createController();
@@ -131,9 +131,10 @@ test('character pose follows real waiting, answers, and a single station',()=>{
  assert.equal(view.mode==='walk',false);
  const pointed=motion.createController();
  view=pointed.step({dt:.2,attend:true});
- assert.equal(view.pose,'point');
+ assert.equal(view.pose,'attend');
  assert.equal(view.gestureSource,'live');
- assert.ok(view.overlay.point>.2);
+ assert.equal(view.overlay.point,0);
+ assert.ok(view.weights.idle>.5);
  view=pointed.step({dt:.2,attend:true,conversation:true,waiting:true});
  assert.equal(view.pose,'think');
  assert.equal(motion.isConfirmedAnswer('本次未能取得最新数据'),false);

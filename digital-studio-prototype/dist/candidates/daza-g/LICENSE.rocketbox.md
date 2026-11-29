@@ -1,12 +1,11 @@
-The head in daza-g.glb is derived from Microsoft Rocketbox Female_Adult_08.
+The preview character in daza-g.glb is Microsoft Rocketbox Female_Adult_01,
+used as a complete person: her own head, hair, and body. The Idle, Walk,
+Wave, Think, and Talk clips are the matching female Rocketbox clips. Nothing
+from the previous Quaternius body, Hair_Long, or navy suit is in this file.
 
 Source: https://github.com/microsoft/Microsoft-Rocketbox
-Path: Assets/Avatars/Adults/Female_Adult_08
-
-The native hair shell was removed, the brows and iris were recolored, and the
-ear tips were tucked under the existing Hair_Long mesh. The body, Hair_Long,
-and the idle and walk clips are separate Quaternius CC0 assets and are not
-covered by this notice.
+Character: Assets/Avatars/Adults/Female_Adult_01
+Clips: the female set (idle neutral, walk neutral, wave, gestic thoughtful, gestic talk neutral)
 
 MIT License
 

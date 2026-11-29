@@ -38,7 +38,7 @@ test('planning removes the session values and does not read upstream', async () 
   assert.equal(env.STUDIO_READ_TOKEN, undefined);
   assert.equal(env.STUDIO_DISPATCH_TOKEN, undefined);
   assert.equal(env.STUDIO_BYOK_KEY, undefined);
-  assert.equal(COLORED_GLB_SHA256.startsWith('00f126'), true);
+  assert.equal(COLORED_GLB_SHA256.startsWith('6e9296'), true);
 });
 
 test('a missing or malformed read token never listens or contacts the topic site', async () => {
@@ -58,7 +58,7 @@ test('the colored model is required and a candidate file in the package wins', a
   const glbDir = path.join(root, 'candidates', 'daza-g');
   await fs.mkdir(glbDir, {recursive:true});
   await fs.writeFile(path.join(glbDir, 'daza-g.glb'), 'not-the-colored-model');
-  await assert.rejects(() => resolveStatic({codeRoot:root, distRoot:DIST, overlay:''}), /配色版本/);
+  await assert.rejects(() => resolveStatic({codeRoot:root, distRoot:DIST, overlay:''}), /Female_Adult_01/);
   const preview = path.join(glbDir, 'daza-preview.js');
   await fs.writeFile(preview, 'window.previewMarker="package-copy";\n');
   await fs.rm(path.join(glbDir, 'daza-g.glb'));
