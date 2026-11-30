@@ -189,3 +189,43 @@ test('the supervision console shows scope, failures, and the station the charact
  }
  assert.deepEqual(errors,[]);
 });
+
+test('cloud UI, not the Mac and not real business data: a focused work off page 1 is shown and outlined',{timeout:120000},async t=>{
+ const at=NOW();
+ const stamp=minutes=>new Date(Date.parse(at)-minutes*60*1000).toISOString();
+ const job=(id,title,label,minutes)=>({
+  id,title,updated_at:stamp(minutes),
+  stages:{production:{state:'waiting',active:true,updated_at:stamp(minutes)}},
+  production_workspace:{section:'in_progress',sections:['in_progress'],label,updated_at:stamp(minutes),progress:{}},
+ });
+ const target=job('later-page','后页打回','换声成片已打回',40);
+ const current={
+  version:1,status:'ok',observed_at:at,works:[],
+  topics_status:'ok',topics_observed_at:at,topics:[],
+  production_status:'ok',production_observed_at:at,
+  production:[job('page-a','页首甲','正在制作',1),job('page-b','页首乙','正在制作',2),job('page-c','同页丙','正在制作',3),target],
+ };
+ const server=createStudioServer({getSnapshot:()=>current});
+ await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+ t.after(async()=>{await new Promise(resolve=>server.close(resolve));});
+ const page=await browser.newPage({viewport:{width:1440,height:900}});
+ t.after(()=>page.close());
+ const errors=[];
+ page.on('pageerror',error=>errors.push(error.message));
+ page.on('console',message=>{if(message.type()==='error'&&!/status of 503/.test(message.text()))errors.push(message.text());});
+ await page.goto('http://127.0.0.1:'+server.address().port+'/preview/daza-g');
+ assert.match(await page.locator('.daza-preview-badge').innerText(),/独立候选预览（未替换正式 Fann）/);
+ const monitor=page.locator('.zone-items[data-stage="production"]');
+ await page.waitForFunction(()=>document.querySelector('.zone-items[data-stage="production"] [data-work-id="later-page"]')?.classList.contains('daza-focus-work'),null,{timeout:45000});
+ assert.equal(await monitor.locator('[data-work-id="page-a"]').count(),0);
+ assert.equal(await monitor.locator('[data-work-id="page-b"]').count(),0);
+ assert.equal(await monitor.locator('[data-work-id="page-c"]').count(),1);
+ assert.equal(await monitor.locator('[data-work-id="page-c"]').evaluate(node=>node.classList.contains('daza-focus-work')),false);
+ const focused=await page.locator('.daza-focus-work').evaluateAll(nodes=>nodes.map(node=>({id:node.dataset.workId,stage:node.dataset.stage})));
+ assert.ok(focused.length>=1);
+ assert.equal(focused.every(node=>node.id==='later-page'&&node.stage==='production'),true);
+ await page.locator('[data-supervision="daza-g"]').getByRole('button',{name:'后页打回'}).click();
+ await page.waitForFunction(()=>document.querySelector('.zone-items[data-stage="production"] [data-work-id="later-page"]')?.classList.contains('daza-focus-work'));
+ assert.equal(await page.locator('.zone-items[data-stage="production"] [data-work-id="missing-work"]').count(),0);
+ assert.deepEqual(errors,[]);
+});

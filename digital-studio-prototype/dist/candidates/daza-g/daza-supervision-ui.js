@@ -181,7 +181,12 @@ html[data-candidate="daza-g"] [data-work-id].daza-focus-work{outline:3px solid #
   document.documentElement.dataset.dazaFocus=workId||'';
   for(const node of document.querySelectorAll('.daza-focus-work'))node.classList.remove('daza-focus-work');
   if(!workId)return;
-  for(const node of document.querySelectorAll('[data-work-id]'))if(node.dataset.workId===workId)node.classList.add('daza-focus-work');
+  const station=document.documentElement.dataset.dazaAttentionStation||'';
+  if(!['topics','production','archive','publish','analysis'].includes(station))return;
+  if(host()?.revealWork?.(station,workId)!==true)return;
+  for(const node of document.querySelectorAll('[data-work-id]')){
+   if(node.dataset.workId===workId&&node.dataset.stage===station)node.classList.add('daza-focus-work');
+  }
  }
  function applyAttention(view){
   const root=document.documentElement;

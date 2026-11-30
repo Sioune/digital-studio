@@ -124,7 +124,7 @@
    let rank=null,kind='waiting',status=text(raw.reason)||raw.state||'未知',owner='制作',role='制作';
    if(['blocked','failed'].includes(raw.state)){rank=1;kind='blocked';status=raw.state==='failed'?'失败':'已阻塞';owner='站主';role='运营';}
    else if(raw.state==='awaiting_owner'){rank=2;kind='owner';status='待本人确认';owner='站主';role='运营';}
-   else if(due&&finiteTime(due)<=now){rank=3;kind='due';status:'已到点';owner='站主';role='运营';}
+   else if(due&&finiteTime(due)<=now){rank=3;kind='due';status='已到点';owner='站主';role='运营';}
    else if(raw.state==='waiting'){rank=4;kind='waiting';status='等待接续';owner='制作';role='制作';}
    if(rank==null)continue;
    out.push(itemBase({

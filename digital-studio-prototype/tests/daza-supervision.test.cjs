@@ -108,6 +108,16 @@ test('a confirmed empty current scope can be zero, and dwell is not a deadline',
  assert.equal(held.items.find(item=>item.id==='production:long').escalation,'longer');
  assert.equal(held.items.find(item=>item.id==='production:short').escalation,'none');
  assert.match(held.dwellNote,/不是截止日期/);
+ const dueWork={id:'pipe-due',title:'发布排队',updated_at:FRESH,stages:{publish:{state:'waiting',active:true,updated_at:FRESH,due_at:new Date(NOW-1000).toISOString(),reason:'还在排队'}}};
+ const pipeline=supervision.assess({mode:'live',snapshot:snapshot([],{works:[dueWork],pipeline_status:'ok',pipeline_observed_at:FRESH})},NOW);
+ const dueRow=pipeline.items.find(item=>item.id==='pipeline:publish:pipe-due');
+ assert.equal(dueRow.kind,'due');
+ assert.equal(dueRow.rank,3);
+ assert.equal(dueRow.statusLabel,'已到点');
+ assert.equal(pipeline.attention,null);
+ const laterWork={id:'pipe-later',title:'发布未到点',updated_at:FRESH,stages:{publish:{state:'waiting',active:true,updated_at:FRESH,due_at:new Date(NOW+60*60*1000).toISOString(),reason:'还在排队'}}};
+ const waiting=supervision.assess({mode:'live',snapshot:snapshot([],{works:[laterWork],pipeline_status:'ok',pipeline_observed_at:FRESH})},NOW);
+ assert.equal(waiting.items.find(item=>item.id==='pipeline:publish:pipe-later').statusLabel,'等待接续');
 });
 
 test('character pose follows real waiting, answers, and a single station',()=>{
