@@ -41,6 +41,58 @@
   if(/^(?:正在读取|读取中)/.test(text.trim()))return false;
   return !/本次未能取得最新数据|这次回答未能准确对应|用时较长|暂时未能连通|已停止本次查询|尚未加载 BYOK|BYOK 模型尚不可用|数据模式已切换/.test(text);
  }
+ // Think starts only after a query has actually been in flight. An instant
+ // statistics reply or a fast BYOK refusal never crosses this gate.
+ const THINK_GATE=0.45;
+ const MODEL_EXPLAIN=3.2;
+ function answerKind(text){
+  const value=typeof text==='string'?text.trim():'';
+  if(!value||/^(?:正在读取|读取中)/.test(value))return '';
+  if(!isConfirmedAnswer(value))return 'unavailable';
+  if(/本次未调用模型/.test(value))return 'statistics';
+  return 'model';
+ }
+ function queryFocus({querying=false,elapsed=0}={}){
+  const time=Number.isFinite(elapsed)?elapsed:0;
+  return {waiting:querying===true&&time>=THINK_GATE,gate:THINK_GATE};
+ }
+ function spokenAnswer(text){
+  if(!isConfirmedAnswer(text))return '';
+  return String(text)
+   .replace(/任务数据直接统计\s*·\s*本次未调用模型/g,'')
+   .replace(/本次查询：[^\n]*/g,'')
+   .replace(/提问时查看：[^\n]*/g,'')
+   .replace(/本次提问范围：[^\n]*/g,'')
+   .replace(/BYOK\s*·[^\n]*/g,'')
+   .replace(/\s+/g,' ')
+   .trim()
+   .slice(0,480);
+ }
+ function createSpeech(synth){
+  const can=typeof synth?.speak==='function';
+  return {
+   configured:can,
+   speak(text){
+    const spoken=spokenAnswer(text);
+    if(!can)return {spoken:false,reason:'unconfigured',text:spoken};
+    if(!spoken)return {spoken:false,reason:'empty',text:''};
+    let utter;
+    try{
+     try{synth.cancel?.();}catch{}
+     const Ctor=synth.Utterance||globalThis.SpeechSynthesisUtterance||function Utterance(value){this.text=value;};
+     utter=new Ctor(spoken);
+     const voices=typeof synth.getVoices==='function'?synth.getVoices()||[]:[];
+     const voice=voices.find(item=>/^zh([-_]|$)/i.test(item?.lang||''))||null;
+     try{if(voice)utter.voice=voice;}catch{}
+     try{utter.lang=voice?.lang||'zh-CN';}catch{}
+     try{utter.rate=1;}catch{}
+     synth.speak(utter);
+    }catch{return {spoken:false,reason:'unconfigured',text:spoken};}
+    return {spoken:true,reason:'browser',text:spoken};
+   },
+   cancel(){try{synth?.cancel?.();}catch{}},
+  };
+ }
  const EXPLAIN_SPAN=2.4,NOD_SPAN=.82;
  function explainLevel(t){
   if(t<=0||t>=EXPLAIN_SPAN)return 0;
@@ -110,8 +162,10 @@
    const preview=input.gesturePreview||'';
    const previewSerial=Number.isFinite(input.previewSerial)?input.previewSerial:0;
    if(preview!==state.previewPose||previewSerial!==state.previewSerial){
+    const previousPreview=state.previewPose;
     state.previewPose=preview;state.previewSerial=previewSerial;state.previewT=0;
     if(preview==='welcome'&&!routeRequested)startGreet();
+    else if(previousPreview==='welcome'){state.greeting=false;state.gestureRemaining=0;}
    }
    if(Number.isFinite(input.greetSerial)&&input.greetSerial!==state.greetSerial){state.greetSerial=input.greetSerial;if(!routeRequested)startGreet();}
    if(Number.isFinite(input.speechSerial)&&input.speechSerial!==state.speechSerial)state.speechSerial=input.speechSerial;
@@ -130,12 +184,18 @@
    state.speed+=(speed-state.speed)*(1-Math.exp(-dt/.08));
    const moving=routeRequested&&!departing&&distance>0.000001&&speed>.004;
    const waiting=input.waiting===true&&conversation;
-   const previewHold=!waiting&&!!state.previewPose;
-   if(waiting||moving){state.plan=null;if(waiting){state.greeting=false;state.gestureRemaining=0;}}
+   const querying=input.querying===true&&conversation;
+   const previewHold=!waiting&&!querying&&!!state.previewPose;
+   if(querying||waiting||moving){state.plan=null;if(waiting){state.greeting=false;state.gestureRemaining=0;}}
    else if(Number.isFinite(input.answerSerial)&&input.answerSerial!==state.answerSerial){
     state.answerSerial=input.answerSerial;
-    if(input.answerSerial>0&&!previewHold){state.plan={kind:'explain',t:0};state.greeting=false;state.gestureRemaining=0;state.talkTime=TALK_START;}
+    state.answerKind=input.answerKind==='model'||input.answerKind==='statistics'||input.answerKind==='unavailable'?input.answerKind:'';
+    if(input.answerSerial>0&&!previewHold&&state.answerKind!=='unavailable'){
+     state.plan={kind:'explain',t:0,hold:state.answerKind==='model'?MODEL_EXPLAIN:TALK_SPAN};
+     state.greeting=false;state.gestureRemaining=0;state.talkTime=TALK_START;
+    }
    }
+   if(input.answerKind==='unavailable')state.plan=null;
    if(state.plan||(previewHold&&state.previewPose==='think')){state.greeting=false;state.gestureRemaining=0;}
    let targetWalk=0,targetGreet=0,desired=restingYaw;
    if(moving){
@@ -158,8 +218,11 @@
      state.greetTime=Math.min(WAVE_START+2.6,state.greetTime+dt);
      state.gestureRemaining=Math.max(0,state.gestureRemaining-dt);
      if(state.gestureRemaining<=0){state.greeting=false;targetGreet=0;state.mode=conversation?'listen':'idle';desired=restingYaw;}
-    }else if(conversation)state.mode='listen';
+    }    else if(conversation)state.mode='listen';
     else state.mode='idle';
+   }
+   if(!moving&&!state.stop&&previewHold&&state.previewPose==='welcome'){
+    state.previewT+=dt;state.greetTime=WAVE_START+(state.previewT%2.4);targetGreet=1;state.mode='greet';desired=0;state.greeting=true;state.gestureRemaining=greetDuration;
    }
    let targetThink=0,targetTalk=0;
    if(!moving&&!state.stop&&waiting)targetThink=1;
@@ -167,7 +230,8 @@
    else if(!moving&&!state.stop&&previewHold&&state.previewPose==='explain')targetTalk=1;
    else if(!moving&&!state.stop&&state.plan&&state.plan.kind==='explain')targetTalk=1;
    blend({walk:targetWalk,greet:targetGreet,think:targetThink,talk:targetTalk},dt);
-   const turn=difference(desired,state.yaw),maxTurn=dt*(moving?7:4.5);
+   const facingUser=faceUser||state.greeting||previewHold;
+   const turn=difference(desired,state.yaw),maxTurn=dt*(moving?7:facingUser?11:4.5);
    state.yaw+=clamp(turn,-maxTurn,maxTurn);
    if(!moving&&!state.stop&&Math.abs(turn)>.04&&state.mode!=='greet')state.mode='turn';
    state.departureReady=departing&&!state.stop&&state.weights.walk<.015&&state.weights.greet<.015&&Math.abs(difference(departureYaw,state.yaw))<.025;
@@ -181,13 +245,13 @@
    else if(previewHold){
     state.gestureSource='preview';
     if(state.previewPose==='think'){breathTarget=.4;state.pose='think';}
-    else if(state.previewPose==='welcome'){breathTarget=.2;state.pose=state.greeting?'welcome':'breathe';}
-    else if(state.previewPose==='nod'){breathTarget=1;state.pose='breathe';}
-    else if(state.previewPose==='explain'){state.previewT+=dt;state.talkTime=TALK_START+Math.min(TALK_SPAN,state.previewT);breathTarget=.3;state.pose=state.previewT<TALK_SPAN?'explain':'breathe';}
+    else if(state.previewPose==='welcome'){breathTarget=.2;state.pose='welcome';}
+    else if(state.previewPose==='nod'||state.previewPose==='breathe'){breathTarget=1;state.pose='breathe';}
+    else if(state.previewPose==='explain'){state.previewT+=dt;state.talkTime=TALK_START+(state.previewT%TALK_SPAN);breathTarget=.3;state.pose='explain';}
     else {breathTarget=1;state.pose='breathe';}
    }else if(state.plan&&state.plan.kind==='explain'){
-    state.plan.t+=dt;state.gestureSource='live';state.talkTime=TALK_START+Math.min(TALK_SPAN,state.plan.t);breathTarget=.3;state.pose='explain';
-    if(state.plan.t>=TALK_SPAN)state.plan=null;
+    state.plan.t+=dt;state.gestureSource='live';state.talkTime=TALK_START+(state.plan.t%TALK_SPAN);breathTarget=.3;state.pose='explain';
+    if(state.plan.t>=(state.plan.hold||TALK_SPAN))state.plan=null;
    }else if(state.greeting){breathTarget=.15;state.pose='welcome';state.gestureSource=state.previewPose==='welcome'?'preview':'live';}
    else if(attend){breathTarget=.4;state.pose='attend';state.gestureSource='live';}
    else {breathTarget=1;state.pose='breathe';state.gestureSource='live';}
@@ -218,5 +282,5 @@
    return snapshot();
   }};
  }
- return {createController,createObservationMotion,mapClips,resolveBones,resolveGestureBones,isConfirmedAnswer,poseAngles,explainLevel,nodLevel};
+ return {createController,createObservationMotion,mapClips,resolveBones,resolveGestureBones,isConfirmedAnswer,answerKind,queryFocus,spokenAnswer,createSpeech,poseAngles,explainLevel,nodLevel};
 });

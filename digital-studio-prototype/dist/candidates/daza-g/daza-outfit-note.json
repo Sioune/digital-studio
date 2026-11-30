@@ -11,8 +11,8 @@
     "Idle": "f_idle_neutral_01, looped while she is standing",
     "Walk": "f_walk_neutral_01, played while the workspace figure is actually moving",
     "Wave": "f_wave_01, the visible raise from 1.15s, once when a conversation opens",
-    "Think": "f_gestic_thoughtful_01, the held pose from 2.0s to 7.2s, while a question is waiting",
-    "Talk": "f_gestic_talk_neutral_01, the open-hand section from 6.7s for 1.8s, after a confirmed answer"
+    "Think": "f_gestic_thoughtful_01, the held pose from 2.0s to 7.2s, only after a question has been querying for a moment",
+    "Talk": "f_gestic_talk_neutral_01, the open-hand section from 6.7s looped for a short explain after a confirmed answer. Instant statistics get one short pass and still say the model was not called. A fast unavailable reply does not play it."
   },
   "not_present": ["nod clip", "point clip", "jawOpen", "Hair_Long", "Quaternius body", "navy suit"],
   "model_sha256": "6e92966226e32dded647dc91fb410e7d99b181a0ee10ba9fba28f1e736538aa7",

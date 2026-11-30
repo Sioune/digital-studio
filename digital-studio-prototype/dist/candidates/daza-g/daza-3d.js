@@ -205,25 +205,46 @@ export async function mountDaza3D({room,mini,board,isPaused,isAmbientPaused=isPa
    greetDuration:2.4,
    contactPhases:stoppingPhases,
   });
-  let targetHost=null,previousSample=null,last=performance.now(),speechSerial=0,speechDuration=1.6,lastSpeech='',lastBubble=null,greetSerial=0,answerSerial=0,wasWaiting=false;
+  let targetHost=null,previousSample=null,last=performance.now(),speechSerial=0,speechDuration=1.6,lastSpeech='',lastBubble=null,greetSerial=0,answerSerial=0,queryAt=0,queryId=0,queryWatch=false,answeredFor=0,answerKind='',lastAnswerText='';
   const messages=document.querySelector('.fann-chat-messages');
+  const speech=globalThis.DazaMotionController.createSpeech(globalThis.speechSynthesis);
   function readSpeech(){
    if(room.dataset.conversation!=='open')return;
    const bubbles=messages?.querySelectorAll('.fann-bubble:not(.user)'),bubble=bubbles?.length?bubbles[bubbles.length-1]:null,text=bubble?.textContent.trim()||'';
    if(!text||bubble===lastBubble&&text===lastSpeech||/^正在读取|^读取中/.test(text))return;
    lastBubble=bubble;lastSpeech=text;speechSerial++;speechDuration=Math.min(3.2,Math.max(1.2,text.length/18));
   }
-  function liveSignals(){
+  function assistantText(){
+   const bubbles=messages?.querySelectorAll('.fann-bubble:not(.user):not(.fann-welcome)');
+   return bubbles?.length?bubbles[bubbles.length-1].textContent.trim():'';
+  }
+  function liveSignals(now){
    const chat=document.querySelector('.fann-chat');
    const live=document.querySelector('#studio-mode')?.value!=='demo';
-   const waiting=live&&room.dataset.conversation==='open'&&chat?.dataset.presence==='querying';
-   if(waiting)wasWaiting=true;
-   else if(wasWaiting){
-    wasWaiting=false;
-    const bubbles=messages?.querySelectorAll('.fann-bubble:not(.user)'),text=bubbles?.length?bubbles[bubbles.length-1].textContent.trim():'';
-    if(live&&globalThis.DazaMotionController.isConfirmedAnswer(text))answerSerial++;
+   const open=room.dataset.conversation==='open';
+   const querying=live&&open&&chat?.dataset.presence==='querying';
+   let cancelSpeech=false,speak='';
+   if(querying){
+    if(!queryAt){queryAt=now;queryId+=1;cancelSpeech=true;}
+    queryWatch=true;
+   }else queryAt=0;
+   const elapsed=queryAt?(now-queryAt)/1000:0;
+   const waiting=globalThis.DazaMotionController.queryFocus({querying,elapsed}).waiting;
+   if(!querying&&open){
+    const text=assistantText();
+    if(text&&!/^(?:正在读取|读取中)/.test(text)&&text!==lastAnswerText){
+     lastAnswerText=text;
+     const kind=globalThis.DazaMotionController.answerKind(text);
+     answerKind=kind==='model'||kind==='statistics'||kind==='unavailable'?kind:'';
+     if(queryWatch&&(kind==='model'||kind==='statistics')&&answeredFor!==queryId){
+      answeredFor=queryId;answerSerial+=1;speak=text;
+     }
+     queryWatch=false;
+    }
    }
-   return {waiting,answerSerial};
+   if(querying)answerKind='';
+   room.dataset.dazaAnswerKind=answerKind;
+   return {waiting,querying,answerSerial,answerKind,speak,cancelSpeech};
   }
   if(messages){messageObserver=new MutationObserver(readSpeech);messageObserver.observe(messages,{childList:true,subtree:true,characterData:true});}
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
@@ -260,9 +281,15 @@ export async function mountDaza3D({room,mini,board,isPaused,isAmbientPaused=isPa
    const parsedGreet=Number(room.dataset.dazaGreet||0);
    if(Number.isFinite(parsedGreet)&&parsedGreet!==greetSerial)greetSerial=parsedGreet;
    const faceUser=room.dataset.dazaFacing==='user'||room.dataset.dazaCamera==='closeup';
-   const signals=liveSignals();
+   const signals=liveSignals(now);
    const attend=Boolean(room.dataset.dazaAttentionStation)&&room.dataset.conversation!=='open'&&room.dataset.dazaGestureSource!=='preview'&&!room.dataset.dazaPreview;
-   const view=controller.step({dt,walkRequested:room.dataset.motion==='walk'&&!isPaused(),departureDirection,distanceHeights,direction:room.dataset.direction,conversation,ambientPaused,reduced:reduced.matches,speechSerial,speechDuration,greetSerial,faceUser,mouthPreview:room.dataset.dazaMouth==='preview',waiting:signals.waiting,answerSerial:signals.answerSerial,gesturePreview:room.dataset.dazaPreview||'',previewSerial:Number(room.dataset.dazaPreviewSerial||0),attend});
+   const view=controller.step({dt,walkRequested:room.dataset.motion==='walk'&&!isPaused(),departureDirection,distanceHeights,direction:room.dataset.direction,conversation,ambientPaused,reduced:reduced.matches,speechSerial,speechDuration,greetSerial,faceUser,mouthPreview:room.dataset.dazaMouth==='preview',waiting:signals.waiting,querying:signals.querying,answerSerial:signals.answerSerial,answerKind:signals.answerKind,gesturePreview:room.dataset.dazaPreview||'',previewSerial:Number(room.dataset.dazaPreviewSerial||0),attend});
+   if(!conversation||reduced.matches){speech.cancel();if(room.dataset.dazaSpeech==='browser')room.dataset.dazaSpeech='idle';}
+   else if(signals.cancelSpeech)speech.cancel();
+   if(conversation&&!reduced.matches&&signals.speak){
+    const result=speech.speak(signals.speak);
+    room.dataset.dazaSpeech=result.spoken?'browser':result.reason==='empty'?'idle':'unconfigured';
+   }
    actor.rotation.y=view.yaw;
    for(const [name,action]of Object.entries(actions))if(action){
     action.setEffectiveWeight(view.weights[name]||0);
@@ -274,6 +301,8 @@ export async function mountDaza3D({room,mini,board,isPaused,isAmbientPaused=isPa
    const observation=observationMotion.step({dt,mode:view.mode,paused:ambientPaused,reduced:reduced.matches,walkWeight:view.weights.walk,greetWeight:(view.weights.greet||0)+(view.weights.think||0)+(view.weights.talk||0),think:view.weights.think||0,nod:0});
    observationLayer.withPose({...observation,...view.overlay,headLead:!reduced.matches&&!ambientPaused?view.headLead:0},()=>renderer.render(scene,camera));
    lastView={...view,observation};room.dataset.fann3dState=view.mode;room.dataset.dazaGesture=view.pose||'';room.dataset.dazaGestureSource=view.gestureSource||'';room.dataset.dazaYaw=view.yaw.toFixed(3);room.dataset.dazaPhase=(view.walkPhase||0).toFixed(3);
+   const weights=view.weights||{};
+   room.dataset.dazaClip=(weights.talk||0)>.35?'Talk':(weights.think||0)>.35?'Think':(weights.greet||0)>.35?'Wave':(weights.walk||0)>.35?'Walk':'Idle';
    if(!room.classList.contains('fann-3d-ready')){room.classList.add('fann-3d-ready');mini.classList.add('fann-3d-ready');room.dataset.renderer='3d';mini.dataset.renderer='3d';}
    if(!markedFrame){markedFrame=true;globalThis.StudioDazaPerfInstrument?.markFirstFrame?.();}
    globalThis.StudioDazaPerfInstrument?.sampleFrame?.(dt,renderer.info);

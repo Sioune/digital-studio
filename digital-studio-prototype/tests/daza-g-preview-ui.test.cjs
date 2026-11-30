@@ -229,3 +229,108 @@ test('cloud UI, not the Mac and not real business data: a focused work off page 
  assert.equal(await page.locator('.zone-items[data-stage="production"] [data-work-id="missing-work"]').count(),0);
  assert.deepEqual(errors,[]);
 });
+
+test('cloud UI, not the Mac and not real business data: preview buttons play her clips or say they are missing, and Q&A thinks only while a query lasts',{timeout:120000},async t=>{
+ const server=createStudioServer({getSnapshot:()=>liveSnapshot()});
+ await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+ t.after(async()=>{await new Promise(resolve=>server.close(resolve));});
+ const page=await browser.newPage({viewport:{width:1440,height:900}});
+ t.after(()=>page.close());
+ const errors=[];
+ page.on('pageerror',error=>errors.push(error.message));
+ page.on('console',message=>{if(message.type()==='error'&&!/status of 503|speech/i.test(message.text()))errors.push(message.text());});
+ await page.addInitScript(()=>{
+  const spoken=[];
+  function Utterance(text){this.text=text;}
+  const synth={speak(utter){spoken.push(String(utter?.text||''));},cancel(){},getVoices(){return [{lang:'zh-CN',name:'测试'}];},Utterance};
+  try{Object.defineProperty(window,'speechSynthesis',{configurable:true,get(){return synth;}});}catch{}
+  window.SpeechSynthesisUtterance=Utterance;
+  window.__dazaSpoken=spoken;
+ });
+ await page.goto('http://127.0.0.1:'+server.address().port+'/preview/daza-g');
+ await page.waitForFunction(()=>document.querySelector('.fann-room')?.dataset.renderer==='3d',null,{timeout:45000});
+ for(const id of ['nod','mouth','breathe']){
+  const button=page.locator('[data-daza-action="'+id+'"]');
+  assert.equal(await button.getAttribute('data-daza-availability'),'missing');
+  assert.equal(await button.getAttribute('aria-disabled'),'true');
+  await button.click({force:true});
+  assert.match(await page.locator('.daza-preview-note').innerText(),/无此动作/);
+  assert.equal(await page.locator('.fann-room').getAttribute('data-daza-preview'),null);
+ }
+ assert.equal(await page.locator('.fann-room').getAttribute('data-daza-jaw'),'missing');
+ await page.locator('[data-daza-action="think"]').click();
+ await page.waitForFunction(()=>{
+  const room=document.querySelector('.fann-room');
+  const yaw=Number(room?.dataset.dazaYaw);
+  return room?.dataset.dazaGesture==='think'&&room.dataset.dazaGestureSource==='preview'&&room.dataset.dazaClip==='Think'&&Number.isFinite(yaw)&&Math.abs(yaw)<0.8;
+ },null,{timeout:6000});
+ assert.match(await page.locator('.daza-preview-note').innerText(),/思考/);
+ assert.notEqual(await page.locator('.fann-chat').getAttribute('data-presence'),'querying');
+ await page.locator('[data-daza-action="explain"]').click();
+ await page.waitForFunction(()=>{
+  const room=document.querySelector('.fann-room');
+  return room?.dataset.dazaGesture==='explain'&&room.dataset.dazaClip==='Talk';
+ });
+ assert.match(await page.locator('.daza-preview-note').innerText(),/讲解/);
+ await page.locator('[data-daza-action="welcome"]').click();
+ await page.waitForFunction(()=>{
+  const room=document.querySelector('.fann-room');
+  return room?.dataset.dazaGesture==='welcome'&&room.dataset.dazaClip==='Wave';
+ });
+ await page.locator('[data-daza-action="idle"]').click();
+ await page.locator('[data-daza-action="closeup"]').click();
+ await page.waitForFunction(()=>document.querySelector('.fann-room')?.dataset.dazaCamera==='closeup'&&/机位/.test(document.querySelector('.daza-preview-note')?.textContent||''));
+ await page.locator('[data-daza-action="full"]').click();
+ await page.waitForFunction(()=>!document.querySelector('.fann-room')?.dataset.dazaCamera&&/全身机位/.test(document.querySelector('.daza-preview-note')?.textContent||''));
+ await page.locator('[data-daza-action="idle"]').click();
+ await page.locator('[data-daza-action="walk"]').click();
+ await page.waitForFunction(()=>document.querySelector('.fann-room')?.dataset.dazaClip==='Walk',null,{timeout:8000});
+ await page.locator('[data-daza-action="idle"]').click();
+ await page.locator('[data-daza-action="talk"]').click();
+ await page.waitForFunction(()=>document.querySelector('.fann-room')?.dataset.conversation==='open');
+ await page.evaluate(()=>{
+  const chat=document.querySelector('.fann-chat');
+  chat.dataset.presence='querying';
+  const bubble=document.createElement('div');
+  bubble.className='fann-bubble';
+  bubble.textContent='正在读取本次查询的最新进度，并整理回答…';
+  document.querySelector('.fann-chat-messages').append(bubble);
+ });
+ await page.waitForTimeout(180);
+ assert.notEqual(await page.locator('.fann-room').getAttribute('data-daza-gesture'),'think');
+ await page.waitForFunction(()=>document.querySelector('.fann-room')?.dataset.dazaGesture==='think'&&document.querySelector('.fann-room')?.dataset.dazaClip==='Think',null,{timeout:3000});
+ assert.match(await page.locator('.daza-preview-note').innerText(),/不表示已经调用了模型/);
+ await page.evaluate(()=>{
+  const chat=document.querySelector('.fann-chat');
+  const bubble=[...document.querySelectorAll('.fann-chat-messages .fann-bubble:not(.user)')].at(-1);
+  bubble.textContent='当前制作 2 条。任务数据直接统计 · 本次未调用模型';
+  chat.dataset.presence='idle';
+ });
+ await page.waitForFunction(()=>/没有调用模型/.test(document.querySelector('.daza-preview-note')?.textContent||'')&&document.querySelector('.fann-room')?.dataset.dazaGesture==='explain'&&document.querySelector('.fann-room')?.dataset.dazaClip==='Talk');
+ const spoken=await page.evaluate(()=>window.__dazaSpoken||[]);
+ const speechState=await page.locator('.fann-room').getAttribute('data-daza-speech');
+ assert.match(speechState||'',/browser|unconfigured/);
+ if(spoken.length){
+  assert.match(spoken.join('\n'),/当前制作/);
+  assert.doesNotMatch(spoken.join('\n'),/未调用模型/);
+ }
+ await page.evaluate(()=>{
+  document.querySelector('.fann-chat').dataset.presence='querying';
+  [...document.querySelectorAll('.fann-chat-messages .fann-bubble:not(.user)')].at(-1).textContent='正在读取本次查询的最新进度，并整理回答…';
+ });
+ await page.waitForTimeout(140);
+ await page.evaluate(()=>{
+  const chat=document.querySelector('.fann-chat');
+  [...chat.querySelectorAll('.fann-bubble:not(.user)')].at(-1).textContent='尚未加载 BYOK 新版后台，本次没有发送模型问题。请先启动新版工作室，再刷新页面。';
+  chat.dataset.presence='idle';
+ });
+ await page.waitForFunction(()=>{
+  const room=document.querySelector('.fann-room');
+  return room?.dataset.dazaAnswerKind==='unavailable'&&room.dataset.dazaGesture!=='explain'&&room.dataset.dazaGesture!=='think';
+ },null,{timeout:3000});
+ assert.notEqual(await page.locator('.fann-room').getAttribute('data-daza-gesture'),'think');
+ const after=await page.evaluate(()=>window.__dazaSpoken||[]);
+ assert.equal(after.some(line=>/尚未加载 BYOK|BYOK 模型尚不可用/.test(line)),false);
+ assert.equal(await page.locator('.fann-room').getAttribute('data-daza-jaw'),'missing');
+ assert.deepEqual(errors,[]);
+});
