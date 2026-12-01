@@ -3,7 +3,7 @@
  if(document.documentElement.dataset.candidate!=='daza-g')return;
  const workspace=globalThis.StudioDazaWorkspace;
  const stages=['topics','production','archive','publish','analysis'];
- let patrol=false,index=2,timer=0,greetCount=0,previewSerial=0,userHold=false;
+ let patrol=false,index=2,timer=0,briefTimer=0,greetCount=0,previewSerial=0,userHold=false;
 
  const style=document.createElement('style');
  style.textContent=`
@@ -145,8 +145,42 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
   if(!document.querySelector('.studio-board')?.classList.contains('open'))host().openWorkspace();
   host().applyStage(station);
  }
+ function cancelBriefHold(){
+  clearTimeout(briefTimer);briefTimer=0;
+  const actor=room();if(actor)delete actor.dataset.dazaBrief;
+ }
+ function presentWork(stationId,text){
+  const actor=room();
+  if(!actor||!stages.includes(stationId)||typeof text!=='string'||!text.trim())return false;
+  clearMissing();
+  cancelBriefHold();
+  userHold=true;patrol=false;stopPatrolTimer();clearCamera();
+  delete actor.dataset.dazaMouth;setPressed('mouth',false);
+  clearPreview(actor);
+  host().suspendAuto=true;
+  if(!document.querySelector('.studio-board')?.classList.contains('open'))host().openWorkspace();
+  host().openStage?.(stationId);
+  host().applyStage(stationId);
+  const serial=Number(actor.dataset.dazaBriefSerial||0)+1;
+  actor.dataset.dazaBrief=text.trim();
+  actor.dataset.dazaBriefSerial=String(serial);
+  actor.dataset.dazaFacing='user';
+  note.textContent=text.trim();
+  const duration=parseFloat(getComputedStyle(actor).getPropertyValue('--fann-room-duration'))||0;
+  const already=actor.dataset.stage===stationId&&actor.dataset.motion!=='walk'&&actor.dataset.motion!=='turn';
+  briefTimer=setTimeout(()=>{
+   briefTimer=0;
+   const current=room();if(current!==actor)return;
+   userHold=false;
+   delete actor.dataset.dazaFacing;
+   delete actor.dataset.dazaBrief;
+   followAttention();
+  },(already?0:duration)+4200);
+  return true;
+ }
  function idle(){
   clearMissing();
+  cancelBriefHold();
   userHold=false;patrol=false;stopPatrolTimer();clearCamera();
   const actor=room();if(!actor)return;
   delete actor.dataset.dazaMouth;setPressed('mouth',false);
@@ -158,6 +192,7 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
  function previewGesture(name){
   const actor=room();if(!actor)return;
   clearMissing();
+  cancelBriefHold();
   userHold=true;patrol=false;stopPatrolTimer();
   delete actor.dataset.dazaMouth;setPressed('mouth',false);
   freeze();
@@ -189,6 +224,7 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
  function walk(){
   const actor=room();if(!actor)return;
   clearMissing();
+  cancelBriefHold();
   userHold=true;
   clearCamera();delete actor.dataset.dazaMouth;setPressed('mouth',false);
   clearPreview(actor);
@@ -200,6 +236,7 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
  function talk(){
   const actor=room();if(!actor)return;
   clearMissing();
+  cancelBriefHold();
   clearCamera();
   host().openChat?.({preventDefault(){},stopPropagation(){},currentTarget:actor});
  }
@@ -248,7 +285,9 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
   else if(source==='preview')note.textContent=pose==='breathe'&&actor.dataset.dazaPreview==='welcome'?'手动预览：招手已收回。这不是正在进行的查询，也不表示调度或模型状态。':'手动预览：'+(names[pose]||pose)+'。这不是正在进行的查询，也不表示调度或模型状态。';
   else if(pose==='think')note.textContent='这次提问还在查询，播放思考片段。这不表示已经调用了模型。';
   else if(pose==='explain'&&actor.dataset.dazaAnswerKind==='statistics')note.textContent='直接统计已经返回，播放一段短讲解。本次没有调用模型。'+voice;
+  else if(pose==='explain'&&actor.dataset.dazaBrief&&!actor.dataset.dazaAnswerKind)note.textContent=actor.dataset.dazaBrief+(actor.dataset.dazaSpeech==='browser'?' 同时用浏览器语音读出这段说明，不做口型。':actor.dataset.dazaSpeech==='unconfigured'?' 浏览器没有可用语音，讲解动作照常播放。':'');
   else if(pose==='explain')note.textContent='回答已经返回，播放讲解片段。'+voice;
+  else if((pose==='walk'||pose==='start')&&actor.dataset.dazaBrief)note.textContent='走向这条工作，只在移动时播放走路片段。'+actor.dataset.dazaBrief;
   else if(pose==='attend')note.textContent='真实待办：已经走到该工位并待机。这个人没有指向片段，所以不摆手。';
   else if(pose==='welcome')note.textContent='真实对话：播放她的招手片段一次。随后回到待机。';
   else if(pose==='walk'||pose==='start'||pose==='settle'||pose==='plant')note.textContent='工作区行走。播放她的走路片段。人物仍只在指定工作区内移动。';
@@ -307,6 +346,8 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
  function boot(){
   const api=host();
   if(!api?.openWorkspace||!api.room){setTimeout(boot,40);return}
+  api.presentWork=presentWork;
+  api.say=text=>{if(typeof text==='string'&&text.trim())note.textContent=text.trim();};
   api.suspendAuto=true;
   ensureOverlays();
   watchPortraits();

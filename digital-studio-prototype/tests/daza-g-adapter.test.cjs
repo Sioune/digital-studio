@@ -6,6 +6,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const {createStudioServer}=require('../studio-server.cjs');
 const workspace=require('../dist/candidates/daza-g/daza-workspace.js');
+const brief=require('../dist/candidates/daza-g/daza-card-brief.js');
 const timing=require('../dist/candidates/daza-g/daza-travel-timing.js');
 const motion=require('../dist/candidates/daza-g/daza-motion-controller.js');
 const fannTiming=require('../dist/fann-travel-timing.js');
@@ -215,7 +216,21 @@ test('the preview route is independent and the official Fann entry is unchanged'
   assert.match(page,/<base href="\/">/);
   assert.match(page,/src="\/candidates\/daza-g\/daza-preview\.js"/);
   assert.match(page,/src="\/candidates\/daza-g\/daza-supervision\.js"/);
+  assert.match(page,/src="\/candidates\/daza-g\/daza-card-brief\.js"/);
   assert.match(page,/src="\/candidates\/daza-g\/daza-supervision-ui\.js"/);
+  assert.match(live,/dataset\.candidate==='daza-g'\?\{displayed_read:true\}/);
+  const card=brief.compose({stationId:'production',title:'成片待本人审核',status:'成片待本人审核',reason:'',feed:'current',rankLabel:'待本人确认'});
+  assert.match(card.text,/成片待本人审核/);
+  assert.match(card.text,/状态：成片待本人审核/);
+  assert.match(card.text,/没有单独的原因说明/);
+  assert.match(card.text,/值班标记：待本人确认/);
+  assert.doesNotMatch(card.text,/建议|截止|推荐|为什么/);
+  assert.equal(brief.compose({stationId:'dispatch',title:'中央调度'}),null);
+  const stale=brief.compose({stationId:'archive',title:'旧片',status:'已完成',feed:'expired',rankLabel:''});
+  assert.match(stale.text,/来源已过期/);
+  assert.doesNotMatch(stale.text,/状态：已完成/);
+  assert.match(stale.text,/没有值班标记/);
+  assert.equal(brief.compose({stationId:'topics'}).text.includes('这条没有标题'),true);
   assert.match(page,/src="\/candidates\/daza-g\/daza-travel-timing\.js"/);
   const previewScript=await request('/candidates/daza-g/daza-preview.js');
   assert.equal(previewScript.status,200);
@@ -312,4 +327,18 @@ test('manual clips stay visible, missing gestures stay still, and answers choose
  assert.notEqual(view.pose,'explain');
  assert.equal(view.plan,null);
  assert.equal(view.jaw,0);
+ const walking=motion.createController({contactPhases:[.40625,.8125]});
+ view=walking.step({dt:.05,walkRequested:true,distanceHeights:.04,direction:'right',briefSerial:1,faceUser:true});
+ view=walking.step({dt:.05,walkRequested:true,distanceHeights:.04,direction:'right',briefSerial:1,faceUser:true});
+ assert.equal(view.plan,null);
+ assert.equal(view.briefSerial,0);
+ assert.ok(view.weights.walk>.2);
+ let sawBrief=false;
+ for(let i=0;i<80;i++){
+  view=walking.step({dt:.05,walkRequested:false,distanceHeights:0,briefSerial:1,faceUser:true,answerKind:'unavailable'});
+  if(view.pose==='explain'&&view.plan?.brief)sawBrief=true;
+ }
+ assert.equal(sawBrief,true);
+ assert.equal(view.jaw,0);
+ assert.ok(Math.abs(view.yaw)<1.2);
 });

@@ -117,6 +117,10 @@ html[data-candidate="daza-g"] [data-work-id].daza-focus-work{outline:3px solid #
    const open=document.createElement('button');
    open.type='button';
    open.textContent=item.title;
+   if(typeof item.workId==='string'&&item.workId&&['topics','production','archive','publish','analysis'].includes(item.stationId)){
+    open.dataset.workId=item.workId;
+    open.dataset.stage=item.stationId;
+   }
    open.addEventListener('click',()=>focusItem(item,view));
    card.append(open);
    const duty=document.createElement('span');
@@ -220,6 +224,35 @@ html[data-candidate="daza-g"] [data-work-id].daza-focus-work{outline:3px solid #
   timer=setTimeout(schedule,plan.intervalMs);
   if(!document.hidden)readDispatch(requestGeneration);
  }
+ function supervisionItem(workId,stationId){
+  if(!latest||!workId)return null;
+  const view=model.assess({mode:latest.mode,snapshot:latest.snapshot,dispatch:dispatchState,readAt:latest.readAt});
+  return view.items.find(row=>row.workId===workId&&row.stationId===stationId)||null;
+ }
+ document.addEventListener('click',event=>{
+  const node=event.target instanceof Element?event.target.closest('[data-work-id]'):null;
+  if(!node)return;
+  const stationId=node.dataset.stage||'',workId=node.dataset.workId||'';
+  const stations=['topics','production','archive','publish','analysis'];
+  const api=host();
+  if(!workId||!stations.includes(stationId)){
+   if(node.closest('.daza-supervision')&&stationId&&!stations.includes(stationId))api?.say?.('这条没有选题、制作、归仓、发布或分析工位，所以不过去，也不编一个地点。');
+   return;
+  }
+  const described=api?.describeWork?.(workId,stationId)||null;
+  const item=supervisionItem(workId,stationId);
+  if(!described&&!item){api?.say?.('这条没有可核对的工位记录，所以不过去，也不编一个状态。');return;}
+  const current=described?.feed==='current';
+  const brief=globalThis.StudioDazaCardBrief?.compose({
+   stationId,
+   title:described?.title||item?.title||'',
+   status:current?(described.status||item?.statusLabel||''):described?'':(item?.statusLabel||''),
+   reason:current?(described.reason||''):'',
+   feed:described?.feed||(item?'current':'unknown'),
+   rankLabel:item?.statusLabel||'',
+  });
+  if(brief)api?.presentWork?.(brief.stationId,brief.text);
+ },true);
  document.addEventListener('daza-live-snapshot',event=>{
   latest={mode:event.detail?.mode==='demo'?'demo':'live',snapshot:event.detail?.snapshot||null,readAt:readAt()};
   render();

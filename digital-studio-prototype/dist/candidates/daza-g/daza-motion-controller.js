@@ -125,7 +125,7 @@
  function createController({strideHeights=.72,greetDuration=2.4,contactPhases=[0.40625,0.8125]}={}){
   const contacts=contactPhases.filter(Number.isFinite).map(modulo).sort((a,b)=>a-b);
   if(!contacts.length)contacts.push(0,.5);
-  const state={mode:'idle',yaw:Math.PI,walkPhase:0,walkTotal:0,idleTime:0,greetTime:WAVE_START,thinkTime:THINK_START,talkTime:TALK_START,thinkClock:0,weights:{idle:1,walk:0,greet:0,think:0,talk:0},speed:0,conversation:false,speechSerial:0,greetSerial:0,jaw:0,jawRemaining:0,gestureRemaining:0,gestureDuration:0,stop:null,turnTarget:Math.PI,departureReady:false,greeting:false,welcomed:false,answerSerial:0,plan:null,previewPose:'',previewSerial:0,previewT:0,pose:'breathe',gestureSource:'live',overlay:{breath:1,think:0,explain:0,nod:0,point:0,breathPhase:0,explainPhase:0}};
+  const state={mode:'idle',yaw:Math.PI,walkPhase:0,walkTotal:0,idleTime:0,greetTime:WAVE_START,thinkTime:THINK_START,talkTime:TALK_START,thinkClock:0,weights:{idle:1,walk:0,greet:0,think:0,talk:0},speed:0,conversation:false,speechSerial:0,greetSerial:0,jaw:0,jawRemaining:0,gestureRemaining:0,gestureDuration:0,stop:null,turnTarget:Math.PI,departureReady:false,greeting:false,welcomed:false,answerSerial:0,briefSerial:0,plan:null,previewPose:'',previewSerial:0,previewT:0,pose:'breathe',gestureSource:'live',overlay:{breath:1,think:0,explain:0,nod:0,point:0,breathPhase:0,explainPhase:0}};
   function snapshot(){
    state.yaw=Math.atan2(Math.sin(state.yaw),Math.cos(state.yaw));
    return {...state,weights:{...state.weights},overlay:{...state.overlay},plan:state.plan?{...state.plan}:null,stop:state.stop?{...state.stop}:null,contactPhases:[...contacts]};
@@ -195,7 +195,7 @@
      state.greeting=false;state.gestureRemaining=0;state.talkTime=TALK_START;
     }
    }
-   if(input.answerKind==='unavailable')state.plan=null;
+   if(input.answerKind==='unavailable'&&!(state.plan&&state.plan.brief))state.plan=null;
    if(state.plan||(previewHold&&state.previewPose==='think')){state.greeting=false;state.gestureRemaining=0;}
    let targetWalk=0,targetGreet=0,desired=restingYaw;
    if(moving){
@@ -212,6 +212,12 @@
      }else{
       state.mode='plant';targetWalk=0;
       if(stop.elapsed>.34||state.weights.walk<.015){state.stop=null;state.weights.walk=0;state.mode=conversation?'listen':'idle';desired=restingYaw;}
+     }
+    }else if(Number.isFinite(input.briefSerial)&&input.briefSerial!==state.briefSerial){
+     state.briefSerial=input.briefSerial;
+     if(input.briefSerial>0&&!previewHold&&!querying&&!waiting){
+      state.plan={kind:'explain',t:0,hold:TALK_SPAN,brief:true};
+      state.greeting=false;state.gestureRemaining=0;state.talkTime=TALK_START;
      }
     }else if(state.greeting||state.gestureRemaining>0){
      state.mode='greet';targetGreet=1;desired=0;

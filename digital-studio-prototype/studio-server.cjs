@@ -61,6 +61,7 @@ const ASSETS = new Map([
   ['/candidates/daza-g/daza-preview-boot.js', ['candidates/daza-g/daza-preview-boot.js', 'text/javascript; charset=utf-8']],
   ['/candidates/daza-g/daza-preview.js', ['candidates/daza-g/daza-preview.js', 'text/javascript; charset=utf-8']],
   ['/candidates/daza-g/daza-supervision.js', ['candidates/daza-g/daza-supervision.js', 'text/javascript; charset=utf-8']],
+  ['/candidates/daza-g/daza-card-brief.js', ['candidates/daza-g/daza-card-brief.js', 'text/javascript; charset=utf-8']],
   ['/candidates/daza-g/daza-supervision-ui.js', ['candidates/daza-g/daza-supervision-ui.js', 'text/javascript; charset=utf-8']],
   ['/candidates/daza-g/daza-perf.js', ['candidates/daza-g/daza-perf.js', 'text/javascript; charset=utf-8']],
 ]);
@@ -222,7 +223,7 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
         const body=html
           .replace('<html lang="zh-CN">','<html lang="zh-CN" data-candidate="daza-g">')
           .replace('<head>','<head><base href="/">')
-          .replace('<script src="./live-mode.js"></script>','<script src="/candidates/daza-g/daza-travel-timing.js"></script><script src="/candidates/daza-g/daza-workspace.js"></script><script src="/candidates/daza-g/daza-preview-boot.js"></script><script src="/candidates/daza-g/daza-supervision.js"></script><script src="/candidates/daza-g/daza-perf.js"></script><script src="./live-mode.js"></script><script src="/candidates/daza-g/daza-preview.js"></script><script src="/candidates/daza-g/daza-supervision-ui.js"></script>');
+          .replace('<script src="./live-mode.js"></script>','<script src="/candidates/daza-g/daza-travel-timing.js"></script><script src="/candidates/daza-g/daza-workspace.js"></script><script src="/candidates/daza-g/daza-preview-boot.js"></script><script src="/candidates/daza-g/daza-supervision.js"></script><script src="/candidates/daza-g/daza-perf.js"></script><script src="./live-mode.js"></script><script src="/candidates/daza-g/daza-card-brief.js"></script><script src="/candidates/daza-g/daza-preview.js"></script><script src="/candidates/daza-g/daza-supervision-ui.js"></script>');
         return send(200,body,'text/html; charset=utf-8');
       }catch{return send(404,'{"status":"not_found"}')}
     }

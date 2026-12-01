@@ -151,6 +151,15 @@ test('the supervision console shows scope, failures, and the station the charact
  assert.notEqual(await page.locator('.fann-room').getAttribute('data-daza-gesture'),'think');
  await panel.getByRole('button',{name:'成片待本人审核'}).click();
  await page.waitForFunction(()=>document.querySelector('[data-work-id="owner-1"]')?.classList.contains('daza-focus-work'));
+ await page.waitForFunction(()=>/成片待本人审核/.test(document.querySelector('.fann-room')?.dataset.dazaBrief||''));
+ const spokenBrief=await page.locator('.fann-room').getAttribute('data-daza-brief');
+ assert.match(spokenBrief,/状态：成片待本人审核/);
+ assert.match(spokenBrief,/没有单独的原因说明/);
+ assert.doesNotMatch(spokenBrief,/建议|截止|推荐|为什么/);
+ await page.waitForFunction(()=>{
+  const room=document.querySelector('.fann-room');
+  return room?.dataset.dazaClip==='Talk'||room?.dataset.dazaClip==='Walk'||room?.dataset.dazaGesture==='explain';
+ },null,{timeout:8000});
  assert.match(await panel.locator('[data-field="detail"]').innerText(),/原站入口|工作区画面仍在/);
  const plan=await page.evaluate(()=>StudioDazaSupervision.pollPlan(document.hidden));
  assert.equal(plan.animate,true);
@@ -332,5 +341,52 @@ test('cloud UI, not the Mac and not real business data: preview buttons play her
  const after=await page.evaluate(()=>window.__dazaSpoken||[]);
  assert.equal(after.some(line=>/尚未加载 BYOK|BYOK 模型尚不可用/.test(line)),false);
  assert.equal(await page.locator('.fann-room').getAttribute('data-daza-jaw'),'missing');
+ assert.deepEqual(errors,[]);
+});
+
+test('cloud UI, not the Mac and not real business data: a statistics question uses the loaded snapshot when the reread fails',{timeout:120000},async t=>{
+ const at=NOW();
+ const data={version:1,status:'ok',observed_at:at,works:[],topics_status:'ok',topics_observed_at:at,topics:[],production_status:'ok',production_observed_at:at,production:[{id:'job-1',title:'一条正在制作',updated_at:at,production_workspace:{section:'in_progress',sections:['in_progress'],label:'正在制作',updated_at:at,progress:{}},stages:{production:{state:'in_progress',active:true,updated_at:at}}}]};
+ let fail=false,hold=true,models=0;
+ const getSnapshot=()=>{if(fail)throw new Error('upstream down');return data;};
+ getSnapshot.remembered=()=>hold?data:null;
+ getSnapshot.askAssistant=async()=>{models++;const error=new Error('byok_not_configured');error.code='byok_not_configured';throw error;};
+ const server=createStudioServer({getSnapshot});
+ await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+ t.after(async()=>{await new Promise(resolve=>server.close(resolve));});
+ const page=await browser.newPage({viewport:{width:1440,height:900}});
+ t.after(()=>page.close());
+ const errors=[],posts=[];
+ page.on('pageerror',error=>errors.push(error.message));
+ page.on('console',message=>{if(message.type()==='error'&&!/status of 503/.test(message.text()))errors.push(message.text());});
+ page.on('request',request=>{if(request.method()==='POST'&&request.url().includes('/api/studio/assistant'))posts.push(request.postDataJSON());});
+ await page.goto('http://127.0.0.1:'+server.address().port+'/preview/daza-g');
+ await page.waitForFunction(()=>document.querySelector('[data-field="current"]')?.dataset.count==='1',null,{timeout:45000});
+ fail=true;
+ await page.locator('.fann-room').click({position:{x:40,y:36}});
+ await page.waitForFunction(()=>document.querySelector('.fann-chat')?.hidden===false);
+ await page.locator('.fann-chat-form input').fill('现在有多少个在制作？');
+ await page.locator('.fann-chat-form button').click();
+ await page.waitForFunction(()=>/本次未调用模型/.test(document.querySelector('.fann-chat-messages')?.innerText||'')&&/当前制作：1/.test(document.querySelector('.fann-chat-messages')?.innerText||''),null,{timeout:15000});
+ assert.equal(posts.at(-1)?.displayed_read,true);
+ assert.equal(models,0);
+ assert.doesNotMatch(await page.locator('.fann-chat-messages').innerText(),/本次未能取得最新数据/);
+ await page.waitForFunction(()=>document.querySelector('.fann-room')?.dataset.dazaAnswerKind==='statistics'&&document.querySelector('.fann-room')?.dataset.dazaGesture==='explain',null,{timeout:4000});
+ hold=false;
+ await page.locator('.fann-chat-form input').fill('现在有多少个在制作？');
+ await page.locator('.fann-chat-form button').click();
+ await page.waitForFunction(()=>/本次未能取得最新数据/.test(document.querySelector('.fann-chat-messages')?.innerText||''),null,{timeout:15000});
+ await page.waitForFunction(()=>{
+  const room=document.querySelector('.fann-room');
+  return room?.dataset.dazaAnswerKind==='unavailable'&&room.dataset.dazaGesture!=='explain'&&room.dataset.dazaClip!=='Talk';
+ },null,{timeout:4000});
+ hold=true;
+ await page.locator('.fann-chat-form input').fill('为什么这条还在？');
+ await page.locator('.fann-chat-form button').click();
+ await page.waitForFunction(()=>/请先填写 API Key 并保存配置/.test(document.querySelector('.fann-chat-messages')?.innerText||''),null,{timeout:15000});
+ assert.equal(models,1);
+ const bubbles=await page.locator('.fann-chat-messages').innerText();
+ assert.match(bubbles,/请先填写 API Key 并保存配置/);
+ assert.equal((bubbles.match(/本次未能取得最新数据/g)||[]).length,1);
  assert.deepEqual(errors,[]);
 });

@@ -205,7 +205,7 @@ export async function mountDaza3D({room,mini,board,isPaused,isAmbientPaused=isPa
    greetDuration:2.4,
    contactPhases:stoppingPhases,
   });
-  let targetHost=null,previousSample=null,last=performance.now(),speechSerial=0,speechDuration=1.6,lastSpeech='',lastBubble=null,greetSerial=0,answerSerial=0,queryAt=0,queryId=0,queryWatch=false,answeredFor=0,answerKind='',lastAnswerText='';
+  let targetHost=null,previousSample=null,last=performance.now(),speechSerial=0,speechDuration=1.6,lastSpeech='',lastBubble=null,greetSerial=0,answerSerial=0,queryAt=0,queryId=0,queryWatch=false,answeredFor=0,answerKind='',lastAnswerText='',spokenBrief=0;
   const messages=document.querySelector('.fann-chat-messages');
   const speech=globalThis.DazaMotionController.createSpeech(globalThis.speechSynthesis);
   function readSpeech(){
@@ -283,11 +283,19 @@ export async function mountDaza3D({room,mini,board,isPaused,isAmbientPaused=isPa
    const faceUser=room.dataset.dazaFacing==='user'||room.dataset.dazaCamera==='closeup';
    const signals=liveSignals(now);
    const attend=Boolean(room.dataset.dazaAttentionStation)&&room.dataset.conversation!=='open'&&room.dataset.dazaGestureSource!=='preview'&&!room.dataset.dazaPreview;
-   const view=controller.step({dt,walkRequested:room.dataset.motion==='walk'&&!isPaused(),departureDirection,distanceHeights,direction:room.dataset.direction,conversation,ambientPaused,reduced:reduced.matches,speechSerial,speechDuration,greetSerial,faceUser,mouthPreview:room.dataset.dazaMouth==='preview',waiting:signals.waiting,querying:signals.querying,answerSerial:signals.answerSerial,answerKind:signals.answerKind,gesturePreview:room.dataset.dazaPreview||'',previewSerial:Number(room.dataset.dazaPreviewSerial||0),attend});
-   if(!conversation||reduced.matches){speech.cancel();if(room.dataset.dazaSpeech==='browser')room.dataset.dazaSpeech='idle';}
+   const briefSerial=Number(room.dataset.dazaBriefSerial||0);
+   const view=controller.step({dt,walkRequested:room.dataset.motion==='walk'&&!isPaused(),departureDirection,distanceHeights,direction:room.dataset.direction,conversation,ambientPaused,reduced:reduced.matches,speechSerial,speechDuration,greetSerial,faceUser,mouthPreview:room.dataset.dazaMouth==='preview',waiting:signals.waiting,querying:signals.querying,answerSerial:signals.answerSerial,answerKind:signals.answerKind,briefSerial,gesturePreview:room.dataset.dazaPreview||'',previewSerial:Number(room.dataset.dazaPreviewSerial||0),attend});
+   const briefing=Boolean(room.dataset.dazaBrief)&&!reduced.matches;
+   if(reduced.matches){speech.cancel();if(room.dataset.dazaSpeech==='browser')room.dataset.dazaSpeech='idle';}
    else if(signals.cancelSpeech)speech.cancel();
+   else if(!conversation&&!briefing){speech.cancel();if(room.dataset.dazaSpeech==='browser')room.dataset.dazaSpeech='idle';}
    if(conversation&&!reduced.matches&&signals.speak){
     const result=speech.speak(signals.speak);
+    room.dataset.dazaSpeech=result.spoken?'browser':result.reason==='empty'?'idle':'unconfigured';
+   }
+   if(!reduced.matches&&view.plan?.brief&&view.pose==='explain'&&spokenBrief!==briefSerial){
+    spokenBrief=briefSerial;
+    const result=speech.speak(room.dataset.dazaBrief||'');
     room.dataset.dazaSpeech=result.spoken?'browser':result.reason==='empty'?'idle':'unconfigured';
    }
    actor.rotation.y=view.yaw;

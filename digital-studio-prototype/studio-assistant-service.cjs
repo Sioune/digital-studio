@@ -245,8 +245,15 @@ function createAssistantService({getSnapshot,complete,now=()=>Date.now(),timeout
   const lifecycle=createQuestionLifecycle({signal,onTrace,timeouts});let outcome='ok',freshSnapshot=null,viewContext=null;
   try{lifecycle.signal.throwIfAborted();
   const question=normalizeInput(input);
+  const displayedRead=input?.displayed_read===true;
   if(Assistant.isSmallTalk(question.question))return {version:1,kind:'conversation',text:'我是 Fann，负责帮你查询“怎么用好 AI”工作区。你可以直接问现在有多少条在制作、哪些需要你处理、某个作品做到哪一步，或让我说明处理顺序。查到任务后，我会给出对应工作入口；也可以接着问“第一条呢”“为什么卡在这里”。',cards:[],links:[],refs:[]};
-  let snapshot;try{snapshot=await lifecycle.run('source',signal=>getSnapshot({signal}));}catch(error){throw error instanceof AssistantError?error:new AssistantError('source_unavailable');}
+  let snapshot;try{snapshot=await lifecycle.run('source',signal=>getSnapshot({signal}));}catch(error){
+   const cancelled=error instanceof AssistantError&&error.code==='question_cancelled';
+   let remembered=null;
+   try{remembered=!cancelled&&displayedRead&&typeof getSnapshot.remembered==='function'?getSnapshot.remembered():null;}catch{remembered=null;}
+   if(!remembered||remembered.version!==1||remembered.status!=='ok')throw error instanceof AssistantError?error:new AssistantError('source_unavailable');
+   snapshot=remembered;
+  }
   const workPlan=typeof complete==='function'?WorkPages.request(question.question,question.work_browse,question.screen):null;
   if(workPlan){
    const view=Assistant.project(snapshot,{now:now()});if(!view.available)throw new AssistantError('source_unavailable');
