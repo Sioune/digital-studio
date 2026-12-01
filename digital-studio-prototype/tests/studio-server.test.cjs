@@ -218,3 +218,23 @@ test('served HTML loads source projections and display helpers in dependency ord
     assert.match(browser.StudioAssistant.reply({version:1,status:'ok',observed_at:now,works:[],topics_status:'ok',topics_observed_at:now,topics:[],production_status:'ok',production_observed_at:now,production:[]},'你好'),/你好/);
   });
 });
+
+test('assistant keeps byok response and network failures instead of calling them model_unavailable', async () => {
+  const now = new Date().toISOString();
+  const snapshot = {version:1,status:'ok',observed_at:now,works:[],topics_status:'ok',topics_observed_at:now,topics:[],production_status:'ok',production_observed_at:now,production:[]};
+  for (const code of ['byok_invalid_response', 'byok_network']) {
+    const getSnapshot = async () => snapshot;
+    getSnapshot.askAssistant = async () => { throw Object.assign(new Error(code), {code}); };
+    const server = createStudioServer({getSnapshot});
+    await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+    try {
+      const response = await fetch('http://127.0.0.1:' + server.address().port + '/api/studio/assistant', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({question:'现在整体进度怎么样，有什么需要我处理的？', history:[]})});
+      const body = await response.json();
+      assert.equal(response.status, 503);
+      assert.equal(body.code, code);
+      assert.equal(body.studio_snapshot.status, 'ok');
+    } finally {
+      await new Promise(resolve => server.close(resolve));
+    }
+  }
+});

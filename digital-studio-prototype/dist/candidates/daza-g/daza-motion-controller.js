@@ -39,7 +39,7 @@
  function isConfirmedAnswer(text){
   if(typeof text!=='string'||!text.trim())return false;
   if(/^(?:正在读取|读取中)/.test(text.trim()))return false;
-  return !/本次未能取得最新数据|这次回答未能准确对应|用时较长|暂时未能连通|已停止本次查询|尚未加载 BYOK|BYOK 模型尚不可用|数据模式已切换/.test(text);
+  return !/本次未能取得最新数据|这次回答未能准确对应|用时较长|暂时未能连通|已停止本次查询|尚未加载 BYOK|BYOK 模型尚不可用|没有返回完整可用的回答|数据模式已切换/.test(text);
  }
  // Think starts only after a query has actually been in flight. An instant
  // statistics reply or a fast BYOK refusal never crosses this gate.

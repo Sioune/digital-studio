@@ -75,6 +75,8 @@ test('conversation gestures breathe, wave once, think only while waiting, then e
  assert.equal(motion.isConfirmedAnswer('本次未能取得最新数据，暂时无法回答。'),false);
  assert.equal(motion.isConfirmedAnswer('正在读取最新进度'),false);
  assert.equal(motion.isConfirmedAnswer('BYOK 模型尚不可用，请检查模型设置。'),false);
+ assert.equal(motion.isConfirmedAnswer('模型没有返回完整可用的回答。可以重新查询，或把问题问得更具体。'),false);
+ assert.equal(motion.answerKind('模型没有返回完整可用的回答。可以重新查询，或把问题问得更具体。'),'unavailable');
  const angles=motion.poseAngles({breath:1,think:1,explain:1,nod:1,breathPhase:1.2,explainPhase:.4});
  assert.ok(Math.abs(angles.spineX)<=.045);
  assert.ok(Math.abs(angles.headX)<=.36);

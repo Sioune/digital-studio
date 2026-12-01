@@ -37,6 +37,10 @@ test('source and model failures are distinct and do not reuse a past answer',asy
  await ask({question:'总览'});online=false;await assert.rejects(ask({question:'现在呢？'}),e=>e.code==='source_unavailable');
  const unavailable=createAssistantService({getSnapshot:async()=>snapshot(),complete:async()=>{throw Error('provider failed');}});
  await assert.rejects(unavailable({question:'总览'}),e=>e.code==='model_unavailable');
+ for(const code of ['byok_invalid_response','byok_network']){
+  const ask=createAssistantService({getSnapshot:async()=>snapshot(),complete:async()=>{throw Object.assign(new Error(code),{code});}});
+  await assert.rejects(ask({question:'现在整体进度怎么样，有什么需要我处理的？'}),e=>e.code===code&&e.studio_snapshot?.status==='ok');
+ }
 });
 
 test('multiple stage citations for one work occupy one numbered task in follow-up history',async()=>{

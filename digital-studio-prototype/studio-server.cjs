@@ -116,7 +116,7 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
       const controller=new AbortController(),disconnected=()=>{if(!res.writableEnded)controller.abort()};res.once('close',disconnected);
       try{let size=0;for await(const chunk of req){size+=chunk.length;if(size>1024)return send(413,'{"code":"configuration_too_large"}')}
         const result=await require('./studio-assistant-byok.cjs').requestByokAssistant({question:'连接测试：请仅回答连接成功，refs 返回空数组。',history:[],context:{records:[]},connection_test:true},{signal:controller.signal,timeoutMs:20000,configStore:assistantSettings});return send(200,JSON.stringify({ok:true,model_info:result.model_info,usage:result.usage}));
-      }catch(error){const code=['byok_not_configured','byok_auth_invalid','byok_quota_exhausted','byok_rate_limited','byok_model_not_found','byok_key_unavailable','byok_invalid_endpoint','byok_config_unavailable'].includes(error?.code)?error.code:error?.code==='byok_timeout'?'model_timeout':'model_unavailable';if(!res.destroyed)return send(503,JSON.stringify({code}))}finally{res.off('close',disconnected)}
+      }catch(error){const code=['byok_not_configured','byok_auth_invalid','byok_quota_exhausted','byok_rate_limited','byok_model_not_found','byok_key_unavailable','byok_invalid_endpoint','byok_invalid_response','byok_network','byok_config_unavailable'].includes(error?.code)?error.code:error?.code==='byok_timeout'?'model_timeout':'model_unavailable';if(!res.destroyed)return send(503,JSON.stringify({code}))}finally{res.off('close',disconnected)}
     }
     if(raw==='/api/studio/assistant/provider'){
       if(req.method==='GET'){
@@ -139,7 +139,7 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
         let input;try{input=JSON.parse(Buffer.concat(chunks).toString('utf8'));}catch{return send(400,'{"status":"invalid_question"}');}
         const result=await ask(input,{signal:controller.signal,onTrace:record=>onAssistantTrace?.({request_id:requestId,...record})});if(!res.destroyed)return send(200,JSON.stringify({...result,request_id:requestId}));
       }catch(error){
-        const code=['invalid_question','invalid_answer','invalid_reference','source_unavailable','model_unavailable','source_timeout','model_timeout','question_cancelled','byok_not_configured','byok_auth_invalid','byok_quota_exhausted','byok_rate_limited','byok_model_not_found','byok_key_unavailable','byok_invalid_endpoint','byok_config_unavailable'].includes(error?.code)?error.code:'assistant_unavailable';
+        const code=['invalid_question','invalid_answer','invalid_reference','source_unavailable','model_unavailable','source_timeout','model_timeout','question_cancelled','byok_not_configured','byok_auth_invalid','byok_quota_exhausted','byok_rate_limited','byok_model_not_found','byok_key_unavailable','byok_invalid_endpoint','byok_invalid_response','byok_network','byok_config_unavailable'].includes(error?.code)?error.code:'assistant_unavailable';
         if(!res.destroyed)return send(code==='invalid_question'?400:code.endsWith('_timeout')?504:503,JSON.stringify({status:'unavailable',code,request_id:requestId,...(error?.studio_snapshot?{studio_snapshot:error.studio_snapshot,view_context:error.view_context}:{})}));
       }finally{res.off('close',disconnected)}
       return;
