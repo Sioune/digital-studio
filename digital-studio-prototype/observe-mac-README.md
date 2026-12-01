@@ -49,7 +49,7 @@ read -s STUDIO_BYOK_KEY
 export STUDIO_BYOK_KEY
 ```
 
-不需要调度或模型问答时，不要设置这两项。不要执行 `echo` 打印这些变量。日志只写 `configured`、`not_configured`、`session key present, not saved` 或 `session key absent`。
+不需要调度或模型问答时，不要设置这两项。不要执行 `echo` 打印这些变量。日志只写 `configured`、`not_configured`、`session key present, memory only` 或 `session key absent`。`memory only` 表示密钥只在这个进程的内存里，没有写入文件。
 
 浏览器打开：
 
@@ -138,9 +138,9 @@ macOS 观察进程不读取、不覆盖这些文件。因此它也不会把这�
 
 `GET /api/studio/assistant/provider`
 
-这次会话的结果里 `transport` 是 `byok`，`replit_ai_enabled` 是 `false`。没有会话密钥时 `configured` 和 `key_saved` 都是 `false`。有会话密钥时 `configured` 是 `true`，`key_saved` 仍是 `false`，因为没有写文件。
+这次会话的结果里 `transport` 是 `byok`，`replit_ai_enabled` 是 `false`，`session_only` 是 `true`。没有会话密钥时 `configured` 和 `key_saved` 都是 `false`。保存过密钥，或启动时带了 `STUDIO_BYOK_KEY` 时，`key_saved` 是 `true`。密钥只留在这个进程的内存里，响应不回显密钥，也不写 `fann-byok.json`。重启进程后需要重新填写。`configured` 在模型启用，并且这次进程里有密钥，或接口是本机回环地址时为 `true`。DeepSeek 直连不是本机地址，所以必须有密钥。
 
-`POST /api/studio/assistant/provider` 返回 `400`，`code` 为 `byok_config_unavailable`，并且不创建 `fann-byok.json`。
+`POST /api/studio/assistant/provider` 把服务商、模型和密钥保存在这次进程的内存里，返回的公开状态同样不包含密钥。留空密钥会保留同一接口已经记住的密钥。换成另一个接口地址则不再保留旧密钥。`enabled: false` 停用模型：密钥仍可被同一次进程里的下一次保存留空复用，但提问和测试连接都会得到 `byok_not_configured`，并且不会改走 Replit AI Integration。非法接口、模型或密钥返回 `400`，对应 `byok_invalid_endpoint`、`byok_invalid_model` 或 `byok_invalid_key`。这个请求不创建 `fann-byok.json`。
 
 ## 一次问答
 

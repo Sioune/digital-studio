@@ -41,6 +41,36 @@ test('a stalled configuration read times out with a retry rather than leaving th
  let release;const gate=new Promise(r=>release=r);t.after(()=>release());const p=await setup(t,async p=>{await p.clock.install();await p.route('**/api/studio/assistant/provider',async r=>{await gate;await r.fulfill({json:saved()}).catch(()=>{})})});await p.locator('.byok-dialog[open]').waitFor();await p.clock.fastForward(10001);await p.waitForFunction(()=>document.querySelector('.byok-status')?.textContent.includes('用时过长'));assert.equal(await p.locator('.byok-retry').isEnabled(),true);assert.equal(await p.locator('.byok-form').isVisible(),false);
 });
 
+test('session-only settings keep the key out of the dialog and do not claim it survives a restart',async t=>{
+ const secret='synthetic-session-key';
+ let stored=saved({configured:false,key_saved:false,session_only:true,model:'deepseek-flash'}),tests=0;
+ const p=await setup(t,async p=>{
+  await p.route('**/api/studio/assistant/provider',async route=>{
+   if(route.request().method()==='POST'){const body=route.request().postDataJSON(),kept=typeof body.api_key==='string'&&body.api_key.trim()?true:body.enabled!==false&&body.base_url===stored.base_url&&stored.key_saved;stored=saved({provider:body.provider,base_url:body.base_url,model:body.model,enabled:body.enabled!==false,key_saved:kept,configured:body.enabled!==false&&kept,session_only:true});}
+   await route.fulfill({json:stored});
+  });
+  await p.route('**/api/studio/assistant/provider/test',route=>{tests+=1;return route.fulfill({json:{ok:true,model_info:{configured_model:'deepseek-flash'}}})});
+ });
+ await p.waitForFunction(()=>document.querySelector('.byok-key-hint')?.textContent.includes('这次观察进程'));
+ const hint=await p.locator('.byok-key-hint').innerText();
+ assert.match(hint,/保存后不回显/);assert.match(hint,/重启服务后需要重新填写/);assert.doesNotMatch(hint,/保存在本机/);
+ await p.getByLabel('模型 API Key').fill(secret);
+ await p.getByRole('button',{name:'保存配置'}).click();
+ await p.waitForFunction(()=>document.querySelector('.byok-status')?.textContent.includes('重启服务后需要重新填写'));
+ assert.equal(await p.getByLabel('模型 API Key').inputValue(),'');
+ assert.doesNotMatch(await p.locator('.byok-dialog').innerText(),/synthetic-session-key/);
+ await p.getByRole('button',{name:'测试连接',exact:true}).click();
+ await p.waitForFunction(()=>document.querySelector('.byok-status')?.textContent.startsWith('连接成功'));
+ assert.match(await p.locator('.byok-status').innerText(),/未经过 Replit AI Integration/);
+ assert.equal(tests,1);
+ await p.getByRole('button',{name:'停用模型'}).click();
+ await p.waitForFunction(()=>document.querySelector('.byok-status')?.textContent.includes('模型已停用'));
+ assert.match(await p.locator('.byok-status').innerText(),/停用只作用于这次进程/);
+ await p.getByRole('button',{name:'测试连接',exact:true}).click();
+ await p.waitForFunction(()=>document.querySelector('.byok-status')?.textContent.includes('请先填写 API Key'));
+ assert.equal(tests,1);
+});
+
 test('closing a pending recovery check leaves the next opening ready to retry',async t=>{
  let release;const gate=new Promise(r=>release=r);t.after(()=>release());const p=await setup(t,async p=>{await p.route('**/studio-model-settings.js',r=>r.fulfill({status:404,body:''}));await p.route('**/api/studio/assistant/provider',async r=>{await gate;await r.fulfill({status:404,json:{}}).catch(()=>{})})},{hash:false});await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');await p.locator('.fann-mini').click();await p.getByRole('button',{name:'配置 Fann 大模型'}).click();await p.locator('.studio-model-recovery [data-action=check]').click();await p.keyboard.press('Escape');await p.getByRole('button',{name:'配置 Fann 大模型'}).click();assert.equal(await p.locator('.studio-model-recovery [data-action=check]').isEnabled(),true);assert.doesNotMatch(await p.locator('.studio-model-recovery [role=status]').innerText(),/正在检查/);
 });

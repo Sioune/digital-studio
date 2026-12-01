@@ -37,25 +37,41 @@ function observePort(env) {
 
 function createSessionByok({apiKey = '', model = '', baseUrl = ''} = {}) {
   let config = null;
+  let sessionKey = '';
   if (apiKey) {
     try {
       config = normalize({provider: baseUrl ? 'custom' : 'deepseek', model: model || undefined, base_url: baseUrl || undefined, enabled: true});
+      sessionKey = apiKey;
     } catch (error) {
       if (error instanceof ByokConfigError) throw new ObserveError('STUDIO_BYOK_BASE_URL 或 STUDIO_BYOK_MODEL 不能用于这次观察。未保存，未监听，未访问上游。');
       throw error;
     }
   }
+  function publicStatus() {
+    if (!config) return {provider:'deepseek', base_url:'https://api.deepseek.com/v1', model:'deepseek-chat', enabled:true, key_saved:false, configured:false, replit_ai_enabled:false, transport:'byok', session_only:true};
+    const keySaved = sessionKey.length > 0;
+    return {...config, key_saved:keySaved, configured:config.enabled === true && (config.local === true || keySaved), replit_ai_enabled:false, transport:'byok', session_only:true};
+  }
   return {
     async status() {
-      if (!config) return {provider:'deepseek', base_url:'https://api.deepseek.com/v1', model:'deepseek-chat', enabled:true, key_saved:false, configured:false, replit_ai_enabled:false, transport:'byok', session_only:true};
-      return {...config, key_saved:false, configured:true, replit_ai_enabled:false, transport:'byok', session_only:true};
+      return publicStatus();
     },
     async load() {
-      if (!config || !apiKey) throw Object.assign(new Error('byok_not_configured'), {code:'byok_not_configured'});
-      return {...config, api_key:apiKey};
+      if (!config || config.enabled !== true || (!config.local && !sessionKey)) throw Object.assign(new Error('byok_not_configured'), {code:'byok_not_configured'});
+      return {...config, api_key:sessionKey};
     },
-    async save() {
-      throw Object.assign(new Error('byok_config_unavailable'), {code:'byok_config_unavailable'});
+    async save(value) {
+      const next = normalize(value);
+      let key = sessionKey;
+      if (value?.clear_key === true) key = '';
+      else if (typeof value?.api_key === 'string' && value.api_key.trim()) {
+        const trimmed = value.api_key.trim();
+        if (trimmed.length > 4096 || /[\r\n\0]/.test(trimmed)) throw new ByokConfigError('byok_invalid_key');
+        key = trimmed;
+      } else if (!config || config.base_url !== next.base_url) key = '';
+      config = next;
+      sessionKey = key;
+      return publicStatus();
     },
   };
 }
@@ -146,7 +162,7 @@ async function main() {
     console.log('Preview http://127.0.0.1:' + plan.port + '/preview/daza-g');
     console.log('Topic reader: configured');
     console.log('Dispatch reader: ' + (plan.dispatchConfigured ? 'configured' : 'not_configured'));
-    console.log('BYOK: ' + (plan.byokConfigured ? 'session key present, not saved' : 'session key absent'));
+    console.log('BYOK: ' + (plan.byokConfigured ? 'session key present, memory only' : 'session key absent'));
     console.log('Historical data.json: not served');
     console.log('Startup did not contact upstream.');
   });

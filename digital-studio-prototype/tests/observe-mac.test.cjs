@@ -2,10 +2,12 @@
 const {test} = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs/promises');
+const http = require('node:http');
 const os = require('node:os');
 const path = require('node:path');
 const {createReplitReader} = require('../replit-read.cjs');
 const {createDispatchReader} = require('../dispatch-read.cjs');
+const {requestByokAssistant} = require('../studio-assistant-byok.cjs');
 const {COLORED_GLB_SHA256, createObserveServer, createSessionByok, planObserve, resolveStatic} = require('../observe-mac.cjs');
 
 const DIST = path.join(__dirname, '..', 'dist');
@@ -35,6 +37,12 @@ test('planning removes the session values and does not read upstream', async () 
   assert.equal(plan.port, 18820);
   assert.equal(plan.dispatchConfigured, true);
   assert.equal(plan.byokConfigured, true);
+  const startup = await plan.serverOptions.assistantSettings.status();
+  assert.equal(startup.key_saved, true);
+  assert.equal(startup.configured, true);
+  assert.equal(startup.session_only, true);
+  assert.equal(JSON.stringify(startup).includes('session-key'), false);
+  assert.equal((await plan.serverOptions.assistantSettings.load()).api_key, 'session-key');
   assert.equal(env.STUDIO_READ_TOKEN, undefined);
   assert.equal(env.STUDIO_DISPATCH_TOKEN, undefined);
   assert.equal(env.STUDIO_BYOK_KEY, undefined);
@@ -67,7 +75,7 @@ test('the colored model is required and a candidate file in the package wins', a
   assert.equal(found.get('candidates/daza-g/daza-g.glb'), path.join(DIST, 'candidates', 'daza-g', 'daza-g.glb'));
 });
 
-test('observe routes keep the official page, serve the candidate, and refuse provider writes', async () => {
+test('observe routes keep the official page, serve the candidate, and keep a BYOK key only in memory', async () => {
   const marker = await fs.mkdtemp(path.join(os.tmpdir(), 'observe-code-'));
   const markerDir = path.join(marker, 'candidates', 'daza-g');
   await fs.mkdir(markerDir, {recursive:true});
@@ -78,9 +86,10 @@ test('observe routes keep the official page, serve the candidate, and refuse pro
   let reads = 0;
   const getSnapshot = async () => { reads += 1; return sources(); };
   getSnapshot.askAssistant = async () => { throw new Error('model called'); };
+  const session = createSessionByok();
   const server = createObserveServer({
     getSnapshot,
-    assistantSettings: createSessionByok(),
+    assistantSettings: session,
     distRoot: DIST,
     codeRoot: marker,
     omitHistoricalSnapshot: true,
@@ -126,15 +135,141 @@ test('observe routes keep the official page, serve the candidate, and refuse pro
     assert.equal(status.replit_ai_enabled, false);
     assert.equal(status.configured, false);
     assert.equal(status.key_saved, false);
-    const saved = await fetch(base + '/api/studio/assistant/provider', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({api_key:'do-not-store', provider:'deepseek'})});
-    assert.equal(saved.status, 400);
-    assert.equal((await saved.json()).code, 'byok_config_unavailable');
+    const secret = 'synthetic-session-key';
+    const saved = await fetch(base + '/api/studio/assistant/provider', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({provider:'deepseek', model:'deepseek-flash', api_key:secret, enabled:true})});
+    assert.equal(saved.status, 200);
+    const savedBody = await saved.json();
+    assert.equal(savedBody.configured, true);
+    assert.equal(savedBody.key_saved, true);
+    assert.equal(savedBody.session_only, true);
+    assert.equal(savedBody.replit_ai_enabled, false);
+    assert.equal(savedBody.model, 'deepseek-flash');
+    assert.equal(JSON.stringify(savedBody).includes(secret), false);
+    const kept = await fetch(base + '/api/studio/assistant/provider', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({provider:'deepseek', model:'deepseek-v4-pro', api_key:'', enabled:true})});
+    const keptBody = await kept.json();
+    assert.equal(kept.status, 200);
+    assert.equal(keptBody.model, 'deepseek-v4-pro');
+    assert.equal(keptBody.key_saved, true);
+    assert.equal(JSON.stringify(keptBody).includes(secret), false);
+    assert.equal((await session.load()).api_key, secret);
+    const disabled = await fetch(base + '/api/studio/assistant/provider', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({provider:'deepseek', base_url:'https://api.deepseek.com/v1', model:'deepseek-v4-pro', enabled:false})});
+    const disabledBody = await disabled.json();
+    assert.equal(disabled.status, 200);
+    assert.equal(disabledBody.enabled, false);
+    assert.equal(disabledBody.configured, false);
+    assert.equal(disabledBody.session_only, true);
+    await assert.rejects(session.load(), error => error.code === 'byok_not_configured');
+    const blocked = await fetch(base + '/api/studio/assistant/provider/test', {method:'POST', headers:{'Content-Type':'application/json'}, body:'{}'});
+    assert.equal(blocked.status, 503);
+    assert.equal((await blocked.json()).code, 'byok_not_configured');
     assert.deepEqual(await fs.readdir(storeDir), []);
     const write = await fetch(base + '/api/studio/live', {method:'POST'});
     assert.equal(write.status, 405);
   } finally {
     if (previous === undefined) delete process.env.LOCALAPPDATA;
     else process.env.LOCALAPPDATA = previous;
+    await close(server);
+  }
+});
+
+test('a session key is sent only to the saved endpoint and a disabled model does not call it', async (t) => {
+  const secret = 'synthetic-session-key';
+  const session = createSessionByok();
+  const saved = await session.save({provider:'deepseek', model:'deepseek-flash', api_key:secret, enabled:true});
+  assert.equal(saved.session_only, true);
+  assert.equal(saved.key_saved, true);
+  assert.equal(JSON.stringify(await session.status()).includes(secret), false);
+  await assert.rejects(session.save({provider:'deepseek', model:'deepseek-flash', api_key:'bad\nkey', enabled:true}), error => error.code === 'byok_invalid_key');
+  assert.equal((await session.load()).api_key, secret);
+  await session.save({provider:'deepseek', model:'deepseek-v4-pro', enabled:true});
+  assert.equal((await session.load()).api_key, secret);
+  assert.equal((await session.load()).model, 'deepseek-v4-pro');
+  const dropped = await session.save({provider:'custom', base_url:'https://example.com/v1', model:'other', enabled:true});
+  assert.equal(dropped.key_saved, false);
+  assert.equal(dropped.configured, false);
+  await assert.rejects(session.load(), error => error.code === 'byok_not_configured');
+  let calls = 0;
+  let authorization = '';
+  const server = http.createServer(async (req, res) => {
+    calls += 1;
+    authorization = req.headers.authorization || '';
+    let text = '';
+    for await (const chunk of req) text += chunk;
+    assert.equal(text.includes(secret), false);
+    res.setHeader('Content-Type', 'application/json');
+    res.end(JSON.stringify({model:'direct-model', choices:[{finish_reason:'stop', message:{content:JSON.stringify({answer:'连接成功', refs:[]})}}], usage:{prompt_tokens:1, completion_tokens:1, total_tokens:2}}));
+  });
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+  t.after(async () => { server.closeAllConnections(); await new Promise(resolve => server.close(resolve)); });
+  const endpoint = 'http://127.0.0.1:' + server.address().port + '/v1';
+  await session.save({provider:'custom', base_url:endpoint, model:'direct-model', api_key:secret, enabled:true});
+  const result = await requestByokAssistant({question:'连接测试', history:[], context:{records:[]}, connection_test:true}, {configStore:session, timeoutMs:2000});
+  assert.equal(authorization, 'Bearer ' + secret);
+  assert.equal(calls, 1);
+  assert.equal(result.model_info.configured_model, 'direct-model');
+  assert.equal(result.model_info.provider, 'custom');
+  await session.save({provider:'custom', base_url:endpoint, model:'direct-model', enabled:false});
+  await assert.rejects(requestByokAssistant({question:'为什么还在？', history:[], context:{records:[]}}, {configStore:session, timeoutMs:2000}), error => error.code === 'byok_not_configured');
+  assert.equal(calls, 1);
+});
+
+test('an open question uses the session key, and disabling the model stops later questions', async () => {
+  const secret = 'synthetic-session-key';
+  const session = createSessionByok();
+  let calls = 0;
+  let authorization = '';
+  const model = http.createServer(async (req, res) => {
+    calls += 1;
+    authorization = req.headers.authorization || '';
+    let text = '';
+    for await (const chunk of req) text += chunk;
+    assert.equal(text.includes(secret), false);
+    res.setHeader('Content-Type', 'application/json');
+    res.end(JSON.stringify({model:'direct-model', choices:[{finish_reason:'stop', message:{content:JSON.stringify({answer:'这条仍在当前制作。', refs:[]})}}], usage:{prompt_tokens:2, completion_tokens:2, total_tokens:4}}));
+  });
+  const port = await listen(model);
+  const endpoint = 'http://127.0.0.1:' + port + '/v1';
+  const storeDir = await fs.mkdtemp(path.join(os.tmpdir(), 'observe-byok-'));
+  const previous = process.env.LOCALAPPDATA;
+  process.env.LOCALAPPDATA = storeDir;
+  const getSnapshot = async () => sources();
+  getSnapshot.askAssistant = (payload, options) => requestByokAssistant(payload, {...options, configStore:session});
+  const server = createObserveServer({getSnapshot, assistantSettings:session, distRoot:DIST, omitHistoricalSnapshot:true});
+  const studioPort = await listen(server);
+  const base = 'http://127.0.0.1:' + studioPort;
+  try {
+    const saved = await fetch(base + '/api/studio/assistant/provider', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({provider:'custom', base_url:endpoint, model:'direct-model', api_key:secret, enabled:true})});
+    assert.equal(saved.status, 200);
+    assert.equal(JSON.stringify(await saved.json()).includes(secret), false);
+    const tested = await fetch(base + '/api/studio/assistant/provider/test', {method:'POST', headers:{'Content-Type':'application/json'}, body:'{}'});
+    const testedBody = await tested.json();
+    assert.equal(tested.status, 200);
+    assert.equal(testedBody.ok, true);
+    assert.equal(testedBody.model_info.configured_model, 'direct-model');
+    assert.equal(JSON.stringify(testedBody).includes(secret), false);
+    assert.equal(authorization, 'Bearer ' + secret);
+    const asked = await fetch(base + '/api/studio/assistant', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({question:'为什么这条还在？', history:[], stage:null, screen:null})});
+    const askedBody = await asked.json();
+    assert.equal(asked.status, 200);
+    assert.equal(askedBody.text, '这条仍在当前制作。');
+    assert.equal(askedBody.model_invoked, undefined);
+    assert.notEqual(askedBody.answer_origin, 'source_statistics');
+    assert.equal(JSON.stringify(askedBody).includes(secret), false);
+    assert.equal(calls, 2);
+    const disabled = await fetch(base + '/api/studio/assistant/provider', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({provider:'custom', base_url:endpoint, model:'direct-model', enabled:false})});
+    assert.equal((await disabled.json()).configured, false);
+    const blocked = await fetch(base + '/api/studio/assistant', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({question:'为什么这条还在？', history:[], stage:null, screen:null})});
+    const blockedBody = await blocked.json();
+    assert.equal(blocked.status, 503);
+    assert.equal(blockedBody.code, 'byok_not_configured');
+    assert.equal(blockedBody.model_invoked, undefined);
+    assert.equal(calls, 2);
+    assert.deepEqual(await fs.readdir(storeDir), []);
+  } finally {
+    if (previous === undefined) delete process.env.LOCALAPPDATA;
+    else process.env.LOCALAPPDATA = previous;
+    model.closeAllConnections();
+    await close(model);
     await close(server);
   }
 });
