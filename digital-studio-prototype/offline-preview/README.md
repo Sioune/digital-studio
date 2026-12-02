@@ -8,6 +8,6 @@
 node serve-preview.cjs
 ```
 
-终端会打印一个只在这台电脑上有效的地址。用这台电脑的浏览器打开它，路径是 `/preview/daza-g`。默认端口是 18810。换端口可以写 `OFFLINE_PREVIEW_PORT=8765 node serve-preview.cjs`。
+终端会打印一个只在这台电脑上有效的地址。用这台电脑的浏览器打开它，路径是 `/`。`/preview/daza-g` 是同一份页面。默认端口是 18810。
 
 按 Ctrl+C 停止。这个服务只监听 127.0.0.1，别的机器打不开。

@@ -58,7 +58,21 @@ const ASSETS = new Map([
   ['/candidates/daza-g/daza-workspace.js', ['candidates/daza-g/daza-workspace.js', 'text/javascript; charset=utf-8']],
   ['/candidates/daza-g/daza-preview-boot.js', ['candidates/daza-g/daza-preview-boot.js', 'text/javascript; charset=utf-8']],
   ['/candidates/daza-g/daza-preview.js', ['candidates/daza-g/daza-preview.js', 'text/javascript; charset=utf-8']],
+  ['/candidates/daza-g/daza-supervision.js', ['candidates/daza-g/daza-supervision.js', 'text/javascript; charset=utf-8']],
+  ['/candidates/daza-g/daza-card-brief.js', ['candidates/daza-g/daza-card-brief.js', 'text/javascript; charset=utf-8']],
+  ['/candidates/daza-g/daza-supervision-ui.js', ['candidates/daza-g/daza-supervision-ui.js', 'text/javascript; charset=utf-8']],
+  ['/candidates/daza-g/daza-perf.js', ['candidates/daza-g/daza-perf.js', 'text/javascript; charset=utf-8']],
 ]);
+const DAZA_ENTRY_PATHS = new Set(['/', '/index.html', '/preview/daza-g', '/preview/daza-g/']);
+const DAZA_ENTRY_SCRIPTS = '<script src="/candidates/daza-g/daza-travel-timing.js"></script><script src="/candidates/daza-g/daza-workspace.js"></script><script src="/candidates/daza-g/daza-preview-boot.js"></script><script src="/candidates/daza-g/daza-supervision.js"></script><script src="/candidates/daza-g/daza-perf.js"></script><script src="./live-mode.js"></script><script src="/candidates/daza-g/daza-card-brief.js"></script><script src="/candidates/daza-g/daza-preview.js"></script><script src="/candidates/daza-g/daza-supervision-ui.js"></script>';
+
+function renderDazaEntry(html) {
+  if (!html.includes('<html lang="zh-CN">') || !html.includes('<script src="./live-mode.js"></script>')) return null;
+  return html
+    .replace('<html lang="zh-CN">', '<html lang="zh-CN" data-candidate="daza-g">')
+    .replace('<head>', '<head><base href="/">')
+    .replace('<script src="./live-mode.js"></script>', DAZA_ENTRY_SCRIPTS);
+}
 
 function previewRoot() {
   const beside = path.join(__dirname, 'dist');
@@ -88,14 +102,10 @@ function createOfflinePreviewServer() {
     }
     if (req.method !== 'GET' && req.method !== 'HEAD') return send(405, '{"status":"method_not_allowed"}');
     if (raw.includes('..') || raw.includes('\\') || raw.includes('\0')) return send(404, '{"status":"not_found"}');
-    if (raw === '/preview/daza-g' || raw === '/preview/daza-g/') {
+    if (DAZA_ENTRY_PATHS.has(raw)) {
       try {
-        const html = await fs.readFile(path.join(dist, 'index.html'), 'utf8');
-        if (!html.includes('<html lang="zh-CN">') || !html.includes('<script src="./live-mode.js"></script>')) return send(500, '{"status":"preview_template_mismatch"}');
-        const body = html
-          .replace('<html lang="zh-CN">', '<html lang="zh-CN" data-candidate="daza-g">')
-          .replace('<head>', '<head><base href="/">')
-          .replace('<script src="./live-mode.js"></script>', '<script src="/candidates/daza-g/daza-travel-timing.js"></script><script src="/candidates/daza-g/daza-workspace.js"></script><script src="/candidates/daza-g/daza-preview-boot.js"></script><script src="./live-mode.js"></script><script src="/candidates/daza-g/daza-preview.js"></script>');
+        const body = renderDazaEntry(await fs.readFile(path.join(dist, 'index.html'), 'utf8'));
+        if (!body) return send(500, '{"status":"preview_template_mismatch"}');
         return send(200, body, 'text/html; charset=utf-8');
       } catch { return send(404, '{"status":"not_found"}'); }
     }
@@ -119,6 +129,6 @@ if (require.main === module) {
   const server = createOfflinePreviewServer();
   server.listen(port, '127.0.0.1', () => {
     const actual = server.address().port;
-    process.stdout.write('Offline daza-g preview (this computer only): http://127.0.0.1:' + actual + '/preview/daza-g\n');
+    process.stdout.write('Offline daza-g studio (this computer only): http://127.0.0.1:' + actual + '/\n');
   });
 }

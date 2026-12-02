@@ -75,7 +75,7 @@ test('the colored model is required and a candidate file in the package wins', a
   assert.equal(found.get('candidates/daza-g/daza-g.glb'), path.join(DIST, 'candidates', 'daza-g', 'daza-g.glb'));
 });
 
-test('observe routes keep the official page, serve the candidate, and keep a BYOK key only in memory', async () => {
+test('observe / is the Female_Adult_01 page and a BYOK key stays only in memory', async () => {
   const marker = await fs.mkdtemp(path.join(os.tmpdir(), 'observe-code-'));
   const markerDir = path.join(marker, 'candidates', 'daza-g');
   await fs.mkdir(markerDir, {recursive:true});
@@ -100,10 +100,13 @@ test('observe routes keep the official page, serve the candidate, and keep a BYO
     assert.equal(reads, 0);
     const official = await fetch(base + '/');
     assert.equal(official.status, 200);
-    assert.equal((await official.text()).includes('data-candidate'), false);
+    const officialHtml = await official.text();
+    assert.match(officialHtml, /data-candidate="daza-g"/);
+    assert.match(officialHtml, /daza-supervision\.js/);
     const preview = await fetch(base + '/preview/daza-g');
     const previewHtml = await preview.text();
     assert.equal(preview.status, 200);
+    assert.equal(previewHtml, officialHtml);
     assert.match(previewHtml, /data-candidate="daza-g"/);
     assert.match(previewHtml, /\/candidates\/daza-g\/daza-preview\.js/);
     const script = await fetch(base + '/candidates/daza-g/daza-preview.js');

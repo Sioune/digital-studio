@@ -42,8 +42,8 @@ test('the daza-g preview walks inside one workspace and opens the real studio Q&
  page.on('request',request=>{const path=new URL(request.url()).pathname;if(path.endsWith('.glb')||path.endsWith('/fann-3d.js')||path.endsWith('/daza-3d.js'))models.push(path);});
  await page.goto('http://127.0.0.1:'+port+'/preview/daza-g');
  await page.waitForFunction(()=>document.querySelector('.fann-room')?.dataset.renderer==='3d',null,{timeout:45000});
- assert.match(await page.locator('.daza-preview-badge').innerText(),/独立候选预览（未替换正式 Fann）/);
- assert.equal(await page.locator('.daza-preview-badge a').getAttribute('href'),'/');
+ assert.match(await page.locator('.daza-preview-badge').innerText(),/工作室入口 · Female_Adult_01/);
+ assert.equal(await page.locator('.daza-preview-badge a').count(),0);
  assert.deepEqual(models.filter(path=>path.endsWith('.glb')),['/candidates/daza-g/daza-g.glb']);
  assert.equal(models.includes('/fann-3d.js'),false);
  assert.equal(await page.locator('.fann-room').getAttribute('data-daza-model'),'daza-g');
@@ -223,7 +223,7 @@ test('cloud UI, not the Mac and not real business data: a focused work off page 
  page.on('pageerror',error=>errors.push(error.message));
  page.on('console',message=>{if(message.type()==='error'&&!/status of 503/.test(message.text()))errors.push(message.text());});
  await page.goto('http://127.0.0.1:'+server.address().port+'/preview/daza-g');
- assert.match(await page.locator('.daza-preview-badge').innerText(),/独立候选预览（未替换正式 Fann）/);
+ assert.match(await page.locator('.daza-preview-badge').innerText(),/工作室入口 · Female_Adult_01/);
  const monitor=page.locator('.zone-items[data-stage="production"]');
  await page.waitForFunction(()=>document.querySelector('.zone-items[data-stage="production"] [data-work-id="later-page"]')?.classList.contains('daza-focus-work'),null,{timeout:45000});
  assert.equal(await monitor.locator('[data-work-id="page-a"]').count(),0);
@@ -372,8 +372,8 @@ test('cloud UI, not the Mac and not real business data: a statistics question us
  page.on('pageerror',error=>errors.push(error.message));
  page.on('console',message=>{if(message.type()==='error'&&!/status of 503/.test(message.text()))errors.push(message.text());});
  page.on('request',request=>{if(request.method()==='POST'&&request.url().includes('/api/studio/assistant'))posts.push(request.postDataJSON());});
- await page.goto('http://127.0.0.1:'+server.address().port+'/preview/daza-g');
- await page.waitForFunction(()=>document.querySelector('.fann-room')?.dataset.renderer==='3d'&&document.querySelector('[data-field="current"]')?.dataset.count==='1',null,{timeout:45000});
+ await page.goto('http://127.0.0.1:'+server.address().port+'/');
+ await page.waitForFunction(()=>document.documentElement.dataset.candidate==='daza-g'&&document.querySelector('[data-supervision="daza-g"]')&&document.querySelector('.fann-room')?.dataset.renderer==='3d'&&document.querySelector('.fann-room')?.dataset.dazaModel==='daza-g'&&document.querySelector('[data-field="current"]')?.dataset.count==='1',null,{timeout:45000});
  fail=true;
  await page.locator('.fann-room').click({position:{x:40,y:36}});
  await page.waitForFunction(()=>document.querySelector('.fann-chat')?.hidden===false);

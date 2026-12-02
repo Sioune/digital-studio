@@ -23,6 +23,7 @@ async function openStudio(t) {
   const page = await browser.newPage({ viewport: { width: 1720, height: 1180 } });
   t.after(() => page.close());
   await page.route('**/fann-3d.js', (route) => route.abort());
+  await page.route('**/daza-3d.js', (route) => route.abort());
   await page.goto('http://127.0.0.1:' + server.address().port);
   await page.waitForFunction(() => document.querySelector('.app')?.dataset.sync === 'ready');
   return page;

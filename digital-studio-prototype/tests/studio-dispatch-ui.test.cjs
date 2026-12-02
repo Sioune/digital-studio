@@ -39,6 +39,13 @@ function snapshot(over = {}) {
   };
 }
 
+async function leaveWorkspace(page) {
+  if (await page.locator('.studio-board.open').count()) {
+    await page.locator('#sb-close').click();
+    await page.waitForFunction(() => !document.querySelector('.studio-board')?.classList.contains('open'));
+  }
+}
+
 async function boot(t, provider) {
   const server = createStudioServer({
     getSnapshot: () => ({ version: 1, status: 'ok', works: [], observed_at: NOW }),
@@ -50,8 +57,10 @@ async function boot(t, provider) {
   const page = await browser.newPage({ viewport: { width: 1500, height: 1000 } });
   t.after(() => page.close());
   await page.route('**/fann-3d.js', (r) => r.abort());
+  await page.route('**/daza-3d.js', (r) => r.abort());
   await page.goto(base);
   await page.waitForFunction(() => document.querySelector('.app')?.dataset.sync === 'ready');
+  await leaveWorkspace(page);
   return { page, base };
 }
 
@@ -163,6 +172,7 @@ test('an old backend without the dispatch routes opens the room with an explicit
   await page.route('**/api/studio/dispatch**', (route) => route.fulfill({ status: 404, contentType: 'application/json', body: '{"status":"not_found"}' }));
   await page.reload();
   await page.waitForFunction(() => document.querySelector('.app')?.dataset.sync === 'ready');
+  await leaveWorkspace(page);
   await page.waitForTimeout(500);
   const tag = page.locator('.tag[data-station="dispatch"]');
   assert.equal(await tag.getAttribute('data-source-state'), 'not_connected');

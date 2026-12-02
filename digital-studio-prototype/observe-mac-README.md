@@ -12,7 +12,7 @@
 
 `/Users/siounex/Downloads/digital-studio-preview-20261124/daza-g-offline-preview`
 
-端口 `18810`。正式入口 `/` 和正式 Fann 文件保持原样。预览地址是 `/preview/daza-g`。
+端口 `18810`。观察服务的 `/` 就是 Female_Adult_01 工作室，`/preview/daza-g` 是同一份页面。磁盘上的 `dist/index.html` 仍是模板，正式 `fann-3d.glb` 文件还在，但 `/` 不再加载它。
 
 ## 不需要第二份完整 dist
 
@@ -53,7 +53,9 @@ export STUDIO_BYOK_KEY
 
 浏览器打开：
 
-`http://127.0.0.1:18820/preview/daza-g`
+`http://127.0.0.1:18820/`
+
+`/preview/daza-g` 打开同一份页面。`#model-settings` 挂在 `/` 上。
 
 数据模式下拉保持 `真实只读`。`模拟演示` 会标明 `模拟演示 · 非真实数据`。
 

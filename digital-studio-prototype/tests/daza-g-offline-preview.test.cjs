@@ -25,7 +25,11 @@ test('the offline preview serves daza-g and refuses live data APIs', async () =>
     const official = await fetch(base + '/');
     const home = await official.text();
     assert.equal(official.status, 200);
-    assert.equal(home.includes('data-candidate'), false);
+    assert.equal(home, html);
+    assert.match(home, /data-candidate="daza-g"/);
+    assert.match(home, /daza-supervision\.js/);
+    const supervision = await fetch(base + '/candidates/daza-g/daza-supervision.js');
+    assert.equal(supervision.status, 200);
 
     const model = await fetch(base + '/candidates/daza-g/daza-g.glb');
     const bytes = Buffer.from(await model.arrayBuffer());

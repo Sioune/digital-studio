@@ -66,6 +66,16 @@ const ASSETS = new Map([
   ['/candidates/daza-g/daza-perf.js', ['candidates/daza-g/daza-perf.js', 'text/javascript; charset=utf-8']],
 ]);
 const DEFAULT_DIST = path.join(__dirname, 'dist');
+const DAZA_ENTRY_PATHS = new Set(['/', '/index.html', '/preview/daza-g', '/preview/daza-g/']);
+const DAZA_ENTRY_SCRIPTS = '<script src="/candidates/daza-g/daza-travel-timing.js"></script><script src="/candidates/daza-g/daza-workspace.js"></script><script src="/candidates/daza-g/daza-preview-boot.js"></script><script src="/candidates/daza-g/daza-supervision.js"></script><script src="/candidates/daza-g/daza-perf.js"></script><script src="./live-mode.js"></script><script src="/candidates/daza-g/daza-card-brief.js"></script><script src="/candidates/daza-g/daza-preview.js"></script><script src="/candidates/daza-g/daza-supervision-ui.js"></script>';
+
+function renderDazaEntry(html) {
+  if (!html.includes('<html lang="zh-CN">') || !html.includes('<script src="./live-mode.js"></script>')) return null;
+  return html
+    .replace('<html lang="zh-CN">', '<html lang="zh-CN" data-candidate="daza-g">')
+    .replace('<head>', '<head><base href="/">')
+    .replace('<script src="./live-mode.js"></script>', DAZA_ENTRY_SCRIPTS);
+}
 // The local snapshot combines many bounded upstream pages and independent
 // topic/production feeds. Its budget must exceed a single upstream page.
 const MAX_RESPONSE = 16 * 1024 * 1024;
@@ -105,7 +115,7 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
     // Limit that exception to the entry document; APIs and assets still
     // reject cross-site reads, and Host/Origin checks always apply.
     const entryNavigation = (req.method === 'GET' || req.method === 'HEAD') &&
-      (raw === '/' || raw === '/index.html') &&
+      DAZA_ENTRY_PATHS.has(raw) &&
       req.headers['sec-fetch-mode'] === 'navigate' && req.headers['sec-fetch-dest'] === 'document';
     if (req.headers.host !== host || (req.headers.origin && req.headers.origin !== `http://${host}`) || (req.headers['sec-fetch-site'] === 'cross-site' && !entryNavigation)) {
       return send(403, '{"status":"forbidden"}');
@@ -215,15 +225,12 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
         try{onDispatchTrace?.({request_id:requestId,outcome,elapsed_ms:Date.now()-started})}catch{}
       }
     }
-    // Independent daza-g candidate. The official document at / is not rewritten.
-    if(raw==='/preview/daza-g'||raw==='/preview/daza-g/'){
+    // `/` is the Female_Adult_01 studio. `/preview/daza-g` is the same document.
+    // dist/index.html stays the template and is rewritten only in this response.
+    if((req.method==='GET'||req.method==='HEAD')&&DAZA_ENTRY_PATHS.has(raw)){
       try{
-        const html=(await readStatic('index.html')).toString('utf8');
-        if(!html.includes('<html lang="zh-CN">')||!html.includes('<script src="./live-mode.js"></script>'))return send(500,'{"status":"preview_template_mismatch"}');
-        const body=html
-          .replace('<html lang="zh-CN">','<html lang="zh-CN" data-candidate="daza-g">')
-          .replace('<head>','<head><base href="/">')
-          .replace('<script src="./live-mode.js"></script>','<script src="/candidates/daza-g/daza-travel-timing.js"></script><script src="/candidates/daza-g/daza-workspace.js"></script><script src="/candidates/daza-g/daza-preview-boot.js"></script><script src="/candidates/daza-g/daza-supervision.js"></script><script src="/candidates/daza-g/daza-perf.js"></script><script src="./live-mode.js"></script><script src="/candidates/daza-g/daza-card-brief.js"></script><script src="/candidates/daza-g/daza-preview.js"></script><script src="/candidates/daza-g/daza-supervision-ui.js"></script>');
+        const body=renderDazaEntry((await readStatic('index.html')).toString('utf8'));
+        if(!body)return send(500,'{"status":"preview_template_mismatch"}');
         return send(200,body,'text/html; charset=utf-8');
       }catch{return send(404,'{"status":"not_found"}')}
     }
@@ -260,4 +267,4 @@ if (require.main === module) {
   delete process.env.STUDIO_READ_TOKEN;
   createStudioServer({getSnapshot:reader}).listen(port, '127.0.0.1', () => console.log(`Studio listening on http://127.0.0.1:${port}`));
 }
-module.exports = { createStudioServer, staticAssets: ASSETS, DEFAULT_DIST };
+module.exports = { createStudioServer, staticAssets: ASSETS, DEFAULT_DIST, renderDazaEntry, DAZA_ENTRY_PATHS };

@@ -32,13 +32,15 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
 
  const badge=document.createElement('div');
  badge.className='daza-preview-badge';
- badge.innerHTML='<strong>独立候选预览（未替换正式 Fann）</strong><a href="/">返回正式工作室</a>';
+ const badgeLabel=document.createElement('strong');
+ badgeLabel.textContent='工作室入口 · Female_Adult_01';
+ badge.append(badgeLabel);
  document.body.append(badge);
 
  const bar=document.createElement('div');
  bar.className='daza-preview-bar';
  bar.setAttribute('role','toolbar');
- bar.setAttribute('aria-label','打杂G 候选预览');
+ bar.setAttribute('aria-label','打杂G 动作与机位');
  const actions=[
   ['idle','待机','站在工作区内'],
   ['walk','工作区行走','只在怎么用好 AI 工作区里走'],

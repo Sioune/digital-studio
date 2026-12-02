@@ -159,7 +159,8 @@ async function main() {
   const server = createObserveServer(plan.serverOptions);
   server.listen(plan.port, '127.0.0.1', () => {
     console.log('Observe listening on http://127.0.0.1:' + plan.port);
-    console.log('Preview http://127.0.0.1:' + plan.port + '/preview/daza-g');
+    console.log('Studio http://127.0.0.1:' + plan.port + '/');
+    console.log('Alias http://127.0.0.1:' + plan.port + '/preview/daza-g');
     console.log('Topic reader: configured');
     console.log('Dispatch reader: ' + (plan.dispatchConfigured ? 'configured' : 'not_configured'));
     console.log('BYOK: ' + (plan.byokConfigured ? 'session key present, memory only' : 'session key absent'));

@@ -194,7 +194,7 @@ test('workspace clamp keeps out-of-bounds targets, edges, resize, and talk trans
  assert.equal(floor.bottom,20+500*workspace.ROOM_FLOOR.maxY);
 });
 
-test('the preview route is independent and the official Fann entry is unchanged',async()=>{
+test('official / serves Female_Adult_01 and /preview/daza-g is the same document',async()=>{
  const fannSource=fs.readFileSync(path.join(root,'dist/fann-3d.js'),'utf8');
  const fannMotion=fs.readFileSync(path.join(root,'dist/fann-motion-controller.js'),'utf8');
  const fannTravel=fs.readFileSync(path.join(root,'dist/fann-travel-timing.js'),'utf8');
@@ -211,14 +211,21 @@ test('the preview route is independent and the official Fann entry is unchanged'
   const official=await request('/');
   assert.equal(official.status,200);
   const html=official.bytes.toString('utf8');
-  assert.equal(html.includes('data-candidate'),false);
-  assert.equal(html.includes('daza-g'),false);
-  assert.match(html,/src="\.\/fann-travel-timing\.js"/);
-  assert.match(html,/src="\.\/live-mode\.js"/);
+  const stored=fs.readFileSync(path.join(root,'dist/index.html'),'utf8');
+  assert.equal(stored.includes('data-candidate'),false);
+  assert.equal(stored.includes('daza-supervision'),false);
+  assert.match(html,/data-candidate="daza-g"/);
+  assert.match(html,/src="\/candidates\/daza-g\/daza-supervision\.js"/);
+  assert.doesNotMatch(html,/src="[^"]*daza-3d\.js"/);
+  assert.doesNotMatch(html,/src="[^"]*fann-3d\.js"/);
+  assert.doesNotMatch(html,/fann-3d\.glb/);
+  const index=await request('/index.html');
+  assert.equal(index.bytes.toString('utf8'),html);
   const preview=await request('/preview/daza-g');
   assert.equal(preview.status,200);
   assert.match(preview.headers['content-type'],/^text\/html/);
   const page=preview.bytes.toString('utf8');
+  assert.equal(page,html);
   assert.match(page,/data-candidate="daza-g"/);
   assert.match(page,/<base href="\/">/);
   assert.match(page,/src="\/candidates\/daza-g\/daza-preview\.js"/);
@@ -242,7 +249,9 @@ test('the preview route is independent and the official Fann entry is unchanged'
   const previewScript=await request('/candidates/daza-g/daza-preview.js');
   assert.equal(previewScript.status,200);
   const previewSource=previewScript.bytes.toString('utf8');
-  assert.match(previewSource,/独立候选预览（未替换正式 Fann）/);
+  assert.match(previewSource,/工作室入口 · Female_Adult_01/);
+  assert.doesNotMatch(previewSource,/未替换正式 Fann/);
+  assert.doesNotMatch(previewSource,/返回正式工作室/);
   assert.match(previewSource,/\/candidates\/daza-g\/daza-avatar\.png/);
   const avatar=await request('/candidates/daza-g/daza-avatar.png');
   assert.equal(avatar.status,200);
