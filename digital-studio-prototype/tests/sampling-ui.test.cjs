@@ -1,4 +1,6 @@
 'use strict';
+require('./helpers/auto-panorama.cjs');
+const listenBrowser=require('./helpers/listen-browser.cjs');
 
 // Verify the local UI with explicit synthetic source facts. These tests never
 // call the live source or change actual collection/publication work.
@@ -22,7 +24,7 @@ function work(id,title,extra={}){
 function snapshot(works){return {version:1,status:'ok',observed_at:stamp(),works}}
 before(async()=>{
  server=createStudioServer({getSnapshot:()=>provider()});
- await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+ await listenBrowser(server);
  base='http://127.0.0.1:'+server.address().port;
  browser=await chromium.launch({headless:true});
 });

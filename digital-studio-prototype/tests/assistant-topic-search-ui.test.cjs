@@ -1,4 +1,5 @@
 'use strict';
+require('./helpers/auto-panorama.cjs');
 const {test}=require('node:test'),assert=require('node:assert/strict'),{chromium}=require('playwright'),{createStudioServer}=require('../studio-server.cjs'),listenBrowser=require('./helpers/listen-browser.cjs');
 test('Fann takes the complete keyword-status scope into the graphical screen, rereads changes and retains that scope for follow-up',async t=>{
  const stamp=new Date().toISOString(),data={version:1,status:'ok',observed_at:stamp,works:[],production_status:'ok',production_observed_at:stamp,production:[],topics_status:'ok',topics_observed_at:stamp,topics:Array.from({length:80},(_,i)=>({id:'t-'+i,title:(i<50?'OpenAI':'其它')+' 选题 '+i,collected_at:new Date(Date.now()-i*10000).toISOString(),topic_status:'pending',production_jobs_status:'known',production_jobs:i%5===0?[{topic_id:'t-'+i,job_id:'j-'+i,workspace_section:'completed'}]:[]}))};let reads=0,models=0,seen;

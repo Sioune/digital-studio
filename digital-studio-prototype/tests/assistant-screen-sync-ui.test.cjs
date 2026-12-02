@@ -1,4 +1,6 @@
 'use strict';
+const enterPanorama=require('./helpers/enter-panorama.cjs');
+const listenBrowser=require('./helpers/listen-browser.cjs');
 const {test,before,after}=require('node:test'),assert=require('node:assert/strict');
 const {chromium}=require('playwright'),{createStudioServer}=require('../studio-server.cjs');
 let server,browser,base,data,complete,reads;
@@ -9,10 +11,10 @@ function snapshot(label='口播稿已批准',title='同一条制作任务'){
 function deferred(){let resolve;const promise=new Promise(r=>resolve=r);return {promise,resolve};}
 before(async()=>{
  const provider=()=>{reads++;if(data instanceof Error)throw data;return data;};provider.askAssistant=input=>complete(input);
- server=createStudioServer({getSnapshot:provider});await new Promise(r=>server.listen(0,'127.0.0.1',r));base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch({headless:true});
+ server=createStudioServer({getSnapshot:provider});await listenBrowser(server);base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch({headless:true});
 });
 after(async()=>{await browser?.close();if(server)await new Promise(r=>server.close(r));});
-async function ready(page){await page.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');}
+async function ready(page){await page.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');await enterPanorama(page);}
 async function pageFor(t,setup){
  data=snapshot();reads=0;complete=async()=>({answer:'这条正在等你审核。',refs:[{key:'work:job-sync',stage:'production'}]});
  const page=await browser.newPage({viewport:{width:1500,height:1000}});t.after(()=>page.close());await page.route('**/fann-3d.js',r=>r.abort());if(setup)await setup(page);

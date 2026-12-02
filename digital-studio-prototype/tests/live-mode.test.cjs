@@ -1,4 +1,6 @@
 'use strict';
+require('./helpers/auto-panorama.cjs');
+const listenBrowser=require('./helpers/listen-browser.cjs');
 
 // Exercise the actual browser UI against synthetic local snapshots. No live
 // upstream, credentials, publication, or changes to the user's work are used.
@@ -29,7 +31,7 @@ function snapshot(){
 }
 before(async()=>{
  server=createStudioServer({getSnapshot:()=>provider()});
- await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+ await listenBrowser(server);
  base='http://127.0.0.1:'+server.address().port;
  browser=await chromium.launch({headless:true});
 });

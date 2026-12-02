@@ -1,4 +1,5 @@
 'use strict';
+const listenBrowser=require('./helpers/listen-browser.cjs');
 const { test, before, after } = require('node:test');
 const assert = require('node:assert/strict');
 const { chromium } = require('playwright');
@@ -18,7 +19,7 @@ async function openStudio(t) {
       works: [], topics_status: 'ok', topics: [], production_status: 'ok', production: [],
     }),
   });
-  await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
+  await listenBrowser(server);
   t.after(async () => { await new Promise((resolve) => server.close(resolve)); });
   const page = await browser.newPage({ viewport: { width: 1720, height: 1180 } });
   t.after(() => page.close());

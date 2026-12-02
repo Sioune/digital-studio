@@ -1,4 +1,6 @@
 'use strict';
+require('./helpers/auto-panorama.cjs');
+const listenBrowser=require('./helpers/listen-browser.cjs');
 const {test,before,after}=require('node:test');
 const assert=require('node:assert/strict');
 const {chromium}=require('playwright');
@@ -10,7 +12,7 @@ function snapshot(label='口播稿已批准'){
  const w={id:'job-meta',title:'Meta Muse 最新制作任务',updated_at:now,stages:Object.fromEntries(ids.map(id=>[id,{state:id==='production'?'waiting':'unknown',active:id==='production',updated_at:now}])),publish:{platforms:[]},analysis:{status:'unknown',records:[]}};
  return {version:1,status:'ok',observed_at:now,works:[w],topics_status:'ok',topics_observed_at:now,topics:[],production_status:'ok',production_observed_at:now,production:[{...w,production_workspace:{section:'in_progress',sections:['in_progress'],label,updated_at:now},stage_urls:{production:'https://topicv.replit.app/production?job=job-meta'}}]};
 }
-before(async()=>{server=createStudioServer({getSnapshot:()=>provider()});await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch({headless:true})});
+before(async()=>{server=createStudioServer({getSnapshot:()=>provider()});await listenBrowser(server);base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch({headless:true})});
 after(async()=>{await browser?.close();if(server)await new Promise(resolve=>server.close(resolve))});
 async function pageFor(t,get){provider=get;const page=await browser.newPage({viewport:{width:1500,height:1000}});t.after(()=>page.close());await page.goto(base);await page.waitForFunction(()=>document.querySelector('#demo-summary')?.textContent.includes('当前制作 1 条'));await page.locator('.fann-mini').click();return page}
 async function ask(page,q){await page.getByLabel('输入工作或进度问题').fill(q);await page.locator('.fann-chat-form button').click()}

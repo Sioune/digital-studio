@@ -1,4 +1,6 @@
 'use strict';
+require('./helpers/auto-panorama.cjs');
+const listenBrowser=require('./helpers/listen-browser.cjs');
 // All warning scenarios below are synthetic and use local providers only.
 const {test,before,after}=require('node:test');
 const assert=require('node:assert/strict');
@@ -12,7 +14,7 @@ function publication(activity){const now=stamp();return {id:'pub-warning',title:
 function production(id='production-warning'){
  const now=stamp(),prior=new Date(Date.now()-1000).toISOString();return {id,title:'合成测试：主标签不变，独立当前错误亮红',updated_at:now,stage_urls:{production:'https://topicv.replit.app/production?job='+id},stages:{production:{state:'waiting',active:true,updated_at:prior}},production_workspace:{section:'in_progress',sections:['in_progress'],label:'口播稿已批准',updated_at:prior},production_detail:{kind:'production_facts',work_id:id,observed_at:now,revision:1,preview:{status:'known',stage:'voice_review',projection_state:'projected',owner_decision:'approve',decided_at:prior},packaging:{status:'known',state:'approved',owner_decision:'approve',version_relation:'current_package',missing_kinds_status:'known',missing_kinds:[],decided_at:prior},deliverables:{status:'known',items:[]}}};
 }
-before(async()=>{server=createStudioServer({getSnapshot:()=>provider()});await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch({headless:true})});
+before(async()=>{server=createStudioServer({getSnapshot:()=>provider()});await listenBrowser(server);base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch({headless:true})});
 after(async()=>{await browser?.close();if(server)await new Promise(resolve=>server.close(resolve))});
 async function pageFor(t,data){provider=()=>data;const page=await browser.newPage({viewport:{width:1500,height:1000}});t.after(()=>page.close());await page.goto(base);await page.waitForFunction(()=>{const s=document.querySelector('#demo-summary')?.textContent||'';return s.includes('作品')&&!s.includes('正在读取')&&!s.includes('正在连接')});await page.locator('.app').evaluate(e=>e.classList.add('paused'));return page}
 async function openZone(page,stage){await page.locator('.screen-hit[data-stage="'+stage+'"]').click();await page.locator('.studio-board.open .zone-viewport').waitFor();await page.waitForFunction(()=>{const s=document.querySelector('#demo-summary')?.textContent||'';return s.includes('作品')&&!s.includes('正在读取')&&!s.includes('正在连接')})}

@@ -1,4 +1,5 @@
 'use strict';
+const enterPanorama=require('./helpers/enter-panorama.cjs');
 const {test,before,after}=require('node:test'),assert=require('node:assert/strict'),{chromium}=require('playwright');
 const {createStudioServer}=require('../studio-server.cjs'),listen=require('./helpers/listen-browser.cjs');
 let browser,server,base,data;
@@ -12,7 +13,7 @@ after(async()=>{await browser?.close();if(server)await new Promise(r=>server.clo
 const room=p=>p.locator('.zone-items[data-stage=production]');
 const roomIds=p=>room(p).locator('[data-work-id]').evaluateAll(ns=>ns.map(n=>n.dataset.workId));
 const miniIds=p=>p.locator('#screen-production .mini-content [data-work-id]').evaluateAll(ns=>ns.map(n=>n.dataset.workId));
-async function ready(p){await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready')}
+async function ready(p){await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');await enterPanorama(p)}
 async function pageFor(t){data=fixture();const p=await browser.newPage({viewport:{width:1500,height:1000}});t.after(()=>p.close());await p.route('**/fann-3d.js',r=>r.abort());await p.goto(base);await ready(p);await p.locator('.app').evaluate(n=>n.classList.add('paused'));await p.locator('.screen-hit[data-stage=production]').click();await ready(p);return p}
 async function step(p,direction=1){const monitor=room(p).locator('..');await monitor.focus();await p.keyboard.press(direction>0?'ArrowDown':'ArrowUp')}
 async function refresh(p){await p.getByRole('button',{name:'刷新数据',exact:true}).evaluate(b=>b.click());await ready(p)}

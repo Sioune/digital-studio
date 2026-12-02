@@ -1,10 +1,11 @@
 'use strict';
+const enterPanorama=require('./helpers/enter-panorama.cjs');
 const {test,before,after}=require('node:test'),assert=require('node:assert/strict'),{chromium}=require('playwright'),{createStudioServer}=require('../studio-server.cjs'),listen=require('./helpers/listen-browser.cjs');
 let server,browser,base,data,reads,asks;
 function fixture(){const at=new Date().toISOString(),job=(id,title)=>({id,title,updated_at:at,production_workspace:{section:'completed',sections:['completed'],label:'交付完成',updated_at:at},stages:{production:{state:'done',active:false,updated_at:at},archive:{state:'done',active:false,updated_at:at},publish:{state:'waiting',active:true,updated_at:at}},stage_urls:{production:'https://topicv.replit.app/production?job='+id,archive:'https://topicv.replit.app/warehouse?job='+id,publish:'https://topicv.replit.app/publishing?job='+id}}),rows=Array.from({length:40},(_,i)=>job('work-'+i,'Meta 制作视频 '+i));return {version:1,status:'ok',observed_at:at,works:rows.map(w=>({...w,title:'平台旧名称 '+w.id})),production_status:'ok',production_observed_at:at,production:rows,topics_status:'ok',topics_observed_at:at,topics:[{id:'origin',title:'关联选题原名',topic_status:'pending',production_jobs_status:'known',production_jobs:[{topic_id:'origin',job_id:'work-0',workspace_section:'completed'}]},{id:'unlinked',title:'Meta 制作视频 0',topic_status:'pending',production_jobs_status:'known',production_jobs:[]}]}}
 before(async()=>{const provider=()=>{reads++;return data};provider.askAssistant=async()=>{asks++;throw Error('search must not call model')};server=createStudioServer({getSnapshot:provider});await listen(server);base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch()});
 after(async()=>{await browser?.close();if(server)await new Promise(r=>server.close(r))});
-async function ready(p){await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready')}
+async function ready(p){await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');await enterPanorama(p)}
 async function pageFor(t,setup){data=fixture();reads=0;asks=0;const p=await browser.newPage({viewport:{width:1460,height:980}}),errors=[];p.on('pageerror',e=>errors.push(e.message));t.after(async()=>{await p.close();assert.deepEqual(errors,[])});await p.route('**/fann-3d.js',r=>r.abort());if(setup)await setup(p);await p.goto(base);await ready(p);return p}
 const input=p=>p.getByRole('searchbox',{name:'查找整个工作区的选题或作品'});
 const keys=p=>p.locator('.studio-search-result').evaluateAll(ns=>ns.map(n=>n.dataset.searchKey));

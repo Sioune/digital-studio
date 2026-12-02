@@ -1,4 +1,5 @@
 'use strict';
+const enterPanorama=require('./helpers/enter-panorama.cjs');
 const {test,before,after}=require('node:test'),assert=require('node:assert/strict'),{chromium}=require('playwright'),{createStudioServer}=require('../studio-server.cjs');
 const listenBrowser=require('./helpers/listen-browser.cjs');
 let data,browser,server,base,seen;
@@ -12,7 +13,7 @@ function fixture(){
 }
 before(async()=>{const provider=()=>data;provider.askAssistant=async input=>{seen=input;return {answer:'已按当前工作屏范围查询。',refs:[]}};server=createStudioServer({getSnapshot:provider});await listenBrowser(server);base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch()});
 after(async()=>{await browser.close();await new Promise(r=>server.close(r))});
-async function ready(p){await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready')}
+async function ready(p){await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');await enterPanorama(p)}
 async function page(t,stage){data=fixture();seen=null;const p=await browser.newPage({viewport:{width:1500,height:1000}});t.after(()=>p.close());await p.route('**/fann-3d.js',r=>r.abort());await p.goto(base);await ready(p);await p.locator('.screen-hit[data-stage='+stage+']').click();await ready(p);await p.locator('.zone-plaque[data-stage='+stage+']').click();await ready(p);return p}
 const tag=(p,key)=>p.locator('.focus-status-filters [data-status-filter='+key+']');
 const ids=p=>p.locator('.focus-grid .picture-item').evaluateAll(nodes=>nodes.map(n=>n.dataset.workId).sort());

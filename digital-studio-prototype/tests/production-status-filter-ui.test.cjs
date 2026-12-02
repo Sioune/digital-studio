@@ -1,4 +1,6 @@
 'use strict';
+const enterPanorama=require('./helpers/enter-panorama.cjs');
+const listenBrowser=require('./helpers/listen-browser.cjs');
 const {test,before,after}=require('node:test'),assert=require('node:assert/strict'),{chromium}=require('playwright'),{createStudioServer}=require('../studio-server.cjs');
 let server,browser,base,data,complete;
 function job(id,label,review='not_applicable',section='in_progress'){
@@ -8,9 +10,9 @@ function fixture(){
  const now=new Date().toISOString(),dual=job('dual','成片包装待本人审核','awaiting_owner_review');dual.production_detail={kind:'production_facts',work_id:'dual',observed_at:dual.production_workspace.updated_at,revision:1,packaging:{status:'known',state:'rejected',owner_decision:'reject',version_relation:'current_package',missing_kinds_status:'known',missing_kinds:[]}};
  return {version:1,status:'ok',observed_at:now,works:[],topics_status:'ok',topics_observed_at:now,topics:[],production_status:'ok',production_observed_at:now,production:[job('owner','成片包装待本人审核','awaiting_owner_review'),job('rework','包装已打回，待重交','revision_requested'),job('blocked','制作失败'),job('running','正在制作'),job('waiting','等待执行器'),job('unknown','新站未映射的标签'),dual,job('done','交付完成','not_applicable','completed'),job('published','已发布','not_applicable','published')]};
 }
-before(async()=>{const provider=()=>data;provider.askAssistant=(input,options)=>complete(input,options);server=createStudioServer({getSnapshot:provider});await new Promise(r=>server.listen(0,'127.0.0.1',r));base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch();});
+before(async()=>{const provider=()=>data;provider.askAssistant=(input,options)=>complete(input,options);server=createStudioServer({getSnapshot:provider});await listenBrowser(server);base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch();});
 after(async()=>{await browser?.close();if(server)await new Promise(r=>server.close(r));});
-async function ready(p){await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');}
+async function ready(p){await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');await enterPanorama(p);}
 async function pageFor(t){data=fixture();complete=async()=>({answer:'已按当前状态筛选查询。',refs:[]});const p=await browser.newPage({viewport:{width:1500,height:1000}});t.after(()=>p.close());await p.route('**/fann-3d.js',r=>r.abort());await p.goto(base);await ready(p);await p.locator('.app').evaluate(e=>e.classList.add('paused'));await p.locator('.screen-hit[data-stage="production"]').click();await ready(p);await p.locator('.zone-plaque[data-stage="production"]').click();await ready(p);return p;}
 const tag=(p,key)=>p.locator('.focus-status-filters [data-status-filter="'+key+'"]');
 const ids=p=>p.locator('.focus-grid .picture-item').evaluateAll(nodes=>nodes.map(n=>n.dataset.workId).sort());

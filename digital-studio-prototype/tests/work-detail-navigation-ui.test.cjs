@@ -1,11 +1,12 @@
 'use strict';
+const enterPanorama=require('./helpers/enter-panorama.cjs');
 const {test,before,after}=require('node:test'),assert=require('node:assert/strict'),{chromium}=require('playwright'),{createStudioServer}=require('../studio-server.cjs'),listen=require('./helpers/listen-browser.cjs');
 let server,browser,base,data,reads;
 function work(i){const at=new Date(Date.now()-i*1000).toISOString();return {id:'work-'+i,title:'Meta 导航测试 '+i,updated_at:at,stages:{production:{state:'done',active:false,updated_at:at},archive:{state:'done',active:false,updated_at:at},analysis:{state:'done',active:false,updated_at:at}},production_workspace:{section:'completed',sections:['completed'],label:'交付完成，待发布',updated_at:at}}}
 function fixture(){const at=new Date().toISOString(),rows=Array.from({length:40},(_,i)=>work(i));return {version:1,status:'ok',observed_at:at,production_status:'ok',production_observed_at:at,production:rows,topics_status:'ok',topics_observed_at:at,topics:[],works:rows.map(w=>({...w}))}}
 before(async()=>{server=createStudioServer({getSnapshot:()=>{reads++;return data}});await listen(server);base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch()});
 after(async()=>{await browser?.close();if(server)await new Promise(r=>server.close(r))});
-async function ready(p){await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready')}
+async function ready(p){await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');await enterPanorama(p)}
 async function pageFor(t,stage='production'){data=fixture();reads=0;const p=await browser.newPage({viewport:{width:1350,height:750}});t.after(()=>p.close());await p.route('**/fann-3d.js',r=>r.abort());await p.goto(base);await ready(p);await p.locator('.app').evaluate(n=>n.classList.add('paused'));await p.locator('.screen-hit[data-stage='+stage+']').click();await ready(p);await p.locator('.zone-plaque[data-stage='+stage+']').click();await ready(p);return p}
 async function openDeepCard(p,stage='production'){
  await p.getByRole('searchbox',{name:'查找当前工作屏作品'}).fill('Meta');await p.getByRole('button',{name:'加载更多',exact:true}).click();

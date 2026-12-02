@@ -1,4 +1,6 @@
 'use strict';
+require('./helpers/auto-panorama.cjs');
+const listenBrowser=require('./helpers/listen-browser.cjs');
 const {test,before,after}=require('node:test');
 const assert=require('node:assert/strict');
 const {chromium}=require('playwright');
@@ -10,7 +12,7 @@ function job(id,section='in_progress'){
  return {id,title:'制作任务 '+id+'：需要清楚观察预览本人决定、正式成片产物及包装终审的长标题',updated_at:now,stage_urls:{production:'https://topicv.replit.app/production?job='+id},stages:{production:{state:'waiting',active:section==='in_progress',updated_at:now}},production_workspace:{section,sections:[section],label:section==='in_progress'?'口播稿已批准':'交付完成，待发布',updated_at:before},production_detail:{kind:'production_facts',work_id:id,observed_at:now,revision:1,preview:{status:'known',stage:'voice_review',projection_state:'projected',owner_decision:'approve',decided_at:before},deliverables:{status:'known',items:[{kind:'video_draft',state:'verified',bound_revision:1}]},packaging:{status:'known',state:'approved',owner_decision:'approve',decided_at:before,version_relation:'unknown',missing_kinds_status:'known',missing_kinds:[]}}};
 }
 function snapshot(production){const now=stamp();return {version:1,status:'ok',observed_at:now,works:[],topics_status:'ok',topics_observed_at:now,topics:[],production_status:'ok',production_observed_at:now,production_total:production.length,production}}
-before(async()=>{server=createStudioServer({getSnapshot:()=>provider()});await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch({headless:true})});
+before(async()=>{server=createStudioServer({getSnapshot:()=>provider()});await listenBrowser(server);base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch({headless:true})});
 after(async()=>{await browser?.close();if(server)await new Promise(resolve=>server.close(resolve))});
 async function idle(page){await page.waitForFunction(()=>{const s=document.querySelector('#demo-summary')?.textContent||'';return s.includes('作品')&&!s.includes('正在读取')&&!s.includes('正在连接')})}
 async function pageFor(t,getSnapshot){provider=getSnapshot;const page=await browser.newPage({viewport:{width:1500,height:1000}});t.after(()=>page.close());await page.goto(base);await idle(page);await page.locator('.app').evaluate(e=>e.classList.add('paused'));return page}

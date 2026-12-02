@@ -1,4 +1,6 @@
 'use strict';
+require('./helpers/auto-panorama.cjs');
+const listenBrowser=require('./helpers/listen-browser.cjs');
 
 // Panorama/room correspondence, using a synthetic local provider only.
 const {test,before,after}=require('node:test');
@@ -15,7 +17,7 @@ function work(id,title,stage,extra={}){
 function snapshot(works,production=[]){const now=stamp();return {version:1,status:'ok',observed_at:now,works,topics_status:'ok',topics_observed_at:now,topics:[],topics_total:0,production_status:'ok',production_observed_at:now,production,production_total:production.length}}
 const nodes=[{node:'source',label:'来源核验',state:'done',raw_status:'approved'},{node:'script',label:'口播稿',state:'done',raw_status:'approved'},{node:'video',label:'视频',state:'not_started'},{node:'delivery',label:'交付',state:'waiting'}];
 function productionWork(id,extra={}){const w=work(id,'制作作品 '+id,'production',extra);w.stages.production={...phase('waiting',true),nodes:nodes.map(n=>({...n}))};w.production_workspace={section:'in_progress',sections:['in_progress'],label:'口播稿已批准',status:'approved',updated_at:stamp()};return w}
-before(async()=>{server=createStudioServer({getSnapshot:()=>provider()});await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch({headless:true})});
+before(async()=>{server=createStudioServer({getSnapshot:()=>provider()});await listenBrowser(server);base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch({headless:true})});
 after(async()=>{await browser?.close();if(server)await new Promise(resolve=>server.close(resolve))});
 async function ready(page){await page.waitForFunction(()=>{const s=document.querySelector('#demo-summary')?.textContent||'';return s.includes('作品')&&!s.includes('正在读取')&&!s.includes('正在连接')})}
 async function pageFor(t,getSnapshot,setup){provider=getSnapshot;const page=await browser.newPage({viewport:{width:1500,height:1000}});t.after(()=>page.close());if(setup)await setup(page);await page.goto(base);await ready(page);await page.locator('.app').evaluate(e=>e.classList.add('paused'));return page}

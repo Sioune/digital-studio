@@ -1,10 +1,12 @@
 'use strict';
+const enterPanorama=require('./helpers/enter-panorama.cjs');
+const listenBrowser=require('./helpers/listen-browser.cjs');
 const {test,before,after}=require('node:test'),assert=require('node:assert/strict'),{chromium}=require('playwright'),{createStudioServer}=require('../studio-server.cjs');
 let data,seen,browser,server,base,epoch;
 function fixture(n=0,label='等待执行器'){const stamp=new Date(epoch+n*1000).toISOString(),work={id:'one',title:'读取变化演示作品',updated_at:stamp,production_workspace:{sections:['in_progress'],section:'in_progress',label,updated_at:stamp},stages:{production:{state:'waiting',active:true,updated_at:stamp}},stage_urls:{production:'https://topicv.replit.app/production?job=one'}};return {version:1,status:'ok',observed_at:stamp,works:[],topics_status:'ok',topics_observed_at:stamp,topics:[],production_status:'ok',production_observed_at:stamp,production:[work]}}
-before(async()=>{const provider=()=>data;provider.askAssistant=async input=>{seen=input;return {answer:'按当前选择重新读取。',refs:[{key:'work:one',stage:'production'}]}};server=createStudioServer({getSnapshot:provider});await new Promise(r=>server.listen(0,'127.0.0.1',r));base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch()});
+before(async()=>{const provider=()=>data;provider.askAssistant=async input=>{seen=input;return {answer:'按当前选择重新读取。',refs:[{key:'work:one',stage:'production'}]}};server=createStudioServer({getSnapshot:provider});await listenBrowser(server);base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch()});
 after(async()=>{await browser.close();await new Promise(r=>server.close(r))});
-async function ready(p){await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready')}
+async function ready(p){await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');await enterPanorama(p)}
 async function page(t){epoch=Date.now();data=fixture();seen=null;const p=await browser.newPage({viewport:{width:1500,height:1000}});t.after(()=>p.close());await p.clock.install();await p.route('**/fann-3d.js',r=>r.abort());await p.goto(base);await ready(p);await p.locator('.screen-hit[data-stage=production]').click();await ready(p);return p}
 async function refresh(p){if(await p.locator('.focus-refresh').count())await p.locator('.focus-refresh').click();else await p.evaluate(()=>window.dispatchEvent(new Event('focus')));await ready(p)}
 test('only actual content changes produce card and screen signals, and selecting changes carries exact fresh identities to Fann',async t=>{

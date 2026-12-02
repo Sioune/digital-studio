@@ -1,10 +1,12 @@
 'use strict';
+const enterPanorama=require('./helpers/enter-panorama.cjs');
+const listenBrowser=require('./helpers/listen-browser.cjs');
 const {test,before,after}=require('node:test'),assert=require('node:assert/strict'),{chromium}=require('playwright'),{createStudioServer}=require('../studio-server.cjs');
 let data,seen,server,browser,base,reads,refs;
 function fixture(){const stamp=new Date().toISOString(),work=id=>({id,title:'同名的视频作品',updated_at:stamp,production_workspace:{sections:['completed'],section:'completed',label:'交付完成',updated_at:stamp},stages:{production:{state:'done',active:false,updated_at:stamp}},stage_urls:{production:'https://topicv.replit.app/production?job='+id}});return {version:1,status:'ok',observed_at:stamp,works:[],topics_status:'ok',topics_observed_at:stamp,topics:[],production_status:'ok',production_observed_at:stamp,production:[work('one'),work('two')]}}
-before(async()=>{const provider=()=>{reads++;return data};provider.askAssistant=async input=>{seen=input;return {answer:'找到这条制作记录。',refs}};server=createStudioServer({getSnapshot:provider});await new Promise(r=>server.listen(0,'127.0.0.1',r));base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch()});
+before(async()=>{const provider=()=>{reads++;return data};provider.askAssistant=async input=>{seen=input;return {answer:'找到这条制作记录。',refs}};server=createStudioServer({getSnapshot:provider});await listenBrowser(server);base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch()});
 after(async()=>{await browser.close();await new Promise(r=>server.close(r))});
-async function ready(p){await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready')}
+async function ready(p){await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');await enterPanorama(p)}
 async function page(t){data=fixture();refs=[{key:'work:two',stage:'production'}];reads=0;seen=null;const p=await browser.newPage({viewport:{width:1500,height:1000}});t.after(()=>p.close());await p.route('**/fann-3d.js',r=>r.abort());await p.goto(base);await ready(p);return p}
 async function ask(p,q='帮我查这条作品'){await p.getByLabel('输入工作或进度问题').fill(q);await p.locator('.fann-chat-form button').click();await p.waitForFunction(()=>document.querySelector('.fann-chat-form')?.getAttribute('aria-busy')==='false')}
 async function chat(p){if(!await p.locator('.fann-chat').isVisible()){if(await p.locator('.focus-ask').count())await p.locator('.focus-ask').click();else await p.locator('.fann-mini').click()}}

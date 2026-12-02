@@ -1,13 +1,15 @@
 'use strict';
+const enterPanorama=require('./helpers/enter-panorama.cjs');
+const listenBrowser=require('./helpers/listen-browser.cjs');
 const {test,before,after}=require('node:test'),assert=require('node:assert/strict');
 const {chromium}=require('playwright'),{createStudioServer}=require('../studio-server.cjs');
 let browser,server,base,data;
 const stamp=()=>new Date().toISOString();
 function job(id,sections,label){const now=stamp();return {id,title:'制作作品 '+id,updated_at:now,stage_urls:{production:'https://topicv.replit.app/production?job='+id},stages:{production:{state:'waiting',active:sections.includes('in_progress'),updated_at:now}},production_workspace:{section:sections[0],sections,label,updated_at:now}};}
 function fixture(){const now=stamp();return {version:1,status:'ok',observed_at:now,works:[],topics_status:'ok',topics_observed_at:now,topics:[],production_status:'ok',production_observed_at:now,production:[job('current',['in_progress'],'成片包装待本人审核'),job('completed',['completed'],'交付完成，待发布'),job('published',['completed','published'],'已发布'),job('cancelled',['cancelled'],'已取消')]};}
-before(async()=>{server=createStudioServer({getSnapshot:()=>data});await new Promise(r=>server.listen(0,'127.0.0.1',r));base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch({headless:true});});
+before(async()=>{server=createStudioServer({getSnapshot:()=>data});await listenBrowser(server);base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch({headless:true});});
 after(async()=>{await browser?.close();if(server)await new Promise(r=>server.close(r));});
-async function ready(page){await page.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');}
+async function ready(page){await page.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');await enterPanorama(page);}
 async function pageFor(t){data=fixture();const page=await browser.newPage({viewport:{width:1440,height:950}});t.after(()=>page.close());await page.route('**/fann-3d.js',r=>r.abort());await page.goto(base);await ready(page);await page.locator('.app').evaluate(e=>e.classList.add('paused'));await page.locator('.screen-hit[data-stage="production"]').click();await ready(page);await page.locator('.zone-plaque[data-stage="production"]').click();await ready(page);return page;}
 const scope=(p,s)=>p.locator('.focus-production-scope [data-production-scope="'+s+'"]');
 const visible=p=>p.locator('.focus-grid .picture-item').evaluateAll(cards=>cards.map(c=>c.dataset.workId));

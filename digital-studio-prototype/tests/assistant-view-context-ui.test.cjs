@@ -1,10 +1,12 @@
 'use strict';
+const enterPanorama=require('./helpers/enter-panorama.cjs');
+const listenBrowser=require('./helpers/listen-browser.cjs');
 const {test,before,after}=require('node:test'),assert=require('node:assert/strict'),{chromium}=require('playwright'),{createStudioServer}=require('../studio-server.cjs');
 let browser,server,base,data,complete;
 function fixture(){const now=new Date().toISOString(),work=(id,title,section)=>({id,title,updated_at:now,stages:{production:{state:'waiting',active:section==='in_progress',updated_at:now}},production_workspace:{section,sections:[section],label:section==='in_progress'?'成片包装待本人审核':'交付完成，待发布',updated_at:now},stage_urls:{production:'https://topicv.replit.app/production?job='+id}});return {version:1,status:'ok',observed_at:now,works:[],topics_status:'ok',topics_observed_at:now,topics:[],production_status:'ok',production_observed_at:now,production:[work('current','当前制作作品','in_progress'),work('history','Meta 完成作品','completed')]};}
-before(async()=>{const provider=()=>data;provider.askAssistant=input=>complete(input);server=createStudioServer({getSnapshot:provider});await new Promise(r=>server.listen(0,'127.0.0.1',r));base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch({headless:true});});
+before(async()=>{const provider=()=>data;provider.askAssistant=input=>complete(input);server=createStudioServer({getSnapshot:provider});await listenBrowser(server);base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch({headless:true});});
 after(async()=>{await browser?.close();if(server)await new Promise(r=>server.close(r));});
-async function ready(page){await page.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');}
+async function ready(page){await page.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');await enterPanorama(page);}
 async function pageFor(t,{focus=true}={}){data=fixture();const page=await browser.newPage({viewport:{width:1500,height:1000}});t.after(()=>page.close());await page.route('**/fann-3d.js',r=>r.abort());await page.goto(base);await ready(page);await page.locator('.app').evaluate(e=>e.classList.add('paused'));if(focus){await page.locator('.screen-hit[data-stage="production"]').click();await ready(page);await page.locator('.zone-plaque[data-stage="production"]').click();await ready(page);await page.locator('[data-production-scope="completed"]').click();await page.getByRole('searchbox',{name:'查找当前工作屏作品'}).fill('Meta');}return page;}
 async function ask(page,question){await page.getByLabel('输入工作或进度问题').fill(question);await page.locator('.fann-chat-form button').click();await page.waitForFunction(()=>document.querySelector('.fann-chat-form')?.getAttribute('aria-busy')==='false');}
 const entry=page=>page.getByRole('button',{name:'询问 Fann 当前工作屏'});

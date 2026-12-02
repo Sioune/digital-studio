@@ -1,9 +1,11 @@
 'use strict';
+require('./helpers/auto-panorama.cjs');
+const listenBrowser=require('./helpers/listen-browser.cjs');
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const {chromium}=require('playwright');const {createStudioServer}=require('../studio-server.cjs');
 
 test('actual Fann rig keeps feet fixed and restores every added rotation including failed draws',{timeout:90000},async()=>{
- const server=createStudioServer();await new Promise(r=>server.listen(0,'127.0.0.1',r));
+ const server=createStudioServer();await listenBrowser(server);
  const browser=await chromium.launch({headless:true,args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
  try{
   const page=await browser.newPage();

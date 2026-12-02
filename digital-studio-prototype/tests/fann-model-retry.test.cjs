@@ -1,10 +1,12 @@
 'use strict';
+require('./helpers/auto-panorama.cjs');
+const listenBrowser=require('./helpers/listen-browser.cjs');
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const {chromium}=require('playwright');
 const {createStudioServer}=require('../studio-server.cjs');
 
 test('Fann retries one temporary model transfer failure and does not retry permanent errors',{timeout:150000},async()=>{
- const server=createStudioServer();await new Promise(r=>server.listen(0,'127.0.0.1',r));
+ const server=createStudioServer();await listenBrowser(server);
  const browser=await chromium.launch({headless:true});
  try{
   const page=await browser.newPage();let requests=0;
@@ -25,7 +27,7 @@ test('Fann retries one temporary model transfer failure and does not retry perma
 
 test('workspace switches to the 3D character after one simulated model transfer interruption',{timeout:150000,skip:process.env.RUN_FANN_WEBGL!=='1'?'Requires a suitable WebGL test environment; the last software-rendered run timed out':false},async()=>{
  const server=createStudioServer({getSnapshot:()=>({version:1,status:'ok',observed_at:new Date().toISOString(),works:[]})});
- await new Promise(r=>server.listen(0,'127.0.0.1',r));
+ await listenBrowser(server);
  const browser=await chromium.launch({headless:true,args:['--enable-webgl','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
  try{
   const page=await browser.newPage({viewport:{width:1200,height:800}});let requests=0;

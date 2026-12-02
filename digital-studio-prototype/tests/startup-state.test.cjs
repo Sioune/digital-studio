@@ -1,11 +1,13 @@
 'use strict';
+require('./helpers/auto-panorama.cjs');
+const listenBrowser=require('./helpers/listen-browser.cjs');
 const {test}=require('node:test'),assert=require('node:assert/strict');
 const {chromium}=require('playwright');
 const {createStudioServer}=require('../studio-server.cjs');
 
 test('startup remains unknown until the live adapter loads, while explicit demo mode remains available',{timeout:150000},async()=>{
  const server=createStudioServer({getSnapshot:()=>({version:1,status:'ok',observed_at:new Date().toISOString(),works:[]})});
- await new Promise(r=>server.listen(0,'127.0.0.1',r));
+ await listenBrowser(server);
  const browser=await chromium.launch({headless:true});
  try{
   const page=await browser.newPage();let release;const gate=new Promise(r=>{release=r});

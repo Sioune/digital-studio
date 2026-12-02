@@ -1,10 +1,11 @@
 'use strict';
+const enterPanorama=require('./helpers/enter-panorama.cjs');
 const {test,before,after}=require('node:test'),assert=require('node:assert/strict'),{chromium}=require('playwright'),{createStudioServer}=require('../studio-server.cjs'),listen=require('./helpers/listen-browser.cjs');
 let server,browser,base,data,reads,provider;
 function fixture(){const at=new Date().toISOString(),work=i=>({id:'work-'+i,title:'Meta 导航作品 '+i,updated_at:at,production_workspace:{section:'completed',sections:['completed'],label:'交付完成',updated_at:at},stages:{production:{state:'done',active:false,updated_at:at},archive:{state:'done',active:false,updated_at:at}}});return {version:1,status:'ok',observed_at:at,works:Array.from({length:60},(_,i)=>work(i)),production_status:'ok',production_observed_at:at,production:Array.from({length:60},(_,i)=>work(i)),topics_status:'ok',topics_observed_at:at,topics:[{id:'origin',title:'关联起点',topic_status:'pending',production_jobs_status:'known',production_jobs:[{topic_id:'origin',job_id:'work-0',workspace_section:'completed'},{topic_id:'origin',job_id:'work-1',workspace_section:'completed'}]}]}}
 before(async()=>{server=createStudioServer({getSnapshot:()=>{reads++;return provider()}});await listen(server);base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch()});
 after(async()=>{await browser?.close();if(server)await new Promise(r=>server.close(r))});
-async function ready(p){await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready')}
+async function ready(p){await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');await enterPanorama(p)}
 async function pageFor(t){data=fixture();reads=0;provider=()=>data;const p=await browser.newPage({viewport:{width:1380,height:780}});t.after(()=>p.close());await p.route('**/fann-3d.js',r=>r.abort());await p.goto(base);await ready(p);return p}
 async function room(p,stage='production'){await p.locator('.screen-hit[data-stage='+stage+']').click();await ready(p)}
 async function screen(p,stage='production'){await p.locator('.zone-plaque[data-stage='+stage+']').click();await ready(p)}

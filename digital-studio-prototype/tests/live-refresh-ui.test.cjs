@@ -1,4 +1,6 @@
 'use strict';
+require('./helpers/auto-panorama.cjs');
+const listenBrowser=require('./helpers/listen-browser.cjs');
 
 // Delayed, failed and superseded local reads exercise the actual rendered UI.
 // No live credentials, upstream tasks or production writes are used.
@@ -13,7 +15,7 @@ function snapshot(label='口播稿已批准',title='同一来源任务'){
  return {version:1,status:'ok',observed_at:at,works:[work],topics_status:'ok',topics_observed_at:at,topics:[],production_status:'ok',production_observed_at:at,production:[work]};
 }
 function deferred(){let resolve;const promise=new Promise(r=>{resolve=r});return {promise,resolve}}
-before(async()=>{server=createStudioServer({getSnapshot:()=>provider()});await new Promise(r=>server.listen(0,'127.0.0.1',r));base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch({headless:true})});
+before(async()=>{server=createStudioServer({getSnapshot:()=>provider()});await listenBrowser(server);base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch({headless:true})});
 after(async()=>{await browser?.close();if(server)await new Promise(r=>server.close(r))});
 async function ready(page){await page.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready'&&document.querySelector('#demo-summary')?.textContent.includes('当前制作'))}
 async function pageFor(t,getSnapshot,setup){provider=getSnapshot;const page=await browser.newPage({viewport:{width:1440,height:920}});t.after(()=>page.close());if(setup)await setup(page);await page.goto(base);await ready(page);await page.locator('.app').evaluate(el=>el.classList.add('paused'));return page}

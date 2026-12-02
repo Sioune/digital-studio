@@ -1,4 +1,5 @@
 'use strict';
+const enterPanorama=require('./helpers/enter-panorama.cjs');
 const {test,before,after}=require('node:test'),assert=require('node:assert/strict'),{chromium}=require('playwright'),{createStudioServer}=require('../studio-server.cjs'),listen=require('./helpers/listen-browser.cjs');
 let browser,server,base,data,reads,seen;
 function fixture(){
@@ -14,7 +15,7 @@ after(async()=>{await browser?.close();if(server)await new Promise(r=>server.clo
 const badge=(p,stage,key)=>p.locator('.zone-attention[data-stage='+stage+'][data-filter='+key+']');
 const mini=(p,stage)=>p.locator('.mini-attention[data-stage='+stage+']');
 const ids=p=>p.locator('.focus-grid .picture-item').evaluateAll(ns=>ns.map(n=>n.dataset.workId));
-async function ready(p){await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready')}
+async function ready(p){await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');await enterPanorama(p)}
 async function pageFor(t,room=false){data=fixture();reads=0;seen=null;const p=await browser.newPage({viewport:{width:1500,height:1000}});t.after(()=>p.close());await p.route('**/fann-3d.js',r=>r.abort());await p.goto(base);await ready(p);if(room){await p.locator('.screen-hit[data-stage=production]').click();await ready(p)}return p}
 test('current issue badges share source filters and omit ordinary pending topics and historical failures',async t=>{
  const p=await pageFor(t,true);assert.equal(await mini(p,'topics').count(),0);for(const stage of ['production','publish','analysis']){assert.equal(await mini(p,stage).getAttribute('data-filter'),'blocked');assert.match(await mini(p,stage).getAttribute('aria-label'),/1 条/)}

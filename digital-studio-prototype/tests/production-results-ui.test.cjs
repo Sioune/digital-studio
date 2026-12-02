@@ -1,4 +1,6 @@
 'use strict';
+require('./helpers/auto-panorama.cjs');
+const listenBrowser=require('./helpers/listen-browser.cjs');
 const {test,before,after}=require('node:test');
 const assert=require('node:assert/strict');
 const {chromium}=require('playwright');
@@ -9,7 +11,7 @@ function job(id,section='completed',extra={}){
  const now=stamp();return {id,title:'来源作品 '+id,updated_at:now,stages:{production:{state:'in_progress',active:true,updated_at:now},archive:{state:'done',active:false,updated_at:now}},production_workspace:{section,sections:[section],label:section==='in_progress'?'视频制作中':'交付完成，待发布',updated_at:now},...extra};
 }
 function snapshot(production,extra={}){const now=stamp();return {version:1,status:'ok',observed_at:now,works:[],topics_status:'ok',topics_observed_at:now,topics:[],production_status:'ok',production_observed_at:now,production_total:production.length,production,...extra}}
-before(async()=>{server=createStudioServer({getSnapshot:()=>provider()});await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch({headless:true})});
+before(async()=>{server=createStudioServer({getSnapshot:()=>provider()});await listenBrowser(server);base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch({headless:true})});
 after(async()=>{await browser?.close();if(server)await new Promise(resolve=>server.close(resolve))});
 async function idle(page){await page.waitForFunction(()=>{const s=document.querySelector('#demo-summary')?.textContent||'';return s.includes('作品')&&!s.includes('正在读取')&&!s.includes('正在连接')})}
 async function pageFor(t,getSnapshot,setup){provider=getSnapshot;const page=await browser.newPage({viewport:{width:1500,height:1000}});t.after(()=>page.close());if(setup)await setup(page);await page.goto(base);await idle(page);await page.locator('.app').evaluate(e=>e.classList.add('paused'));return page}

@@ -1,4 +1,6 @@
 'use strict';
+const enterPanorama=require('./helpers/enter-panorama.cjs');
+const listenBrowser=require('./helpers/listen-browser.cjs');
 const {test,before,after}=require('node:test'),assert=require('node:assert/strict');
 const {chromium}=require('playwright'),{createStudioServer}=require('../studio-server.cjs');
 const png=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=','base64');
@@ -10,14 +12,14 @@ function fixture(){
 before(async()=>{
  server=createStudioServer({getSnapshot:()=>data,getCover:async(id,kind,digest)=>{
   const key=id+':'+digest,requestLog=requests,done=completed;requestLog.push(key);await new Promise(r=>setTimeout(r,180));done.add(key);return {body:png,contentType:'image/png'};
- }});await new Promise(r=>server.listen(0,'127.0.0.1',r));base='http://127.0.0.1:'+server.address().port;
+ }});await listenBrowser(server);base='http://127.0.0.1:'+server.address().port;
  browser=await chromium.launch({headless:true});
 });
 after(async()=>{await browser?.close();if(server)await new Promise(r=>server.close(r));});
 async function waitFor(predicate){const end=Date.now()+10000;while(!predicate()){assert.ok(Date.now()<end,'timed out waiting for a thumbnail request');await new Promise(r=>setTimeout(r,50));}}
 async function pageFor(t,{open=true}={}){
  data=fixture();requests=[];completed=new Set();const page=await browser.newPage({viewport:{width:1500,height:1000}});t.after(()=>page.close());
- await page.route('**/fann-3d.js',r=>r.abort());await page.goto(base);await page.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');
+ await page.route('**/fann-3d.js',r=>r.abort());await page.goto(base);await page.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');await enterPanorama(page);
  await page.locator('.app').evaluate(e=>e.classList.add('paused'));
  if(!open)return page;
  await page.locator('.screen-hit[data-stage="archive"]').click();await page.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');

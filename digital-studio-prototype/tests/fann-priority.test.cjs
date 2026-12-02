@@ -1,4 +1,6 @@
 'use strict';
+const enterPanorama=require('./helpers/enter-panorama.cjs');
+const listenBrowser=require('./helpers/listen-browser.cjs');
 const {test,before,after}=require('node:test'),assert=require('node:assert/strict');
 const {chromium}=require('playwright');const {createStudioServer}=require('../studio-server.cjs');
 let browser,server,base,provider;
@@ -8,11 +10,11 @@ const work=(id,stage,state,active=true)=>({id,title:id,updated_at:stamp(),stages
 const production=(id,label,section='in_progress')=>({...work(id,'production','in_progress'),production_workspace:{section,sections:[section],label,updated_at:stamp()}});
 const snapshot=()=>{const now=stamp();return {version:1,status:'ok',observed_at:now,works:[],topics_status:'ok',topics_observed_at:now,topics:[],production_status:'ok',production_observed_at:now,production:[]}};
 const sampling=(id,state,current,due,stageState='waiting',stageActive=true)=>({...work(id,'analysis',stageState,stageActive),analysis:{kind:'publication_sampling',status:stageState,collection_tasks_status:'known',collection_tasks:[{id:'sample_'+id,state,is_current_work:current,is_due:due,target_hours:24,updated_at:stamp()}]}});
-before(async()=>{server=createStudioServer({getSnapshot:()=>provider()});await new Promise(r=>server.listen(0,'127.0.0.1',r));base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch({headless:true});});
+before(async()=>{server=createStudioServer({getSnapshot:()=>provider()});await listenBrowser(server);base='http://127.0.0.1:'+server.address().port;browser=await chromium.launch({headless:true});});
 after(async()=>{await browser?.close();if(server)await new Promise(r=>server.close(r));});
 async function pageFor(t,get,setup){provider=get;const page=await browser.newPage({viewport:{width:1500,height:1000}});t.after(()=>page.close());await page.route('**/fann-3d.js',route=>route.abort());if(setup)await setup(page);await page.goto(base);await page.waitForFunction(()=>document.querySelector('#demo-summary')?.textContent.includes('已读取')||document.querySelector('.app')?.dataset.sync==='ready');return page;}
 async function expectStage(page,stage){await page.waitForFunction(s=>document.querySelector('.fann-mini')?.dataset.stage===s,stage,{timeout:3000});assert.equal(await page.locator('.fann-mini').getAttribute('data-stage'),stage);}
-async function refresh(page){await page.getByRole('button',{name:'刷新数据',exact:true}).click();await page.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');}
+async function refresh(page){await page.getByRole('button',{name:'刷新数据',exact:true}).click();await page.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');await enterPanorama(page);}
 
 test('all five manual screen targets keep the entire Fann host inside her own workspace',async t=>{
  const data=snapshot();const page=await pageFor(t,()=>data);

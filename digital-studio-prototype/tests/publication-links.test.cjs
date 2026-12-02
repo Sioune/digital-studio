@@ -1,4 +1,6 @@
 'use strict';
+const enterPanorama=require('./helpers/enter-panorama.cjs');
+const listenBrowser=require('./helpers/listen-browser.cjs');
 const {test}=require('node:test'),assert=require('node:assert/strict');
 const {safePublicationEntry,safeEntryLinks}=require('../studio-media.cjs');
 const {readPipeline}=require('../pipeline-reader.cjs');
@@ -41,9 +43,9 @@ test('the pipeline and Fann retain the same source publication destination and e
 test('the actual publication screen links directly to the source work page and the source-selected task survives the click',async t=>{
  const {chromium}=require('playwright'),{createStudioServer}=require('../studio-server.cjs');
  const at=new Date().toISOString(),w={id:'job_one',title:'对应的发布作品',updated_at:at,stages:{publish:{state:'waiting',active:true,updated_at:at}},stage_urls:{publish:'https://topicv.replit.app/publishing?job_id=job_one'},publish:{entry:{url:'https://topicv.replit.app/publishing?job_id=job_one',work_id:'job_one',identity_type:'job_id',identity_value:'job_one'},platforms:[]}};
- const server=createStudioServer({getSnapshot:async()=>({version:1,status:'ok',observed_at:new Date().toISOString(),works:[w]})});await new Promise(r=>server.listen(0,'127.0.0.1',r));t.after(()=>new Promise(r=>server.close(r)));
+ const server=createStudioServer({getSnapshot:async()=>({version:1,status:'ok',observed_at:new Date().toISOString(),works:[w]})});await listenBrowser(server);t.after(()=>new Promise(r=>server.close(r)));
  const browser=await chromium.launch({headless:true});t.after(()=>browser.close());const context=await browser.newContext({viewport:{width:1500,height:1000}});await context.route('https://topicv.replit.app/**',route=>route.fulfill({status:200,contentType:'text/html',body:'<main>合成目标页面：job_one</main>'}));
- const p=await context.newPage();await p.route('**/fann-3d.js',r=>r.abort());await p.goto('http://127.0.0.1:'+server.address().port);await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');await p.locator('.screen-hit[data-stage="publish"]').click();await p.waitForFunction(()=>document.querySelector('.studio-board')?.dataset.sync==='ready');
+ const p=await context.newPage();await p.route('**/fann-3d.js',r=>r.abort());await p.goto('http://127.0.0.1:'+server.address().port);await p.waitForFunction(()=>document.querySelector('.app')?.dataset.sync==='ready');await enterPanorama(p);await p.locator('.screen-hit[data-stage="publish"]').click();await p.waitForFunction(()=>document.querySelector('.studio-board')?.dataset.sync==='ready');
  const card=p.locator('.zone-items[data-stage="publish"] [data-work-id="job_one"]');assert.equal(await card.getAttribute('href'),w.stage_urls.publish);assert.match(await card.getAttribute('aria-label'),/打开原站对应工作/);
  const [target]=await Promise.all([context.waitForEvent('page'),card.click()]);await target.waitForLoadState('domcontentloaded');assert.equal(target.url(),w.stage_urls.publish);assert.match(await target.locator('main').innerText(),/job_one/);assert.equal(await p.locator('.sb-detail').count(),0);
 });

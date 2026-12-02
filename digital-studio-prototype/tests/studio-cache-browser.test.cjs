@@ -1,4 +1,6 @@
 'use strict';
+require('./helpers/auto-panorama.cjs');
+const listenBrowser=require('./helpers/listen-browser.cjs');
 const {test}=require('node:test'),assert=require('node:assert/strict');
 const {chromium}=require('playwright');
 const {createStudioServer}=require('../studio-server.cjs');
@@ -7,7 +9,7 @@ test('browser revalidates a cached scene after navigation while live requests re
  let reads=0;const traffic=[];
  const server=createStudioServer({getSnapshot:()=>({version:1,status:'ok',works:[],serial:++reads})});
  server.on('request',(req,res)=>{if(['/ai-workspace-room-empty-v1.png','/api/studio/live'].includes(req.url))res.on('finish',()=>traffic.push({path:req.url,status:res.statusCode,validator:!!req.headers['if-none-match']}))});
- await new Promise(r=>server.listen(0,'127.0.0.1',r));
+ await listenBrowser(server);
  const browser=await chromium.launch({headless:true});
  try{
   const page=await browser.newPage();

@@ -1,4 +1,5 @@
 'use strict';
+const listenBrowser=require('./helpers/listen-browser.cjs');
 const {test,before,after}=require('node:test');
 const assert=require('node:assert/strict');
 const {chromium}=require('playwright');
@@ -31,7 +32,7 @@ test('the daza-g preview walks inside one workspace and opens the real studio Q&
   getSnapshot:()=>liveSnapshot(),
   getDispatch:Object.assign(async()=>dispatchSnapshot(),{status:async()=>({status:'ready',observed_at:'2026-11-17T03:59:30.000Z'})}),
  });
- await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+ await listenBrowser(server);
  t.after(async()=>{await new Promise(resolve=>server.close(resolve));});
  const port=server.address().port;
  const page=await browser.newPage({viewport:{width:1440,height:900}});
@@ -127,7 +128,7 @@ test('the supervision console shows scope, failures, and the station the charact
  const done={...owner,id:'done-1',title:'已经交付',production_workspace:{section:'completed',sections:['completed'],label:'交付完成',updated_at:at,progress:{}}};
  let current={version:1,status:'ok',observed_at:at,works:[],topics_status:'ok',topics_observed_at:at,topics:[],production_status:'ok',production_observed_at:at,production:[owner,done]};
  const server=createStudioServer({getSnapshot:()=>current});
- await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+ await listenBrowser(server);
  t.after(async()=>{await new Promise(resolve=>server.close(resolve));});
  const page=await browser.newPage({viewport:{width:1440,height:900}});
  t.after(()=>page.close());
@@ -215,7 +216,7 @@ test('cloud UI, not the Mac and not real business data: a focused work off page 
   production:[job('page-a','页首甲','正在制作',1),job('page-b','页首乙','正在制作',2),job('page-c','同页丙','正在制作',3),target],
  };
  const server=createStudioServer({getSnapshot:()=>current});
- await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+ await listenBrowser(server);
  t.after(async()=>{await new Promise(resolve=>server.close(resolve));});
  const page=await browser.newPage({viewport:{width:1440,height:900}});
  t.after(()=>page.close());
@@ -241,7 +242,7 @@ test('cloud UI, not the Mac and not real business data: a focused work off page 
 
 test('cloud UI, not the Mac and not real business data: preview buttons play her clips or say they are missing, and Q&A thinks only while a query lasts',{timeout:120000},async t=>{
  const server=createStudioServer({getSnapshot:()=>liveSnapshot()});
- await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+ await listenBrowser(server);
  t.after(async()=>{await new Promise(resolve=>server.close(resolve));});
  const page=await browser.newPage({viewport:{width:1440,height:900}});
  t.after(()=>page.close());
@@ -364,7 +365,7 @@ test('cloud UI, not the Mac and not real business data: a statistics question us
  getSnapshot.remembered=()=>hold?data:null;
  getSnapshot.askAssistant=async()=>{models++;const error=new Error('byok_not_configured');error.code='byok_not_configured';throw error;};
  const server=createStudioServer({getSnapshot});
- await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+ await listenBrowser(server);
  t.after(async()=>{await new Promise(resolve=>server.close(resolve));});
  const page=await browser.newPage({viewport:{width:1440,height:900}});
  t.after(()=>page.close());
