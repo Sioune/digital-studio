@@ -10,6 +10,7 @@
 .daza-preview-badge{position:fixed;z-index:40;top:12px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:10px;max-width:calc(100vw - 28px);padding:6px 8px 6px 12px;border:1px solid #8fd8c866;border-radius:999px;background:#062027e6;color:#e7fff8;font:12px/1.3 "Microsoft YaHei",system-ui,sans-serif;box-shadow:0 8px 24px #0018}
 .daza-preview-badge a{color:#d8fff4;text-decoration:none;border:1px solid #7ec9bc88;border-radius:999px;padding:4px 8px;white-space:nowrap}
 .daza-preview-badge a:focus-visible,.daza-preview-bar button:focus-visible{outline:2px solid #e7fff6;outline-offset:2px}
+body[data-daza-chat-open] .daza-preview-bar{left:auto;right:14px;width:min(460px,calc(100vw - 500px))}body[data-daza-chat-expanded] .daza-preview-bar{display:none}@media(max-width:1000px){body[data-daza-chat-open] .daza-preview-bar{display:none}}
 .daza-preview-bar{position:fixed;z-index:40;left:14px;bottom:14px;display:flex;flex-wrap:wrap;gap:6px;width:min(560px,calc(100vw - 28px));padding:8px;border:1px solid #6eaea455;border-radius:12px;background:#071c22e0;box-shadow:0 10px 28px #0016;color:#d7f3ec;font:12px/1.2 "Microsoft YaHei",system-ui,sans-serif}
 .daza-preview-bar button{border:1px solid #6eaaa055;border-radius:999px;background:#12343b;color:#e7fff8;padding:5px 9px;cursor:pointer}
 .daza-preview-bar button[aria-pressed="true"]{background:#1c6d66;border-color:#b6fff0}
@@ -85,6 +86,14 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
  note.textContent='待机，播放 Idle。问候、欢迎、思考、讲解、指认、抱歉、收到、完成和行走会播出对应片段。点头、嘴部和呼吸没有可播放片段，点了会说明原因。';
  bar.append(note);
  document.body.append(bar);
+ // The Fann panel is docked bottom-left on this entry. Keep the preview
+ // controls clear of it so neither set of buttons covers the other.
+ const fannChat=document.querySelector('.fann-chat');
+ if(fannChat){
+  const syncChatDock=()=>{document.body.toggleAttribute('data-daza-chat-open',!fannChat.hidden);document.body.toggleAttribute('data-daza-chat-expanded',fannChat.dataset.expanded==='true')};
+  new MutationObserver(syncChatDock).observe(fannChat,{attributes:true,attributeFilter:['hidden','data-expanded']});
+  syncChatDock();
+ }
 
  function host(){return globalThis.StudioDazaPreviewHost}
  function room(){return host()?.room}
