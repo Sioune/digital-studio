@@ -56,7 +56,7 @@ STUDIO_PORT=18810 npm start
 
 无来源授权时，实时数据会显示不可用或未配置，不代表没有任务。需要真实“怎么用好 AI”数据时，在目标机器的环境中配置 `STUDIO_READ_TOKEN` 再运行 `studio-server.cjs`。不要将令牌写进代码、Git、聊天或截图。
 
-Windows 原机的只读授权、中央调度授权和模型 Key 使用当前账号 DPAPI 保存，不能通过 Git 自动迁移。已有代码的跨平台模型凭据保存尚未完成：macOS/Linux 可先浏览和开发，但不能因此声称已有 Windows Key 或整个问答配置已迁移。
+Windows 原机的只读授权、中央调度授权和模型 Key 使用当前账号 DPAPI 保存，不能通过 Git 自动迁移。模型 Key 的跨平台保存现已可用：Windows 继续用 DPAPI；macOS/Linux 改用 AES-256-GCM，密钥文件放在 `$XDG_DATA_HOME/digital-studio/byok.key`（默认 `~/.local/share/digital-studio/`，权限 0600），配置在同一个目录的 `fann-byok.json`。这是本机文件保护，不是硬件密钥库，也不是把原机 Windows Key 迁移过来；换机器仍需重新填写 Key。
 
 低层 `npm start` 对应 `studio-server.cjs`，未显式设置 `STUDIO_PORT` 时默认端口为 8765；上述示例统一指定 18810。中央调度 reader 在 Windows 加密启动器中注入；通用入口未自动注入中央调度来源，接手见交接说明。
 
@@ -86,4 +86,4 @@ Git 中包含可继续开发的代码、测试、全部当前运行资源、关�
 
 ## 权利与来源
 
-本项目没有授予整体开源许可。仓库初始为私有开发交接用途。Three.js、MPFB、免费动作与其它第三方资源保留各自许可与来源记录；仅可按对应许可使用，见随文件附带的说明。运行 GLB 和生成背景保留为用户现有项目素材。
+本项目没有授予整体开源许可。仓库最初为私有开发交接用途，现已公开只读，公开可见不等于授权再分发或商用。Three.js、MPFB、免费动作与其它第三方资源保留各自许可与来源记录；仅可按对应许可使用，见随文件附带的说明。运行 GLB 和生成背景保留为用户现有项目素材。

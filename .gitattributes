@@ -3,3 +3,6 @@
 *.sh text eol=lf
 deploy/** text eol=lf
 .dockerignore text eol=lf
+# 第三方 gpytoolbox 快照按原字节保留；其中的旧脚本不参与本站运行，
+# 强制 LF 会让仓库每次 checkout 后都显示“已修改”。
+digital-studio-prototype/design/stable-fast-3d-windows/gpytoolbox-src-v0.2.0/** -text

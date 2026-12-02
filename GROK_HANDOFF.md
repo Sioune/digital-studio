@@ -25,7 +25,7 @@
 
 Windows 原机保存了本机凭据，均不上传。`安全保存并启动.cjs` 会读取原机授权并注入 AI reader，另尝试读取 `dispatch.dpapi` 注入调度 reader。通用 `studio-server.cjs` 启动只从 `STUDIO_READ_TOKEN` 注入 AI 来源，没有自动读取或注入中央调度授权。不要为了跑界面把真实凭据提交到 Git。
 
-模型设置依赖 Windows DPAPI；目标系统若不是 Windows，需要由后续明确任务设计自己的本机配置存储，不能声称原机 Key 已迁移。本次发布没有改写既有运行逻辑。
+模型设置在本机保存：Windows 用当前账号 DPAPI，macOS/Linux 用 AES-256-GCM 加同目录 0600 密钥文件（`byok-local-store.cjs`，默认 `~/.local/share/digital-studio/`）。原机 Windows Key 不会随 Git 迁移，换系统仍需重新填写；不能声称原机 Key 已迁移。
 
 ## 新 3D 人物接入契约
 
