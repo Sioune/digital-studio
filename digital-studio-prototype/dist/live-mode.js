@@ -357,9 +357,13 @@ function fannFrame(view){
  if(fannDeparturePending&&!fannPaused()&&(view.departureReady||window.matchMedia('(prefers-reduced-motion: reduce)').matches))fannStartWalk();
 }
 function fannRendererUnavailable(){fannRendererSeen=false;if(fannDeparturePending&&!fannPaused())fannStartWalk()}
+function dazaWorkspace(){try{return document.documentElement.dataset.candidate==='daza-g'?globalThis.StudioDazaWorkspace||null:null}catch{return null}}
 function fannApply(next,force=false){
  if(!force&&fannPaused())return;
- const previous=fannStage;fannStage=next;const index=ids.indexOf(next),x=index<0?50:fannPositions[index],mini=index<0?1357:fannMiniPositions[index];
+ const previous=fannStage;fannStage=next;const index=ids.indexOf(next);
+ let x=index<0?50:fannPositions[index],mini=index<0?1357:fannMiniPositions[index];
+ const workspace=dazaWorkspace();
+ if(workspace){const rect=fannRoom.parentElement?.getBoundingClientRect?.();x=workspace.clampRoomPercent(x,rect&&rect.width?{width:rect.width,height:rect.height}:null);mini=workspace.clampMiniCenterX(mini)}
  const newRoute=previous!==next&&!force;
  fannRoom.dataset.stage=next||'neutral';fannMini.dataset.stage=next||'neutral';
  if(previous!==next&&!force&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){const previousIndex=ids.indexOf(previous),previousX=previousIndex<0?50:fannPositions[previousIndex],current=fannRoomPosition()??previousX,timing=StudioFannTravelTiming.measure({room:fannRoom,mini:fannMini,board,targetPercent:x,targetMiniX:mini}),duration=StudioFannTravelTiming.applyTiming({room:fannRoom,mini:fannMini},timing);if(duration===0){fannRebuildFrom=null;fannStop()}else{fannRebuildFrom=current;const direction=timing.direction||(x<current?'left':'right');fannRoom.dataset.direction=direction;fannMini.dataset.direction=direction;fannWalkRemaining=duration;fannPrepareDeparture()}}else if(previous!==next&&force){fannRebuildFrom=null;fannStop()}
@@ -406,6 +410,7 @@ function fannCandidate(){
  return candidates.find(x=>x.id===fannAuto&&x.rank===candidates[0].rank)||candidates[0];
 }
 function fannUpdate(){
+ if(globalThis.StudioDazaPreviewHost?.suspendAuto)return;
  // A retained snapshot is only visual context while a newer read is pending.
  // Keep the existing pose/target; explicit user screen selection still works.
  if(refreshing){fannPending=null;fannPendingSince=0;return}
@@ -624,7 +629,7 @@ async function fannSubmit(question,{retryContext=null,keepDraft=false}={}){
  const timeout=setTimeout(()=>ctrl.abort(),75000);
  try{
   const backend=await fetch('/api/studio/assistant/provider',{method:'GET',cache:'no-store',signal:ctrl.signal});let modelBackend;try{modelBackend=await backend.json()}catch{}if(!backend.ok||modelBackend?.transport!=='byok'||modelBackend.replit_ai_enabled!==false)throw Object.assign(Error('byok backend required'),{code:'byok_backend_not_loaded'});
-  const response=await fetch('/api/studio/assistant',{method:'POST',credentials:'same-origin',cache:'no-store',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({question:q,history,stage:screen.stage,screen,topic_browse:topicBrowse,work_browse:workBrowse}),signal:ctrl.signal});
+  const response=await fetch('/api/studio/assistant',{method:'POST',credentials:'same-origin',cache:'no-store',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({question:q,history,stage:screen.stage,screen,topic_browse:topicBrowse,work_browse:workBrowse,...(document.documentElement.dataset.candidate==='daza-g'?{displayed_read:true}:{})}),signal:ctrl.signal});
   const answer=await response.json();if(fannPendingQuestion!==pending)return;
   if(answer.studio_snapshot&&pending.run===generation&&pending.serial>=committedReadSerial)adoptSnapshot(answer.studio_snapshot,pending.serial);
   if(!response.ok){const error=new Error('query');error.code=answer.code;error.freshSnapshot=Boolean(answer.studio_snapshot)&&answer.view_context?.available!==false;throw error}
@@ -642,8 +647,9 @@ async function fannSubmit(question,{retryContext=null,keepDraft=false}={}){
   if(fannPendingQuestion!==pending)return;
   const reading=fannReadingPosition();pending.rendering=true;
   if(['source_unavailable','source_timeout'].includes(error.code)&&pending.run===generation&&pending.serial>=committedReadSerial){committedReadSerial=pending.serial;refreshing=Boolean(controller&&activeReadSerial>committedReadSerial);syncFailure='无法读取最新数据';clearSnapshot('真实只读 · 本次查询未能读取最新数据');}
-  bubble.textContent=['source_unavailable','source_timeout'].includes(error.code)?'本次未能取得最新数据，暂时无法回答。可以重新查询。':error.code==='invalid_reference'?'这次回答未能准确对应到当前任务，可以重新查询。':error.code==='model_timeout'?(error.freshSnapshot?'最新进度已读取，Fann 这次整理回答用时较长。可以重新查询。':'Fann 这次回答用时较长，可以重新查询。'):error.name==='AbortError'?'这次查询用时较长，可以重新查询。':(error.freshSnapshot?'最新进度已读取，回答服务暂时未能连通。可以重新查询。':'问答暂时未能连通，可以重新查询。');
-  if(error.code?.startsWith('byok_')){bubble.textContent=error.code==='byok_backend_not_loaded'?'尚未加载 BYOK 新版后台，本次没有发送模型问题。请先启动新版工作室，再刷新页面。':globalThis.StudioModelSettings?.errorMessage(error.code)||'BYOK 模型尚不可用，请检查模型设置。';const setup=el('button','fann-retry fann-model-open','配置自己的大模型');setup.type='button';setup.onclick=openFannModelSettings;bubble.append(setup)}
+  const transport=error.freshSnapshot?'最新进度已读取，回答服务暂时未能连通。可以重新查询。':'问答暂时未能连通，可以重新查询。';
+  bubble.textContent=['source_unavailable','source_timeout'].includes(error.code)?'本次未能取得最新数据，暂时无法回答。可以重新查询。':error.code==='invalid_reference'?'这次回答未能准确对应到当前任务，可以重新查询。':error.code==='model_timeout'?(error.freshSnapshot?'最新进度已读取，Fann 这次整理回答用时较长。可以重新查询。':'Fann 这次回答用时较长，可以重新查询。'):error.code==='byok_invalid_response'?'模型没有返回完整可用的回答。可以重新查询，或把问题问得更具体。':error.name==='AbortError'?'这次查询用时较长，可以重新查询。':error.code==='byok_network'||error.code==='model_unavailable'||!error.code?.startsWith('byok_')?transport:error.code==='byok_backend_not_loaded'?'尚未加载 BYOK 新版后台，本次没有发送模型问题。请先启动新版工作室，再刷新页面。':globalThis.StudioModelSettings?.errorMessage(error.code)||'BYOK 模型尚不可用，请检查模型设置。';
+  if(['byok_backend_not_loaded','byok_not_configured','byok_auth_invalid','byok_invalid_endpoint','byok_invalid_model','byok_invalid_key','byok_key_unavailable','byok_config_unavailable','byok_model_not_found'].includes(error.code)){const setup=el('button','fann-retry fann-model-open','配置自己的大模型');setup.type='button';setup.onclick=openFannModelSettings;bubble.append(setup)}
   const scope=el('small','fann-answer-scope','提问时查看：'+fannViewLabel(pending.screen));bubble.append(scope);
   const retry=el('button','fann-retry','重新查询这次问题');retry.type='button';retry.dataset.mode=pending.mode;retry.disabled=true;retry.onclick=()=>{if(mode.value!==pending.mode)return;fannSubmit(pending.question,{retryContext:{screen:pending.screen,history:pending.history,topic_browse:pending.topicBrowse,work_browse:pending.workBrowse},keepDraft:true})};bubble.append(retry);fannFinishReading(pending,reading);
  }finally{clearTimeout(timeout);clearInterval(progressTimer);if(fannPendingQuestion===pending){fannPendingQuestion=null;fannBusy(false);fannSettleRead(pending);if(fannChatOpen&&pending.follow!==false)fannInput.focus({preventScroll:true})}}
@@ -660,7 +666,9 @@ document.addEventListener('visibilitychange',fannMotionChange);
 setInterval(fannUpdate,1000);
 // The textured, skinned 3D preview is optional. If WebGL, the model or its
 // required walk/idle clips are unavailable, the existing 2D rendering remains.
-import('/fann-3d.js').then(mod=>mod.mountFann3D({room:fannRoom,mini:fannMini,board,isPaused:fannPaused,isAmbientPaused:fannAmbientPaused,onFrame:fannFrame,onUnavailable:fannRendererUnavailable})).catch(fannRendererUnavailable);
+try{if(document.documentElement.dataset.candidate==='daza-g'){const host=globalThis.StudioDazaPreviewHost||{};host.room=fannRoom;host.mini=fannMini;host.board=board;host.applyStage=fannApply;host.stop=fannStop;host.openChat=openFannChat;host.closeChat=closeFannChat;host.openWorkspace=()=>{if(!board.classList.contains('open'))open('archive')};host.openStage=id=>{if(typeof id==='string')open(id,{refresh:false})};host.describeWork=(workId,stageId)=>{if(!['topics','production','archive','publish','analysis'].includes(stageId)||typeof workId!=='string'||!workId||!snapshot)return null;const work=stageWorks(stageId).find(item=>item&&item.id===workId);if(!work)return null;const source=stageId==='topics'?'topics':stageId==='production'?'production':'pipeline',unavailable=feedUnavailable(stageId),known=!unavailable&&FeedState.get(snapshot,source).known,s=state(work,stageId);return {stationId:stageId,title:typeof work.title==='string'?work.title:'',status:known?(s.label||''):'',reason:known?(reason(s.raw?.reason)||''):'',feed:unavailable?'unavailable':known?'current':'expired'};};if(host.suspendAuto!==true)host.suspendAuto=false;globalThis.StudioDazaPreviewHost=host}}catch{}
+const characterUrl=(()=>{try{return document.documentElement.dataset.candidate==='daza-g'?'/candidates/daza-g/daza-3d.js':'/fann-3d.js'}catch{return '/fann-3d.js'}})();
+import(characterUrl).then(mod=>(mod.mountDaza3D||mod.mountFann3D)({room:fannRoom,mini:fannMini,board,isPaused:fannPaused,isAmbientPaused:fannAmbientPaused,onFrame:fannFrame,onUnavailable:fannRendererUnavailable})).catch(fannRendererUnavailable);
 const stateLabels={not_started:'未开始',waiting:'等待中',in_progress:'进行中',awaiting_owner:'待本人',rework:'返工中',blocked:'已阻塞',paused:'已暂停',partial:'部分完成',done:'已完成',failed:'失败',cancelled:'已取消',not_applicable:'不适用',unknown:'未知'};
 const reasonText={all_platform_tasks_published:'已有平台发布回执，公开状态以各平台证据为准',collection_scheduled:'采集任务已安排',current_package_pending_review_historical_version_archived:'新包装待本人终审，已有旧版本入仓',owner_review_pending:'等待本人审核',package_review_approved:'包装审核已通过',platform_tasks_active:'平台发布任务进行中',production_job_created_for_topic:'选题已创建制作任务',ready_for_publication:'已有可供发布的入仓记录',script_approved_waiting_for_executor_claim:'稿件已通过，等待执行器领取'};
 function reason(v){if(typeof v!=='string'||!v.trim())return '';if(Object.hasOwn(reasonText,v))return reasonText[v];return /[\u3400-\u9fff]/.test(v)&&!/[a-z0-9]+(?:_[a-z0-9]+)+/i.test(v)?v:'详情请查看来源记录';}
@@ -870,7 +878,8 @@ function refreshOpenView(){
   next?.focus({preventScroll:true})
  }
 }
-function clearSnapshot(message){readChanges?.reset();clearTimeout(recentTimer);for(const id of ids)cursors[id]=0;snapshot=null;summary.textContent=message;setBadge('真实只读 · 状态未知');paint();if(board.classList.contains('open'))refreshOpenView();paintSyncState()}
+function publishCandidateSnapshot(reason){if(document.documentElement.dataset.candidate!=='daza-g')return;document.dispatchEvent(new CustomEvent('daza-live-snapshot',{detail:{reason,mode:mode.value,snapshot}}));}
+function clearSnapshot(message){readChanges?.reset();clearTimeout(recentTimer);for(const id of ids)cursors[id]=0;snapshot=null;summary.textContent=message;setBadge('真实只读 · 状态未知');paint();if(board.classList.contains('open'))refreshOpenView();paintSyncState();publishCandidateSnapshot('clear')}
 // Independent feeds may have been read before the aggregate snapshot. Expire
 // each display on its own clock even when no new network response arrives.
 function scheduleExpiry(){
@@ -883,7 +892,7 @@ function scheduleExpiry(){
  expiry=setTimeout(()=>{expiry=null;if(mode.value!=='live'||!snapshot)return;
   if(!FeedState.any(snapshot)){syncFailure='数据已过期';clearSnapshot('真实只读 · 数据已过期，请刷新');return}
   if(!refreshing)setBadge(['pipeline','topics','production'].some(k=>Object.hasOwn(snapshot,k+'_status')&&!FeedState.get(snapshot,k).known)?'真实只读 · 部分数据可用':'真实只读 · 已读取');
-  summary.textContent=(refreshing?'正在读取最新数据 · ':'')+readSummary();paint();if(board.classList.contains('open'))refreshOpenView();paintSyncState();scheduleExpiry();
+  summary.textContent=(refreshing?'正在读取最新数据 · ':'')+readSummary();paint();if(board.classList.contains('open'))refreshOpenView();paintSyncState();publishCandidateSnapshot('expiry');scheduleExpiry();
  },Math.max(1,Math.min(...deadlines)-now));
 }
 function demo(){let now=new Date().toISOString();const make=(id,title,stage,state,why)=>({id,title,updated_at:now,stages:Object.fromEntries(ids.map(k=>[k,{state:k===stage?state:'unknown',active:k===stage,updated_at:now,reason:k===stage?why:null}]))});return {version:1,status:'ok',observed_at:now,works:[make('demo-a','示例：AI 工具选题整理','topics','in_progress','正在整理来源'),make('demo-b','示例：数字人口播视频','production','awaiting_owner','等待本人审核'),make('demo-c','示例：自动化工作流介绍','production','in_progress','素材制作中'),make('demo-d','示例：AI 搜索技巧','publish','blocked','部分平台需要处理'),make('demo-e','示例：AI 智能助手','archive','done','已归仓'),make('demo-f','示例：高效使用模型','analysis','in_progress','正在采集数据')]}}
@@ -894,7 +903,7 @@ function validateSnapshot(d){
 function adoptSnapshot(d,serial){
  validateSnapshot(d);const screenAnchors=captureScreenAnchors();committedReadSerial=serial;retryCount=0;
  if(retryTimer){clearTimeout(retryTimer);retryTimer=null}
- refreshing=Boolean(controller&&activeReadSerial>serial);syncFailure='';readChanges?.observe(d);snapshot=d;reconcileTraceSelection();restoreScreenAnchors(screenAnchors);summary.textContent=readSummary();setBadge(['pipeline','topics','production'].some(k=>Object.hasOwn(d,k+'_status')&&!FeedState.get(d,k).known)?'真实只读 · 部分数据可用':'真实只读 · 已读取');paint();fannFinishPending();if(board.classList.contains('open'))refreshOpenView();completeNavigationRestore();paintSyncState();scheduleExpiry();decorateRecentChanges();scheduleRecentChanges();queueNavigation();
+ refreshing=Boolean(controller&&activeReadSerial>serial);syncFailure='';readChanges?.observe(d);snapshot=d;reconcileTraceSelection();restoreScreenAnchors(screenAnchors);summary.textContent=readSummary();setBadge(['pipeline','topics','production'].some(k=>Object.hasOwn(d,k+'_status')&&!FeedState.get(d,k).known)?'真实只读 · 部分数据可用':'真实只读 · 已读取');paint();fannFinishPending();if(board.classList.contains('open'))refreshOpenView();completeNavigationRestore();paintSyncState();scheduleExpiry();publishCandidateSnapshot('adopt');decorateRecentChanges();scheduleRecentChanges();queueNavigation();
 }
 async function read({automatic=false}={}){
  if(mode.value!=='live'||controller||automatic&&fannPendingQuestion?.needsSource)return;
@@ -918,7 +927,7 @@ function requestResumeRead(){
  const now=performance.now();if(resumeRead?.run===generation&&(controller||freshPending)&&now-resumeRead.at<250)return;
  requestFresh();resumeRead={run:generation,at:now};
 }
-function switchMode(){resumeRead=null;restoredNavigation=null;readChanges?.reset();clearTimeout(recentTimer);focusChangeSelection=null;focusLocatedKey=null;focusLocateReturn=null;fannHistory=[];fannTopicBrowse=null;fannWorkBrowse=null;fannTopicVersion++;if(fannPendingQuestion){fannPendingQuestion.controller?.abort();fannPendingQuestion.bubble.textContent='数据模式已切换，请重新提问。';fannPendingQuestion=null;fannBusy(false)}fannBusy(false);analysisPickerId=null;generation++;freshPending=false;refreshing=false;syncFailure='';if(controller){controller.abort();controller=null}if(timer)clearInterval(timer);if(expiry)clearTimeout(expiry);if(retryTimer)clearTimeout(retryTimer);retryTimer=null;retryCount=0;refresh.disabled=false;selectedId=null;if(mode.value==='live'){clearSnapshot('真实只读 · 正在连接…');read();timer=setInterval(()=>{if(!document.hidden)read({automatic:true})},30000)}else{snapshot=demo();summary.textContent='模拟演示 · 多条示例工作，非真实数据';setBadge('模拟演示 · 非真实数据');paint();if(board.classList.contains('open'))render();paintSyncState()}}
+function switchMode(){resumeRead=null;restoredNavigation=null;readChanges?.reset();clearTimeout(recentTimer);focusChangeSelection=null;focusLocatedKey=null;focusLocateReturn=null;fannHistory=[];fannTopicBrowse=null;fannWorkBrowse=null;fannTopicVersion++;if(fannPendingQuestion){fannPendingQuestion.controller?.abort();fannPendingQuestion.bubble.textContent='数据模式已切换，请重新提问。';fannPendingQuestion=null;fannBusy(false)}fannBusy(false);analysisPickerId=null;generation++;freshPending=false;refreshing=false;syncFailure='';if(controller){controller.abort();controller=null}if(timer)clearInterval(timer);if(expiry)clearTimeout(expiry);if(retryTimer)clearTimeout(retryTimer);retryTimer=null;retryCount=0;refresh.disabled=false;selectedId=null;if(mode.value==='live'){clearSnapshot('真实只读 · 正在连接…');read();timer=setInterval(()=>{if(!document.hidden)read({automatic:true})},30000)}else{snapshot=demo();summary.textContent='模拟演示 · 多条示例工作，非真实数据';setBadge('模拟演示 · 非真实数据');paint();if(board.classList.contains('open'))render();paintSyncState();publishCandidateSnapshot('demo')}}
 function tabRender(){const tabs=$('sb-tabs');tabs.replaceChildren();ids.forEach((id,i)=>{let b=el('button','sb-tab'+(id===stage?' selected':''));b.type='button';b.setAttribute('aria-pressed',String(id===stage));b.append(el('b','',names[i]),el('small','',snapshot?(feedUnavailable(id)?feedMissingText(id):countText(counts(id),id)):'数据未知'));b.onclick=()=>{analysisPickerId=null;stage=id;selectedId=null;view='list';limit=30;searchValue='';filterValue='all';render()};tabs.append(b)})}
 function meta(){
  if(!snapshot)return refreshing?'真实只读 · 正在读取最新数据…':'真实只读 · 数据未连接或已过期，状态未知。';
@@ -1178,6 +1187,22 @@ function populateZoneRows(items,id){
  for(const {w,s} of shownZoneRows(id))items.append(pictureCard(w,s,id));
  warmNextScreen(id);
 }
+function holdFocusedScreen(id){return document.documentElement.dataset.candidate==='daza-g'&&Boolean(document.documentElement.dataset.dazaFocus)&&document.documentElement.dataset.dazaAttentionStation===id}
+function revealScreenWork(stageId,workId){
+ if(document.documentElement.dataset.candidate!=='daza-g')return false;
+ if(!ids.includes(stageId)||typeof workId!=='string'||!workId||!snapshot)return false;
+ if(!zoneRows(stageId).some(row=>row.w.id===workId))return false;
+ const current=screenWindow(stageId);
+ if(current.shown.some(row=>row.w.id===workId))return true;
+ const index=current.remainder.findIndex(row=>row.w.id===workId);
+ if(index<0)return false;
+ cursors[stageId]=Math.floor(index/current.size)*current.size;
+ const node=[...board.querySelectorAll('.zone-items')].find(item=>item.dataset.stage===stageId);
+ if(node)populateZoneRows(node,stageId);
+ paintMini(stageId,ids.indexOf(stageId));
+ return screenWindow(stageId).shown.some(row=>row.w.id===workId);
+}
+try{if(globalThis.StudioDazaPreviewHost)globalThis.StudioDazaPreviewHost.revealWork=revealScreenWork}catch{}
 function changeScreen(id,step){const q=screenWindow(id);if(q.remainder.length<=q.size)return;
  // Item offsets retain exact identities when insertions change page boundaries.
  // The final unpinned page can contain one work instead of wrapping a duplicate.
@@ -1441,10 +1466,10 @@ function renderDetail(){
 function open(stageId,{refresh:readOnEntry=true}={}){focusChangeSelection=null;focusLocatedKey=null;focusLocateReturn=null;analysisPickerId=null;trigger=document.activeElement;const stationDetail=document.getElementById('detail');if(stationDetail){stationDetail.inert=true;stationDetail.classList.remove('open');stationDetail.setAttribute('aria-hidden','true')}stage=ids.includes(stageId)?stageId:'topics';selectedId=null;focusStage=null;view='zone';limit=30;searchValue='';filterValue='all';board.classList.add('open');board.setAttribute('aria-hidden','false');render();if(readOnEntry)requestFresh();if(ids.includes(stageId))fannFollow(stageId,{temporary:true});$('sb-close').focus()}
 function close(){stashNavigationViewport();focusChangeSelection=null;focusLocatedKey=null;focusLocateReturn=null;analysisPickerId=null;focusStage=null;fannRelease();board.classList.remove('open');board.setAttribute('aria-hidden','true');trigger?.focus();requestFresh();queueNavigation()}
 $('sb-cycle').onclick=()=>{zoneMotionPaused=!zoneMotionPaused;board.classList.toggle('zone-paused',zoneMotionPaused);$('sb-cycle').textContent=zoneMotionPaused?'▶':'Ⅱ';$('sb-cycle').title=zoneMotionPaused?'播放任务轮播':'暂停任务轮播';$('sb-cycle').setAttribute('aria-label',$('sb-cycle').title);fannMotionChange()};
-setInterval(()=>{if(!snapshot||refreshing||document.hidden||zoneMotionPaused||document.querySelector('.app.paused')||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;if(board.classList.contains('open')){if(view!=='zone'||focusStage)return;document.querySelectorAll('.zone-items').forEach(items=>{const monitor=items.closest('.zone-monitor');if(monitor?.matches(':hover')||monitor?.contains(document.activeElement))return;changeScreen(items.dataset.stage,1)})}else ids.forEach((id,i)=>{const hit=document.querySelectorAll('.screen-hit')[i];if(hit?.matches(':hover')||hit===document.activeElement)return;changeScreen(id,1)})},9000);
+setInterval(()=>{if(!snapshot||refreshing||document.hidden||zoneMotionPaused||document.querySelector('.app.paused')||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;if(board.classList.contains('open')){if(view!=='zone'||focusStage)return;document.querySelectorAll('.zone-items').forEach(items=>{const monitor=items.closest('.zone-monitor');if(monitor?.matches(':hover')||monitor?.contains(document.activeElement)||holdFocusedScreen(items.dataset.stage))return;changeScreen(items.dataset.stage,1)})}else ids.forEach((id,i)=>{const hit=document.querySelectorAll('.screen-hit')[i];if(hit?.matches(':hover')||hit===document.activeElement||holdFocusedScreen(id))return;changeScreen(id,1)})},9000);
 $('sb-close').onclick=close;document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!e.isComposing&&!focusComposing&&board.classList.contains('open')){e.stopImmediatePropagation();if(analysisPickerId!==null){returnFromWork()}else if(focusStage){focusStage=null;focusLocatedKey=null;focusLocateReturn=null;focusChangeSelection=null;fannRelease();render();requestFresh()}else if(selectedId){returnFromWork()}else if(view!=='zone'){view='zone';render();requestFresh()}else close()}});const priorChoose=choose;choose=function(id,stageId){if(id==='workflow'){open(stageId);return}priorChoose(id,stageId)};
 ids.forEach(id=>{const hit=document.querySelector('.screen-hit[data-stage="'+id+'"]');if(hit)bindScreenBrowse(hit,id,'panorama')});
-setupStudioSearch();if(location.hash==='#model-settings'&&!globalThis.StudioModelSettings)openFannModelSettings({currentTarget:modelSettings});mode.onchange=switchMode;refresh.onclick=()=>{if(mode.value==='live')requestFresh();else{snapshot=demo();paint();if(board.classList.contains('open'))render()}};
+setupStudioSearch();if(location.hash==='#model-settings'&&!globalThis.StudioModelSettings)openFannModelSettings({currentTarget:modelSettings});mode.onchange=switchMode;refresh.onclick=()=>{if(mode.value==='live')requestFresh();else{snapshot=demo();paint();if(board.classList.contains('open'))render();publishCandidateSnapshot('demo')}};
 window.addEventListener('hashchange',()=>{if(location.hash==='#model-settings'&&!globalThis.StudioModelSettings)openFannModelSettings({currentTarget:modelSettings})});
 document.addEventListener('compositionstart',e=>{if(e.target?.matches?.('.sb-filters input'))listComposing=true});
 document.addEventListener('compositionend',e=>{if(!e.target?.matches?.('.sb-filters input'))return;listComposing=false;if(listRefreshPending){listRefreshPending=false;setTimeout(()=>{if(board.classList.contains('open')&&view!=='zone')refreshOpenView()},0)}});

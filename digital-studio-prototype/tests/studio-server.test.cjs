@@ -181,7 +181,9 @@ test('served HTML loads source projections and display helpers in dependency ord
     const page=await request('/');assert.equal(page.status,200);
     const scripts=[...page.body.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)];
     const external=scripts.map(m=>m[1].match(/\bsrc=["']([^"']+)["']/i)?.[1]).filter(Boolean);
-    assert.deepEqual(external,['./pipeline-state.js','./sampling-state.js','./sample-series.js','./monitor-glyphs.js','./production-detail.js','./work-attention.js','./production-filters.js','./workflow-filters.js','./publication-state.js','./sampling-results.js','./studio-coverage.js','./feed-state.js','./studio-assistant.js','./snapshot-changes.js','./work-trace.js','./studio-navigation.js','./studio-search.js','./fann-travel-timing.js','./studio-model-settings.js','./studio-regions.js','./studio-region-render.js','./live-mode.js','./studio-dispatch.js']);
+    assert.deepEqual(external,['./pipeline-state.js','./sampling-state.js','./sample-series.js','./monitor-glyphs.js','./production-detail.js','./work-attention.js','./production-filters.js','./workflow-filters.js','./publication-state.js','./sampling-results.js','./studio-coverage.js','./feed-state.js','./studio-assistant.js','./snapshot-changes.js','./work-trace.js','./studio-navigation.js','./studio-search.js','./fann-travel-timing.js','./studio-model-settings.js','./studio-regions.js','./studio-region-render.js','/candidates/daza-g/daza-travel-timing.js','/candidates/daza-g/daza-workspace.js','/candidates/daza-g/daza-preview-boot.js','/candidates/daza-g/daza-supervision.js','/candidates/daza-g/daza-perf.js','./live-mode.js','/candidates/daza-g/daza-card-brief.js','/candidates/daza-g/daza-preview.js','/candidates/daza-g/daza-supervision-ui.js','./studio-dispatch.js']);
+    assert.match(page.body,/data-candidate="daza-g"/);
+    assert.doesNotMatch(page.body,/src="\.\/fann-3d\.js"/);
     assert.equal(scripts.filter(m=>m[2].includes('root.StudioPipelineState')).length,0);
     assert.equal(scripts.filter(m=>m[2].includes('root.StudioSamplingState')).length,0);
     const projection=await request('/pipeline-state.js');assert.equal(projection.status,200);
@@ -217,4 +219,24 @@ test('served HTML loads source projections and display helpers in dependency ord
     assert.equal(typeof browser.StudioWorkAttention.project,'function');
     assert.match(browser.StudioAssistant.reply({version:1,status:'ok',observed_at:now,works:[],topics_status:'ok',topics_observed_at:now,topics:[],production_status:'ok',production_observed_at:now,production:[]},'你好'),/你好/);
   });
+});
+
+test('assistant keeps byok response and network failures instead of calling them model_unavailable', async () => {
+  const now = new Date().toISOString();
+  const snapshot = {version:1,status:'ok',observed_at:now,works:[],topics_status:'ok',topics_observed_at:now,topics:[],production_status:'ok',production_observed_at:now,production:[]};
+  for (const code of ['byok_invalid_response', 'byok_network']) {
+    const getSnapshot = async () => snapshot;
+    getSnapshot.askAssistant = async () => { throw Object.assign(new Error(code), {code}); };
+    const server = createStudioServer({getSnapshot});
+    await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+    try {
+      const response = await fetch('http://127.0.0.1:' + server.address().port + '/api/studio/assistant', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({question:'现在整体进度怎么样，有什么需要我处理的？', history:[]})});
+      const body = await response.json();
+      assert.equal(response.status, 503);
+      assert.equal(body.code, code);
+      assert.equal(body.studio_snapshot.status, 'ok');
+    } finally {
+      await new Promise(resolve => server.close(resolve));
+    }
+  }
 });

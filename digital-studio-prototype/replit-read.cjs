@@ -182,6 +182,7 @@ function createReplitReader({token, getPage=requestPage, getCover=requestCover, 
     return image;
   };
   readReplit.askAssistant=(payload,options)=>askModel?askModel(payload,options):requestByokAssistant(payload,options);
+  readReplit.remembered=()=>lastSnapshot;
   return readReplit;
 }
 module.exports={createReplitReader};

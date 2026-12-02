@@ -1,0 +1,25 @@
+{
+  "changed": "candidate daza-g.glb replaced with a complete person",
+  "character": "Microsoft Rocketbox Female_Adult_01",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2020 Microsoft",
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "source_path": "Assets/Avatars/Adults/Female_Adult_01",
+  "notice": "dist/candidates/daza-g/LICENSE.rocketbox.md",
+  "method": "The preview character is Female_Adult_01 herself: her head, her hair, and her body. The previous Quaternius body, Hair_Long, and navy suit are not in this file. Her own clothes stay (pink shirt, jeans). No jawOpen morph is present and none is faked. Official Fann is untouched.",
+  "clips": {
+    "Idle": "f_idle_neutral_01, looped while she is standing",
+    "Walk": "f_walk_neutral_01, played while the workspace figure is actually moving",
+    "Wave": "f_wave_01, the visible raise from 1.15s, once when a conversation opens",
+    "Think": "f_gestic_thoughtful_01, the held pose from 2.0s to 7.2s, only after a question has been querying for a moment",
+    "Talk": "f_gestic_talk_neutral_01, the open-hand section from 6.7s looped for a short explain after a confirmed model answer. A fast unavailable reply does not play it.",
+    "Shrug": "f_gestic_shrug_02, open hands, played once when an answer is unavailable or incomplete",
+    "Point": "f_gestic_presentation_right_01, a short raised-arm window, played once when she briefs a real work card",
+    "Ack": "f_gestic_listen_accept_02, a short open-hand confirmation for a statistics answer",
+    "Ready": "f_cheer_01, a short both-hands-up window played after a confirmed model explanation"
+  },
+  "not_present": ["nod clip", "visible breathe clip", "head-shake clip", "jawOpen", "Hair_Long", "Quaternius body", "navy suit"],
+  "model_sha256": "79bf224ec6de696ca3aa7b13ea80e22d48056a95d4795c2213f1aae9c0e38bc4",
+  "bytes": 7039928,
+  "avatar": "daza-avatar.png is a shoulders-up render of Female_Adult_01, transparent background."
+}

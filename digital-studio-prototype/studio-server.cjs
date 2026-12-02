@@ -52,13 +52,55 @@ const ASSETS = new Map([
   ['/vendor/GLTFLoader.js', ['vendor/GLTFLoader.js', 'text/javascript; charset=utf-8']],
   ['/vendor/BufferGeometryUtils.js', ['vendor/BufferGeometryUtils.js', 'text/javascript; charset=utf-8']],
   ['/vendor/SkeletonUtils.js', ['vendor/SkeletonUtils.js', 'text/javascript; charset=utf-8']],
+  ['/candidates/daza-g/daza-g.glb', ['candidates/daza-g/daza-g.glb', 'model/gltf-binary']],
+  ['/candidates/daza-g/daza-avatar.png', ['candidates/daza-g/daza-avatar.png', 'image/png']],
+  ['/candidates/daza-g/daza-3d.js', ['candidates/daza-g/daza-3d.js', 'text/javascript; charset=utf-8']],
+  ['/candidates/daza-g/daza-motion-controller.js', ['candidates/daza-g/daza-motion-controller.js', 'text/javascript; charset=utf-8']],
+  ['/candidates/daza-g/daza-travel-timing.js', ['candidates/daza-g/daza-travel-timing.js', 'text/javascript; charset=utf-8']],
+  ['/candidates/daza-g/daza-workspace.js', ['candidates/daza-g/daza-workspace.js', 'text/javascript; charset=utf-8']],
+  ['/candidates/daza-g/daza-preview-boot.js', ['candidates/daza-g/daza-preview-boot.js', 'text/javascript; charset=utf-8']],
+  ['/candidates/daza-g/daza-preview.js', ['candidates/daza-g/daza-preview.js', 'text/javascript; charset=utf-8']],
+  ['/candidates/daza-g/daza-supervision.js', ['candidates/daza-g/daza-supervision.js', 'text/javascript; charset=utf-8']],
+  ['/candidates/daza-g/daza-card-brief.js', ['candidates/daza-g/daza-card-brief.js', 'text/javascript; charset=utf-8']],
+  ['/candidates/daza-g/daza-supervision-ui.js', ['candidates/daza-g/daza-supervision-ui.js', 'text/javascript; charset=utf-8']],
+  ['/candidates/daza-g/daza-perf.js', ['candidates/daza-g/daza-perf.js', 'text/javascript; charset=utf-8']],
 ]);
-const DIST = path.join(__dirname, 'dist');
+const DEFAULT_DIST = path.join(__dirname, 'dist');
+const DAZA_ENTRY_PATHS = new Set(['/', '/index.html', '/preview/daza-g', '/preview/daza-g/']);
+const DAZA_ENTRY_SCRIPTS = '<script src="/candidates/daza-g/daza-travel-timing.js"></script><script src="/candidates/daza-g/daza-workspace.js"></script><script src="/candidates/daza-g/daza-preview-boot.js"></script><script src="/candidates/daza-g/daza-supervision.js"></script><script src="/candidates/daza-g/daza-perf.js"></script><script src="./live-mode.js"></script><script src="/candidates/daza-g/daza-card-brief.js"></script><script src="/candidates/daza-g/daza-preview.js"></script><script src="/candidates/daza-g/daza-supervision-ui.js"></script>';
+
+function renderDazaEntry(html) {
+  if (!html.includes('<html lang="zh-CN">') || !html.includes('<script src="./live-mode.js"></script>')) return null;
+  return html
+    .replace('<html lang="zh-CN">', '<html lang="zh-CN" data-candidate="daza-g">')
+    .replace('<head>', '<head><base href="/">')
+    .replace('<script src="./live-mode.js"></script>', DAZA_ENTRY_SCRIPTS);
+}
 // The local snapshot combines many bounded upstream pages and independent
 // topic/production feeds. Its budget must exceed a single upstream page.
 const MAX_RESPONSE = 16 * 1024 * 1024;
 
-function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, getDispatch, answerQuestion,onAssistantTrace,onSnapshotTrace,onDispatchTrace,liveTimeoutMs=35000,dispatchTimeoutMs=20000,assistantSettings=require('./assistant-byok-config.cjs').store } = {}) {
+function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, getDispatch, answerQuestion,onAssistantTrace,onSnapshotTrace,onDispatchTrace,liveTimeoutMs=35000,dispatchTimeoutMs=20000,assistantSettings=require('./assistant-byok-config.cjs').store, distRoot, candidateOverlay, codeRoot, omitHistoricalSnapshot=false } = {}) {
+  const staticRoot = path.resolve(distRoot || DEFAULT_DIST);
+  const overlayRoot = candidateOverlay ? path.resolve(candidateOverlay) : '';
+  const codeRootPath = codeRoot ? path.resolve(codeRoot) : '';
+  async function readStatic(relative) {
+    if (omitHistoricalSnapshot && relative === 'data.json') throw Object.assign(new Error('not_found'), {code:'ENOENT'});
+    const files = [];
+    if (overlayRoot && relative.startsWith('candidates/daza-g/')) {
+      const name = path.basename(relative);
+      if (name !== relative.slice('candidates/daza-g/'.length)) throw Object.assign(new Error('not_found'), {code:'ENOENT'});
+      files.push(path.join(overlayRoot, name));
+    }
+    if (codeRootPath) files.push(path.join(codeRootPath, relative));
+    files.push(path.join(staticRoot, relative));
+    let missing;
+    for (const file of files) {
+      try { return await fs.readFile(file); }
+      catch (error) { if (error.code !== 'ENOENT') throw error; missing = error; }
+    }
+    throw missing;
+  }
   const ask=answerQuestion||createAssistantService({getSnapshot,complete:getSnapshot?.askAssistant});
   const server = http.createServer(async (req, res) => {
     const headers = {'Cache-Control':'private, no-store', 'X-Content-Type-Options':'nosniff', 'Referrer-Policy':'no-referrer'};
@@ -73,7 +115,7 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
     // Limit that exception to the entry document; APIs and assets still
     // reject cross-site reads, and Host/Origin checks always apply.
     const entryNavigation = (req.method === 'GET' || req.method === 'HEAD') &&
-      (raw === '/' || raw === '/index.html') &&
+      DAZA_ENTRY_PATHS.has(raw) &&
       req.headers['sec-fetch-mode'] === 'navigate' && req.headers['sec-fetch-dest'] === 'document';
     if (req.headers.host !== host || (req.headers.origin && req.headers.origin !== `http://${host}`) || (req.headers['sec-fetch-site'] === 'cross-site' && !entryNavigation)) {
       return send(403, '{"status":"forbidden"}');
@@ -84,7 +126,7 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
       const controller=new AbortController(),disconnected=()=>{if(!res.writableEnded)controller.abort()};res.once('close',disconnected);
       try{let size=0;for await(const chunk of req){size+=chunk.length;if(size>1024)return send(413,'{"code":"configuration_too_large"}')}
         const result=await require('./studio-assistant-byok.cjs').requestByokAssistant({question:'连接测试：请仅回答连接成功，refs 返回空数组。',history:[],context:{records:[]},connection_test:true},{signal:controller.signal,timeoutMs:20000,configStore:assistantSettings});return send(200,JSON.stringify({ok:true,model_info:result.model_info,usage:result.usage}));
-      }catch(error){const code=['byok_not_configured','byok_auth_invalid','byok_quota_exhausted','byok_rate_limited','byok_model_not_found','byok_key_unavailable','byok_invalid_endpoint','byok_config_unavailable'].includes(error?.code)?error.code:error?.code==='byok_timeout'?'model_timeout':'model_unavailable';if(!res.destroyed)return send(503,JSON.stringify({code}))}finally{res.off('close',disconnected)}
+      }catch(error){const code=['byok_not_configured','byok_auth_invalid','byok_quota_exhausted','byok_rate_limited','byok_model_not_found','byok_key_unavailable','byok_invalid_endpoint','byok_invalid_response','byok_network','byok_config_unavailable'].includes(error?.code)?error.code:error?.code==='byok_timeout'?'model_timeout':'model_unavailable';if(!res.destroyed)return send(503,JSON.stringify({code}))}finally{res.off('close',disconnected)}
     }
     if(raw==='/api/studio/assistant/provider'){
       if(req.method==='GET'){
@@ -107,7 +149,7 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
         let input;try{input=JSON.parse(Buffer.concat(chunks).toString('utf8'));}catch{return send(400,'{"status":"invalid_question"}');}
         const result=await ask(input,{signal:controller.signal,onTrace:record=>onAssistantTrace?.({request_id:requestId,...record})});if(!res.destroyed)return send(200,JSON.stringify({...result,request_id:requestId}));
       }catch(error){
-        const code=['invalid_question','invalid_answer','invalid_reference','source_unavailable','model_unavailable','source_timeout','model_timeout','question_cancelled','byok_not_configured','byok_auth_invalid','byok_quota_exhausted','byok_rate_limited','byok_model_not_found','byok_key_unavailable','byok_invalid_endpoint','byok_config_unavailable'].includes(error?.code)?error.code:'assistant_unavailable';
+        const code=['invalid_question','invalid_answer','invalid_reference','source_unavailable','model_unavailable','source_timeout','model_timeout','question_cancelled','byok_not_configured','byok_auth_invalid','byok_quota_exhausted','byok_rate_limited','byok_model_not_found','byok_key_unavailable','byok_invalid_endpoint','byok_invalid_response','byok_network','byok_config_unavailable'].includes(error?.code)?error.code:'assistant_unavailable';
         if(!res.destroyed)return send(code==='invalid_question'?400:code.endsWith('_timeout')?504:503,JSON.stringify({status:'unavailable',code,request_id:requestId,...(error?.studio_snapshot?{studio_snapshot:error.studio_snapshot,view_context:error.view_context}:{})}));
       }finally{res.off('close',disconnected)}
       return;
@@ -183,10 +225,19 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
         try{onDispatchTrace?.({request_id:requestId,outcome,elapsed_ms:Date.now()-started})}catch{}
       }
     }
+    // `/` is the Female_Adult_01 studio. `/preview/daza-g` is the same document.
+    // dist/index.html stays the template and is rewritten only in this response.
+    if((req.method==='GET'||req.method==='HEAD')&&DAZA_ENTRY_PATHS.has(raw)){
+      try{
+        const body=renderDazaEntry((await readStatic('index.html')).toString('utf8'));
+        if(!body)return send(500,'{"status":"preview_template_mismatch"}');
+        return send(200,body,'text/html; charset=utf-8');
+      }catch{return send(404,'{"status":"not_found"}')}
+    }
     const asset = ASSETS.get(raw);
     if (!asset) return send(404, '{"status":"not_found"}');
     try {
-      const body = await fs.readFile(path.join(DIST, asset[0]));
+      const body = await readStatic(asset[0]);
       // Large, static art and model assets may be retained by the browser, but
       // must be revalidated on every use. Hash the actual bytes so an edit or
       // replacement is picked up even if size and file timestamp are reused.
@@ -216,4 +267,4 @@ if (require.main === module) {
   delete process.env.STUDIO_READ_TOKEN;
   createStudioServer({getSnapshot:reader}).listen(port, '127.0.0.1', () => console.log(`Studio listening on http://127.0.0.1:${port}`));
 }
-module.exports = { createStudioServer };
+module.exports = { createStudioServer, staticAssets: ASSETS, DEFAULT_DIST, renderDazaEntry, DAZA_ENTRY_PATHS };

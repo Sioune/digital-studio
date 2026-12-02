@@ -58,3 +58,40 @@ test('conservative parsing leaves explanation, named, temporal, platform, task a
 test('every statistic is recomputed on access, and completed records do not stay in the current count',async()=>{
  const data=fixture(),s=service(data);assert.equal((await s.ask({question:'现在有多少在制作？'})).statistics.count,3);data.production[0].production_workspace={sections:['completed'],label:'交付完成，待发布',updated_at:data.observed_at};data.production[0].stages.production={state:'done',active:false,updated_at:data.observed_at};assert.equal((await s.ask({question:'现在有多少在制作？'})).statistics.count,2);assert.equal((await s.ask({question:'已完成制作有多少条？'})).statistics.count,88);assert.equal(s.calls().models,0);assert.equal(s.calls().reads,3);
 });
+test('a failed reread can answer statistics from the already loaded snapshot without calling a model',async()=>{
+ const data=fixture();let reads=0,models=0;
+ const getSnapshot=()=>{reads++;throw new Error('upstream down');};
+ getSnapshot.remembered=()=>data;
+ const ask=createAssistantService({getSnapshot,complete:async()=>{models++;return {answer:'模型分析',refs:[]};}});
+ const answered=await ask({question:'现在有多少个在制作？',displayed_read:true});
+ assert.equal(answered.answer_origin,'source_statistics');
+ assert.equal(answered.model_invoked,false);
+ assert.equal(answered.statistics.count,3);
+ assert.equal(answered.statistics.available,true);
+ assert.equal(models,0);
+ assert.equal(reads,1);
+ await assert.rejects(ask({question:'现在有多少个在制作？'}),error=>error.code==='source_unavailable');
+ const fresh=fixture(1);
+ const prefer=()=>fresh;prefer.remembered=()=>data;
+ const preferAsk=createAssistantService({getSnapshot:prefer,complete:async()=>({answer:'模型分析',refs:[]})});
+ const preferred=await preferAsk({question:'现在有多少个在制作？',displayed_read:true});
+ assert.equal(preferred.statistics.count,1);
+});
+test('a remembered snapshot that is no longer usable stays an honest failure and does not invent a count',async()=>{
+ const data=fixture(),old=new Date(Date.now()-360000).toISOString();
+ data.observed_at=old;data.topics_observed_at=old;data.production_observed_at=old;
+ const getSnapshot=()=>{throw new Error('upstream down');};
+ getSnapshot.remembered=()=>data;
+ const ask=createAssistantService({getSnapshot,complete:async()=>{throw new Error('model should not run');}});
+ await assert.rejects(ask({question:'现在有多少个在制作？',displayed_read:true}),error=>error.code==='source_unavailable');
+ const missing=()=>{throw new Error('upstream down');};
+ const missingAsk=createAssistantService({getSnapshot:missing,complete:async()=>{throw new Error('model should not run');}});
+ await assert.rejects(missingAsk({question:'现在有多少个在制作？',displayed_read:true}),error=>error.code==='source_unavailable');
+});
+test('an open question uses the loaded snapshot and keeps the unconfigured BYOK error',async()=>{
+ const data=fixture();
+ const getSnapshot=()=>{throw new Error('upstream down');};
+ getSnapshot.remembered=()=>data;
+ const ask=createAssistantService({getSnapshot,complete:async()=>{const error=new Error('byok_not_configured');error.code='byok_not_configured';throw error;}});
+ await assert.rejects(ask({question:'为什么这条还在？',displayed_read:true}),error=>error.code==='byok_not_configured');
+});
