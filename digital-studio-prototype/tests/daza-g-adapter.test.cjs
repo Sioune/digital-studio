@@ -11,7 +11,7 @@ const timing=require('../dist/candidates/daza-g/daza-travel-timing.js');
 const motion=require('../dist/candidates/daza-g/daza-motion-controller.js');
 const fannTiming=require('../dist/fann-travel-timing.js');
 
-const SHA='6e92966226e32dded647dc91fb410e7d99b181a0ee10ba9fba28f1e736538aa7';
+const SHA='79bf224ec6de696ca3aa7b13ea80e22d48056a95d4795c2213f1aae9c0e38bc4';
 const OUTFIT_SHA=SHA;
 const root=path.join(__dirname,'..');
 
@@ -34,6 +34,11 @@ test('daza clip mapping uses her Wave Think and Talk clips and does not stack a 
   {idle:'Idle',walk:'Walk',greet:'Wave',think:'Think',talk:'Talk',turn:null});
  assert.equal(mapped.missingTalk,false);
  assert.equal(mapped.usesSkeletalTurn,false);
+ assert.equal(motion.mapClips(['Idle','Walk','Point','Shrug','Ack','Ready']).point,'Point');
+ assert.equal(motion.mapClips(['Idle','Walk','Point','Shrug','Ack','Ready']).sorry,'Shrug');
+ assert.equal(motion.mapClips(['Idle','Walk','Point','Shrug','Ack','Ready']).ack,'Ack');
+ assert.equal(motion.mapClips(['Idle','Walk','Point','Shrug','Ack','Ready']).ready,'Ready');
+ assert.equal(motion.mapClips(['Idle','Walk']).point,null);
  assert.equal(motion.mapClips(['Idle']).walk,null);
  assert.equal(motion.mapClips(['Idle','Greet']).greet,'Greet');
 });
@@ -248,11 +253,11 @@ test('the preview route is independent and the official Fann entry is unchanged'
   assert.equal(model.status,200);
   assert.equal(model.headers['content-type'],'model/gltf-binary');
   assert.equal(model.headers.etag,'"'+OUTFIT_SHA+'"');
-  assert.equal(model.bytes.length,6688744);
+  assert.equal(model.bytes.length,7039928);
   assert.equal(model.bytes.toString('ascii',0,4),'glTF');
   const jsonLength=model.bytes.readUInt32LE(12);
   const metadata=JSON.parse(model.bytes.subarray(20,20+jsonLength).toString('utf8').trim());
-  assert.deepEqual(metadata.animations.map(item=>item.name).sort(),['Idle','Talk','Think','Walk','Wave']);
+  assert.deepEqual(metadata.animations.map(item=>item.name).sort(),['Ack','Idle','Point','Ready','Shrug','Talk','Think','Walk','Wave']);
   assert.match(metadata.asset.copyright,/Copyright \(c\) 2020 Microsoft/);
   assert.match(metadata.asset.copyright,/MIT/);
   assert.match(metadata.asset.copyright,/Female_Adult_01/);
@@ -292,8 +297,18 @@ test('manual clips stay visible, missing gestures stay still, and answers choose
  view=nod.step({dt:.2,gesturePreview:'nod',previewSerial:1,faceUser:true});
  assert.equal(view.pose,'breathe');
  assert.equal(view.overlay.nod,0);
+ assert.equal(view.overlay.point,0);
  assert.equal(view.jaw,0);
- assert.ok(view.weights.think<.05&&view.weights.talk<.05&&view.weights.greet<.05);
+ assert.ok(view.weights.think<.05&&view.weights.talk<.05&&view.weights.greet<.05&&view.weights.point<.05);
+ const pointing=motion.createController();
+ view=pointing.step({dt:.05,gesturePreview:'point',previewSerial:1,faceUser:true});
+ for(let i=0;i<20;i++)view=pointing.step({dt:.05,gesturePreview:'point',previewSerial:1,faceUser:true});
+ assert.equal(view.pose,'point');
+ assert.equal(view.gestureSource,'preview');
+ assert.ok(view.weights.point>.5);
+ assert.equal(view.overlay.point,0);
+ assert.equal(view.overlay.nod,0);
+ assert.equal(view.jaw,0);
  const explaining=motion.createController();
  view=explaining.step({dt:.05,gesturePreview:'explain',previewSerial:1,faceUser:true});
  for(let i=0;i<70;i++)view=explaining.step({dt:.05,gesturePreview:'explain',previewSerial:1,faceUser:true});
@@ -314,7 +329,8 @@ test('manual clips stay visible, missing gestures stay still, and answers choose
  view=live.step({dt:.2,conversation:true,querying:true,waiting:true});
  assert.equal(view.pose,'think');
  view=live.step({dt:.05,conversation:true,querying:false,waiting:false,answerSerial:1,answerKind:'statistics'});
- assert.equal(view.pose,'explain');
+ assert.equal(view.pose,'ack');
+ assert.equal(view.overlay.nod,0);
  for(let i=0;i<50;i++)view=live.step({dt:.05,conversation:true,waiting:false,answerSerial:1,answerKind:'statistics'});
  assert.equal(view.pose,'breathe');
  const model=motion.createController();
@@ -323,12 +339,22 @@ test('manual clips stay visible, missing gestures stay still, and answers choose
  for(let i=0;i<40;i++)view=model.step({dt:.05,conversation:true,waiting:false,answerSerial:1,answerKind:'model'});
  assert.equal(view.pose,'explain');
  for(let i=0;i<40;i++)view=model.step({dt:.05,conversation:true,waiting:false,answerSerial:1,answerKind:'model'});
+ assert.equal(view.pose,'ready');
+ assert.equal(view.overlay.point,0);
+ for(let i=0;i<30;i++)view=model.step({dt:.05,conversation:true,waiting:false,answerSerial:1,answerKind:'model'});
  assert.equal(view.pose,'breathe');
  const refused=motion.createController();
  view=refused.step({dt:.05,conversation:true,waiting:false,answerSerial:1,answerKind:'unavailable'});
+ assert.equal(view.pose,'sorry');
+ assert.equal(view.plan.kind,'sorry');
  assert.notEqual(view.pose,'explain');
- assert.equal(view.plan,null);
  assert.equal(view.jaw,0);
+ assert.equal(view.overlay.nod,0);
+ assert.equal(view.overlay.point,0);
+ const incomplete=motion.createController();
+ view=incomplete.step({dt:.05,conversation:true,waiting:false,answerSerial:1,answerKind:motion.answerKind('模型没有返回完整可用的回答。可以重新查询。')});
+ assert.equal(view.pose,'sorry');
+ assert.notEqual(view.pose,'explain');
  const walking=motion.createController({contactPhases:[.40625,.8125]});
  view=walking.step({dt:.05,walkRequested:true,distanceHeights:.04,direction:'right',briefSerial:1,faceUser:true});
  view=walking.step({dt:.05,walkRequested:true,distanceHeights:.04,direction:'right',briefSerial:1,faceUser:true});
@@ -338,7 +364,7 @@ test('manual clips stay visible, missing gestures stay still, and answers choose
  let sawBrief=false;
  for(let i=0;i<80;i++){
   view=walking.step({dt:.05,walkRequested:false,distanceHeights:0,briefSerial:1,faceUser:true,answerKind:'unavailable'});
-  if(view.pose==='explain'&&view.plan?.brief)sawBrief=true;
+  if(view.pose==='point'&&view.plan?.brief)sawBrief=true;
  }
  assert.equal(sawBrief,true);
  assert.equal(view.jaw,0);

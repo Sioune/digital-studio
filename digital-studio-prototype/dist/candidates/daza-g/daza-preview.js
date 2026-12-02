@@ -10,7 +10,7 @@
 .daza-preview-badge{position:fixed;z-index:40;top:12px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:10px;max-width:calc(100vw - 28px);padding:6px 8px 6px 12px;border:1px solid #8fd8c866;border-radius:999px;background:#062027e6;color:#e7fff8;font:12px/1.3 "Microsoft YaHei",system-ui,sans-serif;box-shadow:0 8px 24px #0018}
 .daza-preview-badge a{color:#d8fff4;text-decoration:none;border:1px solid #7ec9bc88;border-radius:999px;padding:4px 8px;white-space:nowrap}
 .daza-preview-badge a:focus-visible,.daza-preview-bar button:focus-visible{outline:2px solid #e7fff6;outline-offset:2px}
-.daza-preview-bar{position:fixed;z-index:40;left:14px;bottom:14px;display:flex;flex-wrap:wrap;gap:6px;width:min(460px,calc(100vw - 28px));padding:8px;border:1px solid #6eaea455;border-radius:12px;background:#071c22e0;box-shadow:0 10px 28px #0016;color:#d7f3ec;font:12px/1.2 "Microsoft YaHei",system-ui,sans-serif}
+.daza-preview-bar{position:fixed;z-index:40;left:14px;bottom:14px;display:flex;flex-wrap:wrap;gap:6px;width:min(560px,calc(100vw - 28px));padding:8px;border:1px solid #6eaea455;border-radius:12px;background:#071c22e0;box-shadow:0 10px 28px #0016;color:#d7f3ec;font:12px/1.2 "Microsoft YaHei",system-ui,sans-serif}
 .daza-preview-bar button{border:1px solid #6eaaa055;border-radius:999px;background:#12343b;color:#e7fff8;padding:5px 9px;cursor:pointer}
 .daza-preview-bar button[aria-pressed="true"]{background:#1c6d66;border-color:#b6fff0}
 .daza-preview-bar button[data-daza-availability="missing"]{opacity:.72;border-style:dashed;background:#2a211c;color:#e7cbb6;cursor:not-allowed}
@@ -53,12 +53,16 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
   ['explain','讲解','手动预览讲解手势，转向使用者并保持播放，不是工作状态'],
   ['think','思考','手动预览思考，转向使用者以便看清，不会发起查询'],
   ['nod','点头','无此动作：没有点头片段'],
+  ['point','指认','手动预览指向，转向使用者并保持播放，不是工作状态'],
+  ['sorry','抱歉','手动预览摊手，转向使用者并保持播放，不是工作状态'],
+  ['ack','收到','手动预览短确认，转向使用者并保持播放，不是工作状态'],
+  ['ready','完成','手动预览完成手势，转向使用者并保持播放，不是工作状态'],
   ['settle','恢复待机','结束手动预览，回到真实对话状态'],
  ];
  const missing={
   mouth:'无此动作：Female_Adult_01 没有口型。不张嘴，也不做音素。',
-  nod:'无此动作：没有点头片段。不会扭头或扭脖子假装点头。',
-  breathe:'无此动作：没有单独的呼吸片段。站着时播放的就是待机，不会另外起伏胸腔。',
+  nod:'无此动作：没有可播放的点头片段。听受和摇头素材几乎不动头，转头是侧倾，不会扭脖子假装点头。',
+  breathe:'无此动作：官方呼吸片段几乎只动面部，身体转动不到一度。不会另外起伏胸腔。站着时播放的就是待机。',
  };
  for(const [id,text,title] of actions){
   if(id==='breathe'){
@@ -76,7 +80,7 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
  }
  const note=document.createElement('div');
  note.className='daza-preview-note';
- note.textContent='待机，播放 Idle。问候、欢迎、思考、讲解和行走会播出对应片段。点头、嘴部和呼吸没有片段，点了会说明原因。';
+ note.textContent='待机，播放 Idle。问候、欢迎、思考、讲解、指认、抱歉、收到、完成和行走会播出对应片段。点头、嘴部和呼吸没有可播放片段，点了会说明原因。';
  bar.append(note);
  document.body.append(bar);
 
@@ -127,7 +131,7 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
   }
   host().suspendAuto=true;host().stop?.();
  }
- const gestureNames=['breathe','welcome','explain','think','nod'];
+ const gestureNames=['breathe','welcome','explain','think','nod','point','sorry','ack','ready'];
  function clearPreview(actor){
   if(!actor)return;
   delete actor.dataset.dazaPreview;delete actor.dataset.dazaPreviewSerial;
@@ -276,19 +280,25 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
   const shown=bar.querySelector('[data-daza-availability="missing"][data-daza-shown="true"]');
   if(shown&&missing[shown.dataset.dazaAction]){note.textContent=missing[shown.dataset.dazaAction];return;}
   const pose=actor.dataset.dazaGesture||'breathe',source=actor.dataset.dazaGestureSource||'live';
-  const names={breathe:'待机',welcome:'招手',explain:'讲解',think:'思考',attend:'停在工位',start:'行走',walk:'行走',turn:'转身',settle:'收步',plant:'停稳',listen:'倾听',idle:'待机',greet:'招手'};
-  const voice=pose==='explain'?(actor.dataset.dazaSpeech==='browser'?' 同时用浏览器语音读出这段回答，不做口型。':actor.dataset.dazaSpeech==='unconfigured'?' 浏览器没有可用语音，讲解动作照常播放。云端语音未配置。':''):'';
+  const names={breathe:'待机',welcome:'招手',explain:'讲解',think:'思考',point:'指认',sorry:'抱歉',ack:'收到',ready:'完成',attend:'停在工位',start:'行走',walk:'行走',turn:'转身',settle:'收步',plant:'停稳',listen:'倾听',idle:'待机',greet:'招手'};
+  const voice=(pose==='explain'||pose==='ack')?(actor.dataset.dazaSpeech==='browser'?' 同时用浏览器语音读出这段回答，不做口型。':actor.dataset.dazaSpeech==='unconfigured'?' 浏览器没有可用语音，动作照常播放。云端语音未配置。':''):'';
   if(actor.dataset.dazaPreview==='nod')note.textContent=missing.nod;
   else if(source==='preview'&&pose==='explain')note.textContent='手动预览：正在播放讲解片段。人物转向使用者。这不是一次真实问答。';
   else if(source==='preview'&&pose==='think')note.textContent='手动预览：正在播放思考片段。人物转向使用者。不会发起查询。';
   else if(source==='preview'&&pose==='welcome')note.textContent='手动预览：正在播放招手片段。人物转向使用者。';
+  else if(source==='preview'&&pose==='point')note.textContent='手动预览：正在播放指认片段。人物转向使用者。这不是一次真实问答，也不会调度。';
+  else if(source==='preview'&&pose==='sorry')note.textContent='手动预览：正在播放抱歉片段。人物转向使用者。这不是一次真实问答。';
+  else if(source==='preview'&&pose==='ack')note.textContent='手动预览：正在播放短确认。人物转向使用者。这不是一次真实问答。';
+  else if(source==='preview'&&pose==='ready')note.textContent='手动预览：正在播放完成片段。人物转向使用者。这不是一次真实问答。';
   else if(source==='preview')note.textContent=pose==='breathe'&&actor.dataset.dazaPreview==='welcome'?'手动预览：招手已收回。这不是正在进行的查询，也不表示调度或模型状态。':'手动预览：'+(names[pose]||pose)+'。这不是正在进行的查询，也不表示调度或模型状态。';
   else if(pose==='think')note.textContent='这次提问还在查询，播放思考片段。这不表示已经调用了模型。';
-  else if(pose==='explain'&&actor.dataset.dazaAnswerKind==='statistics')note.textContent='直接统计已经返回，播放一段短讲解。本次没有调用模型。'+voice;
-  else if(pose==='explain'&&actor.dataset.dazaBrief&&!actor.dataset.dazaAnswerKind)note.textContent=actor.dataset.dazaBrief+(actor.dataset.dazaSpeech==='browser'?' 同时用浏览器语音读出这段说明，不做口型。':actor.dataset.dazaSpeech==='unconfigured'?' 浏览器没有可用语音，讲解动作照常播放。':'');
+  else if(pose==='ack'&&actor.dataset.dazaAnswerKind==='statistics')note.textContent='直接统计已经返回，播放一段短确认。本次没有调用模型。'+voice;
+  else if(pose==='point'&&actor.dataset.dazaBrief&&!actor.dataset.dazaAnswerKind)note.textContent=actor.dataset.dazaBrief+(actor.dataset.dazaSpeech==='browser'?' 同时用浏览器语音读出这段说明，不做口型。':actor.dataset.dazaSpeech==='unconfigured'?' 浏览器没有可用语音，指认动作照常播放。':'');
   else if(pose==='explain')note.textContent='回答已经返回，播放讲解片段。'+voice;
+  else if(pose==='ready')note.textContent='讲解之后播放一段完成手势。这不是另一次查询。';
+  else if(pose==='sorry')note.textContent='这次没有得到可用回答，播放抱歉片段。不会把它当成讲解。';
   else if((pose==='walk'||pose==='start')&&actor.dataset.dazaBrief)note.textContent='走向这条工作，只在移动时播放走路片段。'+actor.dataset.dazaBrief;
-  else if(pose==='attend')note.textContent='真实待办：已经走到该工位并待机。这个人没有指向片段，所以不摆手。';
+  else if(pose==='attend')note.textContent='真实待办：已经走到该工位并待机。点开一条工作才会播放指认。';
   else if(pose==='welcome')note.textContent='真实对话：播放她的招手片段一次。随后回到待机。';
   else if(pose==='walk'||pose==='start'||pose==='settle'||pose==='plant')note.textContent='工作区行走。播放她的走路片段。人物仍只在指定工作区内移动。';
   else if(actor.dataset.dazaCamera==='closeup')note.textContent='近景机位：拉近看她的正面。这是机位，不是一段身体动作。';
@@ -296,7 +306,7 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
   else if(pose==='turn')note.textContent='她正在转向。行走时播放走路片段，问答时转向使用者。';
   else note.textContent='待机，播放她的待机片段。打开问答会招手一次。查询持续一会儿才播放思考；即时统计不假装模型在想。';
  }
- const handlers={idle,walk,talk,greet,mouth:()=>showMissing('mouth'),closeup,full:fullBody,bounds,breathe:()=>showMissing('breathe'),welcome:()=>greet(),explain:()=>previewGesture('explain'),think:()=>previewGesture('think'),nod:()=>showMissing('nod'),settle:()=>idle()};
+ const handlers={idle,walk,talk,greet,mouth:()=>showMissing('mouth'),closeup,full:fullBody,bounds,breathe:()=>showMissing('breathe'),welcome:()=>greet(),explain:()=>previewGesture('explain'),think:()=>previewGesture('think'),nod:()=>showMissing('nod'),point:()=>previewGesture('point'),sorry:()=>previewGesture('sorry'),ack:()=>previewGesture('ack'),ready:()=>previewGesture('ready'),settle:()=>idle()};
  bar.addEventListener('click',event=>{
   const button=event.target.closest('button[data-daza-action]');
   if(!button)return;

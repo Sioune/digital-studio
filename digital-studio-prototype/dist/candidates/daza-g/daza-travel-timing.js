@@ -4,7 +4,9 @@
 })(typeof globalThis!=='undefined'?globalThis:this,function(){
  'use strict';
  // Measured from Female_Adult_01 Walk in daza-g.glb, not from Fann and not
- // from the previous Quaternius clip. The cycle starts and ends with Bip01
+ // from the previous Quaternius clip. Later clips were appended without
+ // rewriting the Walk track or the mesh, so these gait numbers still apply.
+ // The cycle starts and ends with Bip01
  // translation at the origin. Peak root travel during the cycle is under 3cm,
  // so the container still supplies the travel. She faces +Z. Over one 1.2s
  // cycle the stance foot travels backward along Z:
@@ -14,7 +16,7 @@
  // foot samples so a stop lands in a grounded stance. Yaw stays procedural.
  const GAIT_CALIBRATION=Object.freeze({
   source_model:'daza-g.glb',
-  source_model_sha256:'6e92966226e32dded647dc91fb410e7d99b181a0ee10ba9fba28f1e736538aa7',
+  source_model_sha256:'79bf224ec6de696ca3aa7b13ea80e22d48056a95d4795c2213f1aae9c0e38bc4',
   facing:'+Z',
   root_translation:[0,0,0],
   in_place:true,

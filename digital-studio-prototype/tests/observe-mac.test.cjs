@@ -46,7 +46,7 @@ test('planning removes the session values and does not read upstream', async () 
   assert.equal(env.STUDIO_READ_TOKEN, undefined);
   assert.equal(env.STUDIO_DISPATCH_TOKEN, undefined);
   assert.equal(env.STUDIO_BYOK_KEY, undefined);
-  assert.equal(COLORED_GLB_SHA256.startsWith('6e9296'), true);
+  assert.equal(COLORED_GLB_SHA256.startsWith('79bf22'), true);
 });
 
 test('a missing or malformed read token never listens or contacts the topic site', async () => {

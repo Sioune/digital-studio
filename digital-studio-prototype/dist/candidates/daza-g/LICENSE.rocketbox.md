@@ -1,11 +1,14 @@
 The preview character in daza-g.glb is Microsoft Rocketbox Female_Adult_01,
 used as a complete person: her own head, hair, and body. The Idle, Walk,
-Wave, Think, and Talk clips are the matching female Rocketbox clips. Nothing
-from the previous Quaternius body, Hair_Long, or navy suit is in this file.
+Wave, Think, and Talk clips are the matching female Rocketbox clips. Shrug,
+Point, Ack, and Ready are additional clips from the same MIT female set,
+retargeted onto this skeleton as rotation only. The mesh, materials, textures,
+face, hair, and outfit are unchanged. Nothing from the previous Quaternius
+body, Hair_Long, or navy suit is in this file.
 
 Source: https://github.com/microsoft/Microsoft-Rocketbox
 Character: Assets/Avatars/Adults/Female_Adult_01
-Clips: the female set (idle neutral, walk neutral, wave, gestic thoughtful, gestic talk neutral)
+Clips: the female set (idle neutral, walk neutral, wave, gestic thoughtful, gestic talk neutral, gestic shrug 02, gestic presentation right 01, gestic listen accept 02, cheer 01)
 
 MIT License
 
