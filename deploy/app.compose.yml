@@ -1,0 +1,39 @@
+# 数智化工作室 - 生产编排（对齐 aiplatform / SiounexPP 的部署单元布局）
+# 服务器应用根执行：docker compose -f deploy/app.compose.yml up -d --build
+# （环境值经 env_file ../.env.production 注入——路径相对本 compose 文件解析）
+# 应用容器只接入共享 webnet，不映射宿主端口；对外服务由共享 nginx（semgravio-nginx）反代。
+name: digital-studio
+
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: deploy/app.Dockerfile
+    image: digital-studio:latest
+    container_name: digital-studio
+    env_file:
+      - ../.env.production
+    volumes:
+      - studio_data:/data
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://127.0.0.1:18810/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s
+    restart: unless-stopped
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - webnet
+
+networks:
+  webnet:
+    external: true
+
+volumes:
+  studio_data:
+    name: digital-studio_data

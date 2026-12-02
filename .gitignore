@@ -5,6 +5,11 @@
 *.dpapi
 credential-*.tmp
 fann-byok.json
+
+# Deploy artifacts and TLS certificates (note: /dist/ only ignores root bundle output, not digital-studio-prototype/dist/)
+/dist/
+deploy/certs/
+deploy/local/certs/
 **/.openai/
 **/.sites-runtime/
 **/launcher-logs/

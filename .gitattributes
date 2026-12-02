@@ -1,0 +1,5 @@
+# 部署脚本、compose、Dockerfile、nginx 配置恒 LF：Windows checkout（core.autocrlf=true）会把它们
+# 变成 CRLF，bash 脚本带 \r 直接报错，nginx 配置带 \r 会让容器内 nginx 启动失败
+*.sh text eol=lf
+deploy/** text eol=lf
+.dockerignore text eol=lf

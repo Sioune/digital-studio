@@ -1,0 +1,52 @@
+# 数智化工作室 - 本地容器排练（非服务器部署物）：在本机起一套与线上同构的环境——
+# 应用生产镜像 ＋ 共享 nginx 同款镜像与同一份站点配置（证书用自签）。
+# 由 deploy/local.sh 驱动（deploy/local.sh up），不直接调用。
+name: digital-studio-local
+
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: deploy/app.Dockerfile
+    image: digital-studio:local
+    # 与生产容器同名：nginx 站点配置（deploy/nginx/digital-studio.conf）里的上游名才对得上，conf 可以原样使用
+    container_name: digital-studio
+    env_file:
+      - ../.env
+    environment:
+      STUDIO_PUBLIC_ORIGINS: https://${LOCAL_DOMAIN:-hq.siounexzhao.com},https://${LOCAL_DOMAIN:-hq.siounexzhao.com}:${LOCAL_HTTPS_PORT:-8444},http://127.0.0.1:${LOCAL_APP_PORT:-18810}
+    ports:
+      # 仅本地排练免改 hosts 直接预览；生产编排 app.compose.yml 不映射宿主端口
+      - "127.0.0.1:${LOCAL_APP_PORT:-18810}:18810"
+    volumes:
+      - studio_data:/data
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://127.0.0.1:18810/api/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  nginx:
+    image: nginx:1.30.6-alpine
+    container_name: digital-studio-local-nginx
+    volumes:
+      - ../deploy/local/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ../deploy/nginx/digital-studio.conf:/etc/nginx/conf.d/digital-studio.conf:ro
+      - ../deploy/local/certs:/etc/nginx/certs/digital-studio:ro
+    ports:
+      # 只绑回环；默认 8444/8044 避开 SiounexPP 本地排练端口（8443/8043），可按需覆盖
+      - "127.0.0.1:${LOCAL_HTTPS_PORT:-8444}:443"
+      - "127.0.0.1:${LOCAL_HTTP_PORT:-8044}:80"
+    depends_on:
+      app:
+        condition: service_healthy
+
+volumes:
+  studio_data:
+    name: digital-studio-local_data

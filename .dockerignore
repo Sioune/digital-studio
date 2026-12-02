@@ -1,0 +1,32 @@
+# 构建上下文＝仓库根。白名单：只放行 deploy/app.Dockerfile 运行所需的路径，排除 79MB 的 design/、
+# tests/、handoff/、本地 node_modules、.env、证书与打包产物。
+# 与 deploy/build-bundle.sh 的打包清单保持一致（deploy/validate.sh 校验），改这里要两处一起改。
+*
+!digital-studio-prototype
+digital-studio-prototype/*
+!digital-studio-prototype/package.json
+!digital-studio-prototype/studio-server.cjs
+!digital-studio-prototype/studio-container.cjs
+!digital-studio-prototype/studio-errors.cjs
+!digital-studio-prototype/studio-json-transport.cjs
+!digital-studio-prototype/studio-media.cjs
+!digital-studio-prototype/studio-current-reader.cjs
+!digital-studio-prototype/replit-read.cjs
+!digital-studio-prototype/pipeline-reader.cjs
+!digital-studio-prototype/production-facts.cjs
+!digital-studio-prototype/sampling-reader.cjs
+!digital-studio-prototype/sample-series.cjs
+!digital-studio-prototype/topic-thumbnail.cjs
+!digital-studio-prototype/cover-cache.cjs
+!digital-studio-prototype/cover-disk-cache.cjs
+!digital-studio-prototype/cover-thumbnail.py
+!digital-studio-prototype/dispatch-read.cjs
+!digital-studio-prototype/assistant-byok-config.cjs
+!digital-studio-prototype/assistant-list-context.cjs
+!digital-studio-prototype/assistant-request-lifecycle.cjs
+!digital-studio-prototype/assistant-source-statistics.cjs
+!digital-studio-prototype/assistant-topic-pages.cjs
+!digital-studio-prototype/assistant-work-pages.cjs
+!digital-studio-prototype/studio-assistant-byok.cjs
+!digital-studio-prototype/studio-assistant-service.cjs
+!digital-studio-prototype/dist

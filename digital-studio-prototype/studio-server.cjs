@@ -80,7 +80,38 @@ function renderDazaEntry(html) {
 // topic/production feeds. Its budget must exceed a single upstream page.
 const MAX_RESPONSE = 16 * 1024 * 1024;
 
-function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, getDispatch, answerQuestion,onAssistantTrace,onSnapshotTrace,onDispatchTrace,liveTimeoutMs=35000,dispatchTimeoutMs=20000,assistantSettings=require('./assistant-byok-config.cjs').store, distRoot, candidateOverlay, codeRoot, omitHistoricalSnapshot=false } = {}) {
+function normalizeAllowedOrigins(entries) {
+  if (!entries) return [];
+  const list = Array.isArray(entries) ? entries : String(entries).split(',');
+  const out = [];
+  for (const raw of list) {
+    const trimmed = String(raw || '').trim();
+    if (!trimmed) continue;
+    let url;
+    try { url = new URL(trimmed); } catch { throw new Error('Invalid allowed origin: ' + trimmed); }
+    if ((url.protocol !== 'https:' && url.protocol !== 'http:') || url.username || url.password || url.search || url.hash || url.pathname !== '/') {
+      throw new Error('Invalid allowed origin: ' + trimmed);
+    }
+    out.push({ origin: url.origin, host: url.host.toLowerCase(), hostname: url.hostname.toLowerCase() });
+  }
+  return out;
+}
+
+function originAllowed(req, localHost, extraOrigins) {
+  const reqHost = typeof req.headers.host === 'string' ? req.headers.host.toLowerCase() : '';
+  const reqOrigin = req.headers.origin;
+  if (!reqHost) return false;
+  if (localHost && reqHost === localHost) {
+    return !reqOrigin || reqOrigin === `http://${localHost}`;
+  }
+  if (!extraOrigins.length) return false;
+  const matched = extraOrigins.filter(x => x.host === reqHost || x.hostname === reqHost);
+  if (!matched.length) return false;
+  return !reqOrigin || matched.some(x => x.origin === reqOrigin);
+}
+
+function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, getDispatch, answerQuestion,onAssistantTrace,onSnapshotTrace,onDispatchTrace,liveTimeoutMs=35000,dispatchTimeoutMs=20000,assistantSettings=require('./assistant-byok-config.cjs').store, distRoot, candidateOverlay, codeRoot, omitHistoricalSnapshot=false, allowedOrigins } = {}) {
+  const extraOrigins = normalizeAllowedOrigins(allowedOrigins);
   const staticRoot = path.resolve(distRoot || DEFAULT_DIST);
   const overlayRoot = candidateOverlay ? path.resolve(candidateOverlay) : '';
   const codeRootPath = codeRoot ? path.resolve(codeRoot) : '';
@@ -117,7 +148,7 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
     const entryNavigation = (req.method === 'GET' || req.method === 'HEAD') &&
       DAZA_ENTRY_PATHS.has(raw) &&
       req.headers['sec-fetch-mode'] === 'navigate' && req.headers['sec-fetch-dest'] === 'document';
-    if (req.headers.host !== host || (req.headers.origin && req.headers.origin !== `http://${host}`) || (req.headers['sec-fetch-site'] === 'cross-site' && !entryNavigation)) {
+    if (!originAllowed(req, host, extraOrigins) || (req.headers['sec-fetch-site'] === 'cross-site' && !entryNavigation)) {
       return send(403, '{"status":"forbidden"}');
     }
     if(raw==='/api/studio/assistant/provider/test'){
@@ -155,6 +186,9 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
       return;
     }
     if (req.method !== 'GET' && req.method !== 'HEAD') return send(405, '{"status":"method_not_allowed"}');
+    if (raw === '/api/health') {
+      return send(200, JSON.stringify({ status: 'ok', sources: { live: typeof getSnapshot === 'function', dispatch: typeof getDispatch === 'function' } }));
+    }
     const cover=raw.match(/^\/api\/studio\/cover\/([A-Za-z0-9_-]{1,160})\/(cover_3x4|cover_4x3)\/([a-f0-9]{64})$/);
     if(cover){
       if(typeof getCover!=='function')return send(503,'{"status":"unavailable"}');
