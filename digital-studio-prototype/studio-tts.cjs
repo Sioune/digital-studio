@@ -1,31 +1,21 @@
 'use strict';
 
-// Fann speaks her answers. Two local renderers are supported:
+// Fann's voice is the Volcengine Seeduplex API only. One API key covers both
+// the live conversation and reading an answer aloud: the reading path sends the
+// text into a duplex session and collects the returned PCM.
 //
-//   edge  — Microsoft Edge's neural voices through the `edge-tts` CLI. These are
-//           the warm "Natural" voices, far closer to a person than the old SAPI
-//           set. Streaming is handled by the CLI; we hand back the MP3.
-//   piper — a small offline VITS model baked into the image. Used when edge-tts
-//           is unavailable (no Python, no network) so the studio never goes
-//           silent or falls back to the robotic system voices.
-//
-// Both run behind the same contract: available() / synthesize(text) / voice /
-// contentType. Only answer text is sent; nothing leaves the machine except the
-// text handed to the configured neural service.
+// There is deliberately no browser or local-model fallback: if the API is not
+// configured the studio stays silent instead of switching to a robotic voice.
 
 const { spawn } = require('node:child_process');
 const crypto = require('node:crypto');
-const fs = require('node:fs');
 const fsp = require('node:fs/promises');
 const os = require('node:os');
 const path = require('node:path');
-const { createVolcVoice } = require('./volc-tts.cjs');
 
 const MAX_TEXT = 480;
-const MAX_AUDIO_BYTES = 6 * 1024 * 1024;
-const DEFAULT_BIN = '/opt/piper/piper';
-const DEFAULT_MODEL = '/opt/piper/voices/zh_CN-huayan-medium.onnx';
-const DEFAULT_EDGE_VOICE = 'zh-CN-XiaoxiaoNeural';
+const MAX_AUDIO_BYTES = 8 * 1024 * 1024;
+const DEFAULT_SCRIPT = path.join(__dirname, 'volc_say.py');
 
 function cleanText(value) {
   let text = String(value || '');
@@ -47,168 +37,91 @@ function cleanText(value) {
   return text.trim();
 }
 
-function runProcess(command, args, { timeoutMs = 20000, spawnImpl = spawn, stdinText = null, outputFile = null } = {}) {
-  return new Promise((resolve, reject) => {
-    let child;
-    try {
-      child = spawnImpl(command, args, { stdio: [stdinText === null ? 'ignore' : 'pipe', 'ignore', 'pipe'] });
-    } catch {
-      reject(Object.assign(new Error('tts_unavailable'), { code: 'tts_unavailable' }));
-      return;
-    }
-    let settled = false;
-    let stderr = '';
-    const fail = (error) => {
-      if (settled) return;
-      settled = true;
-      try { child.kill(); } catch {}
-      reject(error);
-    };
-    const timer = setTimeout(() => fail(Object.assign(new Error('tts_timeout'), { code: 'tts_timeout' })), timeoutMs);
-    timer.unref?.();
-    child.on('error', () => { clearTimeout(timer); fail(Object.assign(new Error('tts_unavailable'), { code: 'tts_unavailable' })); });
-    child.stderr?.on('data', (chunk) => { if (stderr.length < 4000) stderr += chunk; });
-    child.on('close', async (code) => {
-      clearTimeout(timer);
-      if (settled) return;
-      settled = true;
-      if (code !== 0) return reject(Object.assign(new Error('tts_failed'), { code: 'tts_failed' }));
-      if (!outputFile) return resolve(null);
-      try {
-        const buf = await fsp.readFile(outputFile);
-        if (!buf.length || buf.length > MAX_AUDIO_BYTES) return reject(Object.assign(new Error('tts_failed'), { code: 'tts_failed' }));
-        resolve(buf);
-      } catch {
-        reject(Object.assign(new Error('tts_failed'), { code: 'tts_failed' }));
-      }
-    });
-    if (stdinText !== null) {
-      child.stdin.on('error', () => {});
-      child.stdin.end(stdinText, 'utf8');
-    }
-  });
-}
-
-function createPiperVoice({ bin = DEFAULT_BIN, model = DEFAULT_MODEL, enabled = true, timeoutMs = 15000, spawnImpl = spawn } = {}) {
-  return {
-    name: 'piper',
-    voice: 'zh_CN-huayan-medium',
-    contentType: 'audio/wav',
-    available() {
-      if (!enabled || !bin || !model) return false;
-      try { return fs.existsSync(bin) && fs.existsSync(model); } catch { return false; }
-    },
-    async synthesize(text) {
-      const file = path.join(os.tmpdir(), 'fann-piper-' + crypto.randomUUID() + '.wav');
-      try {
-        return await runProcess(bin, ['--model', model, '--output_file', file], { timeoutMs, spawnImpl, stdinText: text, outputFile: file });
-      } finally {
-        fsp.unlink(file).catch(() => {});
-      }
-    },
-  };
-}
-
-const edgeProbeCache = new Map();
-
-function createEdgeVoice({ python = 'python3', voice = DEFAULT_EDGE_VOICE, timeoutMs = 25000, spawnImpl = spawn, probe = true } = {}) {
-  async function pythonReady() {
-    if (!probe) return true;
-    const key = python + '\u0000' + String(spawnImpl === spawn);
-    if (edgeProbeCache.has(key)) return edgeProbeCache.get(key);
-    const check = runProcess(python, ['-c', 'import edge_tts'], { timeoutMs: 8000, spawnImpl }).then(() => true, () => false);
-    edgeProbeCache.set(key, check);
-    return check;
-  }
-  return {
-    name: 'edge',
-    voice,
-    contentType: 'audio/mpeg',
-    available() { return Promise.resolve(pythonReady()); },
-    async ready() { return pythonReady(); },
-    async synthesize(text) {
-      if (!(await pythonReady())) throw Object.assign(new Error('tts_unavailable'), { code: 'tts_unavailable' });
-      const dir = path.join(os.tmpdir(), 'fann-edge-' + crypto.randomUUID());
-      const textFile = dir + '.txt';
-      const mediaFile = dir + '.mp3';
-      await fsp.writeFile(textFile, text, 'utf8');
-      try {
-        return await runProcess(python, ['-m', 'edge_tts', '--voice', voice, '--file', textFile, '--write-media', mediaFile], { timeoutMs, spawnImpl, outputFile: mediaFile });
-      } finally {
-        fsp.unlink(textFile).catch(() => {});
-        fsp.unlink(mediaFile).catch(() => {});
-      }
-    },
-  };
-}
-
-function createTts(options = {}) {
-  const provider = String(options.provider || 'auto').trim().toLowerCase();
-  const piper = options.piper && typeof options.piper.synthesize === 'function'
-    ? options.piper
-    : createPiperVoice({ bin: options.bin, model: options.model, enabled: options.enabled, spawnImpl: options.spawnImpl, timeoutMs: options.timeoutMs, ...(options.piper || {}) });
-  const edge = options.edge && typeof options.edge.synthesize === 'function'
-    ? options.edge
-    : createEdgeVoice({ python: options.python, voice: options.voice, spawnImpl: options.spawnImpl, timeoutMs: options.timeoutMs ? options.timeoutMs + 10000 : undefined, ...(options.edge || {}) });
-  const volc = options.volc && typeof options.volc.synthesize === 'function'
-    ? options.volc
-    : (typeof options.volcConfig === 'function'
-      ? createVolcVoice({ python: options.python, script: options.volcScript, spawnImpl: options.spawnImpl, timeoutMs: options.timeoutMs ? options.timeoutMs + 15000 : undefined, configProvider: options.volcConfig })
-      : null);
-  const order = provider === 'off' ? []
-    : provider === 'piper' ? [piper, edge]
-    : provider === 'edge' ? [edge, piper]
-    : [volc, edge, piper].filter(Boolean);
+function createTts({ configProvider, script = DEFAULT_SCRIPT, python = 'python3', timeoutMs = 30000, spawnImpl = spawn, cacheLimit = 24 } = {}) {
   const cache = new Map();
-  const cacheLimit = Number.isInteger(options.cacheLimit) ? options.cacheLimit : 16;
-  const skipped = new Set();
-  let chosen = null;
+  let cachedVoice = '';
 
-  async function ready(candidate) {
-    if (skipped.has(candidate)) return false;
+  async function config() {
+    if (typeof configProvider !== 'function') return null;
     try {
-      return Boolean(await (typeof candidate.ready === 'function' ? candidate.ready() : candidate.available()));
-    } catch { return false; }
+      const value = await configProvider();
+      if (!value || !value.api_key) return null;
+      if (value.voice) cachedVoice = value.voice;
+      return value;
+    } catch {
+      return null;
+    }
   }
 
-  async function pick() {
-    if (chosen && !skipped.has(chosen)) return chosen;
-    for (const candidate of order) {
-      if (await ready(candidate)) { chosen = candidate; return chosen; }
-    }
-    return null;
+  function run(payload, output) {
+    return new Promise((resolve, reject) => {
+      let child;
+      try {
+        child = spawnImpl(python, [script], { stdio: ['pipe', 'pipe', 'pipe'] });
+      } catch {
+        reject(Object.assign(new Error('tts_unavailable'), { code: 'tts_unavailable' }));
+        return;
+      }
+      let settled = false;
+      let stdout = '';
+      const fail = (error) => {
+        if (settled) return;
+        settled = true;
+        try { child.kill(); } catch {}
+        reject(error);
+      };
+      const timer = setTimeout(() => fail(Object.assign(new Error('tts_timeout'), { code: 'tts_timeout' })), timeoutMs);
+      timer.unref?.();
+      child.stdout?.on('data', (chunk) => { if (stdout.length < 8192) stdout += chunk; });
+      child.stderr?.on('data', () => {});
+      child.on('error', () => { clearTimeout(timer); fail(Object.assign(new Error('tts_unavailable'), { code: 'tts_unavailable' })); });
+      child.on('close', async (code) => {
+        clearTimeout(timer);
+        if (settled) return;
+        settled = true;
+        let result = null;
+        try { result = JSON.parse(stdout.trim().split('\n').pop() || 'null'); } catch {}
+        if (!result || result.ok !== true) {
+          const errorCode = result?.code === 'tts_provider_error' ? 'tts_provider_error' : 'tts_failed';
+          return reject(Object.assign(new Error(errorCode), { code: errorCode, detail: result?.message }));
+        }
+        if (code !== 0) return reject(Object.assign(new Error('tts_failed'), { code: 'tts_failed' }));
+        try {
+          const audio = await fsp.readFile(output);
+          if (!audio.length || audio.length > MAX_AUDIO_BYTES) return reject(Object.assign(new Error('tts_failed'), { code: 'tts_failed' }));
+          resolve(audio);
+        } catch {
+          reject(Object.assign(new Error('tts_failed'), { code: 'tts_failed' }));
+        }
+      });
+      child.stdin?.on('error', () => {});
+      child.stdin?.end(JSON.stringify(payload), 'utf8');
+    });
   }
 
   return {
-    get voice() { return chosen?.voice || (order[0]?.voice || ''); },
-    get contentType() { return chosen?.contentType || 'audio/wav'; },
-    get provider() { return chosen?.name || 'none'; },
-    available: async () => Boolean(await pick()),
+    name: 'volc',
+    get voice() { return cachedVoice || 'volc'; },
+    contentType: 'audio/wav',
+    async available() { return Boolean(await config()); },
     async synthesize(value) {
       const text = cleanText(value);
       if (!text) return null;
+      const conf = await config();
+      if (!conf) throw Object.assign(new Error('tts_unavailable'), { code: 'tts_unavailable' });
       const hit = cache.get(text);
       if (hit) return hit;
-      let lastError = null;
-      for (const candidate of order) {
-        if (!(await ready(candidate))) continue;
-        try {
-          const audio = await candidate.synthesize(text);
-          chosen = candidate;
-          cache.set(text, audio);
-          if (cache.size > cacheLimit) cache.delete(cache.keys().next().value);
-          return audio;
-        } catch (error) {
-          lastError = error;
-          // A transient network or service problem moves to the next voice
-          // instead of leaving the answer silent forever.
-          if (['tts_unavailable', 'tts_failed', 'tts_auth_failed', 'tts_provider_unreachable'].includes(error?.code)) { skipped.add(candidate); continue; }
-          throw error;
-        }
+      const output = path.join(os.tmpdir(), 'fann-say-' + crypto.randomUUID() + '.wav');
+      try {
+        const audio = await run({ api_key: conf.api_key, app_id: conf.app_id || '', voice: conf.voice, model: conf.model, text, output }, output);
+        cache.set(text, audio);
+        if (cache.size > cacheLimit) cache.delete(cache.keys().next().value);
+        return audio;
+      } finally {
+        fsp.unlink(output).catch(() => {});
       }
-      throw lastError || Object.assign(new Error('tts_unavailable'), { code: 'tts_unavailable' });
     },
   };
 }
 
-module.exports = { createTts, createPiperVoice, createEdgeVoice, cleanText, MAX_TEXT, DEFAULT_BIN, DEFAULT_MODEL, DEFAULT_EDGE_VOICE };
+module.exports = { createTts, cleanText, MAX_TEXT, DEFAULT_SCRIPT };

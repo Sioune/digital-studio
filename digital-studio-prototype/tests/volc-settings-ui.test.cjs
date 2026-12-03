@@ -50,22 +50,23 @@ test('the settings dialog saves volcano voice credentials without echoing the to
   await page.goto('http://127.0.0.1:' + server.address().port + '/#model-settings');
   await page.waitForFunction(() => document.querySelector('.tts-panel'));
 
+  // Voice is API-only: one API key drives both reading and the live call, so
+  // the dialog section is the configuration surface.
   const panel = page.locator('.tts-panel');
-  await panel.locator('select[name=enabled]').selectOption('true');
-  await panel.locator('input[name=app_id]').fill('123456789');
-  await panel.locator('input[name=access_token]').fill('volc-token-abc');
-  await panel.locator('input[name=voice]').fill('zh_female_cancan_mars_bigtts');
+  await panel.locator('select[name=dialog_enabled]').selectOption('true');
+  await panel.locator('input[name=dialog_api_key]').fill('volc-api-key-abc');
+  await panel.locator('input[name=dialog_voice]').fill('zh_female_xiaohe_uranus_bigtts');
   await panel.locator('.tts-save').click();
-  await page.waitForFunction(() => document.querySelector('.tts-status')?.textContent?.includes('朗读已启用'));
+  await page.waitForFunction(() => document.querySelector('.tts-status')?.textContent?.includes('实时对话已启用'));
 
-  const tokenValue = await panel.locator('input[name=access_token]').inputValue();
-  assert.equal(tokenValue, '', 'the token is not kept in the field after saving');
-  const placeholder = await panel.locator('input[name=access_token]').getAttribute('placeholder');
+  const keyValue = await panel.locator('input[name=dialog_api_key]').inputValue();
+  assert.equal(keyValue, '', 'the key is not kept in the field after saving');
+  const placeholder = await panel.locator('input[name=dialog_api_key]').getAttribute('placeholder');
   assert.match(placeholder, /已保存/);
 
   const stored = await ttsSettings.status();
-  assert.equal(stored.configured, true);
-  assert.equal(JSON.stringify(stored).includes('volc-token-abc'), false);
+  assert.equal(stored.dialog_configured, true);
+  assert.equal(JSON.stringify(stored).includes('volc-api-key-abc'), false);
 
   await panel.locator('.tts-test').click();
   await page.waitForFunction(() => document.querySelector('.tts-status')?.textContent?.includes('合成成功'));

@@ -191,13 +191,8 @@ async function buildContainerPlan(env, hooks = {}) {
     };
   })();
   const tts = createTts({
-    volcConfig: () => ttsSettings.secret(),
-    provider: ttsFlag === 'off' || ['false', '0', 'no'].includes(ttsFlag) ? 'off' : (String(env.STUDIO_TTS_PROVIDER || 'auto').trim() || 'auto'),
-    voice: String(env.STUDIO_TTS_VOICE || '').trim() || undefined,
+    configProvider: () => ttsSettings.dialogSecret(),
     python: String(env.STUDIO_TTS_PYTHON || '').trim() || undefined,
-    bin: String(env.STUDIO_TTS_BIN || '').trim() || undefined,
-    model: String(env.STUDIO_TTS_MODEL || '').trim() || undefined,
-    enabled: true,
   });
   const ttsReady = await tts.available();
 

@@ -120,36 +120,6 @@
    document.addEventListener('touchstart',onGesture,true);
    if(typeof navigator!=='undefined'&&navigator.userActivation?.hasBeenActive)unlock();
   }
-  function pickVoice(voices){
-   const zh=voices.filter(item=>/^zh([-_]|$)/i.test(item?.lang||''));
-   if(!zh.length)return null;
-   const score=item=>{
-    const name=String(item?.name||'').toLowerCase();
-    let value=0;
-    if(/natural|neural|online/.test(name))value+=6;
-    if(/xiaoxiao|xiaoyi|yunxi|yunyang|yunjian|xiaomo/.test(name))value+=4;
-    if(/yaoyao/.test(name))value+=2;
-    if(/huihui/.test(name))value+=1;
-    if(item?.localService===false)value+=1;
-    return value;
-   };
-   return zh.slice().sort((a,b)=>score(b)-score(a))[0]||null;
-  }
-  function speakInBrowser(spoken){
-   if(!canBrowser)return false;
-   try{
-    try{synth.cancel?.();}catch{}
-    const Ctor=synth.Utterance||globalThis.SpeechSynthesisUtterance||function Utterance(value){this.text=value;};
-    const utter=new Ctor(spoken);
-    const voice=pickVoice(typeof synth.getVoices==='function'?synth.getVoices()||[]:[]);
-    try{if(voice)utter.voice=voice;}catch{}
-    try{utter.lang=voice?.lang||'zh-CN';}catch{}
-    try{utter.rate=1;}catch{}
-    try{utter.pitch=1;}catch{}
-    synth.speak(utter);
-    return true;
-   }catch{return false;}
-  }
   function splitSentences(text){
    const parts=text.match(/[^。！？!?；;\n]+[。！？!?；;]?/g)||[];
    const chunks=[];
@@ -213,7 +183,9 @@
       await playBlob(blob,id);
       if(prefetch)await prefetch;
      }catch{
-      if(id===serial)speakInBrowser(text);
+      // API-only: a failed synthesis stays silent instead of falling back to a
+      // robotic system voice.
+      if(id===serial)void 0;
      }
     }
    }finally{playing=false;}
@@ -256,12 +228,7 @@
    speak(text){
     const spoken=spokenAnswer(text);
     if(!spoken)return {spoken:false,reason:'empty',text:''};
-    if(!serverOk){
-     if(!canBrowser)return {spoken:false,reason:'unconfigured',text:spoken};
-     stopAll();
-     speakInBrowser(spoken);
-     return {spoken:true,reason:'browser',text:spoken};
-    }
+    if(!serverOk)return {spoken:false,reason:'unconfigured',text:spoken};
     const restart=!spoken.startsWith(readText);
     if(restart){serial+=1;stopAll();}
     const id=serial;

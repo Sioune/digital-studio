@@ -113,11 +113,7 @@ function originAllowed(req, localHost, extraOrigins) {
 }
 
 function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, getDispatch, answerQuestion,onAssistantTrace,onSnapshotTrace,onDispatchTrace,liveTimeoutMs=35000,dispatchTimeoutMs=20000,assistantSettings=require('./assistant-byok-config.cjs').store, ttsSettings=require('./volc-tts-config.cjs').createTtsConfigStore(), tts=null, volcVoice=null, voiceBridge=null, distRoot, candidateOverlay, codeRoot, omitHistoricalSnapshot=false, allowedOrigins } = {}) {
-  const voiceTts = tts || require('./studio-tts.cjs').createTts({
-    volcConfig: () => ttsSettings.secret(),
-    provider: String(process.env.STUDIO_TTS_PROVIDER || 'auto').trim() || 'auto',
-    voice: String(process.env.STUDIO_TTS_VOICE || '').trim() || undefined,
-  });
+  const voiceTts = tts || require('./studio-tts.cjs').createTts({ configProvider: () => ttsSettings.dialogSecret() });
   const ttsAvailable = async () => {
     try {
       if (typeof voiceTts?.synthesize !== 'function' || tts.available === false) return false;
@@ -220,11 +216,10 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
       const controller=new AbortController(),disconnected=()=>{if(!res.writableEnded)controller.abort()};res.once('close',disconnected);
       try{
         const status=await ttsSettings.status();
-        if(status.configured!==true)return send(400,'{"code":"tts_not_configured"}');
-        const voice=volcVoice||require('./volc-tts.cjs').createVolcVoice({configProvider:()=>ttsSettings.secret()});
-        const audio=await voice.synthesize('你好，我是 Fann。这是火山引擎实时语音的连接测试。');
+        if(status.dialog_configured!==true)return send(400,'{"code":"tts_not_configured"}');
+        const audio=await voiceTts.synthesize('你好，我是 Fann。这是火山语音的朗读测试。');
         if(!audio)return send(503,'{"code":"tts_unavailable"}');
-        return send(200,JSON.stringify({ok:true,provider:'volc',voice:voice.voice,bytes:audio.length,content_type:'audio/mpeg'}));
+        return send(200,JSON.stringify({ok:true,provider:'volc',voice:voiceTts.voice,bytes:audio.length,content_type:voiceTts.contentType}));
       }catch(error){
         const code=error?.code==='tts_auth_failed'?'tts_auth_failed':error?.code==='tts_timeout'?'tts_timeout':'tts_unavailable';
         if(!res.destroyed)return send(code==='tts_timeout'?504:503,JSON.stringify({code}));

@@ -295,10 +295,9 @@ test('manual clips stay visible, missing gestures stay still, and answers choose
  const calls=[];
  const synth={speak(utter){calls.push(utter.text);},cancel(){},getVoices(){return [{lang:'zh-CN',name:'测试'}];},Utterance:function Utterance(text){this.text=text;}};
  const voiced=motion.createSpeech(synth).speak('当前制作 2 条。任务数据直接统计 · 本次未调用模型');
- assert.equal(voiced.spoken,true);
- assert.equal(voiced.reason,'browser');
- assert.match(calls[0],/当前制作 2 条/);
- assert.doesNotMatch(calls[0],/未调用模型/);
+ assert.equal(voiced.spoken,false);
+ assert.equal(voiced.reason,'unconfigured');
+ assert.equal(calls.length,0);
  assert.equal(motion.createSpeech(null).speak('当前制作 2 条。').reason,'unconfigured');
  assert.equal(motion.createSpeech(synth).speak('尚未加载 BYOK 新版后台，本次没有发送模型问题。').spoken,false);
  const nod=motion.createController();
