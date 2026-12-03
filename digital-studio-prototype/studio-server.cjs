@@ -210,7 +210,7 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
         let input;try{input=JSON.parse(Buffer.concat(chunks).toString('utf8'))}catch{return send(400,'{"code":"tts_invalid_configuration"}')}
         return send(200,JSON.stringify(await ttsSettings.save(input)));
       }catch(error){
-        const code=['tts_invalid_app_id','tts_invalid_resource_id','tts_invalid_voice','tts_invalid_model','tts_invalid_token','tts_config_incomplete','tts_config_unavailable'].includes(error?.code)?error.code:'tts_config_unavailable';
+        const code=['tts_invalid_app_id','tts_invalid_resource_id','tts_invalid_voice','tts_invalid_model','tts_invalid_token','tts_read_incomplete','tts_dialog_incomplete','tts_config_incomplete','tts_config_unavailable'].includes(error?.code)?error.code:'tts_config_unavailable';
         return send(400,JSON.stringify({code}));
       }
     }

@@ -82,7 +82,7 @@ test('dialog credentials are stored encrypted and reported without the key', asy
 
   await assert.rejects(
     () => store.save({ dialog_enabled: true, dialog_app_id: '123456' }),
-    /tts_config_incomplete/
+    /tts_dialog_incomplete/
   );
 
   const saved = await store.save({ dialog_enabled: true, dialog_app_id: '123456', dialog_api_key: 'volc-api-key' });

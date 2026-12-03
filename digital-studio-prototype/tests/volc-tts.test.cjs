@@ -75,7 +75,7 @@ test('voice settings keep the token encrypted and require it when enabled', asyn
   assert.equal(initial.has_token, false);
   assert.equal(initial.resource_id, 'seed-tts-1.0');
 
-  await assert.rejects(() => store.save({ enabled: true, app_id: '123456' }), /tts_config_incomplete/);
+  await assert.rejects(() => store.save({ enabled: true, app_id: '123456' }), /tts_read_incomplete/);
 
   const saved = await store.save({ enabled: true, app_id: '123456', access_token: 'tok-secret', voice: 'zh_female_cancan_mars_bigtts' });
   assert.equal(saved.configured, true);
