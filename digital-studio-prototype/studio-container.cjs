@@ -165,10 +165,14 @@ async function buildContainerPlan(env, hooks = {}) {
   // request, and silently back to browser voices when the binary is absent.
   const ttsFlag = String(env.STUDIO_TTS_ENABLED || '').trim().toLowerCase();
   const tts = createTts({
+    provider: ttsFlag === 'off' || ['false', '0', 'no'].includes(ttsFlag) ? 'off' : (String(env.STUDIO_TTS_PROVIDER || 'auto').trim() || 'auto'),
+    voice: String(env.STUDIO_TTS_VOICE || '').trim() || undefined,
+    python: String(env.STUDIO_TTS_PYTHON || '').trim() || undefined,
     bin: String(env.STUDIO_TTS_BIN || '').trim() || undefined,
     model: String(env.STUDIO_TTS_MODEL || '').trim() || undefined,
-    enabled: !['off', 'false', '0', 'no'].includes(ttsFlag),
+    enabled: true,
   });
+  const ttsReady = await tts.available();
 
   if (readToken && !TOPIC_TOKEN.test(readToken)) throw new Error('Invalid STUDIO_READ_TOKEN format');
   if (dispatchToken && !tokenOk(dispatchToken)) throw new Error('Invalid STUDIO_DISPATCH_TOKEN format');
@@ -204,7 +208,8 @@ async function buildContainerPlan(env, hooks = {}) {
     port,
     readOrigin,
     liveConfigured: Boolean(reader),
-    ttsConfigured: tts.available(),
+    ttsConfigured: ttsReady,
+    ttsLabel: ttsReady ? `${tts.provider} (${tts.voice})` : '',
     dispatchConfigured: Boolean(dispatch),
     byokConfigured: Boolean(byokStatus.configured),
     byokPersistent,
@@ -237,7 +242,7 @@ async function main() {
     console.log(`Digital Studio listening on http://${plan.host}:${plan.port}`);
     console.log(`Allowed origins: ${plan.allowedOrigins || 'loopback only'}`);
     console.log(`Live reader: ${plan.liveConfigured ? 'configured' : 'not_configured'}${plan.readOrigin ? ' @ ' + plan.readOrigin : ''}`);
-    console.log(`Fann voice: ${plan.ttsConfigured ? 'piper (zh_CN-huayan-medium)' : 'browser voices'}`);
+    console.log(`Fann voice: ${plan.ttsConfigured ? plan.ttsLabel : 'browser voices'}`);
     console.log(`Dispatch reader: ${plan.dispatchConfigured ? 'configured' : 'not_configured'}`);
     console.log(`BYOK: ${plan.byokConfigured ? 'configured' : 'not_configured'} (${plan.byokPersistent ? 'encrypted-file' : 'memory-only'})`);
   });

@@ -63,8 +63,8 @@ test('empty or decoration-only text produces no speech', () => {
 });
 
 test('an unavailable voice reports itself instead of failing late', async () => {
-  const tts = createTts({ bin: path.join(os.tmpdir(), 'no-such-piper'), model: path.join(os.tmpdir(), 'no-such.onnx') });
-  assert.equal(tts.available(), false);
+  const tts = createTts({ provider: 'piper', bin: path.join(os.tmpdir(), 'no-such-piper'), model: path.join(os.tmpdir(), 'no-such.onnx') });
+  assert.equal(await tts.available(), false);
   await assert.rejects(() => tts.synthesize('你好'), /tts_unavailable/);
   assert.equal(await tts.synthesize(''), null);
 });
@@ -77,8 +77,8 @@ test('synthesis returns audio and reuses the cache for the same answer', async (
   fs.writeFileSync(bin, '');
   fs.writeFileSync(model, '');
   const spawnImpl = fakeSpawn();
-  const tts = createTts({ bin, model, spawnImpl });
-  assert.equal(tts.available(), true);
+  const tts = createTts({ provider: 'piper', bin, model, spawnImpl });
+  assert.equal(await tts.available(), true);
   const first = await tts.synthesize('今天有三条任务等待处理。');
   assert.ok(Buffer.isBuffer(first));
   assert.equal(first.subarray(0, 4).toString(), 'RIFF');
@@ -95,10 +95,70 @@ test('a stuck synthesis times out and a process failure is reported', async (t) 
   const model = path.join(dir, 'voice.onnx');
   fs.writeFileSync(bin, '');
   fs.writeFileSync(model, '');
-  const slow = createTts({ bin, model, spawnImpl: fakeSpawn({ hang: true }), timeoutMs: 60 });
+  const slow = createTts({ provider: 'piper', bin, model, spawnImpl: fakeSpawn({ hang: true }), timeoutMs: 60 });
   await assert.rejects(() => slow.synthesize('慢'), /tts_timeout/);
-  const broken = createTts({ bin, model, spawnImpl: fakeSpawn({ fail: true }) });
+  const broken = createTts({ provider: 'piper', bin, model, spawnImpl: fakeSpawn({ fail: true }) });
   await assert.rejects(() => broken.synthesize('失败'), /tts_failed/);
+});
+
+test('the edge voice wins by default and returns mp3', async (t) => {
+  const dir = await fs.promises.mkdtemp(path.join(os.tmpdir(), 'tts-edge-'));
+  t.after(() => fs.promises.rm(dir, { recursive: true, force: true }));
+  const calls = [];
+  const spawnImpl = (command, args) => {
+    calls.push({ command, args });
+    const child = new EventEmitter();
+    child.stderr = new EventEmitter();
+    child.kill = () => {};
+    setTimeout(() => {
+      const at = args.indexOf('--write-media');
+      if (at >= 0) fs.writeFileSync(args[at + 1], Buffer.from([0xff, 0xf3, 0x64, 0x00, 0x01]));
+      child.emit('close', 0);
+    }, 5);
+    return child;
+  };
+  const tts = createTts({
+    provider: 'auto',
+    edge: { python: 'python3', voice: 'zh-CN-XiaoxiaoNeural', spawnImpl, probe: false },
+    piper: { bin: path.join(dir, 'piper'), model: path.join(dir, 'voice.onnx'), enabled: true, spawnImpl },
+  });
+  const audio = await tts.synthesize('你好，我是 Fann。');
+  assert.ok(Buffer.isBuffer(audio));
+  assert.equal(audio[0], 0xff, 'mp3 frame sync');
+  assert.equal(tts.provider, 'edge');
+  assert.equal(tts.voice, 'zh-CN-XiaoxiaoNeural');
+  assert.equal(tts.contentType, 'audio/mpeg');
+  const call = calls.find((entry) => entry.args.includes('edge_tts'));
+  assert.ok(call, 'edge-tts should be invoked');
+  assert.equal(call.command, 'python3');
+  assert.ok(call.args.includes('zh-CN-XiaoxiaoNeural'));
+  assert.ok(call.args.includes('--file'), 'text is passed through a file to keep quoting safe');
+});
+
+test('piper stays available when the edge service cannot be reached', async (t) => {
+  const dir = await fs.promises.mkdtemp(path.join(os.tmpdir(), 'tts-fallback-'));
+  t.after(() => fs.promises.rm(dir, { recursive: true, force: true }));
+  const bin = path.join(dir, 'piper');
+  const model = path.join(dir, 'voice.onnx');
+  fs.writeFileSync(bin, '');
+  fs.writeFileSync(model, '');
+  const failing = () => {
+    const child = new EventEmitter();
+    child.stderr = new EventEmitter();
+    child.kill = () => {};
+    setTimeout(() => child.emit('close', 1), 5);
+    return child;
+  };
+  const piperSpawn = fakeSpawn();
+  const tts = createTts({
+    provider: 'auto',
+    edge: { python: 'python3', spawnImpl: failing, probe: false },
+    piper: { bin, model, spawnImpl: piperSpawn },
+  });
+  const audio = await tts.synthesize('兜底音色');
+  assert.equal(audio.subarray(0, 4).toString(), 'RIFF');
+  assert.equal(tts.provider, 'piper');
+  assert.equal(tts.contentType, 'audio/wav');
 });
 
 test('the entry advertises the server voice only when it is usable', () => {

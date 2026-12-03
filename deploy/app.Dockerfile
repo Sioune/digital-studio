@@ -14,13 +14,16 @@ ENV NODE_ENV=production \
     STUDIO_HOST=0.0.0.0 \
     STUDIO_PORT=18810 \
     STUDIO_DATA_DIR=/data \
+    STUDIO_TTS_PROVIDER=auto \
+    STUDIO_TTS_VOICE=zh-CN-XiaoxiaoNeural \
     STUDIO_TTS_BIN=/opt/piper/piper \
     STUDIO_TTS_MODEL=/opt/piper/voices/zh_CN-huayan-medium.onnx
 
 RUN apt-get update \
-    && apt-get install -y --no-install-recommends python3 python3-pil ca-certificates curl \
+    && apt-get install -y --no-install-recommends python3 python3-pil python3-pip ca-certificates curl \
     && rm -rf /var/lib/apt/lists/* \
     && ln -sf /usr/bin/python3 /usr/bin/python \
+    && python3 -m pip install --no-cache-dir --break-system-packages "edge-tts==7.2.8" \
     && mkdir -p /app /data /opt \
     && chown -R node:node /app /data
 

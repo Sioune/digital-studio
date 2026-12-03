@@ -112,9 +112,11 @@ function originAllowed(req, localHost, extraOrigins) {
 }
 
 function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, getDispatch, answerQuestion,onAssistantTrace,onSnapshotTrace,onDispatchTrace,liveTimeoutMs=35000,dispatchTimeoutMs=20000,assistantSettings=require('./assistant-byok-config.cjs').store, tts=require('./studio-tts.cjs').createTts(), distRoot, candidateOverlay, codeRoot, omitHistoricalSnapshot=false, allowedOrigins } = {}) {
-  const ttsAvailable = () => {
-    try { return typeof tts?.synthesize === 'function' && tts.available !== false && (typeof tts.available !== 'function' || tts.available()); }
-    catch { return false; }
+  const ttsAvailable = async () => {
+    try {
+      if (typeof tts?.synthesize !== 'function' || tts.available === false) return false;
+      return typeof tts.available !== 'function' ? true : Boolean(await tts.available());
+    } catch { return false; }
   };
   const extraOrigins = normalizeAllowedOrigins(allowedOrigins);
   const staticRoot = path.resolve(distRoot || DEFAULT_DIST);
@@ -193,14 +195,14 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
     if(raw==='/api/studio/tts'){
       if(req.method!=='POST')return send(405,'{"status":"method_not_allowed"}');
       if(!/^application\/json(?:;|$)/i.test(req.headers['content-type']||''))return send(415,'{"status":"invalid_content_type"}');
-      if(!ttsAvailable())return send(503,'{"status":"unavailable","code":"tts_unavailable"}');
+      if(!(await ttsAvailable()))return send(503,'{"status":"unavailable","code":"tts_unavailable"}');
       try{
         const chunks=[];let length=0;
         for await(const chunk of req){length+=chunk.length;if(length>16384)return send(413,'{"status":"text_too_large"}');chunks.push(chunk);}
         let input;try{input=JSON.parse(Buffer.concat(chunks).toString('utf8'))}catch{return send(400,'{"status":"invalid_text"}')}
         const audio=await tts.synthesize(input?.text);
         if(!audio||!Buffer.isBuffer(audio))return send(400,'{"status":"empty_text"}');
-        res.writeHead(200,{...headers,'Content-Type':'audio/wav','Content-Length':audio.length});
+        res.writeHead(200,{...headers,'Content-Type':tts.contentType||'audio/wav','Content-Length':audio.length});
         return res.end(audio);
       }catch(error){
         const code=error?.code==='tts_timeout'?'tts_timeout':'tts_unavailable';
@@ -285,7 +287,7 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
     // dist/index.html stays the template and is rewritten only in this response.
     if((req.method==='GET'||req.method==='HEAD')&&DAZA_ENTRY_PATHS.has(raw)){
       try{
-        const body=renderDazaEntry((await readStatic('index.html')).toString('utf8'),{tts:ttsAvailable()?tts.voice:''});
+        const body=renderDazaEntry((await readStatic('index.html')).toString('utf8'),{tts:(await ttsAvailable())?tts.voice:''});
         if(!body)return send(500,'{"status":"preview_template_mismatch"}');
         return send(200,body,'text/html; charset=utf-8');
       }catch{return send(404,'{"status":"not_found"}')}

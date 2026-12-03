@@ -62,7 +62,9 @@ Windows 原机的只读授权、中央调度授权和模型 Key 使用当前账�
 
 低层 `npm start` 对应 `studio-server.cjs`，未显式设置 `STUDIO_PORT` 时默认端口为 8765；上述示例统一指定 18810。中央调度 reader 在 Windows 加密启动器中注入；通用入口未自动注入中央调度来源，接手见交接说明。
 
-Fann 朗读回答用内置的本地神经语音（Piper `zh_CN-huayan-medium`），离线运行、不需要任何 Key：容器镜像在构建时把二进制和模型装进 `/opt/piper`，服务端 `POST /api/studio/tts` 返回 WAV，页面只在 `<meta name="studio-tts">` 存在时才走这条通道。没有语音文件时自动退回浏览器音色（并优先挑选 Natural/Neural 一类音色，退而选 Yaoyao 而不是默认的 Huihui）。可用 `STUDIO_TTS_ENABLED=off` 关闭，或用 `STUDIO_TTS_BIN` / `STUDIO_TTS_MODEL` 指向别的 Piper 音色。
+Fann 朗读回答默认用 Edge 的神经音色（`zh-CN-XiaoxiaoNeural`，镜像内装有 `edge-tts`，不需要 Key），更接近真人；服务端 `POST /api/studio/tts` 返回 MP3，页面读到 `<meta name="studio-tts">` 后才走这条通道，并用 Web Audio 在首次点击时解锁播放（否则浏览器会拦下延迟启动的音频）。Edge 服务不可用时自动退回镜像内置的 Piper `zh_CN-huayan-medium`（离线 WAV），再不行才用浏览器音色（优先 Natural/Neural，其次 Yaoyao）。
+
+可调：`STUDIO_TTS_PROVIDER=edge|piper|auto|off`、`STUDIO_TTS_VOICE`（如 `zh-CN-XiaoyiNeural`、`zh-CN-YunxiNeural`）、`STUDIO_TTS_PYTHON`；`STUDIO_TTS_ENABLED=off` 等同关闭。
 
 ## 测试
 
