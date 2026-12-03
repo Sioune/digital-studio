@@ -376,8 +376,15 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
         onClose: () => { try { bridge?.close(); } catch {} },
       });
       if (!client) return;
+      // The realtime model only knows the studio if we hand it the data.
+      let instructions = '';
+      try {
+        const snapshot = await getSnapshot();
+        const context = require('./studio-voice-context.cjs');
+        instructions = context.voiceInstructions('', context.buildVoiceContext(snapshot));
+      } catch {}
       bridge = (voiceBridge || require('./volc-voice.cjs').createVoiceBridge({ python: process.env.STUDIO_TTS_PYTHON || 'python3' })).start({
-        config: secret,
+        config: { ...secret, instructions },
         onEvent: (event) => { client?.sendText(JSON.stringify(event)); },
         onExit: () => { try { client?.sendClose(1000, 'bridge_closed'); } catch {} },
       });
