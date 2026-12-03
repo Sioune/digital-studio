@@ -118,6 +118,8 @@
     let nextTime = 0;
     let muted = false;
     let closed = false;
+    let speaking = false;
+    let silenceMs = 0;
 
     state = { ws, audio, stop };
 
@@ -181,6 +183,7 @@
       let carry = new Int16Array(0);
       node.onaudioprocess = (event) => {
         if (muted || ws.readyState !== 1) return;
+        try {
         const input = event.inputBuffer.getChannelData(0);
         const down = downsample(input, audio.sampleRate, SAMPLE_RATE);
         const merged = new Int16Array(carry.length + down.length);
@@ -211,6 +214,12 @@
           try { ws.send(JSON.stringify({ type: 'audio', data: toBase64(frame) })); } catch {}
         }
         carry = merged.slice(offset);
+        } catch (error) {
+          if (!window.__fannVoiceCaptureError) {
+            window.__fannVoiceCaptureError = String(error);
+            setStatus('麦克风处理出错：' + String(error).slice(0, 60));
+          }
+        }
       };
       source.connect(node);
       node.connect(silent);
