@@ -85,7 +85,7 @@ function createTtsConfigStore({ file, encrypt, decrypt } = {}) {
       has_token: hasToken,
       has_dialog_key: hasKey,
       configured: base.enabled === true && Boolean(base.app_id) && hasToken,
-      dialog_configured: base.dialog_enabled === true && Boolean(base.dialog_app_id) && hasKey,
+      dialog_configured: base.dialog_enabled === true && hasKey,
     };
   }
 
