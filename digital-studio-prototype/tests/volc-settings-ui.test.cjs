@@ -47,7 +47,7 @@ test('the settings dialog saves volcano voice credentials without echoing the to
   t.after(() => page.close());
   await page.route('**/fann-3d.js', (r) => r.abort());
   await page.route('**/candidates/daza-g/daza-3d.js', (r) => r.abort());
-  await page.goto('http://127.0.0.1:' + server.address().port + '/#model-settings');
+  await page.goto('http://127.0.0.1:' + server.address().port + '/#model-settings', { waitUntil: 'domcontentloaded', timeout: 60000 });
   await page.waitForFunction(() => document.querySelector('.tts-panel'));
 
   // Voice is API-only: one API key drives both reading and the live call, so
@@ -57,7 +57,7 @@ test('the settings dialog saves volcano voice credentials without echoing the to
   await panel.locator('input[name=dialog_api_key]').fill('volc-api-key-abc');
   await panel.locator('input[name=dialog_voice]').fill('zh_female_xiaohe_uranus_bigtts');
   await panel.locator('.tts-save').click();
-  await page.waitForFunction(() => document.querySelector('.tts-status')?.textContent?.includes('实时对话已启用'));
+  await page.waitForFunction(() => document.querySelector('.tts-status')?.textContent?.includes('语音通话已启用'));
 
   const keyValue = await panel.locator('input[name=dialog_api_key]').inputValue();
   assert.equal(keyValue, '', 'the key is not kept in the field after saving');
@@ -68,8 +68,9 @@ test('the settings dialog saves volcano voice credentials without echoing the to
   assert.equal(stored.dialog_configured, true);
   assert.equal(JSON.stringify(stored).includes('volc-api-key-abc'), false);
 
-  await panel.locator('.tts-test').click();
-  await page.waitForFunction(() => document.querySelector('.tts-status')?.textContent?.includes('合成成功'));
-  const text = await page.locator('.tts-status').textContent();
-  assert.match(text, /volc/);
+  // 文字问答不再朗读：面板只保留语音通话需要的字段与入口。
+  assert.equal(await panel.locator('.tts-test').isVisible(), false);
+  assert.equal(await panel.locator('input[name=access_token]').isVisible(), false);
+  assert.equal(await panel.locator('input[name=dialog_app_id]').isVisible(), false);
+  assert.equal(await panel.locator('.tts-call').isVisible(), true);
 });

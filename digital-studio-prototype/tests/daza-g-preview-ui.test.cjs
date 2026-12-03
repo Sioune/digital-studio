@@ -331,11 +331,9 @@ test('cloud UI, not the Mac and not real business data: preview buttons play her
  await page.waitForFunction(()=>/没有调用模型/.test(document.querySelector('.daza-preview-note')?.textContent||'')&&document.querySelector('.fann-room')?.dataset.dazaGesture==='ack'&&document.querySelector('.fann-room')?.dataset.dazaClip==='Ack');
  const spoken=await page.evaluate(()=>window.__dazaSpoken||[]);
  const speechState=await page.locator('.fann-room').getAttribute('data-daza-speech');
- assert.match(speechState||'',/browser|unconfigured/);
- if(spoken.length){
-  assert.match(spoken.join('\n'),/当前制作/);
-  assert.doesNotMatch(spoken.join('\n'),/未调用模型/);
- }
+ // 文字问答不再配音：回答出现后不应有任何朗读状态或语音合成。
+ assert.equal(speechState||'idle','idle');
+ assert.equal(spoken.length,0);
  await page.evaluate(()=>{
   document.querySelector('.fann-chat').dataset.presence='querying';
   [...document.querySelectorAll('.fann-chat-messages .fann-bubble:not(.user)')].at(-1).textContent='正在读取本次查询的最新进度，并整理回答…';

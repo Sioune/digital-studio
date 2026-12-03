@@ -215,7 +215,9 @@ export async function mountDaza3D({room,mini,board,isPaused,isAmbientPaused=isPa
   });
   let targetHost=null,previousSample=null,last=performance.now(),speechSerial=0,speechDuration=1.6,lastSpeech='',lastBubble=null,greetSerial=0,answerSerial=0,queryAt=0,queryWatch=false,answerKind='',lastAnswerText='',answerPrimed=false,spokenBrief=0;
   const messages=document.querySelector('.fann-chat-messages');
-  const speech=globalThis.DazaMotionController.createSpeech(globalThis.speechSynthesis);
+  // 文字问答不再配音：朗读会先等整段合成，延迟远大于阅读本身。
+  // 语音只在「语音通话」里使用（Seeduplex 实时双工）。
+  const speech={speak:()=>({spoken:false,reason:'empty'}),cancel(){}};
   function readSpeech(){
    if(room.dataset.conversation!=='open')return;
    const bubbles=messages?.querySelectorAll('.fann-bubble:not(.user)'),bubble=bubbles?.length?bubbles[bubbles.length-1]:null,text=bubble?.textContent.trim()||'';
