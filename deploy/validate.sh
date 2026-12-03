@@ -55,7 +55,7 @@ SMOKE='deploy/smoke-remote.sh'
 LOCAL='deploy/local.sh'
 
 echo '== A. 镜像与生产编排 =='
-check 'Dockerfile 使用 node:22-alpine' "$DOCKERFILE" '^FROM node:22-alpine'
+check 'Dockerfile 使用 node:22 基础镜像（alpine 或 bookworm-slim；Piper 语音需要 glibc）' "$DOCKERFILE" '^FROM node:22-(alpine|bookworm-slim)'
 check 'Dockerfile 固化 NODE_ENV=production' "$DOCKERFILE" 'NODE_ENV=production'
 check 'Dockerfile 监听 0.0.0.0 与 18810 端口' "$DOCKERFILE" 'STUDIO_PORT=18810'
 check 'Dockerfile 以非 root 用户运行' "$DOCKERFILE" '^USER node$'
