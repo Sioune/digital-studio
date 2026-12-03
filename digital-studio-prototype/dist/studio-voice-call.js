@@ -30,7 +30,7 @@
 .fann-voice-call .dot{width:8px;height:8px;border-radius:50%;background:#8fd8c8}
 .fann-voice-call[data-state="live"] .dot{background:#ff8f7a;animation:fann-pulse 1.4s infinite}
 @keyframes fann-pulse{50%{opacity:.35}}
-.fann-voice-panel{position:fixed;z-index:61;right:24px;bottom:84px;width:min(360px,calc(100vw - 32px));padding:14px;border:1px solid #6eaea466;border-radius:14px;background:#071c22f2;color:#dff6ef;font:13px/1.55 "Microsoft YaHei",system-ui,sans-serif;box-shadow:0 14px 40px #000c}
+.fann-voice-panel{position:fixed;z-index:61;left:50%;bottom:84px;transform:translateX(-50%);width:min(360px,calc(100vw - 32px));padding:14px;border:1px solid #6eaea466;border-radius:14px;background:#071c22f2;color:#dff6ef;font:13px/1.55 "Microsoft YaHei",system-ui,sans-serif;box-shadow:0 14px 40px #000c}
 .fann-voice-panel[hidden]{display:none}
 .fann-voice-panel h4{margin:0 0 6px;font-size:14px;color:#eafff7}
 .fann-voice-panel .row{display:flex;gap:8px;margin-top:10px}
@@ -135,6 +135,8 @@
       if (button) button.dataset.state = 'idle';
       setStatus('通话已结束。');
       panel.querySelector('[data-role=mute]').textContent = '静音';
+      // Do not keep the panel over the answer once the call is over.
+      setTimeout(() => { if (!state) panel.hidden = true; }, 1200);
     }
 
     function stopPlayback() {

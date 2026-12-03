@@ -75,22 +75,19 @@
    .trim()
    .slice(0,480);
  }
- function createSpeech(synth,{fetchImpl=globalThis.fetch,endpoint='/api/studio/tts',audioCtor=globalThis.Audio,audioContextFactory=(globalThis.AudioContext||globalThis.webkitAudioContext)||null,settleMs=450}={}){
-  // The studio machine only has the old SAPI voices, which is what made Fann
-  // sound mechanical. When the page advertises a server voice (meta tag set by
-  // the server), play that neural recording; keep the browser voice as a
-  // fallback for other machines and offline use.
-  //
-  // Browsers refuse audio that starts outside a user gesture, and the answer
-  // arrives seconds after the click. The context is therefore unlocked on the
-  // first gesture and the recording is played through Web Audio, which stays
-  // allowed afterwards. A short settle delay also keeps a streaming answer
-  // from being synthesised several times while it is still changing.
+ function createSpeech(synth,{fetchImpl=globalThis.fetch,endpoint='/api/studio/tts',audioCtor=globalThis.Audio,audioContextFactory=(globalThis.AudioContext||globalThis.webkitAudioContext)||null,settleMs=260}={}){
+  // Fann reads answers aloud. Server audio is split into sentences and played
+  // as each one is synthesised, so the first words arrive in a few hundred
+  // milliseconds instead of after the whole paragraph. A streaming answer is
+  // consumed sentence by sentence as it arrives.
   const canBrowser=typeof synth?.speak==='function';
   const meta=typeof document!=='undefined'?document.querySelector('meta[name="studio-tts"]'):null;
   const serverVoice=String(meta?.getAttribute('content')||'').trim();
   const serverOk=Boolean(serverVoice&&typeof fetchImpl==='function');
   let currentAudio=null,currentSource=null,context=null,serial=0,timer=0;
+  let queue=[],playing=false,readText='',consumed=0,flushTimer=0;
+  const blobCache=new Map();
+
   function audioContext(){
    if(!audioContextFactory)return null;
    try{
@@ -153,43 +150,105 @@
     return true;
    }catch{return false;}
   }
-  async function playBlob(blob,id){
-   if(id!==serial)return false;
-   const ctx=audioContext();
-   if(ctx&&typeof ctx.decodeAudioData==='function'&&typeof ctx.createBufferSource==='function'&&typeof ctx.createBuffer==='function'){
-    const raw=typeof blob.arrayBuffer==='function'?await blob.arrayBuffer():null;
-    if(!raw||id!==serial)return false;
-    const buffer=await new Promise((resolve,reject)=>{try{ctx.decodeAudioData(raw,resolve,reject);}catch(error){reject(error);}});
-    if(id!==serial)return false;
-    const source=ctx.createBufferSource();
-    source.buffer=buffer;
-    source.connect(ctx.destination);
-    currentSource=source;
-    source.onended=()=>{if(currentSource===source)currentSource=null;};
-    source.start(0);
-    return true;
+  function splitSentences(text){
+   const parts=text.match(/[^。！？!?；;\n]+[。！？!?；;]?/g)||[];
+   const chunks=[];
+   let buffer='';
+   for(const part of parts){
+    buffer+=part;
+    if(buffer.trim().length>=42||/[。！？!?；;]$/.test(part)){
+     if(buffer.trim())chunks.push(buffer.trim());
+     buffer='';
+    }
    }
-   if(typeof audioCtor!=='function')return false;
+   if(buffer.trim())chunks.push(buffer.trim());
+   return chunks.filter(Boolean);
+  }
+  async function fetchAudio(text,id){
+   if(blobCache.has(text))return blobCache.get(text);
+   const response=await fetchImpl(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text})});
+   if(!response.ok)throw new Error('tts_unavailable');
+   const blob=await response.blob();
+   blobCache.set(text,blob);
+   if(blobCache.size>24)blobCache.delete(blobCache.keys().next().value);
+   return blob;
+  }
+  function playBlob(blob,id){
+   if(id!==serial)return Promise.resolve(false);
+   const ctx=audioContext();
+   if(ctx&&typeof ctx.decodeAudioData==='function'&&typeof ctx.createBufferSource==='function'&&typeof ctx.createBuffer==='function'&&typeof blob.arrayBuffer==='function'){
+    return blob.arrayBuffer().then(raw=>new Promise((resolve,reject)=>{
+     ctx.decodeAudioData(raw,buffer=>{
+      if(id!==serial)return resolve(false);
+      const source=ctx.createBufferSource();
+      source.buffer=buffer;source.connect(ctx.destination);
+      currentSource=source;
+      source.onended=()=>{if(currentSource===source)currentSource=null;resolve(true);};
+      source.start(0);
+     },()=>reject(new Error('tts_decode_failed')));
+    }));
+   }
+   if(typeof audioCtor!=='function')return Promise.resolve(false);
    const url=URL.createObjectURL(blob);
    const audio=new audioCtor(url);
    currentAudio=audio;
-   const release=()=>{try{URL.revokeObjectURL(url);}catch{} if(currentAudio===audio)currentAudio=null;};
-   audio.addEventListener('ended',release);
-   audio.addEventListener('error',release);
-   await audio.play();
-   return true;
+   return new Promise(resolve=>{
+    const done=()=>{try{URL.revokeObjectURL(url);}catch{} if(currentAudio===audio)currentAudio=null;resolve(true);};
+    audio.addEventListener('ended',done);
+    audio.addEventListener('error',done);
+    audio.play().then(()=>{}).catch(()=>{done();});
+   });
   }
-  async function speakFromServer(spoken,id){
-   const response=await fetchImpl(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:spoken})});
-   if(!response.ok)throw new Error('tts_unavailable');
-   const blob=await response.blob();
-   return playBlob(blob,id);
+  async function runQueue(id){
+   if(playing)return;
+   playing=true;
+   try{
+    while(queue.length&&id===serial){
+     const text=queue.shift();
+     let prefetch=null;
+     try{
+      const blob=await fetchAudio(text,id);
+      if(id!==serial)return;
+      if(queue.length)prefetch=fetchAudio(queue[0],id).catch(()=>null);
+      await playBlob(blob,id);
+      if(prefetch)await prefetch;
+     }catch{
+      if(id===serial)speakInBrowser(text);
+     }
+    }
+   }finally{playing=false;}
+  }
+  function enqueue(text){
+   const parts=splitSentences(text);
+   for(const part of parts)queue.push(part);
+   if(parts.length)runQueue(serial);
   }
   function stopAll(){
-   clearTimeout(timer);timer=0;
+   clearTimeout(timer);timer=0;clearTimeout(flushTimer);flushTimer=0;
+   queue=[];readText='';consumed=0;blobCache.clear();
    if(currentSource){try{currentSource.stop();}catch{} try{currentSource.disconnect?.();}catch{} currentSource=null;}
    if(currentAudio){try{currentAudio.pause?.();currentAudio.currentTime=0;}catch{} currentAudio=null;}
    try{synth?.cancel?.();}catch{}
+  }
+  function consume(spoken,id){
+   if(!spoken.startsWith(readText)){consumed=0;readText=spoken;}
+   else readText=spoken;
+   const buffer=readText.slice(consumed);
+   if(!buffer)return;
+   const cut=Math.max(buffer.lastIndexOf('。'),buffer.lastIndexOf('！'),buffer.lastIndexOf('？'),buffer.lastIndexOf('；'),buffer.lastIndexOf(';'));
+   if(cut>=0){
+    const ready=buffer.slice(0,cut+1);
+    consumed+=ready.length;
+    enqueue(ready);
+   }
+   clearTimeout(flushTimer);
+   flushTimer=setTimeout(()=>{
+    if(id!==serial)return;
+    const rest=readText.slice(consumed);
+    if(!rest.trim())return;
+    consumed+=rest.length;
+    enqueue(rest);
+   },700);
   }
   return {
    configured:canBrowser||serverOk,
@@ -197,17 +256,19 @@
    speak(text){
     const spoken=spokenAnswer(text);
     if(!spoken)return {spoken:false,reason:'empty',text:''};
-    const id=++serial;
-    stopAll();
-    if(serverOk){
-     timer=setTimeout(()=>{timer=0;speakFromServer(spoken,id).catch(()=>{if(id===serial)speakInBrowser(spoken);});},settleMs);
-     return {spoken:true,reason:'server',text:spoken};
+    if(!serverOk){
+     if(!canBrowser)return {spoken:false,reason:'unconfigured',text:spoken};
+     stopAll();
+     speakInBrowser(spoken);
+     return {spoken:true,reason:'browser',text:spoken};
     }
-    if(!canBrowser)return {spoken:false,reason:'unconfigured',text:spoken};
-    speakInBrowser(spoken);
-    return {spoken:true,reason:'browser',text:spoken};
+    const restart=!spoken.startsWith(readText);
+    if(restart){serial+=1;stopAll();}
+    const id=serial;
+    timer=setTimeout(()=>{timer=0;consume(spoken,id);},settleMs);
+    return {spoken:true,reason:'server',text:spoken};
    },
-   cancel(){serial++;stopAll();},
+   cancel(){serial+=1;stopAll();},
   };
  }
  const EXPLAIN_SPAN=2.4,NOD_SPAN=.82;
