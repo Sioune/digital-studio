@@ -124,12 +124,16 @@ async def synthesize(request):
     }
     url = "wss://openspeech.bytedance.com/api/v3/tts/bidirection"
 
-    try:
+    async def open_socket():
+        # websockets < 14 uses extra_headers, newer releases use additional_headers.
         try:
-            conn = websockets.connect(url, additional_headers=headers, max_size=None, open_timeout=15)
+            return await websockets.connect(url, additional_headers=headers, max_size=None, open_timeout=15)
         except TypeError:
-            conn = websockets.connect(url, extra_headers=headers, max_size=None, open_timeout=15)
-        async with conn as socket:
+            return await websockets.connect(url, extra_headers=headers, max_size=None, open_timeout=15)
+
+    try:
+        socket = await open_socket()
+        try:
             await socket.send(build_frame(MSG_FULL_CLIENT, EV_START_CONNECTION, b"{}"))
             audio = bytearray()
             started = False
@@ -173,11 +177,16 @@ async def synthesize(request):
                 await socket.send(build_frame(MSG_FULL_CLIENT, EV_FINISH_CONNECTION, b"{}"))
             except Exception:
                 pass
-            if not finished or not audio:
-                return {"ok": False, "code": "tts_empty", "message": "no audio returned"}
-            with open(output, "wb") as handle:
-                handle.write(bytes(audio))
-            return {"ok": True, "bytes": len(audio), "sample_rate": 24000, "voice": voice}
+        finally:
+            try:
+                await socket.close()
+            except Exception:
+                pass
+        if not finished or not audio:
+            return {"ok": False, "code": "tts_empty", "message": "no audio returned"}
+        with open(output, "wb") as handle:
+            handle.write(bytes(audio))
+        return {"ok": True, "bytes": len(audio), "sample_rate": 24000, "voice": voice}
     except asyncio.TimeoutError:
         return {"ok": False, "code": "tts_timeout", "message": "provider timeout"}
     except Exception as error:  # network/auth/serialization
