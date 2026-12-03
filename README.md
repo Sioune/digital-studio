@@ -64,7 +64,9 @@ Windows 原机的只读授权、中央调度授权和模型 Key 使用当前账�
 
 Fann 朗读回答默认用 Edge 的神经音色（`zh-CN-XiaoxiaoNeural`，镜像内装有 `edge-tts`，不需要 Key），更接近真人；服务端 `POST /api/studio/tts` 返回 MP3，页面读到 `<meta name="studio-tts">` 后才走这条通道，并用 Web Audio 在首次点击时解锁播放（否则浏览器会拦下延迟启动的音频）。Edge 服务不可用时自动退回镜像内置的 Piper `zh_CN-huayan-medium`（离线 WAV），再不行才用浏览器音色（优先 Natural/Neural，其次 Yaoyao）。
 
-可调：`STUDIO_TTS_PROVIDER=edge|piper|auto|off`、`STUDIO_TTS_VOICE`（如 `zh-CN-XiaoyiNeural`、`zh-CN-YunxiNeural`）、`STUDIO_TTS_PYTHON`；`STUDIO_TTS_ENABLED=off` 等同关闭。
+可调：`STUDIO_TTS_PROVIDER=auto|edge|piper|off`、`STUDIO_TTS_VOICE`（如 `zh-CN-XiaoyiNeural`、`zh-CN-YunxiNeural`）、`STUDIO_TTS_PYTHON`；`STUDIO_TTS_ENABLED=off` 等同关闭。
+
+**火山引擎实时语音（可选，音质最好）**：打开 Fann 对话里的「模型」按钮，在设置对话框底部的「Fann 的实时语音（火山引擎）」里填 App ID、Access Token、资源 ID（默认 `seed-tts-1.0`）和音色（默认 `zh_female_cancan_mars_bigtts`），保存并点「测试语音」。凭据与模型 Key 一样加密保存在本机（Windows DPAPI / 其它平台 AES-256-GCM），接口只返回是否已保存、不回显 Token。配置后播放顺序为 火山 → Edge → Piper → 浏览器音色；火山鉴权失败会自动退到下一条，不会静默。
 
 ## 测试
 

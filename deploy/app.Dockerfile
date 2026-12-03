@@ -24,7 +24,7 @@ RUN apt-get update \
     && apt-get install -y --no-install-recommends python3 python3-pil python3-pip ca-certificates curl \
     && rm -rf /var/lib/apt/lists/* \
     && ln -sf /usr/bin/python3 /usr/bin/python \
-    && python3 -m pip install --no-cache-dir --break-system-packages "edge-tts==${EDGE_TTS_VERSION}" \
+    && python3 -m pip install --no-cache-dir --break-system-packages "edge-tts==${EDGE_TTS_VERSION}" "websockets==13.1" \
     && mkdir -p /app /data /opt \
     && chown -R node:node /app /data
 

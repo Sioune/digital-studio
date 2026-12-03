@@ -111,11 +111,16 @@ function originAllowed(req, localHost, extraOrigins) {
   return !reqOrigin || matched.some(x => x.origin === reqOrigin);
 }
 
-function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, getDispatch, answerQuestion,onAssistantTrace,onSnapshotTrace,onDispatchTrace,liveTimeoutMs=35000,dispatchTimeoutMs=20000,assistantSettings=require('./assistant-byok-config.cjs').store, tts=require('./studio-tts.cjs').createTts(), distRoot, candidateOverlay, codeRoot, omitHistoricalSnapshot=false, allowedOrigins } = {}) {
+function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, getDispatch, answerQuestion,onAssistantTrace,onSnapshotTrace,onDispatchTrace,liveTimeoutMs=35000,dispatchTimeoutMs=20000,assistantSettings=require('./assistant-byok-config.cjs').store, ttsSettings=require('./volc-tts-config.cjs').createTtsConfigStore(), tts=null, volcVoice=null, distRoot, candidateOverlay, codeRoot, omitHistoricalSnapshot=false, allowedOrigins } = {}) {
+  const voiceTts = tts || require('./studio-tts.cjs').createTts({
+    volcConfig: () => ttsSettings.secret(),
+    provider: String(process.env.STUDIO_TTS_PROVIDER || 'auto').trim() || 'auto',
+    voice: String(process.env.STUDIO_TTS_VOICE || '').trim() || undefined,
+  });
   const ttsAvailable = async () => {
     try {
-      if (typeof tts?.synthesize !== 'function' || tts.available === false) return false;
-      return typeof tts.available !== 'function' ? true : Boolean(await tts.available());
+      if (typeof voiceTts?.synthesize !== 'function' || tts.available === false) return false;
+      return typeof tts.available !== 'function' ? true : Boolean(await voiceTts.available());
     } catch { return false; }
   };
   const extraOrigins = normalizeAllowedOrigins(allowedOrigins);
@@ -192,6 +197,39 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
       }finally{res.off('close',disconnected)}
       return;
     }
+    if(raw==='/api/studio/tts/config'){
+      if(req.method==='GET'){
+        try{return send(200,JSON.stringify(await ttsSettings.status()))}catch{return send(503,'{"code":"tts_config_unavailable"}')}
+      }
+      if(req.method!=='POST')return send(405,'{"status":"method_not_allowed"}');
+      if(!/^application\/json(?:;|$)/i.test(req.headers['content-type']||''))return send(415,'{"status":"invalid_content_type"}');
+      try{
+        const chunks=[];let size=0;
+        for await(const chunk of req){size+=chunk.length;if(size>16384)return send(413,'{"code":"tts_config_too_large"}');chunks.push(chunk);}
+        let input;try{input=JSON.parse(Buffer.concat(chunks).toString('utf8'))}catch{return send(400,'{"code":"tts_invalid_configuration"}')}
+        return send(200,JSON.stringify(await ttsSettings.save(input)));
+      }catch(error){
+        const code=['tts_invalid_app_id','tts_invalid_resource_id','tts_invalid_voice','tts_invalid_model','tts_invalid_token','tts_config_incomplete','tts_config_unavailable'].includes(error?.code)?error.code:'tts_config_unavailable';
+        return send(400,JSON.stringify({code}));
+      }
+    }
+    if(raw==='/api/studio/tts/test'){
+      if(req.method!=='POST')return send(405,'{"status":"method_not_allowed"}');
+      if(!/^application\/json(?:;|$)/i.test(req.headers['content-type']||''))return send(415,'{"status":"invalid_content_type"}');
+      const controller=new AbortController(),disconnected=()=>{if(!res.writableEnded)controller.abort()};res.once('close',disconnected);
+      try{
+        const status=await ttsSettings.status();
+        if(status.configured!==true)return send(400,'{"code":"tts_not_configured"}');
+        const voice=volcVoice||require('./volc-tts.cjs').createVolcVoice({configProvider:()=>ttsSettings.secret()});
+        const audio=await voice.synthesize('你好，我是 Fann。这是火山引擎实时语音的连接测试。');
+        if(!audio)return send(503,'{"code":"tts_unavailable"}');
+        return send(200,JSON.stringify({ok:true,provider:'volc',voice:voice.voice,bytes:audio.length,content_type:'audio/mpeg'}));
+      }catch(error){
+        const code=error?.code==='tts_auth_failed'?'tts_auth_failed':error?.code==='tts_timeout'?'tts_timeout':'tts_unavailable';
+        if(!res.destroyed)return send(code==='tts_timeout'?504:503,JSON.stringify({code}));
+      }finally{res.off('close',disconnected)}
+      return;
+    }
     if(raw==='/api/studio/tts'){
       if(req.method!=='POST')return send(405,'{"status":"method_not_allowed"}');
       if(!/^application\/json(?:;|$)/i.test(req.headers['content-type']||''))return send(415,'{"status":"invalid_content_type"}');
@@ -200,9 +238,9 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
         const chunks=[];let length=0;
         for await(const chunk of req){length+=chunk.length;if(length>16384)return send(413,'{"status":"text_too_large"}');chunks.push(chunk);}
         let input;try{input=JSON.parse(Buffer.concat(chunks).toString('utf8'))}catch{return send(400,'{"status":"invalid_text"}')}
-        const audio=await tts.synthesize(input?.text);
+        const audio=await voiceTts.synthesize(input?.text);
         if(!audio||!Buffer.isBuffer(audio))return send(400,'{"status":"empty_text"}');
-        res.writeHead(200,{...headers,'Content-Type':tts.contentType||'audio/wav','Content-Length':audio.length});
+        res.writeHead(200,{...headers,'Content-Type':voiceTts.contentType||'audio/wav','Content-Length':audio.length});
         return res.end(audio);
       }catch(error){
         const code=error?.code==='tts_timeout'?'tts_timeout':'tts_unavailable';
@@ -287,7 +325,7 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
     // dist/index.html stays the template and is rewritten only in this response.
     if((req.method==='GET'||req.method==='HEAD')&&DAZA_ENTRY_PATHS.has(raw)){
       try{
-        const body=renderDazaEntry((await readStatic('index.html')).toString('utf8'),{tts:(await ttsAvailable())?tts.voice:''});
+        const body=renderDazaEntry((await readStatic('index.html')).toString('utf8'),{tts:(await ttsAvailable())?voiceTts.voice:''});
         if(!body)return send(500,'{"status":"preview_template_mismatch"}');
         return send(200,body,'text/html; charset=utf-8');
       }catch{return send(404,'{"status":"not_found"}')}

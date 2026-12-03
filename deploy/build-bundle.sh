@@ -23,6 +23,9 @@ INCLUDE=(
   digital-studio-prototype/studio-json-transport.cjs
   digital-studio-prototype/studio-source.cjs
   digital-studio-prototype/studio-tts.cjs
+  digital-studio-prototype/volc-tts.cjs
+  digital-studio-prototype/volc-tts-config.cjs
+  digital-studio-prototype/volc_tts.py
   digital-studio-prototype/studio-media.cjs
   digital-studio-prototype/studio-current-reader.cjs
   digital-studio-prototype/replit-read.cjs

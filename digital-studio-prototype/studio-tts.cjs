@@ -19,6 +19,7 @@ const fs = require('node:fs');
 const fsp = require('node:fs/promises');
 const os = require('node:os');
 const path = require('node:path');
+const { createVolcVoice } = require('./volc-tts.cjs');
 
 const MAX_TEXT = 480;
 const MAX_AUDIO_BYTES = 6 * 1024 * 1024;
@@ -149,10 +150,15 @@ function createTts(options = {}) {
   const edge = options.edge && typeof options.edge.synthesize === 'function'
     ? options.edge
     : createEdgeVoice({ python: options.python, voice: options.voice, spawnImpl: options.spawnImpl, timeoutMs: options.timeoutMs ? options.timeoutMs + 10000 : undefined, ...(options.edge || {}) });
-  const order = provider === 'piper' ? [piper, edge]
+  const volc = options.volc && typeof options.volc.synthesize === 'function'
+    ? options.volc
+    : (typeof options.volcConfig === 'function'
+      ? createVolcVoice({ python: options.python, script: options.volcScript, spawnImpl: options.spawnImpl, timeoutMs: options.timeoutMs ? options.timeoutMs + 15000 : undefined, configProvider: options.volcConfig })
+      : null);
+  const order = provider === 'off' ? []
+    : provider === 'piper' ? [piper, edge]
     : provider === 'edge' ? [edge, piper]
-    : provider === 'off' ? []
-    : [edge, piper];
+    : [volc, edge, piper].filter(Boolean);
   const cache = new Map();
   const cacheLimit = Number.isInteger(options.cacheLimit) ? options.cacheLimit : 16;
   const skipped = new Set();
@@ -196,7 +202,7 @@ function createTts(options = {}) {
           lastError = error;
           // A transient network or service problem moves to the next voice
           // instead of leaving the answer silent forever.
-          if (error?.code === 'tts_unavailable' || error?.code === 'tts_failed') { skipped.add(candidate); continue; }
+          if (['tts_unavailable', 'tts_failed', 'tts_auth_failed', 'tts_provider_unreachable'].includes(error?.code)) { skipped.add(candidate); continue; }
           throw error;
         }
       }

@@ -11,6 +11,7 @@ const { requestByokAssistant } = require('./studio-assistant-byok.cjs');
 const { createCoverCache } = require('./cover-cache.cjs');
 const { resolveOrigin } = require('./studio-source.cjs');
 const { createTts } = require('./studio-tts.cjs');
+const { createTtsConfigStore } = require('./volc-tts-config.cjs');
 
 const TOPIC_TOKEN = /^sr_[A-Za-z0-9_-]{12,}$/;
 
@@ -164,7 +165,33 @@ async function buildContainerPlan(env, hooks = {}) {
   // Fann's answer voice: a local neural model baked into the image. Off by
   // request, and silently back to browser voices when the binary is absent.
   const ttsFlag = String(env.STUDIO_TTS_ENABLED || '').trim().toLowerCase();
+
+  // Volcengine realtime voice settings live next to the model key, encrypted
+  // with the same per-deployment secret. Without a secret the settings stay in
+  // memory for this process only.
+  const ttsFile = dataDir ? path.join(dataDir, 'fann-tts.json') : '';
+  const ttsSettings = (() => {
+    if (ttsFile && byokSecret) {
+      const cipher = createAesCipher(byokSecret);
+      return createTtsConfigStore({ file: ttsFile, encrypt: cipher.encrypt, decrypt: cipher.decrypt });
+    }
+    let memory = { enabled: false, app_id: '', resource_id: 'seed-tts-1.0', voice: 'zh_female_cancan_mars_bigtts', model: 'seed-tts-1.1', token: '' };
+    return {
+      async status() {
+        return { enabled: memory.enabled, app_id: memory.app_id, resource_id: memory.resource_id, voice: memory.voice, model: memory.model, has_token: Boolean(memory.token), configured: memory.enabled && Boolean(memory.app_id && memory.token) };
+      },
+      async secret() {
+        if (!memory.enabled || !memory.app_id || !memory.token) return null;
+        return { ...memory, access_token: memory.token };
+      },
+      async save(value) {
+        memory = { ...memory, ...value, token: typeof value?.access_token === 'string' && value.access_token.trim() ? value.access_token.trim() : (value?.clear_token ? '' : memory.token) };
+        return this.status();
+      },
+    };
+  })();
   const tts = createTts({
+    volcConfig: () => ttsSettings.secret(),
     provider: ttsFlag === 'off' || ['false', '0', 'no'].includes(ttsFlag) ? 'off' : (String(env.STUDIO_TTS_PROVIDER || 'auto').trim() || 'auto'),
     voice: String(env.STUDIO_TTS_VOICE || '').trim() || undefined,
     python: String(env.STUDIO_TTS_PYTHON || '').trim() || undefined,
@@ -218,6 +245,7 @@ async function buildContainerPlan(env, hooks = {}) {
       getSnapshot: reader || undefined,
       getDispatch: dispatch || undefined,
       assistantSettings: byokStore,
+      ttsSettings,
       tts,
       allowedOrigins: allowedOrigins || undefined,
       onAssistantTrace: record => console.log('FANN_QUERY ' + JSON.stringify(record)),
