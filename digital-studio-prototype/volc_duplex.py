@@ -41,10 +41,14 @@ async def run(config):
         emit({"type": "bridge.error", "code": "voice_unavailable", "message": "python websockets module missing"})
         return
 
+    app_id = str(config.get("app_id") or "").strip()
+    # The APP ID is a numeric console id; an API Key ID is often pasted by
+    # mistake, and sending it would only confuse the gateway.
+    numeric_app_id = app_id if app_id.isdigit() else ""
     headers = {
         "X-Api-Key": config["api_key"],
-        "X-Api-App-Id": config.get("app_id") or "",
-        "X-Api-App-Key": config.get("app_id") or "",
+        "X-Api-App-Id": numeric_app_id,
+        "X-Api-App-Key": numeric_app_id,
         "X-Api-Resource-Id": config.get("resource_id") or "volc.speech.dialog",
         "X-Api-Connect-Id": str(uuid.uuid4()),
     }

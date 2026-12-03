@@ -56,7 +56,7 @@ test('the settings dialog saves volcano voice credentials without echoing the to
   await panel.locator('input[name=access_token]').fill('volc-token-abc');
   await panel.locator('input[name=voice]').fill('zh_female_cancan_mars_bigtts');
   await panel.locator('.tts-save').click();
-  await page.waitForFunction(() => document.querySelector('.tts-status')?.textContent?.includes('已保存并启用'));
+  await page.waitForFunction(() => document.querySelector('.tts-status')?.textContent?.includes('朗读已启用'));
 
   const tokenValue = await panel.locator('input[name=access_token]').inputValue();
   assert.equal(tokenValue, '', 'the token is not kept in the field after saving');

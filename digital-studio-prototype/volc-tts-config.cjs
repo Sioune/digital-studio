@@ -162,7 +162,7 @@ function createTtsConfigStore({ file, encrypt, decrypt } = {}) {
       if (next.enabled && (!next.app_id || !token)) {
         throw Object.assign(new Error('tts_config_incomplete'), { code: 'tts_config_incomplete' });
       }
-      if (next.dialog_enabled && (!(next.dialog_app_id || next.app_id) || !dialogKey)) {
+      if (next.dialog_enabled && !dialogKey) {
         throw Object.assign(new Error('tts_config_incomplete'), { code: 'tts_config_incomplete' });
       }
 
