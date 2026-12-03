@@ -17,6 +17,7 @@ const ASSETS = new Map([
   ['/sample-series.js', ['sample-series.js', 'text/javascript; charset=utf-8']],
   ['/monitor-glyphs.js', ['monitor-glyphs.js', 'text/javascript; charset=utf-8']],
   ['/studio-assistant.js', ['studio-assistant.js', 'text/javascript; charset=utf-8']],
+  ['/studio-voice-call.js', ['studio-voice-call.js', 'text/javascript; charset=utf-8']],
   ['/studio-model-settings.js', ['studio-model-settings.js', 'text/javascript; charset=utf-8']],
   ['/snapshot-changes.js', ['snapshot-changes.js', 'text/javascript; charset=utf-8']],
   ['/work-trace.js', ['work-trace.js', 'text/javascript; charset=utf-8']],
@@ -111,7 +112,7 @@ function originAllowed(req, localHost, extraOrigins) {
   return !reqOrigin || matched.some(x => x.origin === reqOrigin);
 }
 
-function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, getDispatch, answerQuestion,onAssistantTrace,onSnapshotTrace,onDispatchTrace,liveTimeoutMs=35000,dispatchTimeoutMs=20000,assistantSettings=require('./assistant-byok-config.cjs').store, ttsSettings=require('./volc-tts-config.cjs').createTtsConfigStore(), tts=null, volcVoice=null, distRoot, candidateOverlay, codeRoot, omitHistoricalSnapshot=false, allowedOrigins } = {}) {
+function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, getDispatch, answerQuestion,onAssistantTrace,onSnapshotTrace,onDispatchTrace,liveTimeoutMs=35000,dispatchTimeoutMs=20000,assistantSettings=require('./assistant-byok-config.cjs').store, ttsSettings=require('./volc-tts-config.cjs').createTtsConfigStore(), tts=null, volcVoice=null, voiceBridge=null, distRoot, candidateOverlay, codeRoot, omitHistoricalSnapshot=false, allowedOrigins } = {}) {
   const voiceTts = tts || require('./studio-tts.cjs').createTts({
     volcConfig: () => ttsSettings.secret(),
     provider: String(process.env.STUDIO_TTS_PROVIDER || 'auto').trim() || 'auto',
@@ -352,6 +353,43 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
     }
     catch { return send(404, '{"status":"not_found"}'); }
   });
+  server.on('upgrade', (req, socket, head) => {
+    let pathname = '';
+    try { pathname = new URL(req.url || '/', 'http://127.0.0.1').pathname; } catch {}
+    if (pathname !== '/api/studio/voice') { socket.destroy(); return; }
+    const address = server.address();
+    const host = address && typeof address === 'object' ? `127.0.0.1:${address.port}` : '';
+    if (!originAllowed(req, host, extraOrigins)) { socket.destroy(); return; }
+    (async () => {
+      let secret = null;
+      try { secret = await ttsSettings.dialogSecret(); } catch {}
+      if (!secret || !secret.api_key) {
+        socket.write('HTTP/1.1 403 Forbidden\r\nContent-Length: 0\r\n\r\n');
+        socket.destroy();
+        return;
+      }
+      let bridge = null;
+      let client = null;
+      client = require('./studio-ws.cjs').attach(req, socket, head, {
+        onMessage: (text) => {
+          let message = null;
+          try { message = JSON.parse(text); } catch { return; }
+          if (!message || typeof message.type !== 'string') return;
+          if (message.type === 'audio' && (typeof message.data !== 'string' || message.data.length > 16384)) return;
+          bridge?.send({ type: message.type, data: message.data });
+        },
+        onClose: () => { try { bridge?.close(); } catch {} },
+      });
+      if (!client) return;
+      bridge = (voiceBridge || require('./volc-voice.cjs').createVoiceBridge({ python: process.env.STUDIO_TTS_PYTHON || 'python3' })).start({
+        config: secret,
+        onEvent: (event) => { client?.sendText(JSON.stringify(event)); },
+        onExit: () => { try { client?.sendClose(1000, 'bridge_closed'); } catch {} },
+      });
+      if (!bridge) { try { client.sendClose(1011, 'bridge_unavailable'); } catch {} }
+    })().catch(() => { try { socket.destroy(); } catch {} });
+  });
+
   return server;
 }
 

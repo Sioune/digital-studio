@@ -11,7 +11,7 @@
     "start:container": "node studio-container.cjs",
     "start:observe": "node observe-mac.cjs",
     "start:windows": "node open-studio.cjs",
-    "test:core": "node --test tests/studio-server.test.cjs tests/studio-container.test.cjs tests/studio-current-reader.test.cjs tests/assistant-topic-pages.test.cjs tests/assistant-source-statistics.test.cjs tests/studio-assistant-service.test.cjs tests/assistant-byok.test.cjs tests/byok-local-store.test.cjs tests/studio-source-base.test.cjs tests/studio-tts.test.cjs tests/volc-tts.test.cjs tests/dispatch-read.test.cjs tests/studio-regions.test.cjs tests/daza-g-adapter.test.cjs tests/daza-g-offline-preview.test.cjs tests/daza-supervision.test.cjs tests/observe-mac.test.cjs",
+    "test:core": "node --test tests/studio-server.test.cjs tests/studio-container.test.cjs tests/studio-current-reader.test.cjs tests/assistant-topic-pages.test.cjs tests/assistant-source-statistics.test.cjs tests/studio-assistant-service.test.cjs tests/assistant-byok.test.cjs tests/byok-local-store.test.cjs tests/studio-source-base.test.cjs tests/studio-tts.test.cjs tests/volc-tts.test.cjs tests/voice-call.test.cjs tests/dispatch-read.test.cjs tests/studio-regions.test.cjs tests/daza-g-adapter.test.cjs tests/daza-g-offline-preview.test.cjs tests/daza-supervision.test.cjs tests/observe-mac.test.cjs",
     "test:ui": "node --test tests/model-settings-flow-ui.test.cjs tests/studio-regions-ui.test.cjs tests/studio-dispatch-ui.test.cjs tests/daza-g-preview-ui.test.cjs tests/daza-chat-dock-ui.test.cjs tests/daza-tts-playback-ui.test.cjs tests/volc-settings-ui.test.cjs",
     "test:legacy": "node --test --test-concurrency=1 --test-timeout=90000 \"tests/*.test.cjs\""
   },
