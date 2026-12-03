@@ -25,6 +25,7 @@ INCLUDE=(
   digital-studio-prototype/studio-tts.cjs
   digital-studio-prototype/volc-voice.cjs
   digital-studio-prototype/studio-voice-context.cjs
+  digital-studio-prototype/studio-voice-tools.cjs
   digital-studio-prototype/studio-ws.cjs
   digital-studio-prototype/volc-tts-config.cjs
   digital-studio-prototype/volc_say.py

@@ -377,15 +377,37 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
       });
       if (!client) return;
       // The realtime model only knows the studio if we hand it the data.
+      const voiceTools = require('./studio-voice-tools.cjs');
       let instructions = '';
+      let callSnapshot = null;
       try {
-        const snapshot = await getSnapshot();
+        callSnapshot = await getSnapshot();
         const context = require('./studio-voice-context.cjs');
-        instructions = context.voiceInstructions('', context.buildVoiceContext(snapshot));
+        instructions = context.voiceInstructions('', context.buildVoiceContext(callSnapshot));
       } catch {}
+      // The model may ask for details beyond the summary; run the tool against
+      // the same snapshot the call started with and hand the text back.
+      const handleToolCalls = async (event) => {
+        const calls = voiceTools.collectCalls(event);
+        if (!calls.length) return;
+        const items = [];
+        for (const call of calls) {
+          let snapshot = callSnapshot;
+          if (!snapshot) {
+            try { snapshot = callSnapshot = await getSnapshot(); } catch {}
+          }
+          items.push({ call_id: call.callId, output: voiceTools.runTool(call.name, call.args, snapshot, { now: Date.now() }) });
+        }
+        bridge?.send({ type: 'tool_result', items });
+      };
       bridge = (voiceBridge || require('./volc-voice.cjs').createVoiceBridge({ python: process.env.STUDIO_TTS_PYTHON || 'python3' })).start({
-        config: { ...secret, instructions },
-        onEvent: (event) => { client?.sendText(JSON.stringify(event)); },
+        config: { ...secret, instructions, tools: process.env.STUDIO_VOICE_TOOLS === '1' ? voiceTools.TOOLS : undefined },
+        onEvent: (event) => {
+          client?.sendText(JSON.stringify(event));
+          if (event && event.type === 'response.function_call_arguments.done') {
+            handleToolCalls(event).catch(() => {});
+          }
+        },
         onExit: () => { try { client?.sendClose(1000, 'bridge_closed'); } catch {} },
       });
       if (!bridge) { try { client.sendClose(1011, 'bridge_unavailable'); } catch {} }

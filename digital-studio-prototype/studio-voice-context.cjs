@@ -22,7 +22,7 @@ function stageLine(stage, counts) {
   return STAGE_LABELS[stage] + '：' + parts.join('，');
 }
 
-function buildVoiceContext(snapshot, { now = Date.now(), maxItems = 5 } = {}) {
+function buildVoiceContext(snapshot, { now = Date.now(), maxItems = 8 } = {}) {
   if (!snapshot) return '';
   let context;
   try {
@@ -57,6 +57,14 @@ function buildVoiceContext(snapshot, { now = Date.now(), maxItems = 5 } = {}) {
     .map((work) => work.title + '（' + (work.stages.production.reason || '进行中') + '）');
   if (active.length) lines.push('制作中：' + active.join('；') + '。');
   else lines.push('制作中：当前没有进行中的制作任务。');
+
+  const topics = (Array.isArray(snapshot.topics) ? snapshot.topics : [])
+    .slice()
+    .sort((a, b) => (Date.parse(b.collected_at || b.updated_at) || 0) - (Date.parse(a.collected_at || a.updated_at) || 0))
+    .slice(0, 5)
+    .map((topic) => topic.title)
+    .filter(Boolean);
+  if (topics.length) lines.push('最近选题：' + topics.join('；') + '。');
 
   return lines.join('\n');
 }

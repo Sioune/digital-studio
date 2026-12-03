@@ -80,6 +80,9 @@ async def run(config):
             },
         },
     }
+    tools = config.get("tools")
+    if isinstance(tools, list) and tools:
+        session["tools"] = tools
     body = {"type": "session.create", "event_id": str(uuid.uuid4()), "session": session}
 
     async def sender(loop):
@@ -105,6 +108,25 @@ async def run(config):
                     await socket.send(json.dumps({"type": "input_audio_mute.commit", "event_id": str(uuid.uuid4())}))
                 elif kind == "unmute":
                     await socket.send(json.dumps({"type": "input_audio_unmute.commit", "event_id": str(uuid.uuid4())}))
+                elif kind == "tool_result":
+                    items = []
+                    for item in command.get("items") or []:
+                        call_id = item.get("call_id") or ""
+                        text = item.get("output") or ""
+                        if not call_id:
+                            continue
+                        items.append({
+                            "type": "message",
+                            "role": "tool",
+                            "call_id": call_id,
+                            "content": [{"type": "input_text", "text": text}],
+                        })
+                    if items:
+                        await socket.send(json.dumps({
+                            "type": "conversation.item.create",
+                            "event_id": str(uuid.uuid4()),
+                            "items": items,
+                        }, ensure_ascii=False))
                 elif kind == "cancel":
                     await socket.send(json.dumps({"type": "response.cancel", "event_id": str(uuid.uuid4())}))
                 elif kind == "close":

@@ -54,6 +54,7 @@ function createVoiceBridge({ python = 'python3', script = DEFAULT_SCRIPT, spawnI
         voice: config.voice,
         model: config.model,
         instructions: config.instructions || '',
+        tools: Array.isArray(config.tools) ? config.tools : undefined,
       }) + '\n');
 
       return {
