@@ -21,6 +21,7 @@ INCLUDE=(
   digital-studio-prototype/studio-container.cjs
   digital-studio-prototype/studio-errors.cjs
   digital-studio-prototype/studio-json-transport.cjs
+  digital-studio-prototype/studio-source.cjs
   digital-studio-prototype/studio-media.cjs
   digital-studio-prototype/studio-current-reader.cjs
   digital-studio-prototype/replit-read.cjs
@@ -33,6 +34,7 @@ INCLUDE=(
   digital-studio-prototype/cover-disk-cache.cjs
   digital-studio-prototype/cover-thumbnail.py
   digital-studio-prototype/dispatch-read.cjs
+  digital-studio-prototype/byok-local-store.cjs
   digital-studio-prototype/assistant-byok-config.cjs
   digital-studio-prototype/assistant-list-context.cjs
   digital-studio-prototype/assistant-request-lifecycle.cjs
