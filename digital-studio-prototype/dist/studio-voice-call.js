@@ -187,6 +187,21 @@
           const sample = Math.max(-1, Math.min(1, down[i]));
           merged[carry.length + i] = sample < 0 ? sample * 0x8000 : sample * 0x7fff;
         }
+        // Energy VAD: after ~0.9s of silence following speech, tell the service
+        // the turn ended (input_audio_buffer.commit). Without it the model keeps
+        // waiting and never answers.
+        let energy = 0;
+        for (let i = 0; i < down.length; i += 1) energy += down[i] * down[i];
+        const rms = Math.sqrt(energy / Math.max(1, down.length));
+        if (rms > 0.012) { speaking = true; silenceMs = 0; }
+        else if (speaking) {
+          silenceMs += (down.length / SAMPLE_RATE) * 1000;
+          if (silenceMs > 900) {
+            speaking = false;
+            silenceMs = 0;
+            try { ws.send(JSON.stringify({ type: 'commit' })); } catch {}
+          }
+        }
         let offset = 0;
         while (merged.length - offset >= FRAME_SAMPLES) {
           const frame = merged.subarray(offset, offset + FRAME_SAMPLES);
@@ -229,7 +244,7 @@
     panel.querySelector('[data-role=mute]').onclick = (event) => {
       muted = !muted;
       event.currentTarget.textContent = muted ? '取消静音' : '静音';
-      try { ws.send(JSON.stringify({ type: muted ? 'mute' : 'unmute' })); } catch {}
+      try { ws.send(JSON.stringify({ type: muted ? 'commit' : 'unmute' })); if (muted) ws.send(JSON.stringify({ type: 'mute' })); } catch {}
       setStatus(muted ? '已静音，Fann 会等待你继续说话。' : '通话中 · 直接说话即可');
     };
     panel.querySelector('[data-role=end]').onclick = () => stop();

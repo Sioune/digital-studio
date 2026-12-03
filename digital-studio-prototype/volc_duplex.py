@@ -66,7 +66,11 @@ async def run(config):
 
     session = {
         "model": config.get("model") or "1.2.6.1",
-        "instructions": config.get("instructions") or "",
+        "instructions": config.get("instructions") or (
+            "你是数智工作室的数字员工 Fann。用简洁自然的中文口语回答，通常一两句话，"
+            "不要自称豆包或字节跳动的助手，也不要介绍自己是 AI 模型。"
+            "工作室数据只能依据对话中提供的读取结果；没有数据就说“数据未接入”，不要编造。"
+        ),
         "audio": {
             "input": {"format": {"type": "pcm", "rate": 16000}},
             "output": {
