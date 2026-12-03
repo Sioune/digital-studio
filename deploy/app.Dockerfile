@@ -9,6 +9,7 @@ FROM node:22-bookworm-slim AS runner
 
 ARG PIPER_VERSION=2023.11.14-2
 ARG PIPER_VOICE=zh_CN-huayan-medium
+ARG EDGE_TTS_VERSION=7.4.2
 
 ENV NODE_ENV=production \
     STUDIO_HOST=0.0.0.0 \
@@ -23,7 +24,7 @@ RUN apt-get update \
     && apt-get install -y --no-install-recommends python3 python3-pil python3-pip ca-certificates curl \
     && rm -rf /var/lib/apt/lists/* \
     && ln -sf /usr/bin/python3 /usr/bin/python \
-    && python3 -m pip install --no-cache-dir --break-system-packages "edge-tts==7.2.8" \
+    && python3 -m pip install --no-cache-dir --break-system-packages "edge-tts==${EDGE_TTS_VERSION}" \
     && mkdir -p /app /data /opt \
     && chown -R node:node /app /data
 
