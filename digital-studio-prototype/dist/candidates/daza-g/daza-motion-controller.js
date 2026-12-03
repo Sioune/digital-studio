@@ -75,29 +75,81 @@
    .trim()
    .slice(0,480);
  }
- function createSpeech(synth){
-  const can=typeof synth?.speak==='function';
+ function createSpeech(synth,{fetchImpl=globalThis.fetch,endpoint='/api/studio/tts',audioCtor=globalThis.Audio}={}){
+  // The studio machine only has the old SAPI voices, which is what made Fann
+  // sound mechanical. When the page advertises a server voice (meta tag set by
+  // the server), play that neural recording; keep the browser voice as a
+  // fallback for other machines and offline use.
+  const canBrowser=typeof synth?.speak==='function';
+  const meta=typeof document!=='undefined'?document.querySelector('meta[name="studio-tts"]'):null;
+  const serverVoice=String(meta?.getAttribute('content')||'').trim();
+  let serverOk=Boolean(serverVoice&&typeof fetchImpl==='function'&&typeof audioCtor==='function');
+  let currentAudio=null,serial=0;
+  function pickVoice(voices){
+   const zh=voices.filter(item=>/^zh([-_]|$)/i.test(item?.lang||''));
+   if(!zh.length)return null;
+   const score=item=>{
+    const name=String(item?.name||'').toLowerCase();
+    let value=0;
+    if(/natural|neural|online/.test(name))value+=6;
+    if(/xiaoxiao|xiaoyi|yunxi|yunyang|yunjian|xiaomo/.test(name))value+=4;
+    if(/yaoyao/.test(name))value+=2;
+    if(/huihui/.test(name))value+=1;
+    if(item?.localService===false)value+=1;
+    return value;
+   };
+   return zh.slice().sort((a,b)=>score(b)-score(a))[0]||null;
+  }
+  function speakInBrowser(spoken){
+   if(!canBrowser)return false;
+   try{
+    try{synth.cancel?.();}catch{}
+    const Ctor=synth.Utterance||globalThis.SpeechSynthesisUtterance||function Utterance(value){this.text=value;};
+    const utter=new Ctor(spoken);
+    const voice=pickVoice(typeof synth.getVoices==='function'?synth.getVoices()||[]:[]);
+    try{if(voice)utter.voice=voice;}catch{}
+    try{utter.lang=voice?.lang||'zh-CN';}catch{}
+    try{utter.rate=1;}catch{}
+    try{utter.pitch=1;}catch{}
+    synth.speak(utter);
+    return true;
+   }catch{return false;}
+  }
+  async function speakFromServer(spoken,id){
+   const response=await fetchImpl(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:spoken})});
+   if(!response.ok)throw new Error('tts_unavailable');
+   const blob=await response.blob();
+   if(id!==serial)return;
+   const url=URL.createObjectURL(blob);
+   const audio=new audioCtor(url);
+   currentAudio=audio;
+   const release=()=>{try{URL.revokeObjectURL(url);}catch{} if(currentAudio===audio)currentAudio=null;};
+   audio.addEventListener('ended',release);
+   audio.addEventListener('error',release);
+   await audio.play();
+  }
+  function stopAll(){
+   try{if(currentAudio){currentAudio.pause?.();currentAudio.currentTime=0;}}catch{}
+   currentAudio=null;
+   try{synth?.cancel?.();}catch{}
+  }
   return {
-   configured:can,
+   configured:canBrowser||serverOk,
+   server:serverOk,
    speak(text){
     const spoken=spokenAnswer(text);
-    if(!can)return {spoken:false,reason:'unconfigured',text:spoken};
     if(!spoken)return {spoken:false,reason:'empty',text:''};
-    let utter;
-    try{
-     try{synth.cancel?.();}catch{}
-     const Ctor=synth.Utterance||globalThis.SpeechSynthesisUtterance||function Utterance(value){this.text=value;};
-     utter=new Ctor(spoken);
-     const voices=typeof synth.getVoices==='function'?synth.getVoices()||[]:[];
-     const voice=voices.find(item=>/^zh([-_]|$)/i.test(item?.lang||''))||null;
-     try{if(voice)utter.voice=voice;}catch{}
-     try{utter.lang=voice?.lang||'zh-CN';}catch{}
-     try{utter.rate=1;}catch{}
-     synth.speak(utter);
-    }catch{return {spoken:false,reason:'unconfigured',text:spoken};}
+    const id=++serial;
+    stopAll();
+    if(serverOk){
+     speakFromServer(spoken,id).catch(()=>{if(id===serial)speakInBrowser(spoken);});
+     return {spoken:true,reason:'server',text:spoken};
+    }
+    if(!canBrowser)return {spoken:false,reason:'unconfigured',text:spoken};
+    speakInBrowser(spoken);
     return {spoken:true,reason:'browser',text:spoken};
    },
-   cancel(){try{synth?.cancel?.();}catch{}},
+   cancel(){serial++;stopAll();},
   };
  }
  const EXPLAIN_SPAN=2.4,NOD_SPAN=.82;

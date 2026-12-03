@@ -62,6 +62,8 @@ Windows 原机的只读授权、中央调度授权和模型 Key 使用当前账�
 
 低层 `npm start` 对应 `studio-server.cjs`，未显式设置 `STUDIO_PORT` 时默认端口为 8765；上述示例统一指定 18810。中央调度 reader 在 Windows 加密启动器中注入；通用入口未自动注入中央调度来源，接手见交接说明。
 
+Fann 朗读回答用内置的本地神经语音（Piper `zh_CN-huayan-medium`），离线运行、不需要任何 Key：容器镜像在构建时把二进制和模型装进 `/opt/piper`，服务端 `POST /api/studio/tts` 返回 WAV，页面只在 `<meta name="studio-tts">` 存在时才走这条通道。没有语音文件时自动退回浏览器音色（并优先挑选 Natural/Neural 一类音色，退而选 Yaoyao 而不是默认的 Huihui）。可用 `STUDIO_TTS_ENABLED=off` 关闭，或用 `STUDIO_TTS_BIN` / `STUDIO_TTS_MODEL` 指向别的 Piper 音色。
+
 ## 测试
 
 ```sh

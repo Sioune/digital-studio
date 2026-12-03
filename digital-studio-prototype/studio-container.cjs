@@ -10,6 +10,7 @@ const { createByokStore, normalize, ByokConfigError } = require('./assistant-byo
 const { requestByokAssistant } = require('./studio-assistant-byok.cjs');
 const { createCoverCache } = require('./cover-cache.cjs');
 const { resolveOrigin } = require('./studio-source.cjs');
+const { createTts } = require('./studio-tts.cjs');
 
 const TOPIC_TOKEN = /^sr_[A-Za-z0-9_-]{12,}$/;
 
@@ -160,6 +161,15 @@ async function buildContainerPlan(env, hooks = {}) {
     : (dataDir ? path.join(dataDir, 'covers-v1') : '');
   const allowedOrigins = String(env.STUDIO_PUBLIC_ORIGINS || '').trim();
 
+  // Fann's answer voice: a local neural model baked into the image. Off by
+  // request, and silently back to browser voices when the binary is absent.
+  const ttsFlag = String(env.STUDIO_TTS_ENABLED || '').trim().toLowerCase();
+  const tts = createTts({
+    bin: String(env.STUDIO_TTS_BIN || '').trim() || undefined,
+    model: String(env.STUDIO_TTS_MODEL || '').trim() || undefined,
+    enabled: !['off', 'false', '0', 'no'].includes(ttsFlag),
+  });
+
   if (readToken && !TOPIC_TOKEN.test(readToken)) throw new Error('Invalid STUDIO_READ_TOKEN format');
   if (dispatchToken && !tokenOk(dispatchToken)) throw new Error('Invalid STUDIO_DISPATCH_TOKEN format');
 
@@ -194,6 +204,7 @@ async function buildContainerPlan(env, hooks = {}) {
     port,
     readOrigin,
     liveConfigured: Boolean(reader),
+    ttsConfigured: tts.available(),
     dispatchConfigured: Boolean(dispatch),
     byokConfigured: Boolean(byokStatus.configured),
     byokPersistent,
@@ -202,6 +213,7 @@ async function buildContainerPlan(env, hooks = {}) {
       getSnapshot: reader || undefined,
       getDispatch: dispatch || undefined,
       assistantSettings: byokStore,
+      tts,
       allowedOrigins: allowedOrigins || undefined,
       onAssistantTrace: record => console.log('FANN_QUERY ' + JSON.stringify(record)),
       onSnapshotTrace: record => console.log('STUDIO_READ ' + JSON.stringify(record)),
@@ -225,6 +237,7 @@ async function main() {
     console.log(`Digital Studio listening on http://${plan.host}:${plan.port}`);
     console.log(`Allowed origins: ${plan.allowedOrigins || 'loopback only'}`);
     console.log(`Live reader: ${plan.liveConfigured ? 'configured' : 'not_configured'}${plan.readOrigin ? ' @ ' + plan.readOrigin : ''}`);
+    console.log(`Fann voice: ${plan.ttsConfigured ? 'piper (zh_CN-huayan-medium)' : 'browser voices'}`);
     console.log(`Dispatch reader: ${plan.dispatchConfigured ? 'configured' : 'not_configured'}`);
     console.log(`BYOK: ${plan.byokConfigured ? 'configured' : 'not_configured'} (${plan.byokPersistent ? 'encrypted-file' : 'memory-only'})`);
   });

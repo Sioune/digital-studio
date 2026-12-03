@@ -292,7 +292,7 @@ html[data-candidate="daza-g"] .fann-avatar:after{display:none}
   if(shown&&missing[shown.dataset.dazaAction]){note.textContent=missing[shown.dataset.dazaAction];return;}
   const pose=actor.dataset.dazaGesture||'breathe',source=actor.dataset.dazaGestureSource||'live';
   const names={breathe:'待机',welcome:'招手',explain:'讲解',think:'思考',point:'指认',sorry:'抱歉',ack:'收到',ready:'完成',attend:'停在工位',start:'行走',walk:'行走',turn:'转身',settle:'收步',plant:'停稳',listen:'倾听',idle:'待机',greet:'招手'};
-  const voice=(pose==='explain'||pose==='ack')?(actor.dataset.dazaSpeech==='browser'?' 同时用浏览器语音读出这段回答，不做口型。':actor.dataset.dazaSpeech==='unconfigured'?' 浏览器没有可用语音，动作照常播放。云端语音未配置。':''):'';
+  const voice=(pose==='explain'||pose==='ack')?(actor.dataset.dazaSpeech==='server'?' 同时用 Fann 的神经语音读出这段回答，不做口型。':actor.dataset.dazaSpeech==='browser'?' 同时用浏览器语音读出这段回答，不做口型。':actor.dataset.dazaSpeech==='unconfigured'?' 没有可用语音，动作照常播放。':''):'';
   if(actor.dataset.dazaPreview==='nod')note.textContent=missing.nod;
   else if(source==='preview'&&pose==='explain')note.textContent='手动预览：正在播放讲解片段。人物转向使用者。这不是一次真实问答。';
   else if(source==='preview'&&pose==='think')note.textContent='手动预览：正在播放思考片段。人物转向使用者。不会发起查询。';

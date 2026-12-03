@@ -22,6 +22,7 @@ INCLUDE=(
   digital-studio-prototype/studio-errors.cjs
   digital-studio-prototype/studio-json-transport.cjs
   digital-studio-prototype/studio-source.cjs
+  digital-studio-prototype/studio-tts.cjs
   digital-studio-prototype/studio-media.cjs
   digital-studio-prototype/studio-current-reader.cjs
   digital-studio-prototype/replit-read.cjs

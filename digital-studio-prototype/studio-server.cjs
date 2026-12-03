@@ -69,11 +69,12 @@ const DEFAULT_DIST = path.join(__dirname, 'dist');
 const DAZA_ENTRY_PATHS = new Set(['/', '/index.html', '/preview/daza-g', '/preview/daza-g/']);
 const DAZA_ENTRY_SCRIPTS = '<script src="/candidates/daza-g/daza-travel-timing.js"></script><script src="/candidates/daza-g/daza-workspace.js"></script><script src="/candidates/daza-g/daza-preview-boot.js"></script><script src="/candidates/daza-g/daza-supervision.js"></script><script src="/candidates/daza-g/daza-perf.js"></script><script src="./live-mode.js"></script><script src="/candidates/daza-g/daza-card-brief.js"></script><script src="/candidates/daza-g/daza-preview.js"></script><script src="/candidates/daza-g/daza-supervision-ui.js"></script>';
 
-function renderDazaEntry(html) {
+function renderDazaEntry(html, { tts = '' } = {}) {
   if (!html.includes('<html lang="zh-CN">') || !html.includes('<script src="./live-mode.js"></script>')) return null;
+  const voice = typeof tts === 'string' && /^[A-Za-z0-9_.-]{1,80}$/.test(tts) ? tts : '';
   return html
     .replace('<html lang="zh-CN">', '<html lang="zh-CN" data-candidate="daza-g">')
-    .replace('<head>', '<head><base href="/">')
+    .replace('<head>', '<head><base href="/">' + (voice ? `<meta name="studio-tts" content="${voice}">` : ''))
     .replace('<script src="./live-mode.js"></script>', DAZA_ENTRY_SCRIPTS);
 }
 // The local snapshot combines many bounded upstream pages and independent
@@ -110,7 +111,11 @@ function originAllowed(req, localHost, extraOrigins) {
   return !reqOrigin || matched.some(x => x.origin === reqOrigin);
 }
 
-function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, getDispatch, answerQuestion,onAssistantTrace,onSnapshotTrace,onDispatchTrace,liveTimeoutMs=35000,dispatchTimeoutMs=20000,assistantSettings=require('./assistant-byok-config.cjs').store, distRoot, candidateOverlay, codeRoot, omitHistoricalSnapshot=false, allowedOrigins } = {}) {
+function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, getDispatch, answerQuestion,onAssistantTrace,onSnapshotTrace,onDispatchTrace,liveTimeoutMs=35000,dispatchTimeoutMs=20000,assistantSettings=require('./assistant-byok-config.cjs').store, tts=require('./studio-tts.cjs').createTts(), distRoot, candidateOverlay, codeRoot, omitHistoricalSnapshot=false, allowedOrigins } = {}) {
+  const ttsAvailable = () => {
+    try { return typeof tts?.synthesize === 'function' && tts.available !== false && (typeof tts.available !== 'function' || tts.available()); }
+    catch { return false; }
+  };
   const extraOrigins = normalizeAllowedOrigins(allowedOrigins);
   const staticRoot = path.resolve(distRoot || DEFAULT_DIST);
   const overlayRoot = candidateOverlay ? path.resolve(candidateOverlay) : '';
@@ -184,6 +189,23 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
         if(!res.destroyed)return send(code==='invalid_question'?400:code.endsWith('_timeout')?504:503,JSON.stringify({status:'unavailable',code,request_id:requestId,...(error?.studio_snapshot?{studio_snapshot:error.studio_snapshot,view_context:error.view_context}:{})}));
       }finally{res.off('close',disconnected)}
       return;
+    }
+    if(raw==='/api/studio/tts'){
+      if(req.method!=='POST')return send(405,'{"status":"method_not_allowed"}');
+      if(!/^application\/json(?:;|$)/i.test(req.headers['content-type']||''))return send(415,'{"status":"invalid_content_type"}');
+      if(!ttsAvailable())return send(503,'{"status":"unavailable","code":"tts_unavailable"}');
+      try{
+        const chunks=[];let length=0;
+        for await(const chunk of req){length+=chunk.length;if(length>16384)return send(413,'{"status":"text_too_large"}');chunks.push(chunk);}
+        let input;try{input=JSON.parse(Buffer.concat(chunks).toString('utf8'))}catch{return send(400,'{"status":"invalid_text"}')}
+        const audio=await tts.synthesize(input?.text);
+        if(!audio||!Buffer.isBuffer(audio))return send(400,'{"status":"empty_text"}');
+        res.writeHead(200,{...headers,'Content-Type':'audio/wav','Content-Length':audio.length});
+        return res.end(audio);
+      }catch(error){
+        const code=error?.code==='tts_timeout'?'tts_timeout':'tts_unavailable';
+        if(!res.destroyed)return send(code==='tts_timeout'?504:503,JSON.stringify({status:'unavailable',code}));
+      }
     }
     if (req.method !== 'GET' && req.method !== 'HEAD') return send(405, '{"status":"method_not_allowed"}');
     if (raw === '/api/health') {
@@ -263,7 +285,7 @@ function createStudioServer({ getSnapshot, getCover = getSnapshot?.getCover, get
     // dist/index.html stays the template and is rewritten only in this response.
     if((req.method==='GET'||req.method==='HEAD')&&DAZA_ENTRY_PATHS.has(raw)){
       try{
-        const body=renderDazaEntry((await readStatic('index.html')).toString('utf8'));
+        const body=renderDazaEntry((await readStatic('index.html')).toString('utf8'),{tts:ttsAvailable()?tts.voice:''});
         if(!body)return send(500,'{"status":"preview_template_mismatch"}');
         return send(200,body,'text/html; charset=utf-8');
       }catch{return send(404,'{"status":"not_found"}')}

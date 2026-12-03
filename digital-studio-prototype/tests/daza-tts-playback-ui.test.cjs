@@ -1,0 +1,109 @@
+'use strict';
+
+// Fann reads her answers with the studio's own neural voice when the page
+// advertises one. This keeps the client wiring honest without needing the real
+// model: the page must ask the server, play what comes back, and keep the
+// browser voice only as a fallback.
+
+const { test } = require('node:test');
+const assert = require('node:assert/strict');
+const listenBrowser = require('./helpers/listen-browser.cjs');
+const { chromium } = require('playwright');
+const { createStudioServer } = require('../studio-server.cjs');
+
+const NOW = '2026-12-03T00:00:00.000Z';
+function snapshot() {
+  return {
+    version: 1, status: 'ok', observed_at: NOW, works: [],
+    topics_status: 'ok', topics_observed_at: NOW, topics: [],
+    production_status: 'ok', production_observed_at: NOW, production: [],
+  };
+}
+
+test('the advertised server voice is requested and played for an answer', { timeout: 60000 }, async (t) => {
+  const tts = {
+    available: () => true,
+    voice: 'zh_CN-huayan-medium',
+    synthesize: async () => Buffer.concat([Buffer.from('RIFF'), Buffer.alloc(32)]),
+  };
+  const server = createStudioServer({ getSnapshot: () => snapshot(), tts });
+  await listenBrowser(server);
+  t.after(async () => { await new Promise((resolve) => server.close(resolve)); });
+
+  const browser = await chromium.launch();
+  t.after(() => browser.close());
+  const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+  t.after(() => page.close());
+  await page.route('**/fann-3d.js', (r) => r.abort());
+  await page.route('**/candidates/daza-g/daza-3d.js', (r) => r.abort());
+  await page.goto('http://127.0.0.1:' + server.address().port + '/preview/daza-g');
+  await page.waitForFunction(() => document.querySelector('.app')?.dataset.sync === 'ready');
+  // The controller is normally imported by the 3D layer, which these tests abort.
+  await page.addScriptTag({ url: '/candidates/daza-g/daza-motion-controller.js' });
+
+  const meta = await page.getAttribute('meta[name="studio-tts"]', 'content');
+  assert.equal(meta, 'zh_CN-huayan-medium');
+
+  const result = await page.evaluate(async () => {
+    const calls = [];
+    let played = 0;
+    const fakeFetch = async (url, options) => {
+      calls.push({ url, body: JSON.parse(options.body).text });
+      return { ok: true, blob: async () => new Blob([new Uint8Array([82, 73, 70, 70])], { type: 'audio/wav' }) };
+    };
+    class FakeAudio {
+      constructor(src) { this.src = src; this.listeners = {}; }
+      addEventListener(name, fn) { this.listeners[name] = fn; }
+      play() { played += 1; return Promise.resolve(); }
+      pause() {}
+    }
+    const speech = window.DazaMotionController.createSpeech(null, { fetchImpl: fakeFetch, audioCtor: FakeAudio });
+    const outcome = speech.speak('当前制作 0 条，待处理 3 条，最近一次读取在四分钟前。');
+    await new Promise((resolve) => setTimeout(resolve, 50));
+    return { outcome, calls, played, server: speech.server };
+  });
+
+  assert.equal(result.server, true);
+  assert.equal(result.outcome.reason, 'server');
+  assert.equal(result.calls.length, 1, 'the answer should be sent to the server voice once');
+  assert.equal(result.calls[0].url, '/api/studio/tts');
+  assert.match(result.calls[0].body, /待处理 3 条/);
+  assert.equal(result.played, 1, 'the returned audio should be played');
+});
+
+test('without an advertised voice the browser voice stays the fallback', { timeout: 60000 }, async (t) => {
+  const server = createStudioServer({ getSnapshot: () => snapshot() });
+  await listenBrowser(server);
+  t.after(async () => { await new Promise((resolve) => server.close(resolve)); });
+
+  const browser = await chromium.launch();
+  t.after(() => browser.close());
+  const page = await browser.newPage();
+  t.after(() => page.close());
+  await page.route('**/fann-3d.js', (r) => r.abort());
+  await page.route('**/candidates/daza-g/daza-3d.js', (r) => r.abort());
+  await page.goto('http://127.0.0.1:' + server.address().port + '/preview/daza-g');
+  await page.waitForFunction(() => document.querySelector('.app')?.dataset.sync === 'ready');
+  // The controller is normally imported by the 3D layer, which these tests abort.
+  await page.addScriptTag({ url: '/candidates/daza-g/daza-motion-controller.js' });
+
+  const meta = await page.locator('meta[name="studio-tts"]').count();
+  assert.equal(meta, 0);
+  const result = await page.evaluate(() => {
+    let spoken = 0;
+    const synth = {
+      cancel() {},
+      getVoices: () => [{ name: 'Microsoft Yaoyao - Chinese (Simplified, PRC)', lang: 'zh-CN', localService: true }, { name: 'Microsoft Huihui - Chinese (Simplified, PRC)', lang: 'zh-CN', localService: true }],
+      speak(utter) { spoken += 1; window.__picked = utter.voice?.name || ''; },
+      Utterance: function Utterance(text) { this.text = text; },
+    };
+    const speech = window.DazaMotionController.createSpeech(synth);
+    const outcome = speech.speak('当前制作 0 条，待处理 3 条。');
+    return { outcome, spoken, picked: window.__picked, server: speech.server };
+  });
+
+  assert.equal(result.server, false);
+  assert.equal(result.outcome.reason, 'browser');
+  assert.equal(result.spoken, 1);
+  assert.match(result.picked, /Yaoyao/, 'the softer system voice should win over the default female one');
+});

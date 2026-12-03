@@ -296,17 +296,17 @@ export async function mountDaza3D({room,mini,board,isPaused,isAmbientPaused=isPa
    const briefSerial=Number(room.dataset.dazaBriefSerial||0);
    const view=controller.step({dt,walkRequested:room.dataset.motion==='walk'&&!isPaused(),departureDirection,distanceHeights,direction:room.dataset.direction,conversation,ambientPaused,reduced:reduced.matches,speechSerial,speechDuration,greetSerial,faceUser,mouthPreview:room.dataset.dazaMouth==='preview',waiting:signals.waiting,querying:signals.querying,answerSerial:signals.answerSerial,answerKind:signals.answerKind,briefSerial,gesturePreview:room.dataset.dazaPreview||'',previewSerial:Number(room.dataset.dazaPreviewSerial||0),attend});
    const briefing=Boolean(room.dataset.dazaBrief)&&!reduced.matches;
-   if(reduced.matches){speech.cancel();if(room.dataset.dazaSpeech==='browser')room.dataset.dazaSpeech='idle';}
+   if(reduced.matches){speech.cancel();if(room.dataset.dazaSpeech==='browser'||room.dataset.dazaSpeech==='server')room.dataset.dazaSpeech='idle';}
    else if(signals.cancelSpeech)speech.cancel();
-   else if(!conversation&&!briefing){speech.cancel();if(room.dataset.dazaSpeech==='browser')room.dataset.dazaSpeech='idle';}
+   else if(!conversation&&!briefing){speech.cancel();if(room.dataset.dazaSpeech==='browser'||room.dataset.dazaSpeech==='server')room.dataset.dazaSpeech='idle';}
    if(conversation&&!reduced.matches&&signals.speak){
     const result=speech.speak(signals.speak);
-    room.dataset.dazaSpeech=result.spoken?'browser':result.reason==='empty'?'idle':'unconfigured';
+    room.dataset.dazaSpeech=result.spoken?(result.reason==='server'?'server':'browser'):result.reason==='empty'?'idle':'unconfigured';
    }
    if(!reduced.matches&&view.plan?.brief&&view.pose==='point'&&spokenBrief!==briefSerial){
     spokenBrief=briefSerial;
     const result=speech.speak(room.dataset.dazaBrief||'');
-    room.dataset.dazaSpeech=result.spoken?'browser':result.reason==='empty'?'idle':'unconfigured';
+    room.dataset.dazaSpeech=result.spoken?(result.reason==='server'?'server':'browser'):result.reason==='empty'?'idle':'unconfigured';
    }
    actor.rotation.y=view.yaw;
    for(const [name,action]of Object.entries(actions))if(action){
