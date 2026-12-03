@@ -56,6 +56,8 @@ STUDIO_PORT=18810 npm start
 
 无来源授权时，实时数据会显示不可用或未配置，不代表没有任务。需要真实“怎么用好 AI”数据时，在目标机器的环境中配置 `STUDIO_READ_TOKEN` 再运行 `studio-server.cjs`。不要将令牌写进代码、Git、聊天或截图。
 
+来源地址可以随部署迁移：`STUDIO_READ_BASE` 指定只读来源的 origin（默认仍是 `https://topicv.replit.app`；迁到自建服务器后填新域名，例如 `https://topicv.siounexzhao.com`），中央调度用 `STUDIO_DISPATCH_BASE`。两个变量都只接受 origin，协议、路径、查询串和账号信息不合法时服务会拒绝启动，不会带着错地址静默降级。
+
 Windows 原机的只读授权、中央调度授权和模型 Key 使用当前账号 DPAPI 保存，不能通过 Git 自动迁移。模型 Key 的跨平台保存现已可用：Windows 继续用 DPAPI；macOS/Linux 改用 AES-256-GCM，密钥文件放在 `$XDG_DATA_HOME/digital-studio/byok.key`（默认 `~/.local/share/digital-studio/`，权限 0600），配置在同一个目录的 `fann-byok.json`。这是本机文件保护，不是硬件密钥库，也不是把原机 Windows Key 迁移过来；换机器仍需重新填写 Key。
 
 低层 `npm start` 对应 `studio-server.cjs`，未显式设置 `STUDIO_PORT` 时默认端口为 8765；上述示例统一指定 18810。中央调度 reader 在 Windows 加密启动器中注入；通用入口未自动注入中央调度来源，接手见交接说明。

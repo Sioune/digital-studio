@@ -5,7 +5,8 @@ const {safeCover,safeEntryLinks,safePublicationEntry,safeAnalysisLinks}=require(
 const {samplingDetails}=require('./sampling-reader.cjs');
 const {normalizeSampleSeries}=require('./sample-series.cjs');
 const {productionFacts}=require('./production-facts.cjs');
-const URL_BASE='https://topicv.replit.app/api/v1/studio-read/pipeline';
+const {origin:SOURCE_ORIGIN}=require('./studio-source.cjs');
+const URL_BASE=SOURCE_ORIGIN+'/api/v1/studio-read/pipeline';
 // A pipeline work now carries reviews, deliverables and sampling history.
 // Keep each upstream response under the existing bounded transport budget;
 // use more pages rather than requesting one hundred rich works at once.

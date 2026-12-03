@@ -9,6 +9,7 @@ const { createDispatchReader, tokenOk, DEFAULT_BASE } = require('./dispatch-read
 const { createByokStore, normalize, ByokConfigError } = require('./assistant-byok-config.cjs');
 const { requestByokAssistant } = require('./studio-assistant-byok.cjs');
 const { createCoverCache } = require('./cover-cache.cjs');
+const { resolveOrigin } = require('./studio-source.cjs');
 
 const TOPIC_TOKEN = /^sr_[A-Za-z0-9_-]{12,}$/;
 
@@ -143,6 +144,10 @@ async function buildContainerPlan(env, hooks = {}) {
   if (!Number.isInteger(port) || port < 1 || port > 65535) throw new Error('Invalid STUDIO_PORT');
 
   const readToken = takeEnv(env, 'STUDIO_READ_TOKEN');
+  // The contract is unchanged when the read-only source moves off Replit.
+  // Fail at startup rather than serving "unavailable" against a mistyped host.
+  const readBase = String(env.STUDIO_READ_BASE || '').trim();
+  const readOrigin = readBase ? resolveOrigin(readBase) : '';
   const dispatchToken = takeEnv(env, 'STUDIO_DISPATCH_TOKEN');
   const dispatchBase = String(env.STUDIO_DISPATCH_BASE || DEFAULT_BASE).trim() || DEFAULT_BASE;
   const byokKey = takeEnv(env, 'STUDIO_BYOK_KEY') || takeEnv(env, 'DEEPSEEK_API_KEY');
@@ -187,6 +192,7 @@ async function buildContainerPlan(env, hooks = {}) {
   return {
     host,
     port,
+    readOrigin,
     liveConfigured: Boolean(reader),
     dispatchConfigured: Boolean(dispatch),
     byokConfigured: Boolean(byokStatus.configured),
@@ -218,7 +224,7 @@ async function main() {
   server.listen(plan.port, plan.host, () => {
     console.log(`Digital Studio listening on http://${plan.host}:${plan.port}`);
     console.log(`Allowed origins: ${plan.allowedOrigins || 'loopback only'}`);
-    console.log(`Live reader: ${plan.liveConfigured ? 'configured' : 'not_configured'}`);
+    console.log(`Live reader: ${plan.liveConfigured ? 'configured' : 'not_configured'}${plan.readOrigin ? ' @ ' + plan.readOrigin : ''}`);
     console.log(`Dispatch reader: ${plan.dispatchConfigured ? 'configured' : 'not_configured'}`);
     console.log(`BYOK: ${plan.byokConfigured ? 'configured' : 'not_configured'} (${plan.byokPersistent ? 'encrypted-file' : 'memory-only'})`);
   });

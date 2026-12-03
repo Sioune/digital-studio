@@ -1,5 +1,5 @@
 'use strict';
-const ORIGIN='https://topicv.replit.app';
+const {origin:ORIGIN}=require('./studio-source.cjs');
 const MAX_BYTES=10*1024*1024;
 const idOk=x=>typeof x==='string'&&/^[A-Za-z0-9_-]{1,160}$/.test(x);
 const digestOk=x=>typeof x==='string'&&/^[a-f0-9]{64}$/.test(x);

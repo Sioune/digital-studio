@@ -2,7 +2,7 @@
 
 const { StudioReadError } = require('./studio-errors.cjs');
 const {topicThumbnail}=require('./topic-thumbnail.cjs');
-const ORIGIN = 'https://topicv.replit.app';
+const {origin:ORIGIN}=require('./studio-source.cjs');
 const SCHEMA = 'replit-studio-current-state-v1';
 const idOk = x => typeof x === 'string' && /^[A-Za-z0-9_-]{1,160}$/.test(x);
 const dateOk = x => typeof x === 'string' && Number.isFinite(Date.parse(x));

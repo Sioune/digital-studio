@@ -1,6 +1,7 @@
 'use strict';
 
-const UPSTREAM = 'https://topicv.replit.app/api/v1/studio-read/works';
+const {origin:SOURCE_ORIGIN}=require('./studio-source.cjs');
+const UPSTREAM = SOURCE_ORIGIN + '/api/v1/studio-read/works';
 const MAX_PAGES = 10;
 const https = require('node:https');
 const { isDeepStrictEqual } = require('node:util');
